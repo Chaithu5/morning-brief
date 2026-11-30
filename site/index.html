@@ -1033,11 +1033,8 @@ window.__tgReady.then(() => {
       const bar = el("div", "pastbar reveal"); bar.style.setProperty("--i", i);
       const msg = el("span"); msg.appendChild(document.createTextNode("Viewing the briefing from ")); msg.appendChild(el("b", null, String(data.label).replace(/\s\d{4}$/, ""))); bar.appendChild(msg);
       const back = el("button", null, "Back to today"); back.type = "button"; back.addEventListener("click", () => { haptic(); openDay(latestDate); }); bar.appendChild(back); p.appendChild(bar);
-    } else if (data.date < istDay(0)) {
-      const early = istHour() < 8 && data.date === istDay(-1);
-      const n = el("div", "notice reveal", early
-        ? "Today\u2019s briefing lands around 7:30 AM. Until then, this is yesterday\u2019s."
-        : "Today\u2019s briefing hasn\u2019t arrived yet, so you\u2019re reading the one from " + dayLabel(data.date) + ". If the daily run failed, you\u2019ll get an alert.");
+    } else if (data.date < istDay(0) && !(istHour() < 8 && data.date === istDay(-1))) {
+      const n = el("div", "notice reveal", "Today\u2019s briefing hasn\u2019t arrived yet, so you\u2019re reading the one from " + dayLabel(data.date) + ". If the daily run failed, you\u2019ll get an alert.");
       n.style.setProperty("--i", i); p.appendChild(n);
     }
     const hero = el("div", "hero reveal"); hero.style.setProperty("--i", i);

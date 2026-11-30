@@ -11,7 +11,7 @@ from curated_news.delivery_service import send_digest
 from curated_news.ingest.normalize import canonical_url, normalize_entry, url_hash
 from curated_news.ingest.runner import sync_sources
 from curated_news.ranking.select import (
-    Candidate, Digest, build_digest, cluster_stories, load_candidates, match_signals, select_digest,
+    Digest, build_digest, cluster_stories, load_candidates, match_signals,
 )
 
 NOW = datetime(2026, 11, 30, 12, 0, tzinfo=timezone.utc)

@@ -53,8 +53,6 @@
   .side { flex: none; } .main { flex: 1; min-height: 0; min-width: 0; display: flex; flex-direction: column; } .side-foot { display: none; }
   .eyebrow { margin: 0 4px 4px; font-size: 11.5px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--glow); }
   .hero-r .player { margin-left: 4px; margin-right: 4px; }
-  .about { margin: 26px 4px 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--hint); font-size: 12.5px; line-height: 1.6; }
-  .about b { color: var(--fg); font-weight: 650; }
   .pastbar { display: flex; align-items: center; gap: 12px; margin: 0 4px 14px; padding: 11px 14px; border-radius: 14px; font-size: 13.5px;
     background: color-mix(in srgb, #a78bfa 14%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #a78bfa 45%, transparent); }
   .pastbar span { flex: 1; min-width: 0; } .pastbar b { font-weight: 700; }
@@ -210,7 +208,7 @@
     .brand { font-size: 13px; } .tabs button { font-size: 15px; padding: 9px 15px; }
     .panel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; grid-auto-rows: max-content; align-content: start; padding: 26px 28px 56px; }
     .panel > .hero, .panel > .sec-head, .panel > .subtabs, .panel > h3.sub, .panel > .caught, .panel > .empty,
-    .panel > .morebtn, .panel > .more, .panel > .pastbar, .panel .pastnote, .panel .searchbox, .panel .results, .panel .days, .panel > .about, .panel .view .empty { grid-column: 1 / -1; }
+    .panel > .morebtn, .panel > .more, .panel > .pastbar, .panel .pastnote, .panel .searchbox, .panel .results, .panel .days, .panel .view .empty { grid-column: 1 / -1; }
     .panel > .more.open { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; }
     .subtabs { margin: 0 -28px 14px; padding: 10px 28px 12px; }
     .hero h1 { font-size: 42px; } .hero p { font-size: 16px; max-width: 760px; }
@@ -246,7 +244,7 @@
     .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(330px, 1fr); gap: 0 34px; align-items: start; margin-bottom: 8px; }
     .hero .hero-r { padding-top: 6px; } .hero-r .player { max-width: none; margin: 0 0 0 4px; } .hero-l .stats { max-width: none; } .hero h1 { font-size: 46px; }
     .panel { grid-template-columns: repeat(2, minmax(0, 1fr)); } .panel > .more.open { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .panel > .pastbar, .panel .pastnote, .panel .searchbox, .panel .results, .panel .days, .panel > .about, .panel .view .empty { grid-column: 1 / -1; }
+    .panel > .pastbar, .panel .pastnote, .panel .searchbox, .panel .results, .panel .days, .panel .view .empty { grid-column: 1 / -1; }
     .subtabs { margin: 0 -40px 14px; padding: 10px 40px 12px; }
   }
   @media (min-width: 1750px) { .panel { grid-template-columns: repeat(3, minmax(0, 1fr)); } .panel > .more.open { grid-template-columns: repeat(3, minmax(0, 1fr)); } .days { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -287,8 +285,8 @@
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
   const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#");
-  const RED = "#ef4444", AMBER = "#f59e0b", TOP_COLOR = "#38bdf8", SAVED_COLOR = "#fbbf24", PAST_COLOR = "#a78bfa";
-  const SHORT = { cyber: "Cyber", ai: "AI", india: "India", tech: "Tech", stocks: "Stocks", economy: "Markets", space: "Space", world: "World", saved: "Saved", past: "Past" };
+  const RED = "#ef4444", AMBER = "#f59e0b", TOP_COLOR = "#38bdf8", SAVED_COLOR = "#fbbf24";
+  const SHORT = { cyber: "Cyber", ai: "AI", india: "India", tech: "Tech", stocks: "Stocks", economy: "Markets", space: "Space", world: "World", saved: "Saved" };
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const pager = $("pager"), tabs = $("tabs"), ind = $("ind"), nav = $("nav");
 
@@ -620,11 +618,6 @@
       p.appendChild(el("h3", "sub", "Must read"));
       if (!sec.items.length) p.appendChild(el("div", "empty", "Nothing met the quality bar today."));
       sec.items.forEach((it, n) => p.appendChild(card(it, colors[it.group] || sec.color, n + 1, i++, true)));
-      const about = el("div", "about");
-      const who = data.owner ? "Curated for " + data.owner : "Curated for you";
-      const b1 = el("b", null, who); about.appendChild(b1);
-      about.appendChild(document.createTextNode(" from " + data.stats.sources + " trusted sources. Stories are ranked by source reliability, recency, how many outlets carry them and what matters to you, with cybersecurity first. No ads, no tracking. Updated " + data.generated + "."));
-      p.appendChild(about);
       return p;
     }
     const h = el("div", "sec-head reveal"); h.style.setProperty("--i", i++);

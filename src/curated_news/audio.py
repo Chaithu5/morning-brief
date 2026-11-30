@@ -16,22 +16,21 @@ from pathlib import Path
 log = logging.getLogger(__name__)
 
 DEFAULT_VOICE = "en-US-AvaMultilingualNeural"   # warm, expressive American female (picked by ear from nine candidates)
-MAX_WORDS = 590   # measured: Neerja at +12% speaks ~2 words/second, so 590 words is about 4m50s
+MAX_WORDS = 780   # about 5m45s at this voice's pace (~2.2 words a second): the briefing never runs past six minutes
 RATE = "+12%"      # slightly brisker than default; a briefing, not an audiobook
 ADDRESS = "boss"   # how the voice addresses you
 
 # Delivery per kind of line, as (pitch, rate). Varying these a little from line to line is what stops a TTS voice sounding flat:
 # greetings are brighter, the headline carries the energy, the supporting detail is softer and slower.
-STYLES = {
-    "warm": ("+3Hz", "+4%"),
-    "label": ("+2Hz", "+8%"),
-    "head": ("+0Hz", "+10%"),
-    "body": ("-2Hz", "+6%"),
-    "close": ("+3Hz", "+2%"),
+STYLES = {  # picked by ear: "more expressive", with a wide gap between the headline and the detail under it
+    "warm": ("+6Hz", "+2%"),
+    "label": ("+3Hz", "+10%"),
+    "head": ("+1Hz", "+14%"),
+    "body": ("-5Hz", "+2%"),
+    "close": ("+6Hz", "+0%"),
 }
-SECONDS_PER_WORD = 0.5                 # used only to estimate length when the TTS service gives no timing
+SECONDS_PER_WORD = 0.45                # used only to estimate length when the TTS service gives no timing
 
-_NUM = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"]
 _SPOKEN_SECTION = {
     "cyber": "cybersecurity",
     "ai": "AI and AI security",
@@ -44,7 +43,7 @@ _SPOKEN_SECTION = {
 }
 # (words per must-read summary, cyber items, cyber items with a summary, items per other section, words per summary there). Tried in order
 # until the script fits MAX_WORDS, so a heavy news day gets tighter rather than longer.
-_LEVELS = [(34, 5, 3, 3, 18), (30, 4, 2, 2, 14), (24, 3, 1, 2, 0), (18, 3, 0, 2, 0), (12, 2, 0, 1, 0)]
+_LEVELS = [(40, 6, 4, 4, 22), (34, 5, 3, 3, 18), (30, 4, 2, 2, 14), (24, 3, 1, 2, 0), (18, 3, 0, 2, 0), (12, 2, 0, 1, 0)]
 
 _URL = re.compile(r"https?://\S+|www\.\S+")
 _JUNK = re.compile(r"[^\w\s.,;:!?'\"%$&()/\-\u2013\u2014\u2018\u2019\u201c\u201d+@#]")
@@ -134,7 +133,7 @@ def _compose(payload: dict, address: str, level: tuple) -> list[tuple[str, str]]
     st = payload.get("stats", {})
     day = " ".join(str(payload.get("label", "")).split()[:3])  # "Monday, 30 November"
     seg: list[tuple[str, str]] = []
-    add = lambda style, text: seg.append((style, " ".join(text.split()))) if text.strip() else None  # noqa: E731
+    add = lambda style, text: seg.append((style, " ".join(text.split()))) if text.strip() else None
 
     add("warm", _pick(_OPENERS[_period(payload)], payload).format(a=address))
     add("head", f"It's {day}. I went through {st.get('scanned', 'hundreds of')} articles from {st.get('sources', 'many')} trusted sources, "
@@ -254,7 +253,7 @@ def make_audio(site_dir: Path, voice: str = DEFAULT_VOICE, force: bool = False, 
         raise last_error
     if not seconds:
         seconds = len(script.split()) * SECONDS_PER_WORD
-    info = {"file": f"audio/{date}.mp3", "seconds": int(round(seconds)), "voice": voice, "hash": digest}
+    info = {"file": f"audio/{date}.mp3", "seconds": round(seconds), "voice": voice, "hash": digest}
     payload["audio"] = info
     body = json.dumps(payload, ensure_ascii=False, indent=1)
     latest.write_text(body)

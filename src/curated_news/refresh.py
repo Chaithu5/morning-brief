@@ -102,7 +102,7 @@ def refresh_site(conn: sqlite3.Connection, catalog: Catalog, now: datetime, wind
     stamp = when.strftime("%H:%M IST")
     if picked:
         since = payload.get("since") or {"items": []}
-        since["items"] = ([export._item(s, now, catalog) for s in picked] + since["items"])[:KEEP]
+        since["items"] = ([dict(export._item(s, now, catalog), added=when.strftime("%H:%M")) for s in picked] + since["items"])[:KEEP]
         payload["since"] = since
         payload.setdefault("section_voice", {})[SINCE_ID] = [
             list(line) for line in build_section_voice({"id": SINCE_ID, "label": "Since this morning", "items": since["items"]})

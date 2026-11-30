@@ -31,6 +31,7 @@
     unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
   /* Telegram injects --tg-theme-*; the fallbacks give a dark theme in a plain browser. */
   @property --glow { syntax: "<color>"; inherits: true; initial-value: #38bdf8; }
+  @property --p { syntax: "<number>"; inherits: false; initial-value: 0; }
   :root {
     --bg: var(--tg-theme-bg-color, #0b1120);
     --card: color-mix(in srgb, var(--tg-theme-secondary-bg-color, #151d33) 92%, var(--fg));
@@ -39,6 +40,7 @@
     --navy: #1e40af; --new: #2dd4bf;   /* tab dot centre; "new to you" */
     --line: color-mix(in srgb, var(--hint) 22%, transparent);
     --red: #ef4444; --amber: #f59e0b;
+    --neutral: color-mix(in srgb, var(--hint) 50%, transparent);   /* rail of an ordinary story: colour is kept for urgent and important */
     --r: 16px; --glow: #38bdf8;
     --serif: Newsreader, "Iowan Old Style", Charter, Georgia, serif;
     transition: --glow .6s ease;
@@ -49,7 +51,7 @@
   html[data-theme="light"] body::before { opacity: .3; }
   html[data-theme="light"] .chip { color: color-mix(in srgb, var(--cc, var(--fg)) 55%, #0f172a); }
   html[data-theme="light"] .eyebrow, html[data-theme="light"] .stat b { color: color-mix(in srgb, var(--glow) 62%, #0f172a); }
-  html[data-theme="light"] .chip.hot1 { --cc: #b91c1c; } html[data-theme="light"] .chip.hot2 { --cc: #b45309; } html[data-theme="light"] .chip.new { --cc: #047857; }
+  html[data-theme="light"] .chip.hot1 { --cc: #b91c1c; } html[data-theme="light"] .chip.hot2 { --cc: #b45309; }
   html[data-theme="light"] .card, html[data-theme="light"] .row, html[data-theme="light"] .player, html[data-theme="light"] .day { box-shadow: 0 1px 2px rgba(15, 23, 42, .06), inset 0 0 0 1px var(--line); }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { height: 100%; margin: 0; background: var(--bg); color: var(--fg); overflow: hidden; }
@@ -108,8 +110,10 @@
   .tabs button { position: relative; z-index: 1; border: 0; background: none; cursor: pointer; font: inherit; font-size: 14px; font-weight: 650;
     padding: 8px 12px; border-radius: 999px; color: var(--hint); transition: color .25s; white-space: nowrap; }
   .tabs button[aria-selected="true"] { color: var(--fg); }
-  .tabs button i { display: inline-block; flex: none; width: 6px; height: 6px; border-radius: 50%; margin: 0 8px 0 2px; vertical-align: 1px;
-    background: var(--navy); box-shadow: 0 0 0 2.5px var(--ring, color-mix(in oklab, var(--c) 68%, #000)); }
+  /* tab dot: navy centre in a deep ring of the section's colour; the part you have read brightens (--p, 0 to 1) */
+  .tabs button i { --rc: var(--ring, color-mix(in oklab, var(--c) 68%, #000)); display: inline-block; flex: none; width: 11px; height: 11px; border-radius: 50%; margin: 0 6px 0 0; vertical-align: -1px;
+    background: radial-gradient(circle closest-side, var(--navy) 0 54%, transparent 56%), conic-gradient(var(--c) calc(var(--p, 0) * 1turn), var(--rc) 0);
+    transition: --p .6s ease; }
   .tabs button .newpip { display: inline-block; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: var(--new); vertical-align: 2px; }
   .tabs button small { margin-left: 5px; font-size: 11px; opacity: .6; font-weight: 600; }
   .ind { position: absolute; z-index: 0; left: 0; top: 0; height: calc(100% - 8px); border-radius: 999px; pointer-events: none;
@@ -155,8 +159,6 @@
     background: linear-gradient(100deg, color-mix(in srgb, var(--rail) 14%, transparent), transparent 55%); }
   .card:active { transform: scale(.985); }
   .card.read { opacity: .5; }
-  .card.hot::before { animation: pulse 2.4s ease-in-out infinite; }
-  @keyframes pulse { 50% { filter: brightness(1.6); box-shadow: 0 0 14px var(--rail); } }
   .num { float: left; width: 26px; height: 26px; margin: 1px 11px 0 0; border-radius: 9px; text-align: center; line-height: 26px; font-size: 13px; font-weight: 800;
     color: var(--rail); background: color-mix(in srgb, var(--rail) 18%, transparent); }
   .title { font-family: var(--serif); font-weight: 600; font-size: 18.5px; line-height: 1.24; letter-spacing: -.004em; position: relative; z-index: 1; text-wrap: pretty; }
@@ -174,6 +176,7 @@
   .chips { position: relative; z-index: 1; margin-top: 9px; display: flex; flex-wrap: wrap; gap: 6px; clear: both; }
   .chip { font-size: 10.5px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px;
     color: var(--cc, var(--fg)); background: color-mix(in srgb, var(--cc, var(--hint)) 18%, transparent); }
+  .chip.sec::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 6px; border-radius: 50%; vertical-align: 1px; background: var(--dc); }
   .chip.hot1 { --cc: #fca5a5; background: color-mix(in srgb, var(--red) 28%, transparent); }
   .chip.hot2 { --cc: #fcd34d; background: color-mix(in srgb, var(--amber) 26%, transparent); }
   .summary { position: relative; z-index: 1; margin: 9px 0 0; text-wrap: pretty; color: color-mix(in srgb, var(--fg) 78%, var(--hint)); font-size: 14.5px; }
@@ -189,6 +192,30 @@
   .row:active { transform: scale(.985); } .row.read { opacity: .5; }
   .row .title { font-size: 16px; font-weight: 520; }
   .row .meta { margin-top: 6px; }
+  /* compact story: headline, a chip or two and the source; the summary opens on request */
+  .row.brief { padding: 12px 46px 11px 16px; background: var(--card); }
+  .row.brief .title { font-size: 16.5px; font-weight: 560; line-height: 1.28; text-wrap: pretty; position: static; }
+  .row.brief .chips { margin-top: 7px; }
+  .row.brief .metaline { display: flex; align-items: center; margin-top: 7px; } .row.brief .metaline .meta { flex: 1; min-width: 0; margin: 0; }
+  .row.brief .star { top: 2px; right: 1px; }
+  .row.brief .summary { display: none; margin-top: 8px; }
+  .row.brief.open .summary { display: block; animation: rise .22s ease both; }
+  .row:has(.title-link:focus-visible) { outline: 2px solid var(--rail); outline-offset: 2px; }
+  .peek { position: relative; z-index: 3; flex: none; width: 40px; height: 32px; margin: -6px -40px -6px 0; border: 0; border-radius: 10px; background: none; color: var(--hint); cursor: pointer; display: grid; place-items: center; }
+  .peek:hover { color: var(--fg); background: color-mix(in srgb, var(--fg) 7%, transparent); }
+  .peek svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s; }
+  .peek[aria-expanded="true"] svg { transform: rotate(180deg); }
+  /* "Since this morning": additions grouped by the refresh that brought them */
+  .timeline { position: relative; margin: 0 4px 6px; padding-left: 22px; }
+  .timeline::before { content: ""; position: absolute; left: 4px; top: 9px; bottom: 14px; width: 1.5px; border-radius: 2px; background: color-mix(in srgb, var(--new) 35%, var(--line)); }
+  .tl-time { position: relative; margin: 2px 0 9px; font-size: 12px; font-weight: 750; letter-spacing: .05em; color: var(--hint); font-variant-numeric: tabular-nums; }
+  .tl-time::before { content: ""; position: absolute; left: -22px; top: 3px; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); box-shadow: inset 0 0 0 2px var(--new); }
+  .tl-time b { color: var(--fg); font-weight: 750; }
+  .tl-group + .tl-group { margin-top: 12px; }
+  /* main player: a tick where each story starts */
+  .track { position: relative; display: block; }
+  .ticks { position: absolute; left: 8px; right: 8px; top: 50%; pointer-events: none; }
+  .ticks i { position: absolute; top: -3.5px; width: 2px; height: 7px; margin-left: -1px; border-radius: 1px; background: color-mix(in srgb, var(--fg) 30%, transparent); }
 
   .empty, .err { text-align: center; color: var(--hint); padding: 48px 20px; }
   /* sub-tabs inside a section (Cyber): sticky chips */
@@ -232,8 +259,6 @@
   .player .ctl button { border: 1px solid var(--line); background: none; color: var(--fg); font: inherit; font-size: 13px; font-weight: 650; min-width: 64px; min-height: 40px; padding: 7px 14px; border-radius: 999px; cursor: pointer; }
   .player .ctl button:active { background: var(--line); }
   @media (prefers-reduced-motion: reduce) { .player.on .eq i { animation: none; height: 70%; } }
-  .chip.new { --cc: #34d399; animation: blink 2.2s ease-in-out infinite; }
-  @keyframes blink { 50% { opacity: .55; } }
   .mono { display: inline-grid; place-items: center; min-width: 18px; height: 16px; padding: 0 3px; margin-right: 7px; border-radius: 4px; vertical-align: 0;
     font-size: 8.5px; font-weight: 800; letter-spacing: .02em; line-height: 1; color: var(--rail, var(--hint)); background: color-mix(in srgb, var(--rail, var(--hint)) 18%, transparent); }
   .star { position: absolute; top: 3px; right: 3px; z-index: 3; width: 44px; height: 44px; border: 0; background: none; cursor: pointer; padding: 0;
@@ -271,8 +296,8 @@
 
   /* entrance: cards rise in once, when their panel is first shown */
   .panel:not(.seen) .reveal { opacity: 0; }
-  .panel.seen .reveal { animation: rise .55s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i, 0) * 55ms); }
-  @keyframes rise { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
+  .panel.seen .reveal { animation: rise .34s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(min(var(--i, 0), 6) * 40ms); }   /* only the first screenful staggers */
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
   /* desktop / wide windows: use the room. Below 900px nothing here applies, so the phone layout is unchanged. */
   @media (min-width: 900px) {
     #app { max-width: 1240px; }
@@ -292,6 +317,8 @@
     .card.lead { padding: 24px 28px 20px 30px; } .card.lead .title { font-size: 32px; max-width: 30ch; } .card.lead .summary { font-size: 16.5px; max-width: 75ch; }
     .card:hover, .row:hover { transform: translateY(-2px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--rail) 55%, var(--line)), 0 8px 24px rgba(0,0,0,.28); }
     .card, .row { cursor: pointer; }
+    .row.brief { margin-bottom: 12px; align-self: start; }   /* opening one summary doesn't stretch its neighbour */
+    .panel > .timeline { grid-column: 1 / -1; } .tl-rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; }
   }
   @media (min-width: 1500px) {
     #app { max-width: 1480px; }
@@ -306,8 +333,8 @@
     .top { padding: 4px 8px 20px; } .logo { width: 34px; height: 34px; } .brand { font-size: 14px; letter-spacing: .02em; text-transform: none; font-weight: 750; color: var(--fg); }
     .tagline { display: block; } .top .rhs { display: none; } .hairline { display: none; }
     nav { overflow: visible; padding: 0; } .tabs { flex-direction: column; width: 100%; gap: 3px; padding: 0; } .ind { display: none; }
-    .tabs button { display: flex; align-items: center; width: 100%; text-align: left; padding: 10px 12px; font-size: 14.5px; border-radius: 10px; }
-    .tabs button i { width: 7px; height: 7px; margin: 0 12px 0 3px; } .tabs button small { margin-left: auto; }
+    .tabs button { display: flex; align-items: center; width: 100%; text-align: left; padding: 10px 12px; font-size: 14.5px; border-radius: 10px; transition: color .25s, background .25s, box-shadow .25s; }
+    .tabs button i { width: 12px; height: 12px; margin: 0 10px 0 1px; } .tabs button small { margin-left: auto; }
     .tabs button:hover { background: color-mix(in srgb, var(--fg) 6%, transparent); }
     .tabs button[aria-selected="true"] { background: color-mix(in srgb, var(--c) 17%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 42%, transparent); }
     .side-foot { display: block; margin-top: auto; padding: 14px 8px 0; border-top: 1px solid var(--line); font-size: 12px; color: var(--hint); line-height: 1.6; }
@@ -554,15 +581,17 @@ window.__tgReady.then(() => {
     node.addEventListener("click", (e) => { e.preventDefault(); markRead(item.url, host); haptic("impactOccurred"); open(item.url); });
     return node;
   }
-  const rail = (item, color) => (item.tier === 1 ? RED : item.tier === 2 ? AMBER : color);
+  const rail = (item) => (item.tier === 1 ? RED : item.tier === 2 ? AMBER : "var(--neutral)");   // colour means urgent or important, nothing else
 
+  // two chips at most: the section (where stories from several sections mix) and the strongest signal
   function chips(item, color, showSection) {
-    const box = el("div", "chips");
-    if (!viewingPast && /^\d+m$/.test(item.age)) box.appendChild(el("span", "chip new", "New"));   // under an hour old
-    const seen = new Set();
-    if (showSection && labels[item.group]) { const c = el("span", "chip", labels[item.group]); c.style.setProperty("--cc", colors[item.group] || color); box.appendChild(c); seen.add(labels[item.group].toLowerCase()); }
-    item.chips.forEach((t) => { if (seen.has(t.toLowerCase())) return; seen.add(t.toLowerCase()); const c = el("span", "chip" + (item.tier ? " hot" + item.tier : ""), t); if (!item.tier) c.style.setProperty("--cc", color); box.appendChild(c); });
-    if (item.n_sources >= 3) box.appendChild(el("span", "chip", item.n_sources + " outlets"));
+    const box = el("div", "chips"), seen = new Set();
+    if (showSection && labels[item.group]) { const c = el("span", "chip sec", labels[item.group]); c.style.setProperty("--dc", colors[item.group] || color); box.appendChild(c); seen.add(labels[item.group].toLowerCase()); }
+    for (const t of item.chips) {
+      if (box.childNodes.length >= 2) break;
+      if (seen.has(t.toLowerCase())) continue; seen.add(t.toLowerCase());
+      box.appendChild(el("span", "chip" + (item.tier ? " hot" + item.tier : ""), t));
+    }
     return box.childNodes.length ? box : null;
   }
   // source badge drawn locally from the outlet's name (no third-party favicon service learns what you read)
@@ -585,7 +614,7 @@ window.__tgReady.then(() => {
 
   function card(item, color, n, i, showSection, lead) {
     const a = el("article", "card reveal" + (item.tier ? " hot" : "") + (lead ? " lead" : ""));
-    a.style.setProperty("--rail", rail(item, color)); a.style.setProperty("--i", i); a.dataset.url = item.url;
+    a.style.setProperty("--rail", rail(item)); a.style.setProperty("--i", i); a.dataset.url = item.url;
     if (item.sub) a.dataset.sub = item.sub;
     if (lead) a.appendChild(el("div", "kicker", "Lead story"));
     else if (n) a.appendChild(el("span", "num", n));
@@ -599,12 +628,23 @@ window.__tgReady.then(() => {
     a.appendChild(meta(item));
     return a;
   }
-  function row(item, color, i) {
-    const a = link(el("a", "row reveal"), item);
-    a.style.setProperty("--rail", rail(item, color)); a.style.setProperty("--i", i); a.dataset.url = item.url;
+  const CHEVRON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+  function brief(item, color, i, showSection) {
+    const a = el("article", "row brief reveal");
+    a.style.setProperty("--rail", rail(item)); a.style.setProperty("--i", i); a.dataset.url = item.url;
     if (item.sub) a.dataset.sub = item.sub;
-    a.appendChild(el("div", "title", item.title));
-    a.appendChild(meta(item));
+    const s = el("button", "star"); s.type = "button"; s.dataset.url = item.url; s.innerHTML = BOOKMARK; setStar(s, item.url);
+    s.addEventListener("click", () => { s.classList.remove("pop"); void s.offsetWidth; s.classList.add("pop"); toggleSave(item); });
+    a.appendChild(s);
+    const t = el("div", "title"); t.appendChild(link(el("a", "title-link", item.title), item, a)); a.appendChild(t);
+    const c = chips(item, color, showSection); if (c) a.appendChild(c);
+    const ml = el("div", "metaline"); ml.appendChild(meta(item)); a.appendChild(ml);
+    if (item.summary) {
+      const sum = el("p", "summary", item.summary); sum.id = "s" + Math.random().toString(36).slice(2, 9);
+      const pk = el("button", "peek"); pk.type = "button"; pk.innerHTML = CHEVRON; pk.setAttribute("aria-expanded", "false"); pk.setAttribute("aria-controls", sum.id); pk.setAttribute("aria-label", "Show summary");
+      pk.addEventListener("click", () => { const on = a.classList.toggle("open"); pk.setAttribute("aria-expanded", String(on)); pk.setAttribute("aria-label", on ? "Hide summary" : "Show summary"); haptic(); });
+      ml.appendChild(pk); a.appendChild(sum);
+    }
     return a;
   }
 
@@ -620,8 +660,7 @@ window.__tgReady.then(() => {
     h.append(t, x); d.appendChild(h);
     const list = el("div", "list");
     items.forEach((it, k) => {
-      const r = row(it, colors[it.group] || TOP_COLOR, k); r.classList.remove("reveal");
-      const c = chips(it, colors[it.group] || TOP_COLOR, true); if (c) r.insertBefore(c, r.lastChild);
+      const r = brief(it, colors[it.group] || TOP_COLOR, k, true); r.classList.remove("reveal");
       list.appendChild(r);
     });
     d.appendChild(list);
@@ -648,7 +687,7 @@ window.__tgReady.then(() => {
     const setSv = () => { const on = isSaved(items[k].url); sv.classList.toggle("on", on); sv.setAttribute("aria-pressed", String(on)); sv.setAttribute("aria-label", on ? "Remove from saved" : "Save for later"); };
     const show = (to, dir) => {
       k = to; elapsed = 0; t0 = performance.now();
-      const it = items[k], color = rail(it, colors[it.group] || TOP_COLOR);
+      const it = items[k], color = rail(it);
       ov.style.setProperty("--rail", color);
       fills.forEach((f, j) => { f.style.width = j < k ? "100%" : "0%"; });
       pos.textContent = "Must read \u00b7 " + (k + 1) + " of " + items.length;
@@ -807,7 +846,8 @@ window.__tgReady.then(() => {
     const subText = document.createTextNode(""); sub.appendChild(eq); sub.appendChild(subText); head.appendChild(sub);
     const scrub = el("div", "scrub"); const cur = el("span", null, "0:00"), tot = el("span", null, info ? mmss(info.seconds) : "");
     const bar = el("input"); bar.type = "range"; bar.min = 0; bar.max = info ? info.seconds : 100; bar.step = 1; bar.value = 0; bar.setAttribute("aria-label", "Seek");
-    scrub.append(cur, bar, tot);
+    const track = el("span", "track"), ticks = el("span", "ticks"); ticks.setAttribute("aria-hidden", "true"); track.append(bar, ticks);
+    scrub.append(cur, track, tot);
     const ctl = el("div", "ctl"); const back = el("button", null, "\u221215s"), speed = el("button", null, "1\u00d7"), fwd = el("button", null, "+15s");
     [back, speed, fwd].forEach((b) => { b.type = "button"; ctl.appendChild(b); });
     box.append(play, head, scrub, ctl); hero.appendChild(box);
@@ -820,6 +860,12 @@ window.__tgReady.then(() => {
     let mode = info ? "audio" : "device", audio = null, speeds = [1, 1.25, 1.5], si = 0;
     const marks = (info && info.marks) || [];   // [start second, story url]: when the voice moves to the next story
     const urlAt = (t) => { let u = null; for (const [s, url] of marks) { if (s <= t + 0.2) u = url; else break; } return u; };
+    const drawTicks = (dur) => {
+      ticks.replaceChildren(); if (!dur) return;
+      let prev = null, at = -1;   // one tick per story, never closer than 3% of the bar, so it reads as chapters, not a barcode
+      marks.forEach(([s, url]) => { const x = (s / dur) * 100; if (url && url !== prev && s > 1 && x - at >= 3) { const t = el("i"); t.style.left = Math.min(100, x) + "%"; ticks.appendChild(t); at = x; } prev = url; });
+    };
+    if (info) drawTicks(info.seconds);
     follow.attach(box);
     const me = { pause() { if (audio && !audio.paused) audio.pause(); if (speaking) { speaking = false; speechSynthesis.cancel(); ui(false); idle(); } } };
     const mine = () => voiceOwner === me;
@@ -842,14 +888,14 @@ window.__tgReady.then(() => {
     };
     const toDevice = () => {
       mode = "device"; if (audio) { audio.pause(); audio = null; }
-      bar.disabled = true; back.hidden = fwd.hidden = true; cur.textContent = ""; tot.textContent = ""; prepSpeech(); bar.max = chunks.length; setBar(0, 1);
+      bar.disabled = true; back.hidden = fwd.hidden = true; ticks.replaceChildren(); cur.textContent = ""; tot.textContent = ""; prepSpeech(); bar.max = chunks.length; setBar(0, 1);
       subText.nodeValue = "Device voice \u00b7 top stories";
     };
 
     const ensureAudio = () => {
       if (audio) return audio;
       audio = new Audio(); audio.preload = "metadata"; audio.src = info.file + "?v=" + (data.date || "");
-      audio.addEventListener("loadedmetadata", () => { if (isFinite(audio.duration)) { bar.max = Math.round(audio.duration); tot.textContent = mmss(audio.duration); } });
+      audio.addEventListener("loadedmetadata", () => { if (isFinite(audio.duration)) { bar.max = Math.round(audio.duration); tot.textContent = mmss(audio.duration); drawTicks(audio.duration); } });
       audio.addEventListener("timeupdate", () => { cur.textContent = mmss(audio.currentTime); setBar(Math.round(audio.currentTime), Number(bar.max)); if (mine()) follow.set(urlAt(audio.currentTime)); });
       audio.addEventListener("play", () => { ui(true); subText.nodeValue = marks.length ? "Playing \u00b7 the page follows along" : "Playing\u2026"; lockScreen(audio, viewingPast ? "Briefing \u00b7 " + dayLabel(data.date) : "Today\u2019s briefing"); follow.state(true); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
       audio.addEventListener("pause", () => { ui(false); idle(); if (mine() && !audio.ended) { follow.state(false); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; } });
@@ -961,7 +1007,7 @@ window.__tgReady.then(() => {
     if (!hits.length) { res.appendChild(el("div", "empty", "Nothing found in the last " + archive.length + " days.")); return; }
     res.appendChild(el("h3", "sub", hits.length + (hits.length === 1 ? " result" : " results")));
     hits.slice(0, 60).forEach(([date, it]) => {
-      const a = link(el("a", "row"), it); a.style.setProperty("--rail", rail(it, colors[it.group] || color));
+      const a = link(el("a", "row"), it); a.style.setProperty("--rail", rail(it));
       a.appendChild(el("div", "title", it.title)); a.appendChild(el("div", "meta", it.source + " \u00b7 " + dayLabel(date))); res.appendChild(a);
     });
   }
@@ -997,7 +1043,7 @@ window.__tgReady.then(() => {
   function fillSaved(box, sec) {
     box.replaceChildren();
     if (!sec.items.length) box.appendChild(el("div", "empty", "Tap the bookmark on any story to keep it here."));
-    sec.items.forEach((it, k) => box.appendChild(card(it, colors[it.group] || sec.color, 0, k, true)));
+    sec.items.forEach((it, k) => box.appendChild(brief(it, colors[it.group] || sec.color, k, true)));
   }
 
   let savedPane = "saved";   // which chip of the Saved tab is showing
@@ -1045,10 +1091,11 @@ window.__tgReady.then(() => {
     edition.append(ed, el("span", null, parseDay(data.date).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "long" })));
     left.appendChild(edition);
     left.appendChild(el("h1", null, viewingPast ? String(data.label).replace(/\s\d{4}$/, "") : greeting() + (data.owner ? ", " + data.owner : "")));
-    left.appendChild(el("p", null, (viewingPast ? "What was sent on " + data.label + ". " : "") + "Filtered from " + data.stats.scanned + " articles across " + data.stats.sources + " trusted sources."));
+    const num = (n) => Number(n).toLocaleString("en-IN");
+    left.appendChild(el("p", null, (viewingPast ? "What was sent on " + data.label + ". " : "") + num(data.stats.stories) + " stories \u00b7 " + (data.stats.minutes || Math.round(data.stats.stories / 2)) + " min read, filtered from " + num(data.stats.scanned) + " articles across " + data.stats.sources + " trusted sources."));
     const urgent = urgentItems().length;
     const st = el("div", "stats");
-    [[data.stats.must_read, "must-read"], [urgent, (data.threat ? data.threat.level : "urgent") + " \u203a", "urg"], [data.stats.stories, "stories"], [data.stats.minutes || Math.round(data.stats.stories / 2), "min read"]].forEach(([n, l, cls]) => {
+    [[data.stats.must_read, "must-read"], [urgent, (data.threat ? data.threat.level : "urgent") + " \u203a", "urg"]].forEach(([n, l, cls]) => {
       if (cls && !n) return;
       const box = el(cls ? "button" : "div", "stat" + (cls ? " " + cls : "")); const b = el("b", null, "0"); box.appendChild(b); box.appendChild(el("span", null, l)); st.appendChild(box); b.dataset.to = n;
       if (cls) { box.type = "button"; box.setAttribute("aria-label", n + " urgent " + (n === 1 ? "story" : "stories") + (data.threat ? ", " + data.threat.level : "") + ". Show them"); box.addEventListener("click", () => { haptic(); openUrgent(); }); }
@@ -1078,11 +1125,19 @@ window.__tgReady.then(() => {
       sec.items.forEach((it, n) => p.appendChild(card(it, colors[it.group] || sec.color, n + 1, i++, true, n === 0)));
       if (sec.since && sec.since.length) {
         const sh = el("div", "mr-head since-head"); sh.appendChild(el("h3", "sub", "Since this morning"));
-        sh.appendChild(el("span", "when", data.updated ? "as of " + data.updated.replace(" IST", "") : ""));
+        sh.appendChild(el("span", "when", sec.since.length + (sec.since.length === 1 ? " story" : " stories")));
         const sp = el("button", "secplay"); sp.type = "button";
         if (sectionVoice({ id: "since", label: "Since this morning", items: sec.since }, idx, sp)) sh.appendChild(sp);
         p.appendChild(sh);
-        sec.since.forEach((it) => p.appendChild(card(it, colors[it.group] || TOP_COLOR, 0, i++)));
+        const tl = el("div", "timeline"), groups = new Map(), last = (data.updated || "").replace(" IST", "");
+        sec.since.forEach((it) => { const k = it.added || last; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(it); });
+        [...groups].forEach(([when, items], g) => {
+          const box = el("div", "tl-group"), head = el("div", "tl-time reveal"); head.style.setProperty("--i", i++);
+          head.appendChild(el("b", null, when)); head.appendChild(document.createTextNode(" IST" + (g === 0 ? " \u00b7 latest" : "")));
+          const rows = el("div", "tl-rows"); items.forEach((it) => rows.appendChild(brief(it, colors[it.group] || TOP_COLOR, i++, true)));
+          box.append(head, rows); tl.appendChild(box);
+        });
+        p.appendChild(tl);
       }
       return p;
     }
@@ -1103,12 +1158,12 @@ window.__tgReady.then(() => {
     sec.items.forEach((it) => {
       if (it.sub && it.sub !== lastSub) { const sh = el("h3", "sub reveal", it.sub); sh.dataset.sub = it.sub; sh.style.setProperty("--i", i++); sh.style.color = sec.color; p.appendChild(sh); }
       lastSub = it.sub;
-      p.appendChild(card(it, sec.color, 0, i++));
+      p.appendChild(brief(it, sec.color, i++));
     });
     let list = null, btn = null;
     if (sec.more.length) {
       list = el("div", "more");
-      sec.more.forEach((it, k) => list.appendChild(row(it, sec.color, k)));
+      sec.more.forEach((it, k) => list.appendChild(brief(it, sec.color, k)));
       btn = el("button", "morebtn reveal", ""); btn.type = "button"; btn.style.setProperty("--i", i++);
       btn.addEventListener("click", () => { list.classList.toggle("open"); haptic(); label(); });
       p.appendChild(btn); p.appendChild(list);
@@ -1148,6 +1203,8 @@ window.__tgReady.then(() => {
       if (s.id === "saved" || s.id === "past") return;
       const urls = s.items.map((x) => x.url); urls.forEach((u) => all.add(u));
       const complete = urls.length > 0 && urls.every((u) => readSet.has(u));
+      const dot = tabEls[k] && tabEls[k].querySelector("i");
+      if (dot) dot.style.setProperty("--p", s.id === "saved" || !urls.length ? 0 : urls.filter((u) => readSet.has(u)).length / urls.length);
       if (tabEls[k]) {
         tabEls[k].classList.toggle("done", complete);
         const sm = tabEls[k].querySelector("small"); if (sm) sm.textContent = complete ? "\u2713" : (s.id === "saved" ? saved.length : s.items.length);
@@ -1186,7 +1243,11 @@ window.__tgReady.then(() => {
     p.classList.add("seen");
     p.querySelectorAll(".stat b").forEach((b) => counter(b, +b.dataset.to));
   }
-  function goto(i) { pager.scrollTo({ left: i * pager.clientWidth, behavior: reduceMotion ? "auto" : "smooth" }); }
+  const wide = matchMedia("(min-width: 1100px)");
+  function goto(i) {
+    if (wide.matches && document.startViewTransition && !reduceMotion) { document.startViewTransition(() => { pager.scrollTo({ left: i * pager.clientWidth, behavior: "auto" }); setActive(i, false); }); return; }
+    pager.scrollTo({ left: i * pager.clientWidth, behavior: reduceMotion ? "auto" : "smooth" });
+  }
 
   let raf = 0;
   pager.addEventListener("scroll", () => {

@@ -905,6 +905,7 @@ def test_evening_refresh_adds_new_stories_without_touching_the_briefing(_site_tm
     after = json.loads(day.read_text())
     assert after["must_read"] == before["must_read"]  # what was sent stays exactly as sent
     assert [i["title"] for i in after["since"]["items"]] == added and after["updated"] == "17:30 IST"
+    assert {i["added"] for i in after["since"]["items"]} == {"17:30"}  # the app groups additions by the refresh that brought them
     assert after["section_voice"]["since"] and json.loads((_site_tmp / "data" / "latest.json").read_text())["since"] == after["since"]
     assert refresh_site(conn, cat, NOW + timedelta(minutes=30), 36, _site_tmp) == []  # recorded: never added twice
 

@@ -2697,6 +2697,148 @@
     "That's world and defence for today. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Eight stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with ransomware.",
+    "https://www.ransomware.live/id/RHVubiBTb2x1dGlvbnNAQW9xaW4"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.ransomware.live/id/RHVubiBTb2x1dGlvbnNAQW9xaW4"
+   ],
+   [
+    "head",
+    "Aoqin ransomware gang claims Dunn Solutions.",
+    "https://www.ransomware.live/id/RHVubiBTb2x1dGlvbnNAQW9xaW4"
+   ],
+   [
+    "body",
+    "Founded in 1988, Dunn Solutions Group is a digital commerce and business transformation consultancy that helps its clients achieve speed by automating business processes and direction using advanced analytics.",
+    "https://www.ransomware.live/id/RHVubiBTb2x1dGlvbnNAQW9xaW4"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+   ],
+   [
+    "head",
+    "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps.",
+    "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+   ],
+   [
+    "body",
+    "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today.",
+    "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot.",
+    "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Broadcom’s stock has had a rough year, but Morgan Stanley thinks it could rally more than 50% from current levels.",
+    "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns"
+   ],
+   [
+    "head",
+    "Anthropic delays AI model training to address safety, \"self improvement\" concerns.",
+    "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns"
+   ],
+   [
+    "body",
+    "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+    "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.thehindu.com/news/national/rajnath-singh-asks-drdo-to-accelerate-rd-in-ai-quantum-computing-and-hypersonic-technologies/article71761549.ece"
+   ],
+   [
+    "head",
+    "Rajnath Singh asks DRDO to accelerate R&D in AI, quantum computing, and hypersonic technologies.",
+    "https://www.thehindu.com/news/national/rajnath-singh-asks-drdo-to-accelerate-rd-in-ai-quantum-computing-and-hypersonic-technologies/article71761549.ece"
+   ],
+   [
+    "body",
+    "Referring to the Russia-Ukraine conflict, Defence Minister highlights the transformative role of drones in modern warfare, particularly in offensive and defensive operations, surveillance, and intelligence gathering",
+    "https://www.thehindu.com/news/national/rajnath-singh-asks-drdo-to-accelerate-rd-in-ai-quantum-computing-and-hypersonic-technologies/article71761549.ece"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html"
+   ],
+   [
+    "head",
+    "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas.",
+    "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html"
+   ],
+   [
+    "label",
+    "Number seven.",
+    "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+   ],
+   [
+    "head",
+    "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware.",
+    "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+   ],
+   [
+    "body",
+    "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.",
+    "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+   ],
+   [
+    "label",
+    "Now, tech.",
+    "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled"
+   ],
+   [
+    "label",
+    "Number eight.",
+    "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled"
+   ],
+   [
+    "head",
+    "UK says cyberattack on welfare department was ‘AI-enabled’.",
+    "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled"
+   ],
+   [
+    "body",
+    "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+    "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2927,11 +3069,11 @@
      "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
     ],
     [
-     169.42,
+     168.79,
      "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQenlad3lkYzhQMW1CUWh5WXNJVVJSSzgtUldLQ0E4UF9SMHJKUXNXbU9IN0hNVy1xY3FfTjhvQk9ydTR5VnRucnlFUzEwVTJhNVFZR1VzRGg5WWtiZkZHemxkSGpEeWdpQkxQc2FCajFXckVMbGlBYm9MV0wtOWktLXJsOWVDSGdhRkMwajQ2N2lMRzdyMUxOQlVkNmRYM3NxZ2RXS0FyZFFaVUdSOU55WXFfN29kcDh1QUt0R3U4OE1RTDdXRjd5SUlOZHFmX3pGcGs40gHYAUFVX3lxTE9rR3BEajg5aGJNaWJvLUpfMlltOUN4Nk5xLVJPOFVNOG1aSnpnSHk3ZW9iVEd6WU1VVmhCV1RhRG9hNUJqM0dGQlVEcXlzcW1ZU1NvRnJSSTZlQlBoT3Riai1qa19Bckd4NDBFREVSdkptcFljV0ZackFVeDFZeHhRS3lrdm4wbDlhT3A3MlZ6TlM5MmYyMndBTDVZNTdXWm43QWd2OXkwNmVfeUJoX0RmSGNyeWZ0TEVjRzF6Wm5sblJoT2tnVFpCX2E1ZGZJeVRNaktkdU5hdw?oc=5"
     ],
     [
-     186.19,
+     185.57,
      null
     ]
    ]
@@ -3070,7 +3212,7 @@
   },
   "economy": {
    "file": "audio/2026-11-30-economy.mp3",
-   "seconds": 70,
+   "seconds": 69,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "8860835e36b9",
    "marks": [
@@ -3091,11 +3233,11 @@
      "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html"
     ],
     [
-     49.66,
+     48.94,
      "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
     ],
     [
-     64.97,
+     64.25,
      null
     ]
    ]
@@ -3163,6 +3305,180 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-11-30-since.mp3",
+   "seconds": 140,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "ce275d4da273",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.8,
+     "https://www.ransomware.live/id/RHVubiBTb2x1dGlvbnNAQW9xaW4"
+    ],
+    [
+     24.26,
+     "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+    ],
+    [
+     46.97,
+     "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories"
+    ],
+    [
+     59.83,
+     "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns"
+    ],
+    [
+     73.22,
+     "https://www.thehindu.com/news/national/rajnath-singh-asks-drdo-to-accelerate-rd-in-ai-quantum-computing-and-hypersonic-technologies/article71761549.ece"
+    ],
+    [
+     93.74,
+     "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html"
+    ],
+    [
+     100.3,
+     "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
+    ],
+    [
+     119.57,
+     "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled"
+    ],
+    [
+     134.81,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "Aoqin ransomware gang claims Dunn Solutions",
+    "url": "https://www.ransomware.live/id/RHVubiBTb2x1dGlvbnNAQW9xaW4",
+    "source": "Ransomware.live (India)",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Ransomware"
+    ],
+    "summary": "Founded in 1988, Dunn Solutions Group is a digital commerce and business transformation consultancy that helps its clients achieve speed by automating business processes and direction using advanced analytics. Dunn services include portal…"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly…"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot",
+    "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "16m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Broadcom’s stock has had a rough year, but Morgan Stanley thinks it could rally more than 50% from current levels."
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+    "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+    "source": "Ars Technica AI",
+    "also": [],
+    "age": "59m",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Rajnath Singh asks DRDO to accelerate R&D in AI, quantum computing, and hypersonic technologies",
+    "url": "https://www.thehindu.com/news/national/rajnath-singh-asks-drdo-to-accelerate-rd-in-ai-quantum-computing-and-hypersonic-technologies/article71761549.ece",
+    "source": "The Hindu",
+    "also": [
+     "India defence watch"
+    ],
+    "age": "19m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "Referring to the Russia-Ukraine conflict, Defence Minister highlights the transformative role of drones in modern warfare, particularly in offensive and defensive operations, surveillance, and intelligence gathering"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "21m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Reuters cites several unnamed officials on Monday to say that Iraq is considering suspending its OPEC membership, or even mulling an exit from the group altogether, triggered by a fresh clash with Saudi Arabia over a production capacity…"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "28m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The…"
+   },
+   {
+    "group": "tech",
+    "sub": "Tech",
+    "n_sources": 1,
+    "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
+    "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
+    "source": "TechCrunch",
+    "also": [],
+    "age": "53m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\""
+   }
+  ]
+ },
+ "updated": "23:51 IST"
 }

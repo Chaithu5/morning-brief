@@ -155,10 +155,18 @@ def cmd_digest(args: argparse.Namespace) -> int:
 
 def cmd_audio(args: argparse.Namespace) -> int:
     """Voice today's briefing (MP3 for the Mini App). Never fatal: the text briefing does not depend on it."""
-    from curated_news.audio import make_audio
+    from curated_news.audio import make_audio, make_section_audio
     from curated_news.export import SITE_DIR
 
     voice = args.voice or get_settings().voice
+    if args.sections:
+        try:
+            done = make_section_audio(SITE_DIR, voice=voice, force=args.force)
+        except Exception as exc:
+            print(f"Section voices skipped: {type(exc).__name__}: {exc}")
+            return 0
+        print(f"Section voices ready: {', '.join(f'{k} {v['seconds']}s' for k, v in done.items()) or 'none'}")
+        return 0
     try:
         info = make_audio(SITE_DIR, voice=voice, force=args.force)
     except Exception as exc:
@@ -195,6 +203,7 @@ def main() -> None:
     p_audio = sub.add_parser("audio", help="voice today's briefing as an MP3 for the Mini App (needs a prior digest export)")
     p_audio.add_argument("--voice", default="", help="edge-tts voice name (default from VOICE in .env)")
     p_audio.add_argument("--force", action="store_true", help="re-synthesise even if today's audio is current")
+    p_audio.add_argument("--sections", action="store_true", help="voice each section's read-out instead of the main briefing")
     p_audio.set_defaults(func=cmd_audio)
     p_prune = sub.add_parser("prune", help="delete old, never-shown articles")
     p_prune.add_argument("--days", type=int, default=21)

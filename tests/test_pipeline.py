@@ -796,3 +796,52 @@ def test_voice_marks_point_at_the_story_being_read(_site_tmp):
     first_story = next(k for k, u in enumerate(urls) if u)
     assert [float(first_story), urls[first_story]] in marks  # starts exactly when its first line does
     assert all(a[1] != b[1] for a, b in zip(marks, marks[1:]))  # one mark per change of story, not per line
+
+
+def test_each_section_is_read_out_in_full_numbered_and_brief(_site_tmp):
+    import json
+
+    from curated_news.audio import MAX_SECTION_WORDS, build_section_voice, make_section_audio
+
+    summary = "This is the subject of a short summary. It has two sentences."
+    sections = [
+        {"id": "cyber", "label": "Cybersecurity", "items": [
+            {"title": "Alpha bug actively exploited", "summary": summary, "url": "u1", "sub": "Threats"},
+            {"title": "Bravo router flaw patched", "summary": summary, "url": "u2", "sub": "Threats"},
+            {"title": "Charlie ransomware hits retailer", "summary": summary, "url": "u3", "sub": "Ransomware"}]},
+        {"id": "space", "label": "Space", "items": [{"title": "Echo rocket launch window announced", "summary": "", "url": "u4"}]},
+        {"id": "world", "label": "World", "items": []},
+    ]
+    from curated_news.export import write_site
+    write_site({"date": "2026-11-30", "label": "Monday", "must_read": [], "sections": sections,
+                "section_voice": {s["id"]: [list(x) for x in build_section_voice(s)] for s in sections if s["items"]}}, _site_tmp)
+    latest = json.loads((_site_tmp / "data" / "latest.json").read_text())
+    voices = latest["section_voice"]
+    assert [t for _, t, _ in voices["cyber"] if not t.startswith(("Number", "Here", "That"))][:1] == ["Starting with threats."]
+    assert "Now, ransomware." in [t for _, t, _ in voices["cyber"]]
+    assert not any(t.startswith(("Starting", "Now,")) for _, t, _ in voices["space"])  # one sub-heading: nothing to announce
+    assert set(voices) == {s["id"] for s in latest["sections"] if s["items"]}
+    for sec in latest["sections"]:
+        lines = voices.get(sec["id"], [])
+        if not sec["items"]:
+            continue
+        assert sum(len(t.split()) for _, t, _ in lines) <= MAX_SECTION_WORDS
+        assert [t for _, t, _ in lines if t.startswith("Number ")] == [f"Number {n}." for n in
+                                                                      ("one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", *map(str, range(11, 60)))[:len(sec["items"])]]
+        assert {u for _, _, u in lines if u} == {i["url"] for i in sec["items"]}  # every story, nothing else
+
+    many = {"id": "cyber", "items": [{"title": f"Story {k} headline", "summary": "Word " * 29 + "end.", "url": f"u{k}"} for k in range(40)]}
+    assert sum(len(t.split()) for _, t, _ in build_section_voice(many)) <= MAX_SECTION_WORDS  # a busy day gets tighter, not longer
+
+    calls = []
+
+    def fake(text, voice, out):
+        calls.append(out.name)
+        out.write_bytes(b"ID3")
+        return 30.0
+
+    done = make_section_audio(_site_tmp, synth=fake)
+    assert set(done) == set(voices) and all((_site_tmp / v["file"]).exists() for v in done.values())
+    assert json.loads((_site_tmp / "data" / "latest.json").read_text())["section_audio"] == done
+    make_section_audio(_site_tmp, synth=fake)
+    assert len(calls) == len(voices)  # unchanged scripts are not voiced twice

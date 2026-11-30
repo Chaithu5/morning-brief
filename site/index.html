@@ -128,6 +128,12 @@
   .sec-head .bar { width: 5px; height: 26px; border-radius: 4px; background: var(--c); box-shadow: 0 0 18px var(--c); }
   .sec-head h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: -.01em; }
   .sec-head span { margin-left: auto; color: var(--hint); font-size: 13px; }
+  .sec-head .secplay { margin-left: auto; flex: none; width: 36px; height: 36px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center;
+    color: var(--c); background: color-mix(in srgb, var(--c) 15%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 45%, transparent); transition: background .2s, color .2s, transform .15s; }
+  .sec-head .secplay:active { transform: scale(.92); }
+  .sec-head .secplay svg { width: 15px; height: 15px; fill: currentColor; }
+  .sec-head .secplay.on { color: #08111f; background: var(--c); }
+  .sec-head .secplay + span { margin-left: 0; }
   h3.sub { margin: 20px 4px 10px; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--hint); }
   h3.sub:first-child { margin-top: 4px; }
 
@@ -368,7 +374,8 @@
   .fresh { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; vertical-align: 1px;
     color: #60a5fa; background: color-mix(in srgb, #60a5fa 16%, transparent); }
   html[data-theme="light"] .fresh { color: #1d4ed8; }
-  .tabs button.fresh-tab i { box-shadow: 0 0 0 3px color-mix(in srgb, #60a5fa 55%, transparent); }
+  .tabs button.fresh-tab i { background: #60a5fa; box-shadow: 0 0 0 2.5px var(--c); opacity: 1; }
+  html[data-theme="light"] .tabs button.fresh-tab i { background: #2563eb; }
 
   /* voice follow-along: the story being read lights up, the rest steps back (like lyrics) */
   .panel.following .card, .panel.following .row { transition: opacity .45s, box-shadow .45s, transform .15s; }
@@ -691,6 +698,26 @@ window.__tgReady.then(() => {
 
   // ---- voice briefing: pre-generated neural voice (MP3); falls back to the device voice reading the same script ----
   let stopVoice = null;
+  // one voice at a time: starting the briefing or a section read-out pauses whichever was playing
+  let voiceOwner = null, sectionStops = [];
+  const claimVoice = (o) => { if (voiceOwner && voiceOwner !== o) voiceOwner.pause(); voiceOwner = o; };
+  const speechChunks = (pairs) => {
+    const out = [];
+    pairs.forEach(([text, url]) => {
+      let buf = ""; text.split(/(?<=[.!?])\s+/).forEach((s) => { if ((buf + " " + s).length > 220 && buf) { out.push({ text: buf, url }); buf = s; } else buf = (buf + " " + s).trim(); });
+      if (buf) out.push({ text: buf, url });
+    });
+    return out;
+  };
+  const lockScreen = (a, title, onEnd) => {
+    if (!("mediaSession" in navigator)) return;
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({ title, artist: (data.owner ? data.owner + "\u2019s news" : "Curated News"), album: data.label || "" });
+      navigator.mediaSession.setActionHandler("play", () => a.play()); navigator.mediaSession.setActionHandler("pause", () => a.pause());
+      navigator.mediaSession.setActionHandler("seekbackward", () => { a.currentTime = Math.max(0, a.currentTime - 15); });
+      navigator.mediaSession.setActionHandler("seekforward", () => { a.currentTime = Math.min(a.duration || 1e9, a.currentTime + 15); });
+    } catch (e) { /* older webviews */ }
+  };
   const mmss = (s) => { s = Math.max(0, Math.round(s || 0)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
   const PLAY = '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>', PAUSE = '<svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
 
@@ -704,6 +731,7 @@ window.__tgReady.then(() => {
   // Scrolling yourself pauses that for a few seconds; the mini player brings you back.
   const follow = (() => {
     let url = null, node = null, playing = false, live = false, awayUntil = 0, toggle = null, playerSeen = true, mini = null, mt = null, mpp = null, obs = null;
+    let main = true, title = "", home = 0;   // who is playing: the hero briefing, or a section read-out (its title and tab)
     const nodeFor = (u) => {
       const all = panels.filter((p, k) => secs[k] && secs[k].id !== "saved").flatMap((p) => [...p.querySelectorAll(".card[data-url], .row[data-url]")]).filter((n) => n.dataset.url === u && shown(n));
       return all.find((n) => n.closest(".panel") === panels[active]) || all[0] || null;
@@ -713,7 +741,7 @@ window.__tgReady.then(() => {
       mini = el("div", "mini off"); mini.inert = true; mini.setAttribute("role", "region"); mini.setAttribute("aria-label", "Now playing");
       const go = el("button", "go"); go.type = "button"; const eq = el("span", "eq"); for (let k = 0; k < 4; k++) eq.appendChild(el("i"));
       const txt = el("span"); txt.appendChild(el("small", null, "Now reading")); mt = el("b"); txt.appendChild(mt); go.append(eq, txt);
-      go.addEventListener("click", () => { awayUntil = 0; haptic(); if (node) bringIntoView(node); else { goto(0); panels[0] && panels[0].scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }); } });
+      go.addEventListener("click", () => { awayUntil = 0; haptic(); if (node) bringIntoView(node); else { goto(home); panels[home] && panels[home].scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }); } });
       mpp = el("button", "pp"); mpp.type = "button"; mpp.addEventListener("click", () => toggle && toggle());
       mini.append(go, mpp); document.body.appendChild(mini);
     };
@@ -722,21 +750,22 @@ window.__tgReady.then(() => {
       if (node) node.classList.add("speaking");
       panels.forEach((p) => p.classList.toggle("following", playing && !!node && p.contains(node)));
       if (!mini) return;
-      const on = live && (!playerSeen || active !== 0);
+      const on = live && (!main || !playerSeen || active !== 0);
       mini.classList.toggle("off", !on); mini.inert = !on; mini.classList.toggle("paused", !playing); document.body.classList.toggle("has-mini", on);
-      mpp.innerHTML = playing ? PAUSE : PLAY; mpp.setAttribute("aria-label", playing ? "Pause briefing" : "Play briefing");
-      const t = node && node.querySelector(".title"); mt.textContent = t ? t.textContent : "Today\u2019s briefing";
+      mpp.innerHTML = playing ? PAUSE : PLAY; mpp.setAttribute("aria-label", (playing ? "Pause " : "Play ") + (main ? "briefing" : title));
+      const t = node && node.querySelector(".title"); mt.textContent = t ? t.textContent : main ? "Today\u2019s briefing" : title;
     };
     const away = () => { if (playing) awayUntil = Date.now() + 7000; };
     ["wheel", "touchmove"].forEach((ev) => pager.addEventListener(ev, away, { passive: true }));
     nav.addEventListener("pointerdown", away);
     pager.addEventListener("keydown", (e) => { if (/^(Arrow|Page|Home|End| )/.test(e.key)) away(); });
     return {
-      attach(box, fn) {
-        toggle = fn; ensureMini(); playerSeen = true;
+      attach(box) {
+        ensureMini(); playerSeen = true;
         if (obs) obs.disconnect();
         if ("IntersectionObserver" in window) { obs = new IntersectionObserver((es) => { playerSeen = es[es.length - 1].isIntersecting; paint(); }); obs.observe(box); }
       },
+      own(fn, isMain, label, tab) { ensureMini(); toggle = fn; main = isMain; title = label || ""; home = tab || 0; url = node = null; },
       state(on) { playing = on; live = true; if (on) awayUntil = 0; paint(); if (on && node) bringIntoView(node); },
       set(u) {
         if (u === url) return;
@@ -775,22 +804,21 @@ window.__tgReady.then(() => {
     let mode = info ? "audio" : "device", audio = null, speeds = [1, 1.25, 1.5], si = 0;
     const marks = (info && info.marks) || [];   // [start second, story url]: when the voice moves to the next story
     const urlAt = (t) => { let u = null; for (const [s, url] of marks) { if (s <= t + 0.2) u = url; else break; } return u; };
-    follow.attach(box, () => play.click());
+    follow.attach(box);
+    const me = { pause() { if (audio && !audio.paused) audio.pause(); if (speaking) { speaking = false; speechSynthesis.cancel(); ui(false); idle(); } } };
+    const mine = () => voiceOwner === me;
+    const start = () => { claimVoice(me); follow.own(() => play.click(), true); };
 
     // ---- device-voice fallback (no seeking; resumes from the sentence it stopped at) ----
     // spoken line by line, each tagged with the story it's about, so the page can follow along
     let chunks = [], ci = 0, speaking = false;
     const prepSpeech = () => {
       if (chunks.length) return;
-      const segs = data.script_segments && data.script_urls && data.script_segments.length === data.script_urls.length
-        ? data.script_segments.map((s, k) => [s[1], data.script_urls[k]]) : [[script, null]];
-      segs.forEach(([text, url]) => {
-        let buf = ""; text.split(/(?<=[.!?])\s+/).forEach((s) => { if ((buf + " " + s).length > 220 && buf) { chunks.push({ text: buf, url }); buf = s; } else buf = (buf + " " + s).trim(); });
-        if (buf) chunks.push({ text: buf, url });
-      });
+      chunks = speechChunks(data.script_segments && data.script_urls && data.script_segments.length === data.script_urls.length
+        ? data.script_segments.map((s, k) => [s[1], data.script_urls[k]]) : [[script, null]]);
     };
     const say = () => {
-      if (!speaking || ci >= chunks.length) { if (ci >= chunks.length) { speaking = false; ci = 0; ui(false); setBar(0, 1); idle(); follow.stop(); } return; }
+      if (!speaking || ci >= chunks.length) { if (ci >= chunks.length) { speaking = false; ci = 0; ui(false); setBar(0, 1); idle(); if (mine()) follow.stop(); } return; }
       follow.set(chunks[ci].url);
       const u = new SpeechSynthesisUtterance(chunks[ci].text); const v = deviceVoice(); if (v) { u.voice = v; u.lang = v.lang; }
       u.rate = speeds[si]; u.onend = () => { ci++; setBar(ci, chunks.length); say(); }; u.onerror = () => { if (speaking) { speaking = false; ui(false); } };
@@ -806,28 +834,20 @@ window.__tgReady.then(() => {
       if (audio) return audio;
       audio = new Audio(); audio.preload = "metadata"; audio.src = info.file + "?v=" + (data.date || "");
       audio.addEventListener("loadedmetadata", () => { if (isFinite(audio.duration)) { bar.max = Math.round(audio.duration); tot.textContent = mmss(audio.duration); } });
-      audio.addEventListener("timeupdate", () => { cur.textContent = mmss(audio.currentTime); setBar(Math.round(audio.currentTime), Number(bar.max)); follow.set(urlAt(audio.currentTime)); });
-      audio.addEventListener("play", () => { ui(true); subText.nodeValue = marks.length ? "Playing \u00b7 the page follows along" : "Playing\u2026"; follow.state(true); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
-      audio.addEventListener("pause", () => { ui(false); idle(); if (!audio.ended) follow.state(false); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; });
-      audio.addEventListener("ended", () => { follow.stop(); audio.currentTime = 0; ui(false); subText.nodeValue = "That\u2019s the briefing. The full stories are below."; });
+      audio.addEventListener("timeupdate", () => { cur.textContent = mmss(audio.currentTime); setBar(Math.round(audio.currentTime), Number(bar.max)); if (mine()) follow.set(urlAt(audio.currentTime)); });
+      audio.addEventListener("play", () => { ui(true); subText.nodeValue = marks.length ? "Playing \u00b7 the page follows along" : "Playing\u2026"; lockScreen(audio, viewingPast ? "Briefing \u00b7 " + dayLabel(data.date) : "Today\u2019s briefing"); follow.state(true); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
+      audio.addEventListener("pause", () => { ui(false); idle(); if (mine() && !audio.ended) { follow.state(false); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; } });
+      audio.addEventListener("ended", () => { if (mine()) follow.stop(); audio.currentTime = 0; ui(false); subText.nodeValue = "That\u2019s the briefing. The full stories are below."; });
       audio.addEventListener("error", () => { ui(false); if (canSpeak) { toDevice(); } else { box.remove(); } });
       audio.playbackRate = speeds[si];
-      if ("mediaSession" in navigator) {
-        try {
-          navigator.mediaSession.metadata = new MediaMetadata({ title: (viewingPast ? "Briefing \u00b7 " + dayLabel(data.date) : "Today\u2019s briefing"), artist: (data.owner ? data.owner + "\u2019s news" : "Curated News"), album: data.label || "" });
-          navigator.mediaSession.setActionHandler("play", () => audio.play()); navigator.mediaSession.setActionHandler("pause", () => audio.pause());
-          navigator.mediaSession.setActionHandler("seekbackward", () => { audio.currentTime = Math.max(0, audio.currentTime - 15); });
-          navigator.mediaSession.setActionHandler("seekforward", () => { audio.currentTime = Math.min(audio.duration || 1e9, audio.currentTime + 15); });
-        } catch (e) { /* older webviews */ }
-      }
       return audio;
     };
 
     play.addEventListener("click", () => {
-      if (mode === "audio") { const a = ensureAudio(); a.paused ? a.play().catch(() => { if (canSpeak) { toDevice(); play.click(); } }) : a.pause(); return; }
+      if (mode === "audio") { const a = ensureAudio(); if (a.paused) { start(); a.play().catch(() => { if (canSpeak) { toDevice(); play.click(); } }); } else a.pause(); return; }
       prepSpeech();
       if (speaking) { speaking = false; speechSynthesis.cancel(); ui(false); idle(); subText.nodeValue = "Device voice \u00b7 paused"; follow.state(false); }
-      else { speaking = true; ui(true); subText.nodeValue = "Playing \u00b7 the page follows along"; speechSynthesis.cancel(); follow.state(true); say(); }
+      else { start(); speaking = true; ui(true); subText.nodeValue = "Playing \u00b7 the page follows along"; speechSynthesis.cancel(); follow.state(true); say(); }
     });
     back.addEventListener("click", () => { const a = ensureAudio(); a.currentTime = Math.max(0, a.currentTime - 15); });
     fwd.addEventListener("click", () => { const a = ensureAudio(); a.currentTime = Math.min(a.duration || 1e9, a.currentTime + 15); });
@@ -837,7 +857,49 @@ window.__tgReady.then(() => {
       if (mode === "device" && speaking) { speechSynthesis.cancel(); say(); }
     });
     if (mode === "device") toDevice();
-    stopVoice = () => { speaking = false; follow.stop(); if (audio) { audio.pause(); audio.removeAttribute("src"); audio.load(); audio = null; } if (canSpeak) speechSynthesis.cancel(); if ("mediaSession" in navigator) { try { navigator.mediaSession.metadata = null; } catch (e) {} } stopVoice = null; };
+    stopVoice = () => { speaking = false; if (mine()) follow.stop(); if (audio) { audio.pause(); audio.removeAttribute("src"); audio.load(); audio = null; } if (canSpeak) speechSynthesis.cancel(); if ("mediaSession" in navigator) { try { navigator.mediaSession.metadata = null; } catch (e) {} } stopVoice = null; };
+  }
+
+  // ---- section read-out: every story in the tab, numbered and brief; the mini player follows it like the briefing
+  function sectionVoice(sec, idx, btn) {
+    const info = viewingPast ? null : (data.section_audio || {})[sec.id], lines = (data.section_voice || {})[sec.id] || [];
+    const canSpeak = lines.length > 0 && "speechSynthesis" in window;
+    if (!info && !canSpeak) return false;
+    const title = prettyLabel(sec), n = sec.items.length, marks = (info && info.marks) || [];
+    const urlAt = (t) => { let u = null; for (const [s, url] of marks) { if (s <= t + 0.2) u = url; else break; } return u; };
+    let mode = info ? "audio" : "device", audio = null, chunks = null, ci = 0, speaking = false;
+    const me = { pause() { if (audio && !audio.paused) audio.pause(); if (speaking) { speaking = false; speechSynthesis.cancel(); ui(false); } } };
+    const mine = () => voiceOwner === me;
+    const ui = (on) => { btn.classList.toggle("on", on); btn.innerHTML = on ? PAUSE : PLAY; btn.setAttribute("aria-label", on ? "Pause " + title : "Listen to all " + n + " " + title + " stories in brief" + (info ? ", " + Math.max(1, Math.round(info.seconds / 60)) + " min" : "")); };
+    const say = () => {
+      if (!speaking) return;
+      if (ci >= chunks.length) { speaking = false; ci = 0; ui(false); if (mine()) follow.stop(); return; }
+      follow.set(chunks[ci].url);
+      const u = new SpeechSynthesisUtterance(chunks[ci].text); const v = deviceVoice(); if (v) { u.voice = v; u.lang = v.lang; }
+      u.onend = () => { ci++; say(); }; u.onerror = () => { if (speaking) { speaking = false; ui(false); } };
+      speechSynthesis.speak(u);
+    };
+    const ensureAudio = () => {
+      if (audio) return audio;
+      audio = new Audio(); audio.preload = "none"; audio.src = info.file + "?v=" + (data.date || "");
+      audio.addEventListener("timeupdate", () => { if (mine()) follow.set(urlAt(audio.currentTime)); });
+      audio.addEventListener("play", () => { ui(true); lockScreen(audio, title + " \u00b7 " + n + " stories"); follow.state(true); });
+      audio.addEventListener("pause", () => { ui(false); if (mine() && !audio.ended) follow.state(false); });
+      audio.addEventListener("ended", () => { audio.currentTime = 0; ui(false); if (mine()) follow.stop(); });
+      audio.addEventListener("error", () => { ui(false); audio = null; if (canSpeak) { mode = "device"; if (mine()) toggle(); } else btn.remove(); });
+      return audio;
+    };
+    const toggle = () => {
+      if (mode === "audio" ? audio && !audio.paused : speaking) { me.pause(); if (mode === "device") follow.state(false); return; }
+      claimVoice(me); follow.own(toggle, false, title, idx);
+      if (mode === "audio") { ensureAudio().play().catch(() => { if (canSpeak) { mode = "device"; toggle(); } }); return; }
+      chunks = chunks || speechChunks(lines.map((l) => [l[1], l[2]]));
+      speaking = true; ui(true); speechSynthesis.cancel(); follow.state(true); say();
+    };
+    ui(false);
+    btn.addEventListener("click", () => { haptic(); toggle(); });
+    sectionStops.push(() => { speaking = false; if (audio) { audio.pause(); audio.removeAttribute("src"); audio.load(); audio = null; } ui(false); });
+    return true;
   }
 
   // ---- past briefings: the last 15 days, by date; a day you never opened is flagged; search runs across all of them
@@ -1005,6 +1067,8 @@ window.__tgReady.then(() => {
     }
     const h = el("div", "sec-head reveal"); h.style.setProperty("--i", i++);
     h.appendChild(el("div", "bar")); h.appendChild(el("h2", null, prettyLabel(sec)));
+    const sp = el("button", "secplay"); sp.type = "button";
+    if (sec.items.length && sectionVoice(sec, idx, sp)) h.appendChild(sp);
     h.appendChild(el("span", null, sec.items.length + " stories"));
     p.appendChild(h);
 
@@ -1135,6 +1199,8 @@ window.__tgReady.then(() => {
     $("foot-note").textContent = d.stats.sources + " trusted sources \u00b7 " + d.stats.scanned + " articles read";
     const brand = document.querySelector(".brand"); if (d.owner) { brand.textContent = d.owner + "\u2019s news"; document.title = d.owner + "\u2019s news"; }
     if (tg && tg.BackButton) { try { viewingPast ? tg.BackButton.show() : tg.BackButton.hide(); } catch (e) {} }
+    if (stopVoice) stopVoice();
+    sectionStops.splice(0).forEach((f) => f()); voiceOwner = null; follow.stop(); if ("speechSynthesis" in window) speechSynthesis.cancel();
     tabs.querySelectorAll("button").forEach((b) => b.remove()); pager.replaceChildren();
     tabEls = []; panels = [];
     secs.forEach((s, i) => {

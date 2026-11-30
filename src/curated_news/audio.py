@@ -17,6 +17,7 @@ log = logging.getLogger(__name__)
 
 DEFAULT_VOICE = "en-US-AvaMultilingualNeural"   # warm, expressive American female (picked by ear from nine candidates)
 MAX_WORDS = 780   # about 5m45s at this voice's pace (~2.2 words a second): the briefing never runs past six minutes
+MAX_SECTION_WORDS = 650   # a section read-out stays under about five minutes, however many stories it holds
 RATE = "+12%"      # slightly brisker than default; a briefing, not an audiobook
 ADDRESS = "boss"   # how the voice addresses you
 
@@ -176,6 +177,40 @@ def build_voice(payload: dict, address: str = ADDRESS) -> list[tuple[str, str, s
     return seg
 
 
+_SECTION_SUMMARY_WORDS = (30, 24, 18, 12, 0)  # tried in order until every story in the section fits MAX_SECTION_WORDS
+
+
+def _number(k: int) -> str:
+    return _NUMW[k] if k < len(_NUMW) else str(k)
+
+
+def build_section_voice(sec: dict, address: str = ADDRESS) -> list[tuple[str, str, str | None]]:
+    """Every story in one section, numbered and kept brief, as (style, text, story url) lines."""
+    items = sec.get("items", [])
+    if not items:
+        return []
+    name = _SPOKEN_SECTION.get(sec["id"], str(sec.get("label", "")).lower())
+    n = len(items)
+    seg: list[tuple[str, str, str | None]] = []
+    for words in _SECTION_SUMMARY_WORDS:
+        seg = []
+        add = lambda style, text, url=None: seg.append((style, " ".join(text.split()), url)) if text.strip() else None
+        add("warm", f"Here's {name}, {address or ADDRESS}. {_number(n).capitalize()} {'story' if n == 1 else 'stories'}, in brief.")
+        last_sub = None
+        for k, it in enumerate(items, 1):
+            url, sub = it.get("url"), it.get("sub")
+            if sub and sub != last_sub and len({x.get("sub") for x in items}) > 1:
+                add("label", ("Starting with " if last_sub is None else "Now, ") + sub.replace("&", "and").lower() + ".", url)
+            last_sub = sub or last_sub
+            add("label", f"Number {_number(k)}.", url)
+            add("head", _sentence(it["title"]), url)
+            add("body", _brief(it.get("summary", ""), words), url)
+        add("close", f"That's {name} for today. The full stories are in the app.")
+        if sum(len(text.split()) for _, text, _ in seg) <= MAX_SECTION_WORDS:
+            break
+    return seg
+
+
 def build_segments(payload: dict, address: str = ADDRESS) -> list[tuple[str, str]]:
     return [(style, text) for style, text, _ in build_voice(payload, address)]
 
@@ -239,22 +274,10 @@ def _marks(durations: list[float], urls: list) -> list:
     return marks
 
 
-def make_audio(site_dir: Path, voice: str = DEFAULT_VOICE, force: bool = False, synth=None) -> dict | None:
-    """Voice today's briefing. Returns the `audio` info stored in the site JSON, or None when there is nothing to voice."""
-    data_dir = site_dir / "data"
-    latest = data_dir / "latest.json"
-    if not latest.exists():
-        return None
-    payload = json.loads(latest.read_text())
-    script = payload.get("script")
-    if not script:
-        return None
-    date = payload["date"]
-    out = site_dir / "audio" / f"{date}.mp3"
-    segments = [tuple(s) for s in payload.get("script_segments") or []] or [("body", ln) for ln in script.split("\n") if ln.strip()]
-    urls = payload.get("script_urls") or [None] * len(segments)
+def _voice_file(segments: list, urls: list, voice: str, out: Path, current: dict, force: bool, synth) -> dict:
+    """Voice one script into `out` (skipped when that exact script is already there). Returns its `audio` info."""
+    script = "\n".join(text for _, text in segments)
     digest = _script_hash(segments, voice)
-    current = payload.get("audio") or {}
     if out.exists() and current.get("hash") == digest and "marks" in current and not force:
         return current  # already voiced this exact script
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -273,10 +296,54 @@ def make_audio(site_dir: Path, voice: str = DEFAULT_VOICE, force: bool = False, 
         raise last_error
     if not seconds:
         seconds = len(script.split()) * SECONDS_PER_WORD
-    info = {"file": f"audio/{date}.mp3", "seconds": round(seconds), "voice": voice, "hash": digest,
+    return {"file": f"audio/{out.name}", "seconds": round(seconds), "voice": voice, "hash": digest,
             "marks": _marks(durations, urls) if len(durations) == len(segments) else []}
-    payload["audio"] = info
+
+
+def _save(payload: dict, data_dir: Path) -> None:
     body = json.dumps(payload, ensure_ascii=False, indent=1)
-    latest.write_text(body)
-    (data_dir / f"{date}.json").write_text(body)
+    (data_dir / "latest.json").write_text(body)
+    (data_dir / f"{payload['date']}.json").write_text(body)
+
+
+def make_audio(site_dir: Path, voice: str = DEFAULT_VOICE, force: bool = False, synth=None) -> dict | None:
+    """Voice today's briefing. Returns the `audio` info stored in the site JSON, or None when there is nothing to voice."""
+    data_dir = site_dir / "data"
+    latest = data_dir / "latest.json"
+    if not latest.exists():
+        return None
+    payload = json.loads(latest.read_text())
+    script = payload.get("script")
+    if not script:
+        return None
+    out = site_dir / "audio" / f"{payload['date']}.mp3"
+    segments = [tuple(s) for s in payload.get("script_segments") or []] or [("body", ln) for ln in script.split("\n") if ln.strip()]
+    urls = payload.get("script_urls") or [None] * len(segments)
+    info = _voice_file(segments, urls, voice, out, payload.get("audio") or {}, force, synth)
+    payload["audio"] = info
+    _save(payload, data_dir)
     return info
+
+
+def make_section_audio(site_dir: Path, voice: str = DEFAULT_VOICE, force: bool = False, synth=None) -> dict:
+    """Voice each section's read-out (one MP3 per section). A section that fails is left out; its play button
+    falls back to the device voice. Returns {section id: audio info}."""
+    data_dir = site_dir / "data"
+    latest = data_dir / "latest.json"
+    if not latest.exists():
+        return {}
+    payload = json.loads(latest.read_text())
+    scripts = payload.get("section_voice") or {}
+    current = payload.get("section_audio") or {}
+    done: dict = {}
+    payload["section_audio"] = done
+    for sid, lines in scripts.items():
+        segments, urls = [(style, text) for style, text, _ in lines], [url for _, _, url in lines]
+        try:
+            done[sid] = _voice_file(segments, urls, voice, site_dir / "audio" / f"{payload['date']}-{sid}.mp3",
+                                    current.get(sid) or {}, force, synth)
+        except Exception as exc:
+            log.warning("section %s not voiced: %s", sid, type(exc).__name__)
+        _save(payload, data_dir)  # after every section, so a run cut short by its time limit keeps what it finished
+    _save(payload, data_dir)
+    return done

@@ -5,7 +5,7 @@ import re
 from datetime import datetime
 from pathlib import Path
 
-from curated_news.audio import build_voice
+from curated_news.audio import build_section_voice, build_voice
 from curated_news.catalog import Catalog
 from curated_news.compose.telegram_html import _ago, _useful_summary
 from curated_news.config import ROOT
@@ -179,6 +179,9 @@ def digest_payload(digest: Digest, catalog: Catalog, when: datetime, now: dateti
     payload["script_segments"] = [[style, text] for style, text, _ in segments]
     payload["script_urls"] = [url for _, _, url in segments]  # which story each line is about: the page follows along
     payload["script"] = "\n".join(text for _, text, _ in segments)  # plain text: what the device-voice fallback reads
+    payload["section_voice"] = {  # each section read out on its own, as [style, text, story url] lines
+        s["id"]: [list(line) for line in build_section_voice(s)] for s in sections if s.get("items")
+    }
     return payload
 
 
@@ -209,7 +212,8 @@ def write_site(payload: dict, site_dir: Path | None = None) -> Path:
     days = sorted((f.stem for f in data.glob("????-??-??.json")), reverse=True)
     for old in days[KEEP_DAYS:]:
         (data / f"{old}.json").unlink(missing_ok=True)
-        (site_dir / "audio" / f"{old}.mp3").unlink(missing_ok=True)
+        for mp3 in (site_dir / "audio").glob(f"{old}*.mp3"):  # the briefing and its section read-outs
+            mp3.unlink(missing_ok=True)
     days = days[:KEEP_DAYS]
     (data / "index.json").write_text(json.dumps(days))
     entries = []

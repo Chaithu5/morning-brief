@@ -98,6 +98,12 @@ jobs:
         continue-on-error: true
         run: uv run curated-news audio
 
+      # One short read-out per section, for the play button on each tab. Same rules: optional, never fails the run.
+      - name: Voice sections
+        continue-on-error: true
+        timeout-minutes: 8
+        run: uv run curated-news audio --sections
+
       - name: Save state
         if: always()   # keep ingested articles and the digest record even if a later step failed
         run: |

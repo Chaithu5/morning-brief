@@ -627,3 +627,13 @@ def test_page_columns_can_shrink_and_past_lives_inside_saved():
     # flex children default to min-width:auto, which let the content column grow wider than the window on laptops
     assert re.search(r"\.main \{[^}]*min-width: 0", html) and re.search(r"#pager \{[^}]*min-width: 0", html)
     assert 'id: "past"' not in html and "chip-past" in html and "Past briefings" in html  # a chip in Saved, not its own tab
+
+
+def test_page_accessibility_guards():
+    from pathlib import Path
+
+    html = (Path(__file__).resolve().parents[1] / "site" / "index.html").read_text()
+    assert "user-scalable=no" not in html and "maximum-scale" not in html  # pinch zoom stays available
+    assert ":focus-visible" in html
+    # cards are an <article> with a stretched title link; the bookmark button must never sit inside the link
+    assert 'el("article", "card' in html and "title-link" in html and 'el("a", "card' not in html

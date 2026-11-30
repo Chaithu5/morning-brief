@@ -3,15 +3,52 @@
  "owner": "Chaithu",
  "date": "2026-11-30",
  "label": "Monday, 30 November 2026",
- "generated": "22:08 IST",
+ "generated": "22:55 IST",
  "stats": {
-  "scanned": 977,
-  "sources": 72,
+  "scanned": 1092,
+  "sources": 77,
   "must_read": 5,
-  "stories": 46,
-  "minutes": 23
+  "stories": 48,
+  "minutes": 24
+ },
+ "threat": {
+  "level": "Elevated",
+  "text": "2 actively exploited flaws and 4 critical bugs",
+  "exploited": 2,
+  "critical": 4
  },
  "must_read": [
+  {
+   "group": "cyber",
+   "sub": "Threats",
+   "n_sources": 1,
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
+   "source": "BleepingComputer",
+   "also": [],
+   "age": "1h",
+   "tier": 1,
+   "chips": [
+    "Critical",
+    "Breach"
+   ],
+   "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.",
+   "why": "Not known to be exploited yet, but flaws this severe usually are within days. Check your exposure before then."
+  },
+  {
+   "group": "cyber",
+   "sub": "Threats",
+   "n_sources": 1,
+   "title": "Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "2h",
+   "tier": 0,
+   "chips": [],
+   "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years…",
+   "why": ""
+  },
   {
    "group": "india",
    "sub": "",
@@ -20,13 +57,14 @@
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
    "source": "CERT-In watch",
    "also": [],
-   "age": "5h",
+   "age": "6h",
    "tier": 2,
    "chips": [
     "Ransomware",
     "India"
    ],
-   "summary": "CERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards."
+   "summary": "CERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards.",
+   "why": "Ransomware is hitting Indian organisations. Check whether any of them are your vendors, customers or group companies."
   },
   {
    "group": "cyber",
@@ -36,58 +74,33 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5",
    "source": "Ransomware watch",
    "also": [],
-   "age": "3h",
+   "age": "4h",
    "tier": 2,
    "chips": [
     "Ransomware",
     "Breach"
    ],
-   "summary": "A previously obscure cybercriminal outfit has claimed 365 victims in just ninety days, signalling a sharp escalation in the pace of AI-powered ransomware attacks. The group, which operates under the name n0n, says it uses autonomous AI agents to scan for vulnerabilities, build attack tools, and sus…"
+   "summary": "A previously obscure cybercriminal outfit has claimed 365 victims in just ninety days, signalling a sharp escalation in the pace of AI-powered ransomware attacks. The group, which operates under the name n0n, says it uses autonomous AI agents to scan for vulnerabilities, build attack tools, and sus…",
+   "why": "Shows who the active gangs are hitting this week. Check whether a vendor or partner of yours is on the list."
   },
   {
-   "group": "cyber",
-   "sub": "Threats",
-   "n_sources": 1,
-   "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
-   "url": "https://therecord.media/russia-post-cyberattack-sentencing",
-   "source": "The Record",
-   "also": [],
-   "age": "1h",
-   "tier": 2,
-   "chips": [
-    "Breach"
-   ],
-   "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service."
-  },
-  {
-   "group": "cyber",
-   "sub": "Threats",
-   "n_sources": 1,
-   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack",
-   "source": "BleepingComputer",
-   "also": [],
-   "age": "3h",
-   "tier": 2,
-   "chips": [
-    "Breach"
-   ],
-   "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline."
-  },
-  {
-   "group": "india",
+   "group": "ai",
    "sub": "",
-   "n_sources": 1,
-   "title": "Delhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC",
-   "url": "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc",
-   "source": "MediaNama",
-   "also": [],
-   "age": "3h",
+   "n_sources": 3,
+   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+   "source": "The Verge AI",
+   "also": [
+    "TechCrunch AI",
+    "ET Startups"
+   ],
+   "age": "2h",
    "tier": 3,
    "chips": [
-    "India"
+    "Frontier AI"
    ],
-   "summary": "Delhi HC barred Bajaj Finance from sharing the facial recognition data with any entities including group companies and restricted its use beyond KYC, as \"profiling customers\" like this matching it with Aadhaar data \"raises a serious question of privacy\"."
+   "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and…",
+   "why": "A shift at the frontier of AI that will show up in the tools your company uses."
   }
  ],
  "sections": [
@@ -101,6 +114,7 @@
     "Exploits & zero-days",
     "Vulnerabilities",
     "Bug bounty & research",
+    "Supply chain & cloud",
     "Privacy & law"
    ],
    "items": [
@@ -108,62 +122,64 @@
      "group": "cyber",
      "sub": "Threats",
      "n_sources": 1,
-     "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-     "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-     "source": "The Hacker News",
+     "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+     "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+     "source": "Dark Reading",
      "also": [],
-     "age": "4h",
-     "tier": 1,
-     "chips": [
-      "Critical"
-     ],
-     "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers…"
-    },
-    {
-     "group": "cyber",
-     "sub": "Threats",
-     "n_sources": 1,
-     "title": "Boston Scientific Data Breach Exposes 177,000 People",
-     "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people",
-     "source": "SecurityWeek",
-     "also": [],
-     "age": "6h",
+     "age": "1h",
      "tier": 2,
      "chips": [
-      "Breach",
+      "Supply chain",
       "Threat actor"
      ],
-     "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack."
+     "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
     },
     {
      "group": "cyber",
      "sub": "Threats",
-     "n_sources": 1,
-     "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations",
-     "source": "BleepingComputer",
-     "also": [],
-     "age": "3h",
-     "tier": 3,
-     "chips": [
-      "Threat actor"
+     "n_sources": 2,
+     "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+     "source": "The Hacker News",
+     "also": [
+      "BleepingComputer"
      ],
-     "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations."
-    },
-    {
-     "group": "cyber",
-     "sub": "Threats",
-     "n_sources": 1,
-     "title": "Japan’s JERA power company says it was hacked",
-     "url": "https://therecord.media/japan-jera-cyberattack-energy",
-     "source": "The Record",
-     "also": [],
-     "age": "3h",
+     "age": "1h",
      "tier": 2,
      "chips": [
       "Breach"
      ],
-     "summary": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems."
+     "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+     "url": "https://therecord.media/cyberattack-college-board-ai",
+     "source": "The Record",
+     "also": [],
+     "age": "40m",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+     "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+     "source": "The Record",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown."
     },
     {
      "group": "cyber",
@@ -173,7 +189,7 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkJJN1NMMWlpQ0tlaUZuNEtoenJYV24wcjl0cWpmQVc3RmtTeFpSV0F4YVBHRm00empObFhBLTBZcy1aZmtjNlNiVUF2aWNwaWRVWTEtLWVCQ3JwSENjbFlxUzJ6TEtxXy1DdVAtdG5oNENFNUdGUXZ2X2xDQ215djV3OEZlMkI0Mmc?oc=5",
      "source": "Ransomware watch",
      "also": [],
-     "age": "9h",
+     "age": "10h",
      "tier": 2,
      "chips": [
       "Ransomware",
@@ -189,7 +205,7 @@
      "url": "https://www.ransomware.live/id/UmVhbCBUaW1lIERhdGEgU2VydmljZXNAdGhlZ2VudGxlbWVu",
      "source": "Ransomware.live (India)",
      "also": [],
-     "age": "8h",
+     "age": "9h",
      "tier": 2,
      "chips": [
       "Ransomware"
@@ -210,6 +226,22 @@
       "Exploited"
      ],
      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Exploits & zero-days",
+     "n_sources": 1,
+     "title": "Actively exploited: OSGeo GeoServer (CVE-2026-120705)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
+     "source": "CISA KEV catalog",
+     "also": [],
+     "age": "3d",
+     "tier": 1,
+     "chips": [
+      "Exploited",
+      "Critical"
+     ],
+     "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a…"
     },
     {
      "group": "cyber",
@@ -234,7 +266,7 @@
      "url": "https://isc.sans.edu/diary/rss/33556",
      "source": "SANS ISC",
      "also": [],
-     "age": "19h",
+     "age": "20h",
      "tier": 2,
      "chips": [
       "Supply chain"
@@ -245,29 +277,40 @@
      "group": "cyber",
      "sub": "Bug bounty & research",
      "n_sources": 1,
-     "title": "Intigriti Bug Bytes #242 - November 2026 🚀",
-     "url": "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-242-november-2026",
-     "source": "Intigriti Bug Bytes",
+     "title": "The bug bounty website that tried to hack me",
+     "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
+     "source": "PortSwigger Research",
      "also": [],
-     "age": "3d",
-     "tier": 1,
-     "chips": [
-      "Critical"
-     ],
-     "summary": "Welcome to the latest edition of Bug Bytes! In this month's issue, we'll be featuring: Malicious JavaScript served through Optimizely to 178 organizations A 22-year-old PostgreSQL type-confusion bug turned into an RCE Backdooring Codex via…"
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried to hack me back! While reviewing discover"
     },
     {
      "group": "cyber",
      "sub": "Bug bounty & research",
      "n_sources": 1,
-     "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
-     "url": "https://isc.sans.edu/diary/rss/33544",
-     "source": "SANS ISC",
+     "title": "Intigriti Bug Bytes #242 - November 2026 🚀",
+     "url": "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-242-november-2026",
+     "source": "Intigriti Bug Bytes",
      "also": [],
-     "age": "31h",
+     "age": "3d",
      "tier": 0,
      "chips": [],
-     "summary": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here."
+     "summary": "Welcome to the latest edition of Bug Bytes! In this month's issue, we'll be featuring: Malicious JavaScript served through Optimizely to 178 organizations A 22-year-old PostgreSQL type-confusion bug turned into an RCE Backdooring Codex via…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Supply chain & cloud",
+     "n_sources": 1,
+     "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+     "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+     "source": "GitHub Security Blog",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead."
     },
     {
      "group": "cyber",
@@ -277,7 +320,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQenlad3lkYzhQMW1CUWh5WXNJVVJSSzgtUldLQ0E4UF9SMHJKUXNXbU9IN0hNVy1xY3FfTjhvQk9ydTR5VnRucnlFUzEwVTJhNVFZR1VzRGg5WWtiZkZHemxkSGpEeWdpQkxQc2FCajFXckVMbGlBYm9MV0wtOWktLXJsOWVDSGdhRkMwajQ2N2lMRzdyMUxOQlVkNmRYM3NxZ2RXS0FyZFFaVUdSOU55WXFfN29kcDh1QUt0R3U4OE1RTDdXRjd5SUlOZHFmX3pGcGs40gHYAUFVX3lxTE9rR3BEajg5aGJNaWJvLUpfMlltOUN4Nk5xLVJPOFVNOG1aSnpnSHk3ZW9iVEd6WU1VVmhCV1RhRG9hNUJqM0dGQlVEcXlzcW1ZU1NvRnJSSTZlQlBoT3Riai1qa19Bckd4NDBFREVSdkptcFljV0ZackFVeDFZeHhRS3lrdm4wbDlhT3A3MlZ6TlM5MmYyMndBTDVZNTdXWm43QWd2OXkwNmVfeUJoX0RmSGNyeWZ0TEVjRzF6Wm5sblJoT2tnVFpCX2E1ZGZJeVRNaktkdU5hdw?oc=5",
      "source": "DPDP & data protection",
      "also": [],
-     "age": "24h",
+     "age": "25h",
      "tier": 3,
      "chips": [
       "India"
@@ -290,23 +333,38 @@
      "group": "cyber",
      "sub": "Threats",
      "n_sources": 1,
-     "title": "Czechia suspends government portals, digital ID service after cyberattack",
-     "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+     "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+     "url": "https://therecord.media/russia-post-cyberattack-sentencing",
      "source": "The Record",
      "also": [],
-     "age": "3h",
+     "age": "2h",
      "tier": 2,
      "chips": [
       "Breach"
      ],
-     "summary": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents…"
+     "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal…"
     },
     {
      "group": "cyber",
      "sub": "Threats",
      "n_sources": 1,
-     "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-     "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+     "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack",
+     "source": "BleepingComputer",
+     "also": [],
+     "age": "4h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline."
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+     "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
      "source": "The Hacker News",
      "also": [],
      "age": "5h",
@@ -314,22 +372,7 @@
      "chips": [
       "Critical"
      ],
-     "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an…"
-    },
-    {
-     "group": "cyber",
-     "sub": "Threats",
-     "n_sources": 1,
-     "title": "RuneScape dev discloses breach, warns players to change passwords",
-     "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach",
-     "source": "BleepingComputer",
-     "also": [],
-     "age": "6h",
-     "tier": 2,
-     "chips": [
-      "Breach"
-     ],
-     "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching…"
+     "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on…"
     },
     {
      "group": "cyber",
@@ -339,7 +382,7 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUNDeHpySUJHVkNzM3huaFJVSk96R1k5NGtCQWlzRjJRSlJzdWRxeENUTlJNdDFuNXg0U2RRbF9lVWRRamJBMUdDbGlkajlpVThMbVV3RnpkVlpuQ1k5ZXJtS1NmSzVGdVF5RHFyeUM0aFBnVldMM2RCTUhQcmMybWctQ1MwbDRjdTBTbW9Gc3JGaFQxcU04d2pGbjg0eTBHaVVUVWg4Z0o0U1NaVnc40gG8AUFVX3lxTFAtdXAyZmduZlZWSE9jWU1fMTZtM3Q0ZzRRWnRPQmtqWkFnZ3FlN0RfSGgtWlBCWmdMUzlKUXVWc0p3OU5NM1VaZkNwcTd2QWlKaDdaQno1YzY3em43cnkzOENzZ19NWldaNEd5a2c2TXhZd0RmR3dpaDh4R1UycXBWWTFGY3BpcjZkZWhGeFRBbGVPcHNaMnNBRTk4M3VWVWowUV9YS1pGMElmOUVaeFZYTkFocV9PZ0NiVW5y?oc=5",
      "source": "Ransomware watch",
      "also": [],
-     "age": "6h",
+     "age": "7h",
      "tier": 2,
      "chips": [
       "Ransomware"
@@ -354,7 +397,7 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OcFZDTmJ3QTY5NGJOX1ZBMEMtVU5ncGV4WXRXY19Sd21DWW9Gd0VUUnc4MTNKUE8tT2tITlc4NktNR04yZnlQNk5kbUxsd3VCSVZQck1Zb00zZWpkRVhrdUhqRzlrU29XX1RRNG1zMi1odFho0gF6QVVfeXFMT3BldkdwMkNyaHJtR3d3MlJMRnBTLWtwbmo3TkJDOHpDMU1mX05Ub1J3RXlzWlFqWTM4SnFjU2hwQ3FHMlgwWV96YXYwQlF6UER3eW50QVNlNXFiMzRzeF9WaHdXTG9kdnRzaWVmUndZeWNvcFdZUkxMVGc?oc=5",
      "source": "Ransomware watch",
      "also": [],
-     "age": "4h",
+     "age": "5h",
      "tier": 2,
      "chips": [
       "Ransomware"
@@ -369,10 +412,55 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaVpWMGp6S3pRTGp1bFhvdjFpajVUMnpZRnpYQUxWWENua2toaUljSmtseFRxZG83X2JBV01JczI5Ym9Rbi1CdU54Y1dFc1k2SHhFbEpDTjJ0QUtTWWZQNkQ2bktON0p6TlFXMzZDeTdEdHdMb0h3RHlPQkE0bUxJNzBYSk5RWWhnN1l4U1FZZ3ptQTc5b0E?oc=5",
      "source": "Ransomware watch",
      "also": [],
-     "age": "7h",
+     "age": "8h",
      "tier": 0,
      "chips": [],
      "summary": "Compromised passwords help attackers evade detection, making continuous password monitoring and identity security controls essential."
+    },
+    {
+     "group": "cyber",
+     "sub": "Exploits & zero-days",
+     "n_sources": 1,
+     "title": "Actively exploited: OSGeo GeoServer (CVE-2026-129243)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+     "source": "CISA KEV catalog",
+     "also": [],
+     "age": "3d",
+     "tier": 1,
+     "chips": [
+      "Exploited",
+      "Critical"
+     ],
+     "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Exploits & zero-days",
+     "n_sources": 1,
+     "title": "Actively exploited: Drupal Core (CVE-2026-136716)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+     "source": "CISA KEV catalog",
+     "also": [],
+     "age": "3d",
+     "tier": 1,
+     "chips": [
+      "Exploited",
+      "Critical"
+     ],
+     "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+     "url": "https://isc.sans.edu/diary/rss/33544",
+     "source": "SANS ISC",
+     "also": [],
+     "age": "32h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here."
     },
     {
      "group": "cyber",
@@ -382,7 +470,7 @@
      "url": "https://isc.sans.edu/diary/rss/33542",
      "source": "SANS ISC",
      "also": [],
-     "age": "31h",
+     "age": "32h",
      "tier": 0,
      "chips": [],
      "summary": "YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes."
@@ -395,7 +483,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQVg2QS00ZmNXbmtpRHFiTmllTkVFQjc5d1lHU1Vmc2FXdktXTkcxM2ZJeC1Bd2p1R1FBalFTTVdnOE1oYi1mUzZOZnBCWWd0WEYtY1NQQ1NnNkxSQUtSQ0RlcGZ1bVFwcjduQldJZWVYWUZudjZkaUlYaTRVY1oxRTFYcVhBSnVERFRXZkZNVmlra1JRTGFzZ2FsUkxzbWpEMjlCcDVFeTVSSmtZSDhsZTcwZEUwODdNVm9nY1BFRHQ3emV3bGlaUE9MbXZPNThTTVHSAdcBQVVfeXFMUFBlSHZJYU9RRDZsN043TXJUWjN5NXBuQmVhVW9mLWFSSEEyT0dyOWw5M1BCWktFa2syRzJ3d25BcFA1blpKLVFGeVJENE5EeTE4OTAxTTZCS3dkUkk1b1pwYmhtQnlDZHZIM0VCYXFvVmFzSW03Z1c3eWNFZFVhcmNoWkRabTR0RXhkSG90ZFpRUUVjalJNMVhnRG1uamJNLUxYYnJCN3M3VmRYU1J3ZDFsWkROYzk4UmljX0lfZ3Y0LVhzR1g0aWNURHJfWHZQQmlXWGM2RDg?oc=5",
      "source": "DPDP & data protection",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 0,
      "chips": [],
      "summary": "Lending to medium enterprises rose 30.1 per cent, while credit to micro and small enterprises grew 21.3 per cent; overall non-food bank credit expanded 19.3…"
@@ -440,19 +528,17 @@
     {
      "group": "ai",
      "sub": "",
-     "n_sources": 2,
-     "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-     "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-     "source": "The Verge AI",
-     "also": [
-      "TechCrunch AI"
-     ],
+     "n_sources": 1,
+     "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+     "source": "TechCrunch AI",
+     "also": [],
      "age": "1h",
      "tier": 3,
      "chips": [
       "Frontier AI"
      ],
-     "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the…"
+     "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
     },
     {
      "group": "ai",
@@ -462,7 +548,7 @@
      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
      "source": "Ars Technica AI",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -479,7 +565,7 @@
      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
      "source": "The Verge AI",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -496,10 +582,49 @@
      "also": [
       "The Verge AI"
      ],
-     "age": "2h",
+     "age": "3h",
      "tier": 0,
      "chips": [],
      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS…"
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Google backtracks on controversial AI training policy",
+     "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "40m",
+     "tier": 0,
+     "chips": [],
+     "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+     "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+     "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer."
     },
     {
      "group": "ai",
@@ -509,49 +634,10 @@
      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
      "source": "MIT Technology Review AI",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 0,
      "chips": [],
      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging…"
-    },
-    {
-     "group": "ai",
-     "sub": "",
-     "n_sources": 1,
-     "title": "This startup uses AI to predict building and bridge collapses from space",
-     "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
-     "source": "TechCrunch AI",
-     "also": [],
-     "age": "2h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts"
-    },
-    {
-     "group": "ai",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-     "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
-     "source": "TechCrunch AI",
-     "also": [],
-     "age": "2h",
-     "tier": 0,
-     "chips": [],
-     "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue."
-    },
-    {
-     "group": "ai",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-     "source": "The Verge AI",
-     "also": [],
-     "age": "1h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned…"
     }
    ]
   },
@@ -565,11 +651,26 @@
      "group": "india",
      "sub": "",
      "n_sources": 1,
+     "title": "Delhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC",
+     "url": "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc",
+     "source": "MediaNama",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "Delhi HC barred Bajaj Finance from sharing the facial recognition data with any entities including group companies and restricted its use beyond KYC, as \"profiling customers\" like this matching it with Aadhaar data \"raises a serious…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
      "title": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
      "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
      "source": "SEBI",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Regulatory"
@@ -587,7 +688,7 @@
       "Business Standard Markets",
       "IPO watch"
      ],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "National",
@@ -599,58 +700,25 @@
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "India’s space sector gets cybersecurity boost as CERT-In, SIA-India release joint guidelines",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWFZaHRZTlM5TFphV1JsQ0pPdHFIQUJkamRfWGo3Y25qa1N0cFZXbkxLVHpIVDk2clNacGc3cjA4Qy12dlR0dWQzOVJyZjlQZUpPMy1JaVY1ZUFIUkpPVmd4T3UtMjBlanNHRldfZHU5SFZLbUFyNVVqcVpxSzVZWjBCMEpTQ1UtYXNsOFctT25ka0Q5V1ZIdmpWU2hEQWtidzRKWjRYTU54bjU1T0x6SGZWMERlc3c?oc=5",
-     "source": "CERT-In watch",
+     "title": "College Board cyberattack exposes user data amid rising global cyber threats",
+     "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/college-board-cyberattack-exposes-user-data-amid-rising-global-cyber-threats/136280080",
+     "source": "ETCISO",
      "also": [],
-     "age": "10h",
-     "tier": 3,
+     "age": "14h",
+     "tier": 2,
      "chips": [
-      "India"
+      "Breach"
      ],
-     "summary": ""
-    },
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 2,
-     "title": "Tata Sons Board Meeting LIVE Updates: Crucial Meeting Discusses IPO Roadmap, N Chandrasekaran Reappointment, Noel Tata's Plan",
-     "url": "https://www.ndtv.com/business-news/tata-sons-board-meeting-live-updates-crucial-meeting-to-discuss-ipo-roadmap-n-chandrasekaran-reappointment-noel-tatas-plan-12394434",
-     "source": "NDTV",
-     "also": [
-      "IPO watch"
-     ],
-     "age": "5h",
-     "tier": 3,
-     "chips": [
-      "National",
-      "Markets"
-     ],
-     "summary": "Tata Sons Board Meeting LIVE Updates: Noel Tata, who heads Tata Trusts, has opposed some key proposals."
+     "summary": "A recent cyber breach has targeted the College Board, disrupting the process for new account registrations and financial aid applications. Personal details, including names and email addresses of certain users, were compromised…"
     }
    ],
    "more": [
     {
      "group": "india",
      "sub": "",
-     "n_sources": 2,
-     "title": "RBI issues final Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64081",
-     "source": "RBI Press Releases",
-     "also": [
-      "RBI Notifications"
-     ],
-     "age": "2h",
-     "tier": 0,
-     "chips": [],
-     "summary": "The Reserve Bank of India had issued the ‘ Draft Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks ’ for stakeholder consultation on August 05…"
-    },
-    {
-     "group": "india",
-     "sub": "",
      "n_sources": 1,
-     "title": "CERT-In Warns Critical DIGIT Government Platform SQL Injection Flaw Could Expose Sensitive Records",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWnNqVGU1ZERndS1qQjEwaXdXTE9vZk03VG52cm9yVTc5RUs0c1J0M3V3TFVVREx5M1pHdTJlbHhQVlZfY2F0eEs2ZVdZakZ6anZfOHREUUpVQl9jSk9EYlEySHFuYXVfQmZ4b0NqMFUyY2Q0MWpjcUtvQkZhN29wZzc4cnfSAYoBQVVfeXFMUEZOSzBTekZwZHZGQ0lRT205TWtjOVZ0dFdaeXA1NFNTVm9wc2ZPbk5xQ05NZ1hKZHotM3RjLVpqcUFxZWJRc3pHWXFFaVNVdm1iTHhqWWxWbG1mUkNzbERvYXlnc3RMSEtTYWx5SnN2YlhBbFZ4UkR6RmpoNzF3bkR6YU9xN2FqMUtn?oc=5",
+     "title": "India’s space sector gets cybersecurity boost as CERT-In, SIA-India release joint guidelines",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWFZaHRZTlM5TFphV1JsQ0pPdHFIQUJkamRfWGo3Y25qa1N0cFZXbkxLVHpIVDk2clNacGc3cjA4Qy12dlR0dWQzOVJyZjlQZUpPMy1JaVY1ZUFIUkpPVmd4T3UtMjBlanNHRldfZHU5SFZLbUFyNVVqcVpxSzVZWjBCMEpTQ1UtYXNsOFctT25ka0Q5V1ZIdmpWU2hEQWtidzRKWjRYTU54bjU1T0x6SGZWMERlc3c?oc=5",
      "source": "CERT-In watch",
      "also": [],
      "age": "11h",
@@ -664,38 +732,56 @@
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Opposition welcomes Supreme Court order to stay Kolkata civic polls till plea heard in Calcutta HC",
-     "url": "https://www.thehindu.com/news/national/west-bengal/opposition-welcomes-supreme-court-order-to-stay-kolkata-civic-polls-till-plea-heardin-calcutta-hc/article71761341.ece",
-     "source": "The Hindu",
+     "title": "CERT-In Warns Critical DIGIT Government Platform SQL Injection Flaw Could Expose Sensitive Records",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWnNqVGU1ZERndS1qQjEwaXdXTE9vZk03VG52cm9yVTc5RUs0c1J0M3V3TFVVREx5M1pHdTJlbHhQVlZfY2F0eEs2ZVdZakZ6anZfOHREUUpVQl9jSk9EYlEySHFuYXVfQmZ4b0NqMFUyY2Q0MWpjcUtvQkZhN29wZzc4cnfSAYoBQVVfeXFMUEZOSzBTekZwZHZGQ0lRT205TWtjOVZ0dFdaeXA1NFNTVm9wc2ZPbk5xQ05NZ1hKZHotM3RjLVpqcUFxZWJRc3pHWXFFaVNVdm1iTHhqWWxWbG1mUkNzbERvYXlnc3RMSEtTYWx5SnN2YlhBbFZ4UkR6RmpoNzF3bkR6YU9xN2FqMUtn?oc=5",
+     "source": "CERT-In watch",
      "also": [],
-     "age": "1h",
+     "age": "12h",
      "tier": 3,
      "chips": [
-      "National"
+      "India"
      ],
-     "summary": "Opposition parties ask polls to be held with pre-delimitation wards; BJP says civic body board will be there no matter when the election happens"
+     "summary": ""
     },
     {
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Keralam finalises protocol to remove ambiguities in Animal Birth Control Rules: Minister",
-     "url": "https://www.thehindu.com/news/national/kerala/keralam-finalises-protocol-to-remove-ambiguities-in-animal-birth-control-rules-minister/article71761020.ece",
+     "title": "K. Sudhakaran attends Parliament, says nobody can stop him from attending session",
+     "url": "https://www.thehindu.com/news/national/kerala/k-sudhakaran-attends-parliament-says-nobody-can-stop-him-from-attending-session/article71761425.ece",
      "source": "The Hindu",
      "also": [],
-     "age": "1h",
+     "age": "36m",
      "tier": 3,
      "chips": [
       "National"
      ],
-     "summary": "Shaji says government is taking all legally permissible measures to curb stray dog menace, in full compliance with the various directions and guidelines issued…"
+     "summary": "The Kannur MP landed in Delhi at 2.10 a.m. on Monday after a day of uncertainty over his discharge from a hospital in the U.A.E."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Tata Sons Board Meeting LIVE Updates: Crucial Meeting Discusses IPO Roadmap, N Chandrasekaran Reappointment, Noel Tata's Plan",
+     "url": "https://www.ndtv.com/business-news/tata-sons-board-meeting-live-updates-crucial-meeting-to-discuss-ipo-roadmap-n-chandrasekaran-reappointment-noel-tatas-plan-12394434",
+     "source": "NDTV",
+     "also": [
+      "IPO watch"
+     ],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "National",
+      "Markets"
+     ],
+     "summary": "Tata Sons Board Meeting LIVE Updates: Noel Tata, who heads Tata Trusts, has opposed some key proposals."
     },
     {
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Kerala State Electricity Board seeks 15-day extension on deadline for filing tariff proposals",
-     "url": "https://www.thehindu.com/news/national/kerala/kerala-state-electricity-board-seeks-15-day-extension-on-deadline-for-filing-tariff-proposals/article71760800.ece",
+     "title": "State taking proactive role in promoting AI: APSCHE Chairman",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/state-taking-proactive-role-in-promoting-ai-apsche-chairman/article71761435.ece",
      "source": "The Hindu",
      "also": [],
      "age": "1h",
@@ -703,14 +789,14 @@
      "chips": [
       "National"
      ],
-     "summary": "Tariff proposals for the five-year period starting 2027-28 should have been filed on November 30, 2026"
+     "summary": "APSCHE chief highlights proactive government drive to integrate AI and emerging technologies into Andhra Pradesh higher education through a nationwide FDP for…"
     },
     {
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Seizure of elephant tusks: Karnataka police carry out searches at Aliyar, Valparai",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/karnataka-police-conduct-searches-at-aliyar-valparai-for-probe-into-seizure-of-elephant-tusks/article71761249.ece",
+     "title": "Banks must release frozen funds to cyberfraud victims in 48 hours of refund order: Supreme Court",
+     "url": "https://www.thehindu.com/news/national/banks-must-release-frozen-funds-to-cyberfraud-victims-in-48-hours-of-refund-order-supreme-court/article71761842.ece",
      "source": "The Hindu",
      "also": [],
      "age": "1h",
@@ -718,7 +804,7 @@
      "chips": [
       "National"
      ],
-     "summary": "A man from a place near Malakkappara on the Tamil Nadu-Keralam border was among the three persons arrested by the Anekal police in Karnataka a few days ago for…"
+     "summary": "Bench says banks can defer release of money only for specific reasons to be communicated in writing to the authority passing refund orders"
     }
    ]
   },
@@ -735,11 +821,26 @@
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
+     "title": "Microsoft keeps Agent Framework offline after malware mess",
+     "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
+     "source": "The Register",
+     "also": [],
+     "age": "2h",
+     "tier": 2,
+     "chips": [
+      "Supply chain"
+     ],
+     "summary": "Credential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
      "title": "People report Claude sabotages any ML-related projects/tasks",
      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
      "source": "Hacker News",
      "also": [],
-     "age": "4h",
+     "age": "5h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -750,29 +851,16 @@
      "group": "tech",
      "sub": "Tech",
      "n_sources": 2,
-     "title": "Amazon takes on Microsoft with AI-powered Word, Excel and PowerPoint rivals: What can its new apps do?",
-     "url": "https://www.livemint.com/technology/amazon-takes-on-microsoft-with-ai-powered-word-excel-and-powerpoint-rivals-what-can-its-new-apps-do-11796035907817.html",
+     "title": "UKs Burnham warns AI could outpace human control, calls for global action",
+     "url": "https://www.livemint.com/technology/uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action-11796051582314.html",
      "source": "Mint Technology",
      "also": [
-      "CNBC"
+      "The Guardian"
      ],
-     "age": "5h",
+     "age": "2h",
      "tier": 0,
      "chips": [],
-     "summary": "Amazon Web Services has launched AI-powered word processing, spreadsheet and presentation apps called Quick Docs, Quick Sheets and Quick Slides. The tools aim to let people and AI agents work together, challenging Microsoft's popular…"
-    },
-    {
-     "group": "tech",
-     "sub": "Tech",
-     "n_sources": 1,
-     "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-     "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard",
-     "source": "TechCrunch",
-     "also": [],
-     "age": "1h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature."
+     "summary": ""
     },
     {
      "group": "tech",
@@ -782,7 +870,7 @@
      "url": "https://semiengineering.com/strategic-challenges-and-options-for-nvidia",
      "source": "Semiconductor Engineering",
      "also": [],
-     "age": "8h",
+     "age": "9h",
      "tier": 0,
      "chips": [],
      "summary": ""
@@ -795,7 +883,7 @@
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSWRxeHlUNEpQN0psWmtGVEJDOElxNzU0SUd5Yy1mckZ2YXYtYnZHbURCNEJIaHRxOWgtaGNJTkl0TTJHbWVLcjZRcmM1TDR5RFlNZEltSWVRLUJzUUZQeHhWT0ZTbFZQMk5RdjB6Umo5MWVoaGluaDVqMDFMYkZkY2Rma01FWjRqVzl3WEVINjRTQkMtYlQwSnRLcVQ1eFQ3SVNqTXpUX051OFVPZURiZ2lvX05XZ3pFb2hGUURHVmh1QdIByAFBVV95cUxQcVVrOVBWU3AtWExsMnNfVElKcEZ4OHhKTm0xSjNzMXcwd1dyRUJlVmpKakliNHh1bXZGNnhCaGxUaVhPSWdkaU96NmQzMjBCOXNpOXV1Y2xjdFVaLUx5OFhla3duSUx5V2cxV0o2YWxpX05iN0Z2TUU4RDRfTFVhTFBBVUFnRXFQQXRDQUZqX2FqZURUUVpsQTh5RnVuSm1NVTVJc1RaeDRwVm5YdzdFSTN4QThNTFZHRHhHSW93bDZqTGo2Q29KZw?oc=5",
      "source": "India chips watch",
      "also": [],
-     "age": "14h",
+     "age": "15h",
      "tier": 0,
      "chips": [],
      "summary": "India's semiconductor ambitions a economic and security concern, but growing at a slow pace"
@@ -806,40 +894,40 @@
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "Google to roll out SMS verification to resolve automated account locks",
-     "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks",
-     "source": "TechCrunch",
-     "also": [],
-     "age": "2h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Google said it is expanding SMS-based verification to resolve automated account suspensions."
-    },
-    {
-     "group": "tech",
-     "sub": "Tech",
-     "n_sources": 1,
-     "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-     "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran",
+     "title": "Here’s what you need to know about AI’s potential threat to encryption",
+     "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
      "source": "MIT Technology Review",
      "also": [],
-     "age": "3h",
+     "age": "44m",
      "tier": 0,
      "chips": [],
-     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us…"
+     "summary": "A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this…"
     },
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "UKs Burnham warns AI could outpace human control, calls for global action",
-     "url": "https://www.livemint.com/technology/uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action-11796051582314.html",
-     "source": "Mint Technology",
+     "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+     "url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes",
+     "source": "Ars Technica",
+     "also": [],
+     "age": "53m",
+     "tier": 0,
+     "chips": [],
+     "summary": "George Russell’s year-long streak of miserable luck continued in Qatar."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+     "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo",
+     "source": "TechCrunch",
      "also": [],
      "age": "1h",
      "tier": 0,
      "chips": [],
-     "summary": ""
+     "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions."
     },
     {
      "group": "tech",
@@ -849,7 +937,7 @@
      "url": "https://semiengineering.com/balancing-customization-and-standardization-in-risc-v-designs",
      "source": "Semiconductor Engineering",
      "also": [],
-     "age": "8h",
+     "age": "9h",
      "tier": 0,
      "chips": [],
      "summary": "Unique instructions promise differentiation, but rigid kernels and fragmented toolchains can trap users."
@@ -887,7 +975,7 @@
      "url": "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html",
      "source": "Mint Markets",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Markets",
@@ -921,7 +1009,7 @@
      "url": "https://www.business-standard.com/markets/news/tata-group-stocks-rise-ahead-of-board-meeting-as-ipo-buzz-gathers-pace-126113001066_1.html",
      "source": "Business Standard Markets",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Markets",
@@ -933,16 +1021,16 @@
      "group": "stocks",
      "sub": "Markets",
      "n_sources": 1,
-     "title": "Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans | Details here",
-     "url": "https://www.livemint.com/market/stock-market-news/tata-chemicals-tata-motors-tata-power-shares-in-focus-after-tata-sons-board-approves-listing-plans-details-here-11796046078572.html",
-     "source": "Mint Markets",
+     "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms",
+     "source": "ET Markets",
      "also": [],
-     "age": "2h",
+     "age": "1h",
      "tier": 3,
      "chips": [
       "Markets"
      ],
-     "summary": "Tata Group stocks like Tata Chemicals, Tata Motors, Tata Power, Tata Investment Corporation will remain in focus on Tuesday, 1 December."
+     "summary": "India emerged as the world's largest initial public offering (IPO) market in October, recording 46 listings and raising approximately USD 4.9 billion, as the country's primary capital market activity remained strong despite a moderation in…"
     },
     {
      "group": "stocks",
@@ -969,7 +1057,7 @@
      "url": "https://economictimes.indiatimes.com/tech/technology/chip-startup-nuvacore-raises-more-than-200-million-at-2-2-billion-valuation-to-build-new-cpu/articleshow/136297251.cms",
      "source": "ET Startups",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Funding"
@@ -982,11 +1070,26 @@
      "group": "stocks",
      "sub": "Markets",
      "n_sources": 1,
+     "title": "Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans | Details here",
+     "url": "https://www.livemint.com/market/stock-market-news/tata-chemicals-tata-motors-tata-power-shares-in-focus-after-tata-sons-board-approves-listing-plans-details-here-11796046078572.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Tata Group stocks like Tata Chemicals, Tata Motors, Tata Power, Tata Investment Corporation will remain in focus on Tuesday, 1 December."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
      "title": "5 bold predictions on AI, gold prices, Anthropic, Nvidia and real estate - Interesting forecast by ex-OpenAI Researcher",
      "url": "https://www.livemint.com/market/stock-market-news/5-bold-predictions-on-ai-gold-prices-anthropic-nvidia-and-real-estate-interesting-forecast-by-ex-openai-researcher-11796041340275.html",
      "source": "Mint Markets",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1001,27 +1104,12 @@
      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ultratopcolux-sells-urban-company-shares-worth-rs-122-crore/articleshow/136300576.cms",
      "source": "ET Stocks",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Stock move"
      ],
      "summary": "In a significant block deal, Ultratopcolux SCSp divested 67,56,574 shares of Urban Company for Rs 122 crore. Each share sold for approximately Rs 181.10…"
-    },
-    {
-     "group": "stocks",
-     "sub": "Markets",
-     "n_sources": 1,
-     "title": "Institutional dissent at Nifty 50 firms falls sharply in April-September",
-     "url": "https://www.business-standard.com/markets/news/institutional-dissent-at-nifty-50-firms-falls-sharply-in-april-september-126113001012_1.html",
-     "source": "Business Standard Markets",
-     "also": [],
-     "age": "3h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "Only 5 per cent of shareholder resolutions at Nifty 50 companies drew significant institutional opposition in April-September FY27, compared with 9 per cent a…"
     },
     {
      "group": "stocks",
@@ -1050,7 +1138,7 @@
      "also": [
       "IPO watch"
      ],
-     "age": "3h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1067,7 +1155,7 @@
      "also": [
       "Inc42"
      ],
-     "age": "4h",
+     "age": "5h",
      "tier": 3,
      "chips": [
       "Markets",
@@ -1083,7 +1171,7 @@
      "url": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors",
      "source": "Inc42",
      "also": [],
-     "age": "7h",
+     "age": "8h",
      "tier": 3,
      "chips": [
       "Funding"
@@ -1115,7 +1203,7 @@
      "also": [
       "ISRO watch"
      ],
-     "age": "11h",
+     "age": "12h",
      "tier": 3,
      "chips": [
       "Funding"
@@ -1133,6 +1221,24 @@
     {
      "group": "economy",
      "sub": "",
+     "n_sources": 3,
+     "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+     "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+     "source": "CNBC",
+     "also": [
+      "The Verge AI",
+      "ET Startups"
+     ],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access."
+    },
+    {
+     "group": "economy",
+     "sub": "",
      "n_sources": 1,
      "title": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
@@ -1145,6 +1251,53 @@
       "Stock move"
      ],
      "summary": "Major U.S. stock indexes were on course to open in the green, as Friday’s rebound in the artificial-intelligence trade continued into the new week."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+     "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+     "source": "CNBC",
+     "also": [],
+     "age": "34m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Japan Expects Little Change in Middle East Crude Share for 2027",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html",
+     "source": "OilPrice.com",
+     "also": [],
+     "age": "55m",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Japan is not expected to change the share of Middle Eastern crude term supplies in 2027 compared to 2026, despite the Iran war and the disruption to oil supply. Japan, a major oil and LNG importer, earlier this year scrambled to secure…"
+    }
+   ],
+   "more": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "5 Oil Stocks to Watch as OPEC+ Leaves 2027 Wide Open",
+     "url": "https://oilprice.com/Energy/Energy-General/5-Oil-Stocks-to-Watch-as-OPEC-Leaves-2027-Wide-Open.html",
+     "source": "OilPrice.com",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Oil stocks are having a bad November, and it isn't because of anything the companies did. Exxon closed at a record $187.25 on Oct. 30 and was down to $160.18…"
     },
     {
      "group": "economy",
@@ -1176,25 +1329,23 @@
      "chips": [
       "Markets"
      ],
-     "summary": "Iraq's government is weighing whether to freeze its OPEC membership or walk away from the group entirely, after a dispute with Saudi Arabia over an assessment of Iraq's production capacity, three people familiar with the matter told…"
+     "summary": "Iraq's government is weighing whether to freeze its OPEC membership or walk away from the group entirely, after a dispute with Saudi Arabia over an assessment…"
     },
     {
      "group": "economy",
      "sub": "",
      "n_sources": 1,
-     "title": "Treasury Yields Rise Ahead of Labor Data",
-     "url": "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main",
-     "source": "WSJ Markets",
+     "title": "Chip stocks could be ‘stuck in limbo for a while.’ Here’s why.",
+     "url": "https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4?mod=mw_rss_topstories",
+     "source": "MarketWatch",
      "also": [],
-     "age": "2h",
+     "age": "1h",
      "tier": 3,
      "chips": [
       "Markets"
      ],
-     "summary": "Treasury yields ticked higher across the curve as markets priced in an interest rate increase by the Federal Reserve in two weeks."
-    }
-   ],
-   "more": [
+     "summary": "A Seaport analyst is bullish on AI adoption but thinks it will take longer than the industry and Wall Street are expecting."
+    },
     {
      "group": "economy",
      "sub": "",
@@ -1203,7 +1354,7 @@
      "url": "https://oilprice.com/Geopolitics/Europe/Ukraine-Signals-Readiness-for-Ceasefire-as-Pressure-Mounts-on-Putin.html",
      "source": "OilPrice.com",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1214,79 +1365,16 @@
      "group": "economy",
      "sub": "",
      "n_sources": 1,
-     "title": "Dangote Refinery IPO Raises $2 Billion Amid Strong Interest",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html",
-     "source": "OilPrice.com",
-     "also": [],
-     "age": "2h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "Dangote Petroleum Refinery and Petrochemicals will start trading on the Nigeria stock exchange on Tuesday after raising $2 billion in Africa’s biggest IPO The…"
-    },
-    {
-     "group": "economy",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
-     "source": "OilPrice.com",
-     "also": [],
-     "age": "10h",
-     "tier": 2,
-     "chips": [
-      "Markets",
-      "Escalation"
-     ],
-     "summary": "Crude oil prices were set for a monthly loss despite a recent rebound that followed an extended decline caused by forecasts of a glut. At the time of writing…"
-    },
-    {
-     "group": "economy",
-     "sub": "",
-     "n_sources": 2,
-     "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-     "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-     "source": "CNBC",
-     "also": [
-      "The Verge AI"
-     ],
-     "age": "6h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress."
-    },
-    {
-     "group": "economy",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Dollar Rises as Tech Stocks Recover, Markets Bet on December Fed Rate Rise",
-     "url": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+     "title": "Treasury Yields Rise Ahead of Labor Data",
+     "url": "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main",
      "source": "WSJ Markets",
      "also": [],
-     "age": "4h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets"
      ],
-     "summary": "The dollar rose as tech stocks recovered and the markets bet on a December Fed rate rise."
-    },
-    {
-     "group": "economy",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-     "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "also": [],
-     "age": "6h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+     "summary": "Treasury yields ticked higher across the curve as markets priced in an interest rate increase by the Federal Reserve in two weeks."
     }
    ]
   },
@@ -1307,12 +1395,29 @@
       "SpaceX watch",
       "TechCrunch"
      ],
-     "age": "3h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Launch"
      ],
      "summary": "Bengaluru-based space technology startup Astrobase has raised $75 million (approximately Rs 700 crore) in a Series A funding round to develop reusable rockets capable of competing in the global satellite launch market. Peak XV Partners led…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Hubble Studies Galaxy Similar to Milky Way",
+     "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way",
+     "source": "NASA",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles…"
     },
     {
      "group": "space",
@@ -1324,7 +1429,7 @@
      "also": [
       "NASA & Artemis watch"
      ],
-     "age": "3h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1341,13 +1446,30 @@
      "also": [
       "CNBC"
      ],
-     "age": "9h",
+     "age": "10h",
      "tier": 3,
      "chips": [
       "India",
       "Launch"
      ],
      "summary": ""
+    }
+   ],
+   "more": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "SpaceX launches classified Space Force mission on 2nd leg of spaceflight doubleheader (video)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
+     "source": "Space.com",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "SpaceX launched a classified mission for the U.S. Space Force on Sunday night (Nov. 29), the company's second liftoff in less than 13 hours."
     },
     {
      "group": "space",
@@ -1357,15 +1479,13 @@
      "url": "https://www.space.com/astronomy/moon/iss-astronauts-watch-the-moon-melt-into-earth-space-photo-of-the-day-for-nov-30-2026",
      "source": "Space.com",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Launch"
      ],
      "summary": "This series of images shows moonset from aboard the International Space Station on Nov. 24, 2026."
-    }
-   ],
-   "more": [
+    },
     {
      "group": "space",
      "sub": "",
@@ -1374,7 +1494,7 @@
      "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight",
      "source": "SpaceNews",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 0,
      "chips": [],
      "summary": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems…"
@@ -1389,7 +1509,7 @@
      "also": [
       "Al Jazeera"
      ],
-     "age": "17h",
+     "age": "18h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1400,61 +1520,31 @@
      "group": "space",
      "sub": "",
      "n_sources": 1,
+     "title": "Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWTlGZFdTdjNPc1hRVE5VbEt3U01SN21ZZkZtVzc3VGs3NnhhVDBMVnJMb1Z2T2tSdkRVbWRDOWE3Z1NjYnRIUzFXNGFScTVESjhiaGJqNkpjYWdTZi1LM3FEenU5dVA5Q1Ztc1VvblhaN3BReUpTd0t5MG03dEZHWEQ0eERfM3BRRXp0WkpYQmV6WXhBZWltMU5ubVNubWNJYTQtaVBaUGVfdHdOSzlkZnBDOTdZcDdW?oc=5",
+     "source": "NASA & Artemis watch",
+     "also": [],
+     "age": "41m",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Expedition 75 is in final preparations waiting for the arrival of Northrop Grumman’s Cygnus XL cargo spacecraft planned for early Tuesday. Research remained in…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
      "title": "ISRO completes 200-second ignition test for NGLV's liquid oxygen-methane engine",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWVFDc2xUMEMxYUpNLWotZUtVcnlOVkMtRlRveWRkX3RZNlRqQV9CX1ZscHAzb2pObzRnZkRXZEc5eHY0UVNJN3Q0bC1VRGIwTUdyWDAyLXVWaFA3OFNJS3hLajZNaVVON0dERll1eGhjbE0tek1iZVJkSFFhYml6bVdn?oc=5",
      "source": "ISRO watch",
      "also": [],
-     "age": "6h",
+     "age": "7h",
      "tier": 3,
      "chips": [
       "Launch"
      ],
      "summary": "ISRO has successfully tested the gas generator subsystem for its Next Generation Launch Vehicle (NGLV), marking a key step toward developing a reusable and…"
-    },
-    {
-     "group": "space",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Google taps Blue Origin for AI mission powered by Huntsville’s BE-4s",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkJDZ09zR1NrUE44MHgzOVVBRjJfblFZWVY1cHVKRkdJUFlTdDdsTS1McEhuQXFHTTdWb1JrZzg0eEZjOHBjOU9ZNFczYms1Wkg4YWJUWFN1NHdWcE9iZmt2Y2I4Z1RVT1JyckpwRHZFZFFZaHp1THJWVlBjRXZUQjJ1Sm1aUmxiYldSOXB1YV9CcXc?oc=5",
-     "source": "NASA & Artemis watch",
-     "also": [],
-     "age": "2h",
-     "tier": 3,
-     "chips": [
-      "Launch"
-     ],
-     "summary": "Discover how Google taps Blue Origin for AI mission powered by Huntsville’s BE-4s and the future of space computing."
-    },
-    {
-     "group": "space",
-     "sub": "",
-     "n_sources": 1,
-     "title": "China’s Shenzhou-23 spacecraft with Pakistani astronaut returns safely: state media",
-     "url": "https://www.thehindu.com/sci-tech/science/chinas-shenzhou-23-spacecraft-with-pakistani-astronaut-returns-safely-state-media/article71759342.ece",
-     "source": "The Hindu Science",
-     "also": [],
-     "age": "16h",
-     "tier": 3,
-     "chips": [
-      "Launch"
-     ],
-     "summary": "The three astronauts exited the capsule and were in good physical condition, the report said, describing the mission as a \"complete success”"
-    },
-    {
-     "group": "space",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Elon Musk Confirms Google Interest In More SpaceX AI Computing Power",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0Vvdkt4NmNZRDZ5MHh4UWQwZjVXa2pUVmp3eVNSei1GSUV4cmZWNXk3c0ZZYjV3LUhySF9mLWpzWDBzZGdvdUFDY3ZBRVhoaFluS2ZnRVluOHhxT2RndkExNGh0RGVjamxTRDd5SHVpWVFRaUlPV3VDRWNnTHRBYVBRTmFOTXAwU2p6RlpmQmZhOWw3QnFEM3hkc2JabE4xUm9OU2dJQUNTblFtc0VMUGpON2pZS2lN?oc=5",
-     "source": "SpaceX watch",
-     "also": [],
-     "age": "3h",
-     "tier": 3,
-     "chips": [
-      "Launch"
-     ],
-     "summary": "Elon Musk indicated over the weekend that Alphabet’s Google (NASDAQ: GOOG) unit has shown interest in securing additional computing resources from"
     }
    ]
   },
@@ -1471,11 +1561,73 @@
      "group": "world",
      "sub": "World & conflict",
      "n_sources": 1,
+     "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
+     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+     "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "2h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks",
+     "url": "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks",
+     "source": "Breaking Defense",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Islamabad did not say precisely what the troops would do, but said the move “reflects Pakistan’s unwavering commitment to the security, sovereignty and territorial integrity of the Kingdom of Saudi Arabia.”"
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes",
+     "url": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes",
+     "source": "Defense News",
+     "also": [],
+     "age": "31m",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Ukraine’s Defense Ministry confirmed to Defense News that it has hit several Russian Iskander and S-400 systems in recent months."
+    }
+   ],
+   "more": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
      "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
      "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
      "source": "Al Jazeera",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1490,7 +1642,7 @@
      "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
      "source": "Al Jazeera",
      "also": [],
-     "age": "5h",
+     "age": "6h",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1500,17 +1652,17 @@
     {
      "group": "world",
      "sub": "World & conflict",
-     "n_sources": 2,
-     "title": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
-     "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "also": [
-      "The Guardian"
+     "n_sources": 1,
+     "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "7h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
      ],
-     "age": "2h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+     "summary": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis."
     },
     {
      "group": "world",
@@ -1520,57 +1672,10 @@
      "url": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan",
      "source": "Breaking Defense",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 0,
      "chips": [],
-     "summary": "The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal many details on how it plans to acquire its CTTs."
-    }
-   ],
-   "more": [
-    {
-     "group": "world",
-     "sub": "World & conflict",
-     "n_sources": 1,
-     "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
-     "source": "Al Jazeera",
-     "also": [],
-     "age": "6h",
-     "tier": 2,
-     "chips": [
-      "Escalation"
-     ],
-     "summary": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis."
-    },
-    {
-     "group": "world",
-     "sub": "World & conflict",
-     "n_sources": 1,
-     "title": "Can Shehbaz Sharif’s Moscow visit help Pakistan balance its competing ties?",
-     "url": "https://www.aljazeera.com/news-analysis/2026/11/30/can-shehbaz-sharifs-moscow-visit-help-pakistan-balance-its-competing-ties?traffic_source=rss",
-     "source": "Al Jazeera",
-     "also": [],
-     "age": "7h",
-     "tier": 2,
-     "chips": [
-      "Escalation"
-     ],
-     "summary": "Sharif’s talks with Putin aim to turn warmer political ties into trade, amid US sanctions and Afghan tensions."
-    },
-    {
-     "group": "world",
-     "sub": "World & conflict",
-     "n_sources": 1,
-     "title": "UK pensions department deploys extra staff to cope with cyberattack fallout",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWZ4Mjk5bVJ3aXRoSm41UUVWaUJveVBDU0hQTks3Znl2LU9ZclFsRm1INkFuSVhxVEhTek1UaUJ1MzNZaGpJWDFfUWExbE5menpDZFNsVkM1RWxSUlEzZ19FTzVXS2xwazZmYzhBUkdoODBkYzl5eDdxa3NGcV8tdVhfRTNlRzFRWFpaYkl6VzBMUnJSU0kzeHR0cFRUeThacjZTNkI0UjdXWDVhWWZJMEQ5aFZMbWxy?oc=5",
-     "source": "Reuters",
-     "also": [],
-     "age": "7h",
-     "tier": 2,
-     "chips": [
-      "Breach"
-     ],
-     "summary": ""
+     "summary": "The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal…"
     },
     {
      "group": "world",
@@ -1580,7 +1685,7 @@
      "url": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds",
      "source": "Defense News",
      "also": [],
-     "age": "4h",
+     "age": "5h",
      "tier": 0,
      "chips": [],
      "summary": "A government audit of a special federal contracting authority intended to accelerate the buying process in emergency situations found that the Army had used…"
@@ -1595,7 +1700,7 @@
   ],
   [
    "head",
-   "It's Monday, 30 November. I went through 977 articles from 72 trusted sources, and kept what matters."
+   "It's Monday, 30 November. I went through 1092 articles from 77 trusted sources, and kept what matters."
   ],
   [
    "label",
@@ -1603,7 +1708,31 @@
   ],
   [
    "label",
-   "Number one."
+   "Number one. Heads up, this one's urgent."
+  ],
+  [
+   "head",
+   "Hackers exploit critical WordPress WP Rocket flaw to breach sites."
+  ],
+  [
+   "body",
+   "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites."
+  ],
+  [
+   "label",
+   "Number two."
+  ],
+  [
+   "head",
+   "Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle."
+  ],
+  [
+   "body",
+   "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look."
+  ],
+  [
+   "label",
+   "Number three."
   ],
   [
    "head",
@@ -1615,7 +1744,7 @@
   ],
   [
    "label",
-   "Number two."
+   "Number four."
   ],
   [
    "head",
@@ -1627,35 +1756,11 @@
   ],
   [
    "label",
-   "Number three."
-  ],
-  [
-   "head",
-   "Moscow court orders psychiatric treatment for programmer behind Russian Post hack."
-  ],
-  [
-   "body",
-   "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service."
-  ],
-  [
-   "label",
-   "Number four."
-  ],
-  [
-   "head",
-   "Insurance provider Pacific Blue Cross investigates cyberattack."
-  ],
-  [
-   "body",
-   "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline."
-  ],
-  [
-   "label",
    "Number five."
   ],
   [
    "head",
-   "Delhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC."
+   "Apple’s improving Siri AI responses through licensing deals with several news publishers."
   ],
   [
    "label",
@@ -1667,27 +1772,27 @@
   ],
   [
    "head",
-   "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials."
-  ],
-  [
-   "head",
-   "Also, Boston Scientific Data Breach Exposes 177,000 People."
+   "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos."
   ],
   [
    "body",
-   "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack."
+   "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
   ],
   [
    "head",
-   "Next, AI-powered React2Keys campaign steals secrets from 400 organizations."
+   "Also, easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported."
+  ],
+  [
+   "head",
+   "Next, College Board says ‘sophisticated AI tools’ used to breach user accounts."
   ],
   [
    "body",
-   "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations."
+   "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”"
   ],
   [
    "head",
-   "And, Japan’s JERA power company says it was hacked."
+   "And, Kazakh education platform has 2nd cyberattack, this time aimed at students."
   ],
   [
    "head",
@@ -1699,7 +1804,7 @@
   ],
   [
    "head",
-   "Apple’s improving Siri AI responses through licensing deals with several news publishers."
+   "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier."
   ],
   [
    "head",
@@ -1715,19 +1820,19 @@
   ],
   [
    "head",
-   "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies."
+   "Delhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC."
   ],
   [
    "head",
-   "Also, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection."
+   "Also, Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies."
+  ],
+  [
+   "head",
+   "And finally, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection."
   ],
   [
    "body",
    "The board also confirmed the minutes of its September 17 meeting."
-  ],
-  [
-   "head",
-   "And finally, India’s space sector gets cybersecurity boost as CERT-In, SIA-India release joint guidelines."
   ],
   [
    "label",
@@ -1735,15 +1840,19 @@
   ],
   [
    "head",
-   "People report Claude sabotages any ML-related projects/tasks."
+   "Microsoft keeps Agent Framework offline after malware mess."
+  ],
+  [
+   "body",
+   "Credential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access"
   ],
   [
    "head",
-   "Also, Amazon takes on Microsoft with AI-powered Word, Excel and PowerPoint rivals: What can its new apps do?"
+   "Also, People report Claude sabotages any ML-related projects/tasks."
   ],
   [
    "head",
-   "And finally, Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard."
+   "And finally, UKs Burnham warns AI could outpace human control, calls for global action."
   ],
   [
    "label",
@@ -1771,15 +1880,19 @@
   ],
   [
    "head",
-   "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus."
+   "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress."
+  ],
+  [
+   "body",
+   "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access."
   ],
   [
    "head",
-   "Also, Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting."
+   "Also, U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus."
   ],
   [
    "head",
-   "And finally, Iraq Weighs Freezing OPEC Membership After Saudi Snub."
+   "And finally, Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving."
   ],
   [
    "label",
@@ -1791,15 +1904,15 @@
   ],
   [
    "head",
-   "Also, Ripples in space-time detected by NASA spacecraft could reveal alien worlds."
+   "Also, Hubble Studies Galaxy Similar to Milky Way."
+  ],
+  [
+   "head",
+   "And finally, Ripples in space-time detected by NASA spacecraft could reveal alien worlds."
   ],
   [
    "body",
    "LISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves."
-  ],
-  [
-   "head",
-   "And finally, SpaceX denies report Iran used Starlink to attack U.S. forces."
   ],
   [
    "label",
@@ -1807,38 +1920,260 @@
   ],
   [
    "head",
-   "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?"
+   "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?"
   ],
   [
    "body",
-   "Israel insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'."
+   "Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate."
   ],
   [
    "head",
-   "Also, Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis."
+   "Also, Are Yemen’s warring parties any closer to peace as they trade attacks?"
   ],
   [
    "body",
-   "The proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade."
+   "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon."
   ],
   [
    "head",
-   "And finally, Spain's right wing heads for power as Sánchez resigns as Socialist Party leader."
-  ],
-  [
-   "body",
-   "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+   "And finally, Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks."
   ],
   [
    "close",
    "That's the lot for today, boss. Stay sharp out there."
   ]
  ],
- "script": "Hey boss, burning the midnight oil? Here's your news for the day.\nIt's Monday, 30 November. I went through 977 articles from 72 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one.\nKnow the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe.\nCERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards.\nNumber two.\nNew Ransomware Gang Racks Up 365 Victims In Three Months Using AI Agents To Breach Financial Giants.\nA previously obscure cybercriminal outfit has claimed 365 victims in just ninety days, signalling a sharp escalation in the pace of AI-powered ransomware attacks.\nNumber three.\nMoscow court orders psychiatric treatment for programmer behind Russian Post hack.\nA Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.\nNumber four.\nInsurance provider Pacific Blue Cross investigates cyberattack.\nCanadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline.\nNumber five.\nDelhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nCritical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials.\nAlso, Boston Scientific Data Breach Exposes 177,000 People.\nThe data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack.\nNext, AI-powered React2Keys campaign steals secrets from 400 organizations.\nAn automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.\nAnd, Japan’s JERA power company says it was hacked.\nAnd finally, Ransomware Suspected in Reykjavík City Cyberattack.\nNext up, AI and AI security.\nApple’s improving Siri AI responses through licensing deals with several news publishers.\nAlso, OpenAI says Apple is trying to crush its hardware ambitions.\nThe former AI partners are trading accusations as they prepare to compete in hardware.\nMoving on, India.\nSimplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies.\nAlso, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection.\nThe board also confirmed the minutes of its September 17 meeting.\nAnd finally, India’s space sector gets cybersecurity boost as CERT-In, SIA-India release joint guidelines.\nOver to tech and chips.\nPeople report Claude sabotages any ML-related projects/tasks.\nAlso, Amazon takes on Microsoft with AI-powered Word, Excel and PowerPoint rivals: What can its new apps do?\nAnd finally, Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard.\nTurning to Indian stocks, IPOs and startups.\nNifty reclaims 26,000 as foreign buying fuels November rally.\nAlso, Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint.\nIn November, the Indian rupee achieved its best monthly performance in eight years due to foreign investments.\nAnd finally, Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace.\nAnd now, global and US markets.\nU.S. Stocks Set to Extend Rally With Nvidia Conference in Focus.\nAlso, Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting.\nAnd finally, Iraq Weighs Freezing OPEC Membership After Saudi Snub.\nNow, space.\nIndian Startup Astrobase Raises 700 Crore rupees To Build SpaceX-Style Reusable Rockets.\nAlso, Ripples in space-time detected by NASA spacecraft could reveal alien worlds.\nLISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.\nAnd finally, SpaceX denies report Iran used Starlink to attack U.S. forces.\nNext up, world and defence.\nIsrael clears ‘stabilisation’ force to enter Gaza: What happens next?\nIsrael insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'.\nAlso, Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis.\nThe proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade.\nAnd finally, Spain's right wing heads for power as Sánchez resigns as Socialist Party leader.\nAlberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.\nThat's the lot for today, boss. Stay sharp out there.",
+ "script_urls": [
+  null,
+  null,
+  null,
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
+  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
+  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5",
+  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+  null,
+  null,
+  "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+  "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+  "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+  "https://therecord.media/cyberattack-college-board-ai",
+  "https://therecord.media/cyberattack-college-board-ai",
+  "https://therecord.media/kazakhstan-bilimclass-second-breach",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkJJN1NMMWlpQ0tlaUZuNEtoenJYV24wcjl0cWpmQVc3RmtTeFpSV0F4YVBHRm00empObFhBLTBZcy1aZmtjNlNiVUF2aWNwaWRVWTEtLWVCQ3JwSENjbFlxUzJ6TEtxXy1DdVAtdG5oNENFNUdGUXZ2X2xDQ215djV3OEZlMkI0Mmc?oc=5",
+  null,
+  "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+  "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+  "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+  null,
+  "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc",
+  "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
+  "https://www.ndtv.com/business-news/tata-sons-tata-trusts-noel-tata-tata-sons-board-backs-listing-plan-despite-noel-tatas-objection-12397640",
+  "https://www.ndtv.com/business-news/tata-sons-tata-trusts-noel-tata-tata-sons-board-backs-listing-plan-despite-noel-tatas-objection-12397640",
+  null,
+  "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
+  "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
+  "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+  "https://www.livemint.com/technology/uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action-11796051582314.html",
+  null,
+  "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html",
+  "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms",
+  "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms",
+  "https://www.business-standard.com/markets/news/tata-group-stocks-rise-ahead-of-board-meeting-as-ipo-buzz-gathers-pace-126113001066_1.html",
+  null,
+  "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+  "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+  "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
+  "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+  null,
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVBRQkNnc0hYemh2RF9Kb09xVk5pYzA4Z21HRWtyZnRTMVdDcXg2bXpxanVQN002Zl9TckVBUzJRX0t2NHE4d3IzVnBOeFhuWWtfSUxoYy03bVhRZlZ4cDhIRHRGbUNFdGFjZE5MU0dDUlF4eDhkbl9uV2ZtQThObW1CNHJTbjRvMmZhYWZFazVWWExIV2pIdU56WTVhZFpBYmxGQ3JmQzYyQnZP?oc=5",
+  "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way",
+  "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
+  "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
+  null,
+  "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
+  "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+  "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks",
+  null
+ ],
+ "script": "Hey boss, burning the midnight oil? Here's your news for the day.\nIt's Monday, 30 November. I went through 1092 articles from 77 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's urgent.\nHackers exploit critical WordPress WP Rocket flaw to breach sites.\nHackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.\nNumber two.\nWeekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle.\nA job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look.\nNumber three.\nKnow the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe.\nCERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards.\nNumber four.\nNew Ransomware Gang Racks Up 365 Victims In Three Months Using AI Agents To Breach Financial Giants.\nA previously obscure cybercriminal outfit has claimed 365 victims in just ninety days, signalling a sharp escalation in the pace of AI-powered ransomware attacks.\nNumber five.\nApple’s improving Siri AI responses through licensing deals with several news publishers.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\n'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos.\nAttackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.\nAlso, easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported.\nNext, College Board says ‘sophisticated AI tools’ used to breach user accounts.\nThe nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”\nAnd, Kazakh education platform has 2nd cyberattack, this time aimed at students.\nAnd finally, Ransomware Suspected in Reykjavík City Cyberattack.\nNext up, AI and AI security.\nAnthropic delays its next AI model as Amodei calls for laws to slow the frontier.\nAlso, OpenAI says Apple is trying to crush its hardware ambitions.\nThe former AI partners are trading accusations as they prepare to compete in hardware.\nMoving on, India.\nDelhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC.\nAlso, Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies.\nAnd finally, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection.\nThe board also confirmed the minutes of its September 17 meeting.\nOver to tech and chips.\nMicrosoft keeps Agent Framework offline after malware mess.\nCredential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access\nAlso, People report Claude sabotages any ML-related projects/tasks.\nAnd finally, UKs Burnham warns AI could outpace human control, calls for global action.\nTurning to Indian stocks, IPOs and startups.\nNifty reclaims 26,000 as foreign buying fuels November rally.\nAlso, Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint.\nIn November, the Indian rupee achieved its best monthly performance in eight years due to foreign investments.\nAnd finally, Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace.\nAnd now, global and US markets.\nNvidia strengthens AI chip export controls as Jensen Huang heads to Congress.\nNvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.\nAlso, U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus.\nAnd finally, Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving.\nNow, space.\nIndian Startup Astrobase Raises 700 Crore rupees To Build SpaceX-Style Reusable Rockets.\nAlso, Hubble Studies Galaxy Similar to Milky Way.\nAnd finally, Ripples in space-time detected by NASA spacecraft could reveal alien worlds.\nLISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.\nNext up, world and defence.\nWill Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?\nPakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.\nAlso, Are Yemen’s warring parties any closer to peace as they trade attacks?\nDespite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.\nAnd finally, Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks.\nThat's the lot for today, boss. Stay sharp out there.",
  "audio": {
   "file": "audio/2026-11-30.mp3",
-  "seconds": 312,
+  "seconds": 320,
   "voice": "en-US-AvaMultilingualNeural",
-  "hash": "729b049e441d"
+  "hash": "66618d240264",
+  "marks": [
+   [
+    0.0,
+    null
+   ],
+   [
+    13.58,
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites"
+   ],
+   [
+    35.47,
+    "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+   ],
+   [
+    51.02,
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5"
+   ],
+   [
+    70.94,
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5"
+   ],
+   [
+    90.67,
+    "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+   ],
+   [
+    98.06,
+    null
+   ],
+   [
+    105.24,
+    "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
+   ],
+   [
+    119.76,
+    "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+   ],
+   [
+    127.1,
+    "https://therecord.media/cyberattack-college-board-ai"
+   ],
+   [
+    139.78,
+    "https://therecord.media/kazakhstan-bilimclass-second-breach"
+   ],
+   [
+    144.77,
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkJJN1NMMWlpQ0tlaUZuNEtoenJYV24wcjl0cWpmQVc3RmtTeFpSV0F4YVBHRm00empObFhBLTBZcy1aZmtjNlNiVUF2aWNwaWRVWTEtLWVCQ3JwSENjbFlxUzJ6TEtxXy1DdVAtdG5oNENFNUdGUXZ2X2xDQ215djV3OEZlMkI0Mmc?oc=5"
+   ],
+   [
+    148.85,
+    null
+   ],
+   [
+    151.42,
+    "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier"
+   ],
+   [
+    156.43,
+    "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
+   ],
+   [
+    166.37,
+    null
+   ],
+   [
+    168.24,
+    "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc"
+   ],
+   [
+    174.19,
+    "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html"
+   ],
+   [
+    181.87,
+    "https://www.ndtv.com/business-news/tata-sons-tata-trusts-noel-tata-tata-sons-board-backs-listing-plan-despite-noel-tatas-objection-12397640"
+   ],
+   [
+    191.02,
+    null
+   ],
+   [
+    192.89,
+    "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365"
+   ],
+   [
+    204.07,
+    "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people"
+   ],
+   [
+    209.18,
+    "https://www.livemint.com/technology/uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action-11796051582314.html"
+   ],
+   [
+    214.51,
+    null
+   ],
+   [
+    217.7,
+    "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html"
+   ],
+   [
+    221.9,
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms"
+   ],
+   [
+    233.98,
+    "https://www.business-standard.com/markets/news/tata-group-stocks-rise-ahead-of-board-meeting-as-ipo-buzz-gathers-pace-126113001066_1.html"
+   ],
+   [
+    238.97,
+    null
+   ],
+   [
+    241.3,
+    "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+   ],
+   [
+    252.34,
+    "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main"
+   ],
+   [
+    257.47,
+    "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+   ],
+   [
+    263.18,
+    null
+   ],
+   [
+    265.06,
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVBRQkNnc0hYemh2RF9Kb09xVk5pYzA4Z21HRWtyZnRTMVdDcXg2bXpxanVQN002Zl9TckVBUzJRX0t2NHE4d3IzVnBOeFhuWWtfSUxoYy03bVhRZlZ4cDhIRHRGbUNFdGFjZE5MU0dDUlF4eDhkbl9uV2ZtQThObW1CNHJTbjRvMmZhYWZFazVWWExIV2pIdU56WTVhZFpBYmxGQ3JmQzYyQnZP?oc=5"
+   ],
+   [
+    271.46,
+    "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way"
+   ],
+   [
+    274.8,
+    "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds"
+   ],
+   [
+    287.38,
+    null
+   ],
+   [
+    289.92,
+    "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss"
+   ],
+   [
+    300.6,
+    "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss"
+   ],
+   [
+    311.21,
+    "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks"
+   ],
+   [
+    316.73,
+    null
+   ]
+  ]
  }
 }

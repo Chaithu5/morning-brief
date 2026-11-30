@@ -91,13 +91,16 @@ def _term_re(term: str) -> re.Pattern:
     return re.compile(rf"\b{re.escape(term.lower())}\b")
 
 
-def match_signals(text: str, catalog: Catalog, category: str | None = None) -> tuple[float, list[Signal]]:
+def match_signals(
+    text: str, catalog: Catalog, category: str | None = None, title: str | None = None
+) -> tuple[float, list[Signal]]:
     """Return (boost points, matched positive signals sorted strongest first)."""
     hay = text.lower()
+    head = hay if title is None else title.lower()
     hits = [
         s for s in catalog.signals
         if (not s.only_in or category is None or category in s.only_in)
-        and any(_term_re(t).search(hay) for t in s.terms)
+        and any(_term_re(t).search(head if s.title_only else hay) for t in s.terms)
     ]
     positive = sorted((s for s in hits if s.boost > 0), key=lambda s: -s.boost)
     points = min(sum(s.boost for s in positive), MAX_POSITIVE_BOOST)
@@ -144,7 +147,7 @@ def load_candidates(
         age_h = (now - published).total_seconds() / 3600
         if age_h > (cat.window_hours or window_hours):
             continue
-        points, hits = match_signals(f"{r['title']} {r['summary']}", catalog, r["category"])
+        points, hits = match_signals(f"{r['title']} {r['summary']}", catalog, r["category"], r["title"])
         if _ROUNDUP.search(r["title"]):
             hits = []  # still eligible on its own merit, but never urgent and never wearing an alarm chip
         if _CLICKBAIT.search(r["title"]):
@@ -244,19 +247,27 @@ def select_digest(stories: list[Story], catalog: Catalog) -> Digest:
     eligible = [s for s in stories if s.score >= catalog.categories[s.lead.category].min_score]
     eligible.sort(key=lambda s: (-s.score, s.lead.article_id))
 
-    # 1) MUST READ: best across *everything*, with diversity guards
+    # 1) MUST READ: exploited/critical stories claim up to must_read_urgent slots, the rest go to the
+    #    best of *everything*; diversity guards apply to both
     must: list[Story] = []
     per_cat: Counter = Counter()
     per_src: Counter = Counter()
-    for s in eligible:
-        if len(must) >= cfg.must_read:
-            break
-        if per_cat[s.lead.category] >= cfg.must_read_per_category or per_src[s.lead.source_id] >= 2:
-            continue
-        must.append(s)
-        per_cat[s.lead.category] += 1
-        per_src[s.lead.source_id] += 1
-    taken = {id(s) for s in must}
+
+    def fill(pool: list[Story], limit: int) -> None:
+        for s in pool:
+            if len(must) >= limit:
+                return
+            if id(s) in taken or per_cat[s.lead.category] >= cfg.must_read_per_category or per_src[s.lead.source_id] >= 2:
+                continue
+            must.append(s)
+            taken.add(id(s))
+            per_cat[s.lead.category] += 1
+            per_src[s.lead.source_id] += 1
+
+    taken: set[int] = set()
+    fill([s for s in eligible if s.tier == 1], min(cfg.must_read_urgent, cfg.must_read))
+    fill(eligible, cfg.must_read)
+    must.sort(key=lambda s: (s.tier != 1, -s.score, s.lead.article_id))
 
     # 2) RADAR: per-category caps, a feed can't fill more than half a category
     radar_pool: list[Story] = []

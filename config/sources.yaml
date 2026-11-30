@@ -145,6 +145,7 @@ categories:
 digest:
   must_read: 5
   must_read_per_category: 2
+  must_read_urgent: 3       # exploited/critical stories claim up to 3 must-read slots before the rest are filled by score
   radar_total: 45
   also_noted: 8
   cluster_similarity: 0.55
@@ -158,8 +159,8 @@ signals:
      terms: ["critical vulnerability", "critical flaw", "critical severity", "critical bug", "cvss 9", "cvss 10", "remote code execution", "rce", "unauthenticated", "authentication bypass", "pre-auth", "pre-authentication"]}
   - {label: "Ransomware", emoji: "\U0001F480", tier: 2, boost: 4, sub: "Ransomware", sub_groups: [cyber],
      terms: ["ransomware", "extortion", "leak site", "new victim"]}
-  - {label: "Breach", emoji: "\U0001F4A5", tier: 2, boost: 3,
-     terms: ["data breach", "breach", "data leak", "exposes", "stolen data", "cyberattack", "cyber attack", "hacked"]}
+  - {label: "Breach", emoji: "\U0001F4A5", tier: 2, boost: 3, title_only: true,
+     terms: ["data breach", "security breach", "breach", "breached", "data leak", "leaked data", "stolen data", "data stolen", "records exposed", "exposed data", "exposes data", "cyberattack", "cyber attack", "hacked", "hackers stole"]}
   - {label: "Patch day", emoji: "\U0001FA79", tier: 2, boost: 4,
      terms: ["patch tuesday", "out-of-band", "security update", "security patch", "security advisory"]}
   - {label: "Supply chain", emoji: "\U0001F4E6", tier: 2, boost: 4,

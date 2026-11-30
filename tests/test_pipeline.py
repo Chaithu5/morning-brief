@@ -11,7 +11,7 @@ from curated_news.delivery_service import send_digest
 from curated_news.ingest.normalize import canonical_url, normalize_entry, url_hash
 from curated_news.ingest.runner import sync_sources
 from curated_news.ranking.select import (
-    NO_TIER, Digest, build_digest, cluster_stories, load_candidates, match_signals,
+    NO_TIER, Digest, build_digest, cluster_stories, load_candidates, match_signals, select_digest,
 )
 
 NOW = datetime(2026, 11, 30, 12, 0, tzinfo=timezone.utc)
@@ -147,6 +147,29 @@ def test_must_read_is_diverse_and_signal_driven():
     assert d.must_read[0].lead.title.startswith("Alpha")
     assert sum(s.lead.category == "a" for s in d.must_read) <= 2
     assert any(s.lead.category == "b" for s in d.must_read)
+
+
+def test_urgent_stories_claim_must_read_slots_before_higher_scores():
+    cat = make_catalog(must_read=2, must_read_urgent=1)
+    conn = make_db(cat)
+    add(conn, 1, "s1", "Alpha quarterly security report released")
+    add(conn, 2, "s2", "Bravo vendor firmware notes published")
+    add(conn, 3, "s3", "Charlie bug actively exploited", hours_old=30)
+    stories = cluster_stories(load_candidates(conn, cat, NOW, 36), cat)
+    urgent = next(s for s in stories if s.tier == 1)
+    assert urgent.score < min(s.score for s in stories if s.tier != 1)
+    d = select_digest(stories, cat)
+    assert [s.lead.article_id for s in d.must_read] == [3, 1]  # urgent leads, the best of the rest fills
+
+
+def test_title_only_signals_ignore_the_summary():
+    cat = make_catalog()
+    cat.signals.append(cat.signals[0].model_copy(update={"label": "Breach", "tier": 2, "boost": 3, "terms": ["breach"], "title_only": True}))
+    conn = make_db(cat)
+    add(conn, 1, "s1", "Court orders treatment for activist", summary="The ruling follows a breach of probation.")
+    add(conn, 2, "s2", "Retailer discloses breach of loyalty database")
+    reasons = {c.article_id: c.reasons for c in load_candidates(conn, cat, NOW, 36)}
+    assert reasons == {1: (), 2: ("Breach",)}
 
 
 def test_min_score_filters_low_quality():

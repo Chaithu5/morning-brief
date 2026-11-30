@@ -32,6 +32,7 @@ class Signal(BaseModel):
     boost: float
     terms: list[str]
     only_in: list[str] = []              # restrict to these categories (empty = everywhere)
+    title_only: bool = False              # match the headline only; summaries mention these words in passing
     sub: str = ""                         # re-files a story under this sub-tab...
     sub_groups: list[str] = []            # ...but only for stories in these tabs (or when the tab already owns that sub-tab)
 
@@ -39,6 +40,7 @@ class Signal(BaseModel):
 class DigestConfig(BaseModel):
     must_read: int = 5
     must_read_per_category: int = 2
+    must_read_urgent: int = 3            # slots exploited/critical stories get first; the rest stay open to everything
     radar_total: int = 16
     also_noted: int = 8
     cluster_similarity: float = 0.55

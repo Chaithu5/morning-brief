@@ -143,8 +143,14 @@ def cmd_digest(args: argparse.Namespace) -> int:
         print(html.unescape(re.sub(r"<[^>]+>", "", msg)))
         print()
     if args.export:
-        from curated_news.export import digest_payload, write_site
-        path = write_site(digest_payload(digest, catalog, now.astimezone(IST), now, get_settings().owner_name))
+        import json
+
+        from curated_news.export import SITE_DIR, digest_payload, write_site
+        from curated_news.refresh import carry_since
+        day = SITE_DIR / "data" / f"{now.astimezone(IST).date().isoformat()}.json"
+        previous = json.loads(day.read_text()) if day.exists() else None
+        payload = digest_payload(digest, catalog, now.astimezone(IST), now, get_settings().owner_name)
+        path = write_site(carry_since(payload, previous))
         print(f"Mini App data written to {path}")
     if args.save_card:
         from curated_news.compose.card import render_card
@@ -179,6 +185,18 @@ def cmd_audio(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_refresh(args: argparse.Namespace) -> int:
+    """Add the best stories published since the morning briefing to today's page. Sends nothing."""
+    from curated_news.refresh import refresh_site
+
+    added = refresh_site(connect(), load_catalog(), datetime.now(timezone.utc), args.hours)
+    if added is None:
+        print("Nothing to refresh: today's briefing has not been sent yet.")
+    else:
+        print(f"Added {len(added)} new stor{'y' if len(added) == 1 else 'ies'} since this morning" + "".join(f"\n  \u2022 {t}" for t in added))
+    return 0
+
+
 def cmd_prune(args: argparse.Namespace) -> int:
     """Delete old articles that were never shown. Shown ones stay: the sent-ledger needs them."""
     conn = connect()
@@ -205,6 +223,9 @@ def main() -> None:
     p_audio.add_argument("--force", action="store_true", help="re-synthesise even if today's audio is current")
     p_audio.add_argument("--sections", action="store_true", help="voice each section's read-out instead of the main briefing")
     p_audio.set_defaults(func=cmd_audio)
+    p_refresh = sub.add_parser("refresh", help="add the best stories since this morning to today's page (sends nothing)")
+    p_refresh.add_argument("--hours", type=float, default=36)
+    p_refresh.set_defaults(func=cmd_refresh)
     p_prune = sub.add_parser("prune", help="delete old, never-shown articles")
     p_prune.add_argument("--days", type=int, default=21)
     p_prune.set_defaults(func=cmd_prune)

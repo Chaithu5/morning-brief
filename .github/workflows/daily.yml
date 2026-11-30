@@ -1,11 +1,17 @@
 name: daily-briefing
 
-# 07:15 IST (01:45 UTC). GitHub may start scheduled runs 5-30 min late; the send is idempotent per IST day.
+# 07:15 IST (01:45 UTC): the briefing. 20:30 IST (15:00 UTC): the evening refresh, which adds the best stories since the
+# morning to the page and sends nothing. GitHub may start scheduled runs 5-30 min late; the send is idempotent per IST day.
 on:
   schedule:
     - cron: "45 1 * * *"
+    - cron: "0 15 * * *"
   workflow_dispatch:
     inputs:
+      refresh:
+        description: "Evening refresh: fetch feeds and add the best stories since this morning to today's page (no Telegram)"
+        type: boolean
+        default: false
       send:
         description: "Run the pipeline and send (false = no ingest, no Telegram: rebuild today's site data from stored articles and redeploy)"
         type: boolean
@@ -37,6 +43,7 @@ jobs:
       contents: write   # push the `state` branch
     env:
       WEBAPP_URL: ${{ vars.WEBAPP_URL }}
+      REFRESH: ${{ github.event.schedule == '0 15 * * *' || github.event.inputs.refresh == 'true' }}
     outputs:
       prepared: ${{ steps.prepare.outputs.prepared }}
     steps:
@@ -74,7 +81,7 @@ jobs:
       # only after the site is live, so the button never opens yesterday's page.
       - name: Build the briefing
         id: prepare
-        if: github.event.inputs.send != 'false'
+        if: github.event.inputs.send != 'false' && env.REFRESH != 'true'
         run: |
           ARGS=""
           if [ "${{ github.event.inputs.force }}" = "true" ]; then ARGS="--force"; fi
@@ -87,8 +94,13 @@ jobs:
         if: github.event.inputs.send == 'false'
         run: uv run curated-news digest --include-sent --export --no-card
 
+      # The briefing that was sent stays as it was; new stories go into a "Since this morning" block on today's page.
+      - name: Add the latest stories
+        if: github.event.inputs.send != 'false' && env.REFRESH == 'true'
+        run: uv run curated-news refresh
+
       - name: Prune old articles
-        if: github.event.inputs.send != 'false'
+        if: github.event.inputs.send != 'false' && env.REFRESH != 'true'
         run: uv run curated-news prune --days 21
 
       # Voiceover (free Edge neural voice). Runs on every run, including redeploys: the MP3 lives only in the

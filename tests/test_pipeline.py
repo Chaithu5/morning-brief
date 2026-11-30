@@ -880,3 +880,35 @@ def test_each_section_is_read_out_in_full_numbered_and_brief(_site_tmp):
     assert json.loads((_site_tmp / "data" / "latest.json").read_text())["section_audio"] == done
     make_section_audio(_site_tmp, synth=fake)
     assert len(calls) == len(voices)  # unchanged scripts are not voiced twice
+
+
+def test_evening_refresh_adds_new_stories_without_touching_the_briefing(_site_tmp):
+    import json
+
+    from curated_news.refresh import carry_since, refresh_site
+
+    cat = make_catalog(must_read=2)
+    conn = make_db(cat)
+    morning = NOW - timedelta(hours=9)  # 08:30 IST; NOW is 17:30 IST the same day
+    assert refresh_site(conn, cat, NOW, 36, _site_tmp) is None  # nothing was sent today: nothing to add to
+    add(conn, 1, "s1", "Alpha vendor bug actively exploited", hours_old=12)
+    add(conn, 2, "s3", "Delta rocket launch window announced", hours_old=11)
+    send_digest(conn, cat, morning, 36, FakeClient(), "1", with_card=False, webapp_url="https://example.com/app/")
+    day = _site_tmp / "data" / "2026-11-30.json"
+    before = json.loads(day.read_text())
+
+    add(conn, 3, "s2", "Bravo gateway zero-day actively exploited in the wild", hours_old=2)  # new and urgent
+    add(conn, 4, "s3", "Echo rocket launch window announced", hours_old=1)                    # same story as one already shown
+    add(conn, 5, "s1", "Charlie quarterly report released to members", hours_old=10)           # older than the briefing
+    added = refresh_site(conn, cat, NOW, 36, _site_tmp)
+    assert added == ["Bravo gateway zero-day actively exploited in the wild"]
+    after = json.loads(day.read_text())
+    assert after["must_read"] == before["must_read"]  # what was sent stays exactly as sent
+    assert [i["title"] for i in after["since"]["items"]] == added and after["updated"] == "17:30 IST"
+    assert after["section_voice"]["since"] and json.loads((_site_tmp / "data" / "latest.json").read_text())["since"] == after["since"]
+    assert refresh_site(conn, cat, NOW + timedelta(minutes=30), 36, _site_tmp) == []  # recorded: never added twice
+
+    rebuilt = carry_since({"date": after["date"], "generated": "08:30 IST", "sections": [],
+                           "must_read": after["must_read"] + after["since"]["items"]}, after)  # a redeploy re-ranks the day
+    assert rebuilt["must_read"] == before["must_read"] and rebuilt["since"] == after["since"]
+    assert all(c.title != added[0] for c in load_candidates(conn, cat, NOW + timedelta(hours=14), 36))  # not offered tomorrow

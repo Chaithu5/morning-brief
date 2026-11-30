@@ -41,6 +41,7 @@ _SPOKEN_SECTION = {
     "economy": "global and US markets",
     "space": "space",
     "world": "world and defence",
+    "since": "what's new since this morning",
 }
 # (words per must-read summary, cyber items, cyber items with a summary, items per other section, words per summary there). Tried in order
 # until the script fits MAX_WORDS, so a heavy news day gets tighter rather than longer.
@@ -205,7 +206,7 @@ def build_section_voice(sec: dict, address: str = ADDRESS) -> list[tuple[str, st
             add("label", f"Number {_number(k)}.", url)
             add("head", _sentence(it["title"]), url)
             add("body", _brief(it.get("summary", ""), words), url)
-        add("close", f"That's {name} for today. The full stories are in the app.")
+        add("close", f"That's all for {name}. The full stories are in the app.")
         if sum(len(text.split()) for _, text, _ in seg) <= MAX_SECTION_WORDS:
             break
     return seg

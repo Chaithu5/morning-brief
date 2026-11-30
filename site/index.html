@@ -65,7 +65,12 @@
   #app { position: relative; z-index: 1; height: 100dvh; max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; }
   .top { padding: calc(10px + env(safe-area-inset-top)) 16px 0; display: flex; align-items: center; justify-content: space-between; }
   .brand { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--hint); }
-  .stamp { font-size: 12px; color: var(--hint); }
+  .stamp { font: inherit; font-size: 12px; color: var(--hint); border: 0; background: none; cursor: pointer; padding: 6px 9px; margin: -6px -9px; border-radius: 999px; display: inline-flex; align-items: center; gap: 5px; }
+  .stamp:hover { color: var(--fg); background: color-mix(in srgb, var(--fg) 7%, transparent); }
+  .stamp svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; flex: none; }
+  .stamp.busy svg { animation: spin .9s linear infinite; }
+  .stamp.newer { color: var(--new); font-weight: 700; }
+  @keyframes spin { to { transform: rotate(360deg); } }
   .top .lhs { display: flex; align-items: center; gap: 9px; min-width: 0; } .top .rhs { display: flex; align-items: center; gap: 10px; }
   .logo { width: 24px; height: 24px; flex: none; } .tagline { display: none; font-size: 12px; color: var(--hint); margin-top: 1px; }
   .theme { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: none; color: var(--hint); cursor: pointer; display: grid; place-items: center; padding: 0; }
@@ -131,12 +136,13 @@
   .sec-head .bar { width: 5px; height: 26px; border-radius: 4px; background: var(--c); box-shadow: 0 0 18px var(--c); }
   .sec-head h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: -.01em; }
   .sec-head span { margin-left: auto; color: var(--hint); font-size: 13px; }
-  .sec-head .secplay { margin-left: auto; flex: none; width: 36px; height: 36px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center;
+  .secplay { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center;
     color: var(--c); background: color-mix(in srgb, var(--c) 15%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 45%, transparent); transition: background .2s, color .2s, transform .15s; }
-  .sec-head .secplay:active { transform: scale(.92); }
-  .sec-head .secplay svg { width: 15px; height: 15px; fill: currentColor; }
-  .sec-head .secplay.on { color: #08111f; background: var(--c); }
-  .sec-head .secplay + span { margin-left: 0; }
+  .secplay:active { transform: scale(.92); }
+  .secplay svg { width: 15px; height: 15px; fill: currentColor; }
+  .secplay.on { color: #08111f; background: var(--c); }
+  .sec-head .secplay { margin-left: auto; } .sec-head .secplay + span { margin-left: 0; }
+  .since-head { --c: var(--new); } .since-head .when { color: var(--hint); font-size: 12px; }
   h3.sub { margin: 20px 4px 10px; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--hint); }
   h3.sub:first-child { margin-top: 4px; }
 
@@ -412,11 +418,11 @@
         <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M8 20l5-6 4 4 7-9" fill="none" stroke="#08111f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <div><div class="brand">Curated News</div><div class="tagline">Your daily intelligence briefing</div></div>
       </div>
-      <div class="rhs"><div class="stamp" id="stamp"></div><button class="theme" id="theme" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm0 2v14a7 7 0 010-14z"/></svg></button></div>
+      <div class="rhs"><button class="stamp" id="stamp" type="button"></button><button class="theme" id="theme" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm0 2v14a7 7 0 010-14z"/></svg></button></div>
     </div>
     <nav id="nav" aria-label="Sections"><div class="tabs" id="tabs" role="tablist"><div class="ind" id="ind"></div></div></nav>
     <div class="hairline"></div>
-    <div class="side-foot"><div class="row2"><span id="stamp2"></span><button class="theme" id="theme2" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm0 2v14a7 7 0 010-14z"/></svg></button></div><div id="foot-note"></div></div>
+    <div class="side-foot"><div class="row2"><button class="stamp" id="stamp2" type="button"></button><button class="theme" id="theme2" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm0 2v14a7 7 0 010-14z"/></svg></button></div><div id="foot-note"></div></div>
   </aside>
   <main class="main">
     <div class="prog"><b id="prog"></b></div>
@@ -509,7 +515,7 @@ window.__tgReady.then(() => {
   function freshTabs() {
     secs.forEach((s, k) => {
       const b = tabEls[k]; if (!b) return;
-      const on = s.id !== "saved" && s.items.some((x) => isFresh(x.url) && !seenNow.has(x.url));
+      const on = s.id !== "saved" && s.items.concat(s.since || []).some((x) => isFresh(x.url) && !seenNow.has(x.url));
       b.classList.toggle("fresh-tab", on);
       const pip = b.querySelector(".newpip");
       if (on && !pip) { const n = el("span", "newpip"); n.title = "New to you"; b.insertBefore(n, b.querySelector("small")); }
@@ -534,9 +540,9 @@ window.__tgReady.then(() => {
   const urgentItems = () => { const seen = new Set(); return [].concat(data.must_read, ...data.sections.map((s) => s.items)).filter((x) => x.tier === 1 && !seen.has(x.url) && seen.add(x.url)); };
 
   let toastTimer = 0;
-  function toast(msg, undo) {
+  function toast(msg, undo, label) {
     const t = $("toast"), btn = t.querySelector("button");
-    t.querySelector("span").textContent = msg; btn.hidden = !undo;
+    t.querySelector("span").textContent = msg; btn.hidden = !undo; btn.textContent = label || "Undo";
     btn.onclick = () => { clearTimeout(toastTimer); t.classList.remove("on"); undo && undo(); };
     t.classList.add("on"); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("on"), 3200);
   }
@@ -1064,6 +1070,14 @@ window.__tgReady.then(() => {
     let i = 0;
     if (sec.id === "top") {
       buildHero(p, sec, i++);
+      if (sec.since && sec.since.length) {
+        const sh = el("div", "mr-head since-head"); sh.appendChild(el("h3", "sub", "Since this morning"));
+        sh.appendChild(el("span", "when", data.updated ? "as of " + data.updated.replace(" IST", "") : ""));
+        const sp = el("button", "secplay"); sp.type = "button";
+        if (sectionVoice({ id: "since", label: "Since this morning", items: sec.since }, idx, sp)) sh.appendChild(sp);
+        p.appendChild(sh);
+        sec.since.forEach((it) => p.appendChild(card(it, colors[it.group] || TOP_COLOR, 0, i++)));
+      }
       const mh = el("div", "mr-head"); mh.appendChild(el("h3", "sub", "Must read"));
       if (sec.items.length > 1) {
         const sb = el("button", "storybtn"); sb.type = "button"; sb.innerHTML = PLAY; sb.appendChild(document.createTextNode("60-second brief"));
@@ -1198,14 +1212,44 @@ window.__tgReady.then(() => {
     requestAnimationFrame(() => { pager.scrollLeft = 0; pager.style.scrollSnapType = ""; pager.style.scrollBehavior = ""; });
   }
 
+  // ---- "Updated 20:34 IST": tap to fetch the newest page. The briefing lands at 07:15 and the evening refresh adds to it
+  // at about 20:30; when the app comes back to the foreground it checks quietly and offers newer stories.
+  const REFRESH_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 11-2.34-5.66M20 4v5h-5"/></svg>';
+  const stampOf = (d) => d.updated || d.generated;
+  let latestStamp = "", checking = false;
+  function paintStamps(newer) {
+    [["stamp", viewingPast ? dayLabel(data.date) : "Updated " + stampOf(data)], ["stamp2", viewingPast ? "Briefing of " + dayLabel(data.date) : "Updated " + stampOf(data)]].forEach(([id, text]) => {
+      const b = $(id); if (!b) return;
+      b.innerHTML = REFRESH_ICON; b.appendChild(document.createTextNode(newer ? "New stories \u00b7 tap to load" : text));
+      b.classList.toggle("newer", !!newer);
+      b.setAttribute("aria-label", newer ? "Newer stories are ready. Load them" : viewingPast ? "Back to today\u2019s briefing" : text + ". Check for newer stories");
+    });
+  }
+  const istNow = () => { const p = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date()).split(":"); return Number(p[0]) * 60 + Number(p[1]); };
+  const nextUpdate = () => istNow() < 20 * 60 + 30 && !(data.since && data.since.items && data.since.items.length) ? "More stories around 20:30 IST." : "The next briefing lands at 07:15 IST.";
+  function checkLatest(manual) {
+    if (checking || !data) return;
+    checking = true; ["stamp", "stamp2"].forEach((id) => $(id) && $(id).classList.add("busy"));
+    getJson("data/latest.json").then((d) => {
+      const newer = d.date !== latestDate || stampOf(d) !== latestStamp;
+      if (!newer && !viewingPast) { if (manual) toast("You\u2019re up to date. " + nextUpdate()); return; }
+      const load = () => { latestDate = d.date; latestStamp = stampOf(d); dayCache[d.date] = Promise.resolve(d); mount(d); };
+      if (!newer || manual) { load(); if (newer) toast("Loaded the latest stories."); return; }
+      paintStamps(true); toast("New stories since you opened this.", load, "Load");
+    }).catch(() => { if (manual) toast("Couldn\u2019t check for new stories. Check your connection."); })
+      .finally(() => { checking = false; ["stamp", "stamp2"].forEach((id) => $(id) && $(id).classList.remove("busy")); });
+  }
+  ["stamp", "stamp2"].forEach((id) => $(id) && $(id).addEventListener("click", () => { haptic(); checkLatest(true); }));
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && data && !viewingPast) checkLatest(false); });
+
   function mount(d) {
     data = d; colors = {}; labels = {}; viewingPast = !!latestDate && d.date !== latestDate;
     markOpened(d.date);
     seenBefore = new Set(viewingPast ? [] : seenStore[d.date] || []); seenNow = new Set(seenBefore);
     d.sections.forEach((s) => { colors[s.id] = s.color; labels[s.id] = SHORT[s.id] || s.label; });
-    secs = [{ id: "top", label: "Top", color: TOP_COLOR, items: d.must_read, more: [] }].concat(d.sections)
+    secs = [{ id: "top", label: "Top", color: TOP_COLOR, items: d.must_read, more: [], since: (d.since && d.since.items) || [] }].concat(d.sections)
       .concat([{ id: "saved", label: "Saved", color: SAVED_COLOR, items: saved.slice(), more: [] }]);
-    $("stamp").textContent = viewingPast ? dayLabel(d.date) : "Updated " + d.generated; $("stamp2").textContent = viewingPast ? "Briefing of " + dayLabel(d.date) : "Updated " + d.generated;
+    paintStamps();
     $("foot-note").textContent = d.stats.sources + " trusted sources \u00b7 " + d.stats.scanned + " articles read";
     const brand = document.querySelector(".brand"); if (d.owner) { brand.textContent = d.owner + "\u2019s news"; document.title = d.owner + "\u2019s news"; }
     if (tg && tg.BackButton) { try { viewingPast ? tg.BackButton.show() : tg.BackButton.hide(); } catch (e) {} }
@@ -1229,7 +1273,7 @@ window.__tgReady.then(() => {
 
   if (tg && tg.BackButton) { try { tg.BackButton.onClick(() => { if (viewingPast) openDay(latestDate); }); } catch (e) {} }
   Promise.all([getJson("data/latest.json"), getJson("data/archive.json").catch(() => [])]).then(([d, a]) => {
-    archive = a; latestDate = d.date;
+    archive = a; latestDate = d.date; latestStamp = stampOf(d);
     const want = location.hash.slice(1);
     if (/^\d{4}-\d\d-\d\d$/.test(want) && want !== d.date && archive.some((x) => x.date === want)) return getJson("data/" + want + ".json").then(mount).catch(() => mount(d));
     mount(d);

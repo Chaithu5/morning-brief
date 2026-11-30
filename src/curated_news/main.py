@@ -8,10 +8,10 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from curated_news.catalog import load_catalog
-from curated_news.config import ENV_FILE, get_settings
+from curated_news.config import DB_PATH, ENV_FILE, get_settings
 from curated_news.db.connection import connect
 from curated_news.deliver.telegram import TelegramClient, TelegramError
-from curated_news.delivery_service import render, send_digest
+from curated_news.delivery_service import OUTBOX_FILE, deliver_digest, prepare_digest, render, send_digest
 from curated_news.ingest.runner import run_ingest
 from curated_news.ranking.select import build_digest
 
@@ -98,6 +98,27 @@ def cmd_digest(args: argparse.Namespace) -> int:
     catalog = load_catalog()
     conn = connect()
     now = datetime.now(timezone.utc)
+    outbox = DB_PATH.parent / "outbox"
+    if args.prepare:
+        s = get_settings()
+        result = prepare_digest(conn, catalog, now, args.hours, outbox, force=args.force, with_card=not args.no_card,
+                                webapp_url=s.webapp_url, owner=s.owner_name, enrich=True)
+        if result.status == "already_sent":
+            print(f"Digest for {result.digest_date} was already sent. Use --force to rebuild and re-send.")
+        else:
+            print(f"Prepared the digest for {result.digest_date}; it is sent by `digest --deliver`.")
+        return 0
+    if args.deliver:
+        s = get_settings()
+        if not s.telegram_chat_id:
+            print("TELEGRAM_CHAT_ID missing. Run: uv run curated-news get-chat-id")
+            return 1
+        if not (outbox / OUTBOX_FILE).exists():
+            print("Nothing prepared to send (today's digest was already sent, or `digest --prepare` did not run).")
+            return 0
+        result = deliver_digest(conn, TelegramClient(s.telegram_bot_token), s.telegram_chat_id, outbox, webapp_url=s.webapp_url)
+        print(f"Digest for {result.digest_date}: {result.status} ({result.messages} message(s)).")
+        return 0
     if args.send:
         s = get_settings()
         if not s.telegram_chat_id:
@@ -181,7 +202,9 @@ def main() -> None:
     p_digest = sub.add_parser("digest", help="build the briefing (prints a dry-run; --send delivers it)")
     p_digest.add_argument("--hours", type=float, default=36, help="lookback window (default 36)")
     p_digest.add_argument("--send", action="store_true", help="deliver to Telegram (once per IST day)")
-    p_digest.add_argument("--force", action="store_true", help="with --send: rebuild and re-send today's digest")
+    p_digest.add_argument("--prepare", action="store_true", help="build and record today's digest and the site data; send nothing")
+    p_digest.add_argument("--deliver", action="store_true", help="send what --prepare left in data/outbox (once per IST day)")
+    p_digest.add_argument("--force", action="store_true", help="with --send/--prepare: rebuild and re-send today's digest")
     p_digest.add_argument("--include-sent", action="store_true", help="dry-run: ignore the sent ledger (design preview)")
     p_digest.add_argument("--export", action="store_true", help="dry-run: also write site/data/*.json")
     p_digest.add_argument("--no-card", action="store_true", help="with --send: skip the header image")

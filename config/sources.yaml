@@ -153,7 +153,7 @@ sources:
   # --- India cyber & policy ---
   - {id: medianama,   name: "MediaNama",         url: "https://www.medianama.com/feed/", category: india_cyber, weight: 1.0}
   - {id: certin_news, name: "CERT-In watch", url: "https://news.google.com/rss/search?q=%22CERT-In%22+when:7d&hl=en-IN&gl=IN&ceid=IN:en", category: india_cyber, weight: 1.1}
-  - {id: ie_tech,     name: "Indian Express Tech", url: "https://indianexpress.com/section/technology/feed/", category: india_cyber, weight: 0.6}
+  - {id: ie_tech, browser_ua: true,     name: "Indian Express Tech", url: "https://indianexpress.com/section/technology/feed/", category: india_cyber, weight: 0.6}
 
   # --- India regulatory (RBI / SEBI: BFSI sets the compliance agenda) ---
   - {id: rbi_press,   name: "RBI Press Releases", url: "https://rbi.org.in/pressreleases_rss.xml", category: regulatory_in, weight: 1.0, must_match: ["cyber", "fraud", "kyc", "digital", "payment", "payments", "upi", "data", "outsourcing", "information technology", "security", "mule", "authentication", "master direction", "ai", "cloud", "sandbox", "monetary policy", "repo rate", "mpc"]}
@@ -179,7 +179,7 @@ sources:
   - {id: mit_tr_ai,   name: "MIT Technology Review AI", url: "https://www.technologyreview.com/topic/artificial-intelligence/feed", category: ai_news, weight: 1.1}
   - {id: ars_ai,      name: "Ars Technica AI",   url: "https://arstechnica.com/ai/feed/", category: ai_news, weight: 1.0}
   - {id: verge_ai,    name: "The Verge AI",      url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", category: ai_news, weight: 0.9}
-  - {id: import_ai,   name: "Import AI",         url: "https://importai.substack.com/feed", category: ai_news, weight: 1.0}
+  - {id: import_ai, browser_ua: true,   name: "Import AI",         url: "https://importai.substack.com/feed", category: ai_news, weight: 1.0}
 
   # --- Tech ---
   - {id: ars,         name: "Ars Technica",      url: "https://feeds.arstechnica.com/arstechnica/index", category: tech, weight: 1.0}
@@ -221,7 +221,7 @@ sources:
   - {id: crowdstrike, name: "CrowdStrike Blog",  url: "https://www.crowdstrike.com/en-us/blog/feed/", category: cloud_sec, weight: 0.9}
 
   - {id: hindu_national, name: "The Hindu",     url: "https://www.thehindu.com/news/national/feeder/default.rss", category: india_news, weight: 1.0}
-  - {id: ie_india,    name: "Indian Express",    url: "https://indianexpress.com/section/india/feed/", category: india_news, weight: 1.0}
+  - {id: ie_india, browser_ua: true,    name: "Indian Express",    url: "https://indianexpress.com/section/india/feed/", category: india_news, weight: 1.0}
   - {id: ndtv,        name: "NDTV",              url: "https://feeds.feedburner.com/ndtvnews-top-stories", category: india_news, weight: 0.9}
   - {id: toi_top,     name: "Times of India",    url: "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", category: india_news, weight: 0.8}
   - {id: hindu_tech,  name: "The Hindu Tech",    url: "https://www.thehindu.com/sci-tech/technology/feeder/default.rss", category: india_cyber, weight: 0.7}

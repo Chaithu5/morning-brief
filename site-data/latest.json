@@ -3,19 +3,19 @@
  "owner": "Chaithu",
  "date": "2026-11-30",
  "label": "Monday, 30 November 2026",
- "generated": "23:03 IST",
+ "generated": "23:09 IST",
  "stats": {
   "scanned": 1092,
   "sources": 77,
   "must_read": 5,
-  "stories": 48,
+  "stories": 47,
   "minutes": 24
  },
  "threat": {
   "level": "Elevated",
-  "text": "2 actively exploited flaws and 2 critical bugs",
+  "text": "2 actively exploited flaws and 3 critical bugs",
   "exploited": 2,
-  "critical": 2
+  "critical": 3
  },
  "must_read": [
   {
@@ -36,6 +36,38 @@
    "why": "Not known to be exploited yet, but flaws this severe usually are within days. Check your exposure before then."
   },
   {
+   "group": "cyber",
+   "sub": "Threats",
+   "n_sources": 1,
+   "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+   "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "5h",
+   "tier": 1,
+   "chips": [
+    "Critical"
+   ],
+   "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been…",
+   "why": "Severe enough that exploits tend to follow quickly. Worth confirming whether it touches anything you run."
+  },
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Alerts (KEV)",
+   "also": [],
+   "age": "3d",
+   "tier": 1,
+   "chips": [
+    "Exploited"
+   ],
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability CVE-2026-136716 Drupal Core Improper Check for…",
+   "why": "Attackers are using this right now. If you run the affected product, it is a patch-first item, ahead of anything merely critical."
+  },
+  {
    "group": "india",
    "sub": "",
    "n_sources": 1,
@@ -43,7 +75,7 @@
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
    "source": "CERT-In watch",
    "also": [],
-   "age": "6h",
+   "age": "7h",
    "tier": 2,
    "chips": [
     "Ransomware",
@@ -51,20 +83,6 @@
    ],
    "summary": "CERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards.",
    "why": "Ransomware is hitting Indian organisations. Check whether any of them are your vendors, customers or group companies."
-  },
-  {
-   "group": "cyber",
-   "sub": "Threats",
-   "n_sources": 1,
-   "title": "Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-   "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "source": "The Hacker News",
-   "also": [],
-   "age": "2h",
-   "tier": 0,
-   "chips": [],
-   "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years…",
-   "why": ""
   },
   {
    "group": "cyber",
@@ -82,25 +100,6 @@
    ],
    "summary": "A previously obscure cybercriminal outfit has claimed 365 victims in just ninety days, signalling a sharp escalation in the pace of AI-powered ransomware attacks. The group, which operates under the name n0n, says it uses autonomous AI agents to scan for vulnerabilities, build attack tools, and sus…",
    "why": "Shows who the active gangs are hitting this week. Check whether a vendor or partner of yours is on the list."
-  },
-  {
-   "group": "ai",
-   "sub": "",
-   "n_sources": 3,
-   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-   "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-   "source": "The Verge AI",
-   "also": [
-    "TechCrunch AI",
-    "ET Startups"
-   ],
-   "age": "2h",
-   "tier": 3,
-   "chips": [
-    "Frontier AI"
-   ],
-   "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and…",
-   "why": "A shift at the frontier of AI that will show up in the tools your company uses."
   }
  ],
  "sections": [
@@ -118,6 +117,19 @@
     "Privacy & law"
    ],
    "items": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+     "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+     "source": "The Hacker News",
+     "also": [],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into…"
+    },
     {
      "group": "cyber",
      "sub": "Threats",
@@ -159,27 +171,12 @@
      "url": "https://therecord.media/cyberattack-college-board-ai",
      "source": "The Record",
      "also": [],
-     "age": "48m",
+     "age": "54m",
      "tier": 2,
      "chips": [
       "Breach"
      ],
      "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”"
-    },
-    {
-     "group": "cyber",
-     "sub": "Threats",
-     "n_sources": 1,
-     "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
-     "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
-     "source": "The Record",
-     "also": [],
-     "age": "1h",
-     "tier": 2,
-     "chips": [
-      "Breach"
-     ],
-     "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown."
     },
     {
      "group": "cyber",
@@ -211,21 +208,6 @@
       "Ransomware"
      ],
      "summary": "myrealdata.in Real Time Data Services Pvt Ltd (RTDS) is an Indian IT group founded in 2010 and headquartered in Gurugram, Haryana, providing cloud hosting, cybersecurity and cloud telephony worldwide. Led by co-founder and MD Vinay…"
-    },
-    {
-     "group": "cyber",
-     "sub": "Exploits & zero-days",
-     "n_sources": 1,
-     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-     "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-     "source": "CISA Alerts (KEV)",
-     "also": [],
-     "age": "3d",
-     "tier": 1,
-     "chips": [
-      "Exploited"
-     ],
-     "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect…"
     },
     {
      "group": "cyber",
@@ -333,16 +315,31 @@
      "group": "cyber",
      "sub": "Threats",
      "n_sources": 1,
-     "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
-     "url": "https://therecord.media/russia-post-cyberattack-sentencing",
+     "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+     "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
      "source": "The Record",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown."
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "1Password says hacker breached employee GitHub account and stole limited customer data",
+     "url": "https://www.cybersecuritydive.com/news/1password-hacker-breached-employee-github-account/875855",
+     "source": "Cybersecurity Dive",
      "also": [],
      "age": "2h",
      "tier": 2,
      "chips": [
       "Breach"
      ],
-     "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal…"
+     "summary": "The password management company confirms that source code was compromised, but says customer vaults are secure."
     },
     {
      "group": "cyber",
@@ -358,21 +355,6 @@
       "Breach"
      ],
      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline."
-    },
-    {
-     "group": "cyber",
-     "sub": "Threats",
-     "n_sources": 1,
-     "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-     "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-     "source": "The Hacker News",
-     "also": [],
-     "age": "5h",
-     "tier": 1,
-     "chips": [
-      "Critical"
-     ],
-     "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on…"
     },
     {
      "group": "cyber",
@@ -483,7 +465,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQVg2QS00ZmNXbmtpRHFiTmllTkVFQjc5d1lHU1Vmc2FXdktXTkcxM2ZJeC1Bd2p1R1FBalFTTVdnOE1oYi1mUzZOZnBCWWd0WEYtY1NQQ1NnNkxSQUtSQ0RlcGZ1bVFwcjduQldJZWVYWUZudjZkaUlYaTRVY1oxRTFYcVhBSnVERFRXZkZNVmlra1JRTGFzZ2FsUkxzbWpEMjlCcDVFeTVSSmtZSDhsZTcwZEUwODdNVm9nY1BFRHQ3emV3bGlaUE9MbXZPNThTTVHSAdcBQVVfeXFMUFBlSHZJYU9RRDZsN043TXJUWjN5NXBuQmVhVW9mLWFSSEEyT0dyOWw5M1BCWktFa2syRzJ3d25BcFA1blpKLVFGeVJENE5EeTE4OTAxTTZCS3dkUkk1b1pwYmhtQnlDZHZIM0VCYXFvVmFzSW03Z1c3eWNFZFVhcmNoWkRabTR0RXhkSG90ZFpRUUVjalJNMVhnRG1uamJNLUxYYnJCN3M3VmRYU1J3ZDFsWkROYzk4UmljX0lfZ3Y0LVhzR1g0aWNURHJfWHZQQmlXWGM2RDg?oc=5",
      "source": "DPDP & data protection",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 0,
      "chips": [],
      "summary": "Lending to medium enterprises rose 30.1 per cent, while credit to micro and small enterprises grew 21.3 per cent; overall non-food bank credit expanded 19.3…"
@@ -528,6 +510,24 @@
     {
      "group": "ai",
      "sub": "",
+     "n_sources": 3,
+     "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+     "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+     "source": "The Verge AI",
+     "also": [
+      "TechCrunch AI",
+      "ET Startups"
+     ],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the…"
+    },
+    {
+     "group": "ai",
+     "sub": "",
      "n_sources": 1,
      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
@@ -539,7 +539,9 @@
       "Frontier AI"
      ],
      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
-    },
+    }
+   ],
+   "more": [
     {
      "group": "ai",
      "sub": "",
@@ -554,9 +556,7 @@
       "Frontier AI"
      ],
      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware."
-    }
-   ],
-   "more": [
+    },
     {
      "group": "ai",
      "sub": "",
@@ -595,7 +595,7 @@
      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
      "source": "TechCrunch AI",
      "also": [],
-     "age": "49m",
+     "age": "55m",
      "tier": 0,
      "chips": [],
      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
@@ -625,19 +625,6 @@
      "tier": 0,
      "chips": [],
      "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer."
-    },
-    {
-     "group": "ai",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Greater Zurich: A frontier lab for physical AI",
-     "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
-     "source": "MIT Technology Review AI",
-     "also": [],
-     "age": "4h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging…"
     }
    ]
   },
@@ -655,7 +642,7 @@
      "url": "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc",
      "source": "MediaNama",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "India"
@@ -751,7 +738,7 @@
      "url": "https://www.thehindu.com/news/national/kerala/k-sudhakaran-attends-parliament-says-nobody-can-stop-him-from-attending-session/article71761425.ece",
      "source": "The Hindu",
      "also": [],
-     "age": "45m",
+     "age": "51m",
      "tier": 3,
      "chips": [
       "National"
@@ -898,7 +885,7 @@
      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
      "source": "MIT Technology Review",
      "also": [],
-     "age": "53m",
+     "age": "59m",
      "tier": 0,
      "chips": [],
      "summary": "A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this…"
@@ -995,7 +982,7 @@
      "also": [
       "Energy & Fed"
      ],
-     "age": "6h",
+     "age": "7h",
      "tier": 3,
      "chips": [
       "Markets",
@@ -1188,7 +1175,7 @@
      "url": "https://economictimes.indiatimes.com/tech/technology/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising/articleshow/136288248.cms",
      "source": "ET Startups",
      "also": [],
-     "age": "8h",
+     "age": "9h",
      "tier": 3,
      "chips": [
       "Funding"
@@ -1262,7 +1249,7 @@
      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
      "source": "CNBC",
      "also": [],
-     "age": "43m",
+     "age": "49m",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1311,7 +1298,7 @@
      "also": [
       "Energy & Fed"
      ],
-     "age": "4h",
+     "age": "5h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1526,7 +1513,7 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWTlGZFdTdjNPc1hRVE5VbEt3U01SN21ZZkZtVzc3VGs3NnhhVDBMVnJMb1Z2T2tSdkRVbWRDOWE3Z1NjYnRIUzFXNGFScTVESjhiaGJqNkpjYWdTZi1LM3FEenU5dVA5Q1Ztc1VvblhaN3BReUpTd0t5MG03dEZHWEQ0eERfM3BRRXp0WkpYQmV6WXhBZWltMU5ubVNubWNJYTQtaVBaUGVfdHdOSzlkZnBDOTdZcDdW?oc=5",
      "source": "NASA & Artemis watch",
      "also": [],
-     "age": "50m",
+     "age": "56m",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1612,7 +1599,7 @@
      "url": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes",
      "source": "Defense News",
      "also": [],
-     "age": "39m",
+     "age": "46m",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1722,7 +1709,31 @@
   ],
   [
    "label",
-   "Number two."
+   "Number two. Heads up, this one's urgent."
+  ],
+  [
+   "head",
+   "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials."
+  ],
+  [
+   "body",
+   "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login."
+  ],
+  [
+   "label",
+   "Number three. Heads up, this one's urgent."
+  ],
+  [
+   "head",
+   "CISA Adds Three Known Exploited Vulnerabilities to Catalog."
+  ],
+  [
+   "body",
+   "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation."
+  ],
+  [
+   "label",
+   "Number four."
   ],
   [
    "head",
@@ -1734,19 +1745,7 @@
   ],
   [
    "label",
-   "Number three."
-  ],
-  [
-   "head",
-   "Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle."
-  ],
-  [
-   "body",
-   "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look."
-  ],
-  [
-   "label",
-   "Number four."
+   "Number five."
   ],
   [
    "head",
@@ -1758,14 +1757,6 @@
   ],
   [
    "label",
-   "Number five."
-  ],
-  [
-   "head",
-   "Apple’s improving Siri AI responses through licensing deals with several news publishers."
-  ],
-  [
-   "label",
    "That's the must reads. Now, the rest of the day, section by section."
   ],
   [
@@ -1774,7 +1765,15 @@
   ],
   [
    "head",
-   "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos."
+   "Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle."
+  ],
+  [
+   "body",
+   "A job interview, a payment email, a software update."
+  ],
+  [
+   "head",
+   "Also, 'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos."
   ],
   [
    "body",
@@ -1782,19 +1781,11 @@
   ],
   [
    "head",
-   "Also, easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported."
+   "Next, easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported."
   ],
   [
    "head",
-   "Next, College Board says ‘sophisticated AI tools’ used to breach user accounts."
-  ],
-  [
-   "body",
-   "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”"
-  ],
-  [
-   "head",
-   "And, Kazakh education platform has 2nd cyberattack, this time aimed at students."
+   "And, College Board says ‘sophisticated AI tools’ used to breach user accounts."
   ],
   [
    "head",
@@ -1806,15 +1797,11 @@
   ],
   [
    "head",
-   "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier."
+   "Apple’s improving Siri AI responses through licensing deals with several news publishers."
   ],
   [
    "head",
-   "Also, OpenAI says Apple is trying to crush its hardware ambitions."
-  ],
-  [
-   "body",
-   "The former AI partners are trading accusations as they prepare to compete in hardware."
+   "Also, Anthropic delays its next AI model as Amodei calls for laws to slow the frontier."
   ],
   [
    "label",
@@ -1952,30 +1939,30 @@
   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
+  "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+  "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+  "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+  "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
-  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5",
-  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
   null,
   null,
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
   "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
   "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
   "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
   "https://therecord.media/cyberattack-college-board-ai",
-  "https://therecord.media/cyberattack-college-board-ai",
-  "https://therecord.media/kazakhstan-bilimclass-second-breach",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkJJN1NMMWlpQ0tlaUZuNEtoenJYV24wcjl0cWpmQVc3RmtTeFpSV0F4YVBHRm00empObFhBLTBZcy1aZmtjNlNiVUF2aWNwaWRVWTEtLWVCQ3JwSENjbFlxUzJ6TEtxXy1DdVAtdG5oNENFNUdGUXZ2X2xDQ215djV3OEZlMkI0Mmc?oc=5",
   null,
+  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
   "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
-  "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
-  "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
   null,
   "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc",
   "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
@@ -2009,12 +1996,12 @@
   "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks",
   null
  ],
- "script": "Hey boss, burning the midnight oil? Here's your news for the day.\nIt's Monday, 30 November. I went through 1092 articles from 77 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's urgent.\nHackers exploit critical WordPress WP Rocket flaw to breach sites.\nHackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.\nNumber two.\nKnow the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe.\nCERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards.\nNumber three.\nWeekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle.\nA job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look.\nNumber four.\nNew Ransomware Gang Racks Up 365 Victims In Three Months Using AI Agents To Breach Financial Giants.\nA previously obscure cybercriminal outfit has claimed 365 victims in just ninety days, signalling a sharp escalation in the pace of AI-powered ransomware attacks.\nNumber five.\nApple’s improving Siri AI responses through licensing deals with several news publishers.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\n'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos.\nAttackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.\nAlso, easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported.\nNext, College Board says ‘sophisticated AI tools’ used to breach user accounts.\nThe nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”\nAnd, Kazakh education platform has 2nd cyberattack, this time aimed at students.\nAnd finally, Ransomware Suspected in Reykjavík City Cyberattack.\nNext up, AI and AI security.\nAnthropic delays its next AI model as Amodei calls for laws to slow the frontier.\nAlso, OpenAI says Apple is trying to crush its hardware ambitions.\nThe former AI partners are trading accusations as they prepare to compete in hardware.\nMoving on, India.\nDelhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC.\nAlso, Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies.\nAnd finally, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection.\nThe board also confirmed the minutes of its September 17 meeting.\nOver to tech and chips.\nMicrosoft keeps Agent Framework offline after malware mess.\nCredential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access\nAlso, People report Claude sabotages any ML-related projects/tasks.\nAnd finally, UKs Burnham warns AI could outpace human control, calls for global action.\nTurning to Indian stocks, IPOs and startups.\nNifty reclaims 26,000 as foreign buying fuels November rally.\nAlso, Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint.\nIn November, the Indian rupee achieved its best monthly performance in eight years due to foreign investments.\nAnd finally, Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace.\nAnd now, global and US markets.\nNvidia strengthens AI chip export controls as Jensen Huang heads to Congress.\nNvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.\nAlso, U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus.\nAnd finally, Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving.\nNow, space.\nIndian Startup Astrobase Raises 700 Crore rupees To Build SpaceX-Style Reusable Rockets.\nAlso, Hubble Studies Galaxy Similar to Milky Way.\nAnd finally, Ripples in space-time detected by NASA spacecraft could reveal alien worlds.\nLISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.\nNext up, world and defence.\nWill Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?\nPakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.\nAlso, Are Yemen’s warring parties any closer to peace as they trade attacks?\nDespite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.\nAnd finally, Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks.\nThat's the lot for today, boss. Stay sharp out there.",
+ "script": "Hey boss, burning the midnight oil? Here's your news for the day.\nIt's Monday, 30 November. I went through 1092 articles from 77 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's urgent.\nHackers exploit critical WordPress WP Rocket flaw to breach sites.\nHackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.\nNumber two. Heads up, this one's urgent.\nCritical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials.\nA critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login.\nNumber three. Heads up, this one's urgent.\nCISA Adds Three Known Exploited Vulnerabilities to Catalog.\nCISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.\nNumber four.\nKnow the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe.\nCERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards.\nNumber five.\nNew Ransomware Gang Racks Up 365 Victims In Three Months Using AI Agents To Breach Financial Giants.\nA previously obscure cybercriminal outfit has claimed 365 victims in just ninety days, signalling a sharp escalation in the pace of AI-powered ransomware attacks.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nWeekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle.\nA job interview, a payment email, a software update.\nAlso, 'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos.\nAttackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.\nNext, easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported.\nAnd, College Board says ‘sophisticated AI tools’ used to breach user accounts.\nAnd finally, Ransomware Suspected in Reykjavík City Cyberattack.\nNext up, AI and AI security.\nApple’s improving Siri AI responses through licensing deals with several news publishers.\nAlso, Anthropic delays its next AI model as Amodei calls for laws to slow the frontier.\nMoving on, India.\nDelhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC.\nAlso, Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies.\nAnd finally, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection.\nThe board also confirmed the minutes of its September 17 meeting.\nOver to tech and chips.\nMicrosoft keeps Agent Framework offline after malware mess.\nCredential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access\nAlso, People report Claude sabotages any ML-related projects/tasks.\nAnd finally, UKs Burnham warns AI could outpace human control, calls for global action.\nTurning to Indian stocks, IPOs and startups.\nNifty reclaims 26,000 as foreign buying fuels November rally.\nAlso, Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint.\nIn November, the Indian rupee achieved its best monthly performance in eight years due to foreign investments.\nAnd finally, Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace.\nAnd now, global and US markets.\nNvidia strengthens AI chip export controls as Jensen Huang heads to Congress.\nNvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.\nAlso, U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus.\nAnd finally, Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving.\nNow, space.\nIndian Startup Astrobase Raises 700 Crore rupees To Build SpaceX-Style Reusable Rockets.\nAlso, Hubble Studies Galaxy Similar to Milky Way.\nAnd finally, Ripples in space-time detected by NASA spacecraft could reveal alien worlds.\nLISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.\nNext up, world and defence.\nWill Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?\nPakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.\nAlso, Are Yemen’s warring parties any closer to peace as they trade attacks?\nDespite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.\nAnd finally, Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks.\nThat's the lot for today, boss. Stay sharp out there.",
  "audio": {
   "file": "audio/2026-11-30.mp3",
-  "seconds": 320,
+  "seconds": 326,
   "voice": "en-US-AvaMultilingualNeural",
-  "hash": "26c184db5c21",
+  "hash": "0d8ce0eaf245",
   "marks": [
    [
     0.0,
@@ -2026,154 +2013,154 @@
    ],
    [
     35.47,
+    "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+   ],
+   [
+    55.08,
+    "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+   ],
+   [
+    70.78,
     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5"
    ],
    [
-    55.39,
-    "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
-   ],
-   [
-    70.94,
+    90.7,
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5"
    ],
    [
-    90.67,
-    "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
-   ],
-   [
-    98.06,
+    110.42,
     null
    ],
    [
-    105.24,
+    117.6,
+    "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+   ],
+   [
+    127.34,
     "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
    ],
    [
-    119.76,
+    142.56,
     "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
    ],
    [
-    127.1,
+    149.64,
     "https://therecord.media/cyberattack-college-board-ai"
    ],
    [
-    139.78,
-    "https://therecord.media/kazakhstan-bilimclass-second-breach"
-   ],
-   [
-    144.77,
+    154.08,
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkJJN1NMMWlpQ0tlaUZuNEtoenJYV24wcjl0cWpmQVc3RmtTeFpSV0F4YVBHRm00empObFhBLTBZcy1aZmtjNlNiVUF2aWNwaWRVWTEtLWVCQ3JwSENjbFlxUzJ6TEtxXy1DdVAtdG5oNENFNUdGUXZ2X2xDQ215djV3OEZlMkI0Mmc?oc=5"
    ],
    [
-    148.85,
+    158.16,
     null
    ],
    [
-    151.42,
+    160.73,
+    "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+   ],
+   [
+    166.25,
     "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier"
    ],
    [
-    156.43,
-    "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions"
-   ],
-   [
-    166.37,
+    172.13,
     null
    ],
    [
-    168.24,
+    174.0,
     "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc"
    ],
    [
-    174.19,
+    179.95,
     "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html"
    ],
    [
-    181.87,
+    187.63,
     "https://www.ndtv.com/business-news/tata-sons-tata-trusts-noel-tata-tata-sons-board-backs-listing-plan-despite-noel-tatas-objection-12397640"
    ],
    [
-    191.02,
+    196.78,
     null
    ],
    [
-    192.89,
+    198.65,
     "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365"
    ],
    [
-    204.07,
+    209.83,
     "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people"
    ],
    [
-    209.18,
+    214.94,
     "https://www.livemint.com/technology/uks-burnham-warns-ai-could-outpace-human-control-calls-for-global-action-11796051582314.html"
    ],
    [
-    214.51,
+    220.27,
     null
    ],
    [
-    217.7,
+    223.46,
     "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html"
    ],
    [
-    221.9,
+    227.66,
     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms"
    ],
    [
-    233.98,
+    239.74,
     "https://www.business-standard.com/markets/news/tata-group-stocks-rise-ahead-of-board-meeting-as-ipo-buzz-gathers-pace-126113001066_1.html"
    ],
    [
-    238.97,
+    244.73,
     null
    ],
    [
-    241.3,
+    247.06,
     "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
    ],
    [
-    252.34,
+    258.1,
     "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main"
    ],
    [
-    257.47,
+    263.23,
     "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
    ],
    [
-    263.18,
+    268.94,
     null
    ],
    [
-    265.06,
+    270.82,
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVBRQkNnc0hYemh2RF9Kb09xVk5pYzA4Z21HRWtyZnRTMVdDcXg2bXpxanVQN002Zl9TckVBUzJRX0t2NHE4d3IzVnBOeFhuWWtfSUxoYy03bVhRZlZ4cDhIRHRGbUNFdGFjZE5MU0dDUlF4eDhkbl9uV2ZtQThObW1CNHJTbjRvMmZhYWZFazVWWExIV2pIdU56WTVhZFpBYmxGQ3JmQzYyQnZP?oc=5"
    ],
    [
-    271.46,
+    277.22,
     "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way"
    ],
    [
-    274.8,
+    280.56,
     "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds"
    ],
    [
-    287.38,
+    293.14,
     null
    ],
    [
-    289.92,
+    295.68,
     "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss"
    ],
    [
-    300.6,
+    306.36,
     "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss"
    ],
    [
-    311.21,
+    316.97,
     "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks"
    ],
    [
-    316.73,
+    322.49,
     null
    ]
   ]

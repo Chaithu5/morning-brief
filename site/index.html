@@ -63,9 +63,6 @@
     box-shadow: inset 0 0 0 1px var(--line); }
   .stat b { display: block; font-size: 26px; line-height: 1.05; font-variant-numeric: tabular-nums; color: var(--glow); }
   .stat span { font-size: 12px; color: var(--hint); }
-  .swipe { display: flex; align-items: center; gap: 8px; margin: 14px 4px 18px; font-size: 13px; color: var(--hint); }
-  .swipe b { display: inline-block; animation: nudge 1.6s ease-in-out infinite; }
-  @keyframes nudge { 50% { transform: translateX(7px); } }
   .sec-head { display: flex; align-items: center; gap: 10px; margin: 4px 4px 14px; }
   .sec-head .bar { width: 5px; height: 26px; border-radius: 4px; background: var(--c); box-shadow: 0 0 18px var(--c); }
   .sec-head h2 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
@@ -124,10 +121,9 @@
   .caught { margin: 4px 4px 14px; padding: 10px 14px; border-radius: 12px; font-size: 13.5px; font-weight: 650; color: #34d399;
     background: color-mix(in srgb, #34d399 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #34d399 40%, transparent); }
   /* the day's mix: one segment per section, tap to jump */
-  .pulse { display: flex; gap: 3px; height: 12px; margin: 16px 4px 4px; }
+  .pulse { display: flex; gap: 3px; height: 12px; margin: 16px 4px 18px; }
   .pulse i { flex: var(--n) 1 0; min-width: 6px; border-radius: 6px; background: var(--c); cursor: pointer; transform-origin: bottom; animation: grow .8s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--k) * 70ms); }
   @keyframes grow { from { transform: scaleY(.1); opacity: 0; } to { transform: none; opacity: .95; } }
-  .pulse-cap { margin: 0 4px 6px; font-size: 11.5px; color: var(--hint); letter-spacing: .04em; }
   .chip.new { --cc: #34d399; animation: blink 2.2s ease-in-out infinite; }
   @keyframes blink { 50% { opacity: .55; } }
   .fav { width: 14px; height: 14px; border-radius: 4px; vertical-align: -2px; margin-right: 6px; }
@@ -144,6 +140,29 @@
   .panel:not(.seen) .reveal { opacity: 0; }
   .panel.seen .reveal { animation: rise .55s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i, 0) * 55ms); }
   @keyframes rise { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
+  /* desktop / wide windows: use the room. Below 900px nothing here applies, so the phone layout is unchanged. */
+  @media (min-width: 900px) {
+    #app { max-width: 1240px; }
+    .top, nav { padding-left: 28px; padding-right: 28px; }
+    .brand { font-size: 13px; } .tabs button { font-size: 15px; padding: 9px 15px; }
+    .panel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; grid-auto-rows: max-content; align-content: start; padding: 26px 28px 56px; }
+    .panel > .hero, .panel > .sec-head, .panel > .subtabs, .panel > h3.sub, .panel > .caught, .panel > .arch, .panel > .empty,
+    .panel > .morebtn, .panel > .more { grid-column: 1 / -1; }
+    .panel > .more.open { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; }
+    .subtabs { margin: 0 -28px 14px; padding: 10px 28px 12px; }
+    .hero h1 { font-size: 42px; } .hero p { font-size: 16px; max-width: 760px; }
+    .stats { max-width: 760px; } .stat b { font-size: 32px; }
+    .pulse { height: 14px; max-width: 760px; }
+    .sec-head h2 { font-size: 26px; }
+    .card { padding: 18px 20px 16px 22px; margin-bottom: 18px; } .title { font-size: 18px; } .summary { font-size: 15.5px; }
+    .card:hover, .row:hover { transform: translateY(-2px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--rail) 55%, var(--line)), 0 8px 24px rgba(0,0,0,.28); }
+    .card, .row { cursor: pointer; }
+  }
+  @media (min-width: 1500px) {
+    #app { max-width: 1480px; }
+    .panel { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .panel > .more.open { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
   @media (prefers-reduced-motion: reduce) {
     *, body::before { animation: none !important; transition: none !important; }
     .panel:not(.seen) .reveal { opacity: 1; }
@@ -278,9 +297,7 @@
       const seg = el("i"); seg.style.setProperty("--n", s.items.length); seg.style.setProperty("--c", s.color); seg.style.setProperty("--k", k);
       seg.title = labelOf(s) + " \u00b7 " + s.items.length; seg.addEventListener("click", () => goto(k)); pulse.appendChild(seg);
     });
-    hero.appendChild(pulse); hero.appendChild(el("div", "pulse-cap", "Today's mix \u00b7 tap a colour to jump"));
-    const sw = el("div", "swipe"); sw.appendChild(el("b", null, "\u2192")); sw.appendChild(el("span", null, "Swipe left for " + (secs[1] ? labelOf(secs[1]) : "more") + ", " + (secs[2] ? labelOf(secs[2]) : "") + "\u2026"));
-    hero.appendChild(sw);
+    hero.appendChild(pulse);
     p.appendChild(hero);
     const caught = el("div", "caught", "\u2713 Must-reads done. The rest is optional."); caught.id = "caught"; caught.hidden = true; p.appendChild(caught);
   }

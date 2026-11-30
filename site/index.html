@@ -69,7 +69,8 @@
   .sec-head .bar { width: 5px; height: 26px; border-radius: 4px; background: var(--c); box-shadow: 0 0 18px var(--c); }
   .sec-head h2 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
   .sec-head span { margin-left: auto; color: var(--hint); font-size: 13px; }
-  h3.sub { margin: 22px 4px 10px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--hint); }
+  h3.sub { margin: 20px 4px 10px; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--hint); }
+  h3.sub:first-child { margin-top: 4px; }
 
   /* cards: left rail = urgency colour, else the section colour */
   .card { position: relative; display: block; overflow: hidden; text-decoration: none; color: inherit; margin-bottom: 11px; padding: 14px 15px 13px 17px;
@@ -142,7 +143,7 @@
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
   const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#");
   const RED = "#ef4444", AMBER = "#f59e0b", TOP_COLOR = "#38bdf8";
-  const SHORT = { threats: "Threats", vulns: "Vulns", secops: "Research", ai: "AI", india: "India", tech: "Tech", stocks: "Stocks", economy: "Markets", space: "Space", world: "World" };
+  const SHORT = { cyber: "Cyber", ai: "AI", india: "India", tech: "Tech", stocks: "Stocks", economy: "Markets", space: "Space", world: "World" };
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const pager = $("pager"), tabs = $("tabs"), ind = $("ind"), nav = $("nav");
 
@@ -204,9 +205,9 @@
     if (sec.id === "top") {
       const hero = el("div", "hero reveal"); hero.style.setProperty("--i", i++);
       hero.appendChild(el("h1", null, data.label));
-      hero.appendChild(el("p", null, "Your briefing, filtered from " + data.stats.scanned + " articles."));
+      hero.appendChild(el("p", null, "Filtered from " + data.stats.scanned + " articles across " + data.stats.sources + " trusted sources."));
       const st = el("div", "stats");
-      [[data.stats.must_read, "must-read"], [data.stats.stories, "stories"], [data.stats.scanned, "scanned"]].forEach(([n, l]) => {
+      [[data.stats.must_read, "must-read"], [data.stats.stories, "stories"], [data.stats.minutes || Math.round(data.stats.stories / 2), "min read"]].forEach(([n, l]) => {
         const box = el("div", "stat"); const b = el("b", null, "0"); box.appendChild(b); box.appendChild(el("span", null, l)); st.appendChild(box); b.dataset.to = n;
       });
       hero.appendChild(st);
@@ -220,16 +221,21 @@
     } else {
       const h = el("div", "sec-head reveal"); h.style.setProperty("--i", i++);
       h.appendChild(el("div", "bar")); h.appendChild(el("h2", null, sec.label.replace(/^(.)(.*)$/, (m, a, b) => a + b.toLowerCase()).replace(/\bai\b/gi, "AI").replace(/\bus\b/gi, "US").replace(/\bipos\b/gi, "IPOs")));
-      h.appendChild(el("span", null, sec.items.length + sec.more.length + " stories"));
+      h.appendChild(el("span", null, sec.items.length + " stories"));
       p.appendChild(h);
-      sec.items.forEach((it) => p.appendChild(card(it, sec.color, 0, i++)));
+      let lastSub = null;
+      sec.items.forEach((it) => {
+        if (it.sub && it.sub !== lastSub) { const sh = el("h3", "sub reveal", it.sub); sh.style.setProperty("--i", i++); sh.style.color = sec.color; p.appendChild(sh); }
+        lastSub = it.sub;
+        p.appendChild(card(it, sec.color, 0, i++));
+      });
       if (sec.more.length) {
         const list = el("div", "more");
         sec.more.forEach((it, k) => list.appendChild(row(it, sec.color, k)));
-        const btn = el("button", "morebtn reveal", "Show " + sec.more.length + " more"); btn.type = "button"; btn.style.setProperty("--i", i++);
+        const btn = el("button", "morebtn reveal", "Beyond today's briefing (" + sec.more.length + ")"); btn.type = "button"; btn.style.setProperty("--i", i++);
         btn.addEventListener("click", () => {
           const on = list.classList.toggle("open"); haptic();
-          btn.textContent = on ? "Show less" : "Show " + sec.more.length + " more";
+          btn.textContent = on ? "Hide extras" : "Beyond today's briefing (" + sec.more.length + ")";
         });
         p.appendChild(btn); p.appendChild(list);
       }
@@ -285,7 +291,7 @@
       const b = el("button", null, null); b.type = "button"; b.setAttribute("role", "tab");
       const dot = el("i"); dot.style.setProperty("--c", s.color);
       b.appendChild(dot); b.appendChild(document.createTextNode(labelOf(s)));
-      if (s.id !== "top") b.appendChild(el("small", null, s.items.length + s.more.length));
+      if (s.id !== "top") b.appendChild(el("small", null, s.items.length));
       b.addEventListener("click", () => goto(i));
       tabs.appendChild(b); tabEls.push(b);
       const p = buildPanel(s, i); pager.appendChild(p); panels.push(p);

@@ -22,6 +22,8 @@ _WORD_RE = re.compile(r"[a-z0-9]+")
 _CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}", re.I)
 _STOP = {"the", "a", "an", "of", "to", "in", "on", "for", "and", "is", "as", "at", "by", "with", "from", "how", "why", "what"}
 NO_TIER = 9
+_RELEASE_NOTE = re.compile(r"^[\w\-. ]{1,40}\s+v?\d+\.\d+(\.\d+)*(\s|$)")  # 'sqlite-utils 4.2.2' is a changelog, not news
+_CLICKBAIT = re.compile(r"!|\b(you won'?t believe|shocking|jaw-dropping|here'?s why|must[- ]see|mind-blowing)\b", re.I)
 _CAP_WORD = re.compile(r"\b[A-Z][A-Za-z0-9&'\u2019-]{3,}\b")
 _TOPIC_STOP = {w.lower() for w in (
     "India", "Indian", "Indians", "This", "That", "What", "When", "Why", "How", "After", "Over", "With", "From", "Will", "Says",
@@ -141,6 +143,10 @@ def load_candidates(
         if age_h > (cat.window_hours or window_hours):
             continue
         points, hits = match_signals(f"{r['title']} {r['summary']}", catalog, r["category"])
+        if _CLICKBAIT.search(r["title"]):
+            points -= 4  # trusted outlets rarely shout; when a headline does, it's usually bait
+        if _RELEASE_NOTE.search(r["title"]):
+            points -= 6
         score = score_article(
             base=cat.weight * r["weight"], age_hours=age_h, half_life=cat.half_life_hours, points=points
         )
@@ -249,6 +255,7 @@ def select_digest(stories: list[Story], catalog: Catalog) -> Digest:
     # 2) RADAR: per-category caps, a feed can't fill more than half a category
     radar_pool: list[Story] = []
     topic_n: Counter = Counter()
+    group_n: Counter = Counter()
     for m in must:  # a topic already in MUST READ counts toward its section's share
         for k in topic_keys(m.lead.title):
             topic_n[(catalog.categories[m.lead.category].group, k)] += 1
@@ -263,12 +270,16 @@ def select_digest(stories: list[Story], catalog: Catalog) -> Digest:
         if cat_n[cat] >= cap or src_n[(cat, s.lead.source_id)] >= math.ceil(cap / 2):
             continue
         group = catalog.categories[cat].group
+        gcap = catalog.group_caps.get(group)
+        if gcap is not None and group_n[group] >= gcap:
+            continue  # section budget used up
         keys, tcap = topic_keys(s.lead.title), catalog.categories[cat].topic_cap
         if tcap and any(topic_n[(group, k)] >= tcap for k in keys):
             continue  # topic already has its share of the section; stays available under "more"
         for k in keys:
             topic_n[(group, k)] += 1
         radar_pool.append(s)
+        group_n[group] += 1
         cat_n[cat] += 1
         src_n[(cat, s.lead.source_id)] += 1
         taken.add(id(s))

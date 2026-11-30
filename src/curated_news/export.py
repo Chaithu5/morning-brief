@@ -10,13 +10,14 @@ from curated_news.config import ROOT
 from curated_news.ranking.select import NO_TIER, Digest, Story
 
 SITE_DIR = ROOT / "site"
-MORE_PER_SECTION = 12
+MORE_PER_SECTION = 6
 
 
 def _item(story: Story, now: datetime, catalog: Catalog, summary_len: int = 240) -> dict:
     group = catalog.categories[story.lead.category].group
     return {
         "group": group,
+        "sub": catalog.categories[story.lead.category].sub,
         "n_sources": len(story.sources),
         "title": story.lead.title,
         "url": story.lead.url,
@@ -31,11 +32,12 @@ def _item(story: Story, now: datetime, catalog: Catalog, summary_len: int = 240)
 
 def digest_payload(digest: Digest, catalog: Catalog, when: datetime, now: datetime) -> dict:
     sections = []
+    subs = list(dict.fromkeys(c.sub for c in catalog.categories.values()))
     more_by_group: dict[str, list[Story]] = {}
     for s in digest.more or []:
         more_by_group.setdefault(catalog.categories[s.lead.category].group, []).append(s)
     for group_id, label in catalog.groups.items():
-        top = digest.radar.get(group_id, [])
+        top = sorted(digest.radar.get(group_id, []), key=lambda s: subs.index(catalog.categories[s.lead.category].sub))  # stable: score order kept inside each sub-heading
         more = [s for s in more_by_group.get(group_id, []) if all(s is not t for t in top)]
         if not top and not more:
             continue
@@ -46,6 +48,7 @@ def digest_payload(digest: Digest, catalog: Catalog, when: datetime, now: dateti
             "items": [_item(s, now, catalog) for s in top],
             "more": [_item(s, now, catalog, 160) for s in more[:MORE_PER_SECTION]],
         })
+    n_stories = len(digest.must_read) + sum(len(x["items"]) for x in sections)
     return {
         "version": 1,
         "date": when.date().isoformat(),
@@ -55,7 +58,8 @@ def digest_payload(digest: Digest, catalog: Catalog, when: datetime, now: dateti
             "scanned": digest.scanned_articles,
             "sources": digest.scanned_sources,
             "must_read": len(digest.must_read),
-            "stories": len(digest.must_read) + sum(len(x["items"]) for x in sections),
+            "stories": n_stories,
+            "minutes": max(round(n_stories * 0.5), 1),  # ~30 s per story
         },
         "must_read": [_item(s, now, catalog, 320) for s in digest.must_read],
         "sections": sections,

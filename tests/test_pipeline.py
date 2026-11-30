@@ -304,3 +304,67 @@ def test_prune_keeps_shown_articles(monkeypatch):
     cli.cmd_prune(argparse.Namespace(days=21))
     left = {r[0] for r in conn.execute("SELECT title FROM articles")}
     assert "Old never shown thing" not in left and "Alpha vendor bug actively exploited" in left
+
+
+# ---------------------------------------------------------------- trust, budget, front-page image
+GN_RSS = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>
+<item><title>Rocket test succeeds - Reuters</title><link>https://n/1</link><pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate></item>
+<item><title>SHOCKING rocket news - Random Blog</title><link>https://n/2</link><pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate></item>
+<item><title>No publisher suffix here</title><link>https://n/3</link><pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate></item>
+</channel></rss>"""
+
+
+def test_aggregator_results_only_from_trusted_publishers():
+    from curated_news.catalog import Source
+    from curated_news.ingest.runner import fetch_source
+
+    class Resp:
+        content = GN_RSS
+
+        def raise_for_status(self):
+            pass
+
+    class Client:
+        def get(self, url, headers=None):
+            return Resp()
+
+    src = Source(id="g", name="G", url="https://news.google.com/rss/search?q=x", category="a", trusted_only=True)
+    res = fetch_source(src, Client(), NOW, trusted=("reuters",))
+    assert [a.title for a in res.articles] == ["Rocket test succeeds"]  # unknown outlet and suffix-less items dropped
+    open_src = Source(id="g", name="G", url="https://news.google.com/rss/search?q=x", category="a")
+    assert len(fetch_source(open_src, Client(), NOW).articles) == 3  # filter is opt-in per source
+
+
+def test_clickbait_and_changelog_titles_are_penalised():
+    cat = make_catalog()
+    conn = make_db(cat)
+    add(conn, 1, "s1", "Vendor bug actively exploited")
+    add(conn, 2, "s1", "Vendor bug actively exploited!!!")
+    add(conn, 3, "s1", "sqlite-utils 4.2.2")
+    add(conn, 4, "s1", "Plain headline about things")
+    scores = {c.title: c.score for c in load_candidates(conn, cat, NOW, 36)}
+    assert scores["Vendor bug actively exploited"] > scores["Vendor bug actively exploited!!!"]
+    assert scores["sqlite-utils 4.2.2"] < scores["Plain headline about things"]
+
+
+def test_section_budget_caps_the_briefing():
+    cat = make_catalog(must_read=1, must_read_per_category=1)
+    cat.group_caps = {"other": 3}
+    conn = make_db(cat)
+    for i in range(10):
+        add(conn, i, "s1" if i % 2 else "s2", f"Unique{i} Topic{i} bug actively exploited", hours_old=1)
+    digest = build_digest(conn, cat, NOW, 36)
+    assert sum(len(v) for v in digest.radar.values()) == 3  # budget, not just per-category caps
+    assert digest.more  # the rest is still reachable, just not in the briefing
+
+
+def test_front_page_card_is_portrait_and_fixed_width():
+    import io
+
+    from PIL import Image
+
+    from curated_news.compose.card import render_card
+
+    cat = make_catalog()
+    img = Image.open(io.BytesIO(render_card(_digest_with(cat, 12), NOW, cat)))
+    assert img.width == 1080 and 1.2 <= img.height / img.width <= 1.5  # ~4:5: phone-friendly, not a sliver

@@ -55,7 +55,9 @@ def sync_sources(conn: sqlite3.Connection, catalog: Catalog) -> None:
     conn.commit()
 
 
-def fetch_source(source: Source, client: httpx.Client, now: datetime) -> FeedResult:
+def fetch_source(
+    source: Source, client: httpx.Client, now: datetime, trusted: tuple[str, ...] = ()
+) -> FeedResult:
     result = FeedResult(source)
     try:
         resp = client.get(source.url, headers={"User-Agent": BROWSER_UA} if source.browser_ua else None)
@@ -68,8 +70,13 @@ def fetch_source(source: Source, client: httpx.Client, now: datetime) -> FeedRes
             article = normalize_entry(entry, now)
             if not article:
                 continue
-            if from_google_news and " - " in article.title:  # drop the " - Publisher" suffix
-                article = replace(article, title=article.title.rsplit(" - ", 1)[0])
+            if from_google_news and " - " in article.title:  # split "Title - Publisher"
+                title, publisher = article.title.rsplit(" - ", 1)
+                article = replace(article, title=title, publisher=publisher.strip())
+            if source.trusted_only and from_google_news:
+                publisher = (article.publisher or "").lower()
+                if not any(t in publisher for t in trusted):
+                    continue  # aggregator result from an outlet we don't vouch for
             if source.must_match and not _matches_any(f"{article.title} {article.summary}", source.must_match):
                 continue
             result.articles.append(article)
@@ -83,11 +90,12 @@ def fetch_source(source: Source, client: httpx.Client, now: datetime) -> FeedRes
 def run_ingest(conn: sqlite3.Connection, catalog: Catalog) -> list[FeedResult]:
     sync_sources(conn, catalog)
     sources = [s for s in catalog.sources if s.enabled]
+    trusted = tuple(t.lower() for t in catalog.trusted_publishers)
     now = datetime.now(timezone.utc)
     headers = {"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"}
     with httpx.Client(timeout=TIMEOUT, headers=headers, follow_redirects=True) as client:
         with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
-            results = list(pool.map(lambda s: fetch_source(s, client, now), sources))
+            results = list(pool.map(lambda s: fetch_source(s, client, now, trusted), sources))
 
     for r in results:  # DB writes stay on the main thread
         if r.error:

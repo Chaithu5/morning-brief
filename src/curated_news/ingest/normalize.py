@@ -21,6 +21,7 @@ class Article:
     title: str
     summary: str
     published_at: datetime  # tz-aware UTC
+    publisher: str = ""     # aggregator results only (Google News): the outlet behind the link
 
 
 def canonical_url(url: str) -> str:

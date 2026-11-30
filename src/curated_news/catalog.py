@@ -15,6 +15,7 @@ class Category(BaseModel):
     emoji: str = "\u25aa\ufe0f"
     group: str = "other"                 # which radar block it renders under
     min_score: float = 3.0               # quality bar: below this, never shown
+    sub: str = ""                         # sub-heading inside its section (e.g. Threats / Vulnerabilities)
     topic_cap: int = 0                   # max top-list stories sharing a named topic (0 = off)
     window_hours: float | None = None    # overrides global lookback (slow publishers)
     half_life_hours: float = 18.0        # freshness decay speed
@@ -48,11 +49,14 @@ class Source(BaseModel):
     weight: float = 1.0
     enabled: bool = True
     must_match: list[str] = []      # keep only entries mentioning one of these terms
+    trusted_only: bool = False      # Google News queries: keep only publishers on `trusted_publishers`
     browser_ua: bool = False        # some sites 403 the bot UA, others 403 browser UAs; opt in per source
 
 
 class Catalog(BaseModel):
     groups: dict[str, str] = {}
+    group_caps: dict[str, int] = {}     # max top-list stories per section: keeps the whole briefing ~20 min
+    trusted_publishers: list[str] = []  # allowlist for aggregator (Google News) results
     group_colors: dict[str, str] = {}  # section accent colour (hex) for the image + Mini App
     categories: dict[str, Category]
     signals: list[Signal] = []

@@ -1,10 +1,11 @@
 """Export a digest as JSON for the Mini App (static site: no backend needed)."""
 
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 
-from curated_news.audio import build_segments
+from curated_news.audio import build_voice
 from curated_news.catalog import Catalog
 from curated_news.compose.telegram_html import _ago, _useful_summary
 from curated_news.config import ROOT
@@ -40,6 +41,80 @@ def _item(story: Story, now: datetime, catalog: Catalog, summary_len: int = 240)
         "chips": list(story.reasons[:2]),
         "summary": _useful_summary(story, summary_len),
     }
+
+
+_KEV_TITLE = re.compile(r"^Actively exploited: (.+?) \(CVE-[\d-]+\)$")
+_WHY = (  # first matching signal wins; a second phrasing covers a repeat; written for a security engineer in India, never filler
+    ("Exploited", ("Attackers are using this right now. {check} it is a patch-first item, ahead of anything merely critical.",
+                   "Another flaw already under attack. {check} move it to the top of the patch queue.")),
+    ("Critical", ("Not known to be exploited yet, but flaws this severe usually are within days. Check your exposure before then.",
+                  "Severe enough that exploits tend to follow quickly. Worth confirming whether it touches anything you run.")),
+    ("Supply chain", ("Poisoned packages reach you through the build pipeline, not the perimeter. Worth a look at your lockfiles.",
+                      "Another reminder that dependencies are attack surface. Pinning and review catch most of this.")),
+    ("AI attack", ("Attacks on AI assistants and agents are moving from research papers to real use. Expect it in tools you approve.",
+                   "AI tools are a new way in. The same checks you apply to plugins and integrations apply here.")),
+    ("Ransomware", ("Shows who the active gangs are hitting this week. Check whether a vendor or partner of yours is on the list.",
+                    "How this gang gets in matters more than who it hit: the same tricks work everywhere.")),
+    ("Breach", ("Stolen data fuels the next round of phishing and password stuffing. Check whether your people or vendors are in it.",
+                "Another breach to learn from: how they got in is the part worth reading.")),
+    ("Patch day", ("Another batch for the patch queue. Start with anything internet-facing.",)),
+    ("Regulatory", ("A rule Indian regulated firms will have to act on. Compliance and security teams usually share the work.",)),
+    ("Escalation", ("Escalation here moves oil, shipping and markets, and usually brings state-backed hacking with it.",)),
+    ("Frontier AI", ("A shift at the frontier of AI that will show up in the tools your company uses.",)),
+    ("Funding", ("Shows where startup money is flowing in India right now.",)),
+)
+_WHY_INDIA_RANSOMWARE = "Ransomware is hitting Indian organisations. Check whether any of them are your vendors, customers or group companies."
+_WHY_BY_CATEGORY = {
+    "markets_in": "Sets the tone for Dalal Street today.",
+    "ipo_in": "A listing worth knowing about before the market opens.",
+    "markets_us": "What happened overnight usually decides how Indian markets open.",
+    "economy": "Energy and rates move prices and markets in India too.",
+}
+
+
+def why_it_matters(story: Story, used: set[str] | None = None) -> str:
+    """One Axios-style line on why a must-read matters to the reader. Never repeats a line already in `used`;
+    empty when there's nothing honest left to say."""
+    used = used if used is not None else set()
+    m = _KEV_TITLE.match(story.lead.title)
+    check = f"If you run {m.group(1)}," if m else "If you run the affected product,"
+    options = []
+    if "Ransomware" in story.reasons and "India" in story.reasons:
+        options.append(_WHY_INDIA_RANSOMWARE)
+    for label, lines in _WHY:
+        if label in story.reasons:
+            options += [line.format(check=check) for line in lines]
+            break
+    if "India" in story.reasons and story.lead.category in ("cyber", "india_cyber", "cve", "vendor_patch"):
+        options.append("Directly affects Indian organisations, and often the agencies that oversee them.")
+    options.append(_WHY_BY_CATEGORY.get(story.lead.category, ""))
+    line = next((o for o in options if o and o not in used), "")
+    used.add(line)
+    return line
+
+
+def threat_level(digest: Digest) -> dict:
+    """One honest line for the top of the page, counted from what the briefing actually shows."""
+    seen, exploited, critical, ransom = set(), 0, 0, 0
+    for s, _, _ in digest.shown():
+        if s.lead.url in seen:
+            continue
+        seen.add(s.lead.url)
+        if "Exploited" in s.reasons:
+            exploited += 1
+        elif s.tier == 1:
+            critical += 1
+        if "Ransomware" in s.reasons:
+            ransom += 1
+    plural = lambda n, word: f"{n} {word}" + ("" if n == 1 else "s")
+    parts = [p for n, p in (
+        (exploited, plural(exploited, "actively exploited flaw")),
+        (critical, plural(critical, "critical bug")),
+        (ransom, plural(ransom, "ransomware claim")),
+    ) if n][:2]  # a glance, not a report
+    level = "Severe" if exploited >= 3 else "Elevated" if exploited or critical >= 2 else "Guarded"
+    text = ", ".join(parts[:-1]) + (" and " if len(parts) > 1 else "") + parts[-1] if parts else "No exploited or critical flaws in today\u2019s news"
+    return {"level": level, "text": text, "exploited": exploited, "critical": critical}
 
 
 def _sub_rank(sub: str, catalog: Catalog) -> int:
@@ -82,6 +157,7 @@ def digest_payload(digest: Digest, catalog: Catalog, when: datetime, now: dateti
             "more": extras,
         })
     n_stories = len(digest.must_read) + sum(len(x["items"]) for x in sections)
+    used: set[str] = set()
     payload = {
         "version": 1,
         "owner": owner,
@@ -95,12 +171,14 @@ def digest_payload(digest: Digest, catalog: Catalog, when: datetime, now: dateti
             "stories": n_stories,
             "minutes": max(round(n_stories * 0.5), 1),  # ~30 s per story
         },
-        "must_read": [_item(s, now, catalog, 320) for s in digest.must_read],
+        "threat": threat_level(digest),
+        "must_read": [{**_item(s, now, catalog, 320), "why": why_it_matters(s, used)} for s in digest.must_read],
         "sections": sections,
     }
-    segments = build_segments(payload)  # spoken version, 3-5 min; voiced by `curated-news audio`
-    payload["script_segments"] = [[style, text] for style, text in segments]
-    payload["script"] = "\n".join(text for _, text in segments)  # plain text: what the device-voice fallback reads
+    segments = build_voice(payload)  # spoken version, 3-5 min; voiced by `curated-news audio`
+    payload["script_segments"] = [[style, text] for style, text, _ in segments]
+    payload["script_urls"] = [url for _, _, url in segments]  # which story each line is about: the page follows along
+    payload["script"] = "\n".join(text for _, text, _ in segments)  # plain text: what the device-voice fallback reads
     return payload
 
 

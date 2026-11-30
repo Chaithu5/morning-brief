@@ -128,12 +128,13 @@ def _pick(options: list[str], payload: dict, salt: int = 0) -> str:
     return options[(int(digits) + salt) % len(options)]
 
 
-def _compose(payload: dict, address: str, level: tuple) -> list[tuple[str, str]]:
+def _compose(payload: dict, address: str, level: tuple) -> list[tuple[str, str, str | None]]:
+    """(style, text, url of the story the line is about, or None) per spoken line."""
     must_words, cyber_n, cyber_sum, other_n, other_sum = level
     st = payload.get("stats", {})
     day = " ".join(str(payload.get("label", "")).split()[:3])  # "Monday, 30 November"
-    seg: list[tuple[str, str]] = []
-    add = lambda style, text: seg.append((style, " ".join(text.split()))) if text.strip() else None
+    seg: list[tuple[str, str, str | None]] = []
+    add = lambda style, text, url=None: seg.append((style, " ".join(text.split()), url)) if text.strip() else None
 
     add("warm", _pick(_OPENERS[_period(payload)], payload).format(a=address))
     add("head", f"It's {day}. I went through {st.get('scanned', 'hundreds of')} articles from {st.get('sources', 'many')} trusted sources, "
@@ -143,9 +144,9 @@ def _compose(payload: dict, address: str, level: tuple) -> list[tuple[str, str]]
         n = len(must)
         add("label", f"Let's start with the {_NUMW[n] if n < len(_NUMW) else n} must reads." if n > 1 else "Let's start with the must read.")
         for k, it in enumerate(must, 1):
-            add("label", f"Number {_NUMW[k] if k < len(_NUMW) else k}." + (" Heads up, this one's urgent." if it.get("tier") == 1 else ""))
-            add("head", _sentence(it["title"]))
-            add("body", _brief(it.get("summary", ""), must_words))
+            add("label", f"Number {_NUMW[k] if k < len(_NUMW) else k}." + (" Heads up, this one's urgent." if it.get("tier") == 1 else ""), it.get("url"))
+            add("head", _sentence(it["title"]), it.get("url"))
+            add("body", _brief(it.get("summary", ""), must_words), it.get("url"))
     add("label", "That's the must reads. Now, the rest of the day, section by section.")
     for si, sec in enumerate(payload.get("sections", [])):
         items = sec.get("items", [])
@@ -158,21 +159,25 @@ def _compose(payload: dict, address: str, level: tuple) -> list[tuple[str, str]]
         for k, it in enumerate(items[:n]):
             last = k == min(n, len(items)) - 1
             lead = "" if k == 0 else ("And finally, " if last and k >= 2 else _ENTRY[min(k, 3) - 1])
-            add("head", lead + _sentence(it["title"]))
+            add("head", lead + _sentence(it["title"]), it.get("url"))
             if k < with_summary:
-                add("body", _brief(it.get("summary", ""), 20 if main else other_sum))
+                add("body", _brief(it.get("summary", ""), 20 if main else other_sum), it.get("url"))
     add("close", _pick(_CLOSERS, payload, 1).format(a=address))
     return seg
 
 
-def build_segments(payload: dict, address: str = ADDRESS) -> list[tuple[str, str]]:
-    """The voiceover as (style, text) lines: always within MAX_WORDS, tightening detail on heavy days."""
-    seg: list[tuple[str, str]] = []
+def build_voice(payload: dict, address: str = ADDRESS) -> list[tuple[str, str, str | None]]:
+    """The voiceover as (style, text, story url) lines: always within MAX_WORDS, tightening detail on heavy days."""
+    seg: list[tuple[str, str, str | None]] = []
     for level in _LEVELS:
         seg = _compose(payload, address or ADDRESS, level)
-        if sum(len(text.split()) for _, text in seg) <= MAX_WORDS:
+        if sum(len(text.split()) for _, text, _ in seg) <= MAX_WORDS:
             break
     return seg
+
+
+def build_segments(payload: dict, address: str = ADDRESS) -> list[tuple[str, str]]:
+    return [(style, text) for style, text, _ in build_voice(payload, address)]
 
 
 def build_script(payload: dict, address: str = ADDRESS) -> str:
@@ -197,8 +202,9 @@ async def _speak(text: str, voice: str, pitch: str, rate: str) -> bytes:
     return bytes(buf)
 
 
-async def _synthesize_segments(segments: list, voice: str, out: Path, styles: dict | None = None) -> float:
-    """Voice every line with its own pitch and pace, then join the MP3 streams (they share one encoding, so they concatenate cleanly)."""
+async def _synthesize_segments(segments: list, voice: str, out: Path, styles: dict | None = None) -> tuple[float, list[float]]:
+    """Voice every line with its own pitch and pace, then join the MP3 streams (they share one encoding, so they concatenate cleanly).
+    Returns the total length and each line's length in seconds."""
     gate = asyncio.Semaphore(4)
 
     async def one(style: str, text: str) -> bytes:
@@ -218,7 +224,19 @@ async def _synthesize_segments(segments: list, voice: str, out: Path, styles: di
     tmp = out.with_suffix(".part")
     tmp.write_bytes(b"".join(parts))
     tmp.replace(out)
-    return out.stat().st_size * 8 / 48_000  # the service streams constant 48 kbps audio
+    seconds = lambda n: n * 8 / 48_000  # the service streams constant 48 kbps audio
+    return seconds(out.stat().st_size), [seconds(len(p)) for p in parts]
+
+
+def _marks(durations: list[float], urls: list) -> list:
+    """[start second, story url or None] whenever the story being read changes: drives the on-screen follow-along."""
+    marks, t, last = [], 0.0, object()
+    for d, url in zip(durations, urls):
+        if url != last:
+            marks.append([round(t, 2), url])
+            last = url
+        t += d
+    return marks
 
 
 def make_audio(site_dir: Path, voice: str = DEFAULT_VOICE, force: bool = False, synth=None) -> dict | None:
@@ -234,16 +252,18 @@ def make_audio(site_dir: Path, voice: str = DEFAULT_VOICE, force: bool = False, 
     date = payload["date"]
     out = site_dir / "audio" / f"{date}.mp3"
     segments = [tuple(s) for s in payload.get("script_segments") or []] or [("body", ln) for ln in script.split("\n") if ln.strip()]
+    urls = payload.get("script_urls") or [None] * len(segments)
     digest = _script_hash(segments, voice)
     current = payload.get("audio") or {}
-    if out.exists() and current.get("hash") == digest and not force:
+    if out.exists() and current.get("hash") == digest and "marks" in current and not force:
         return current  # already voiced this exact script
     out.parent.mkdir(parents=True, exist_ok=True)
     last_error: Exception | None = None
-    seconds = 0.0
+    seconds, durations = 0.0, []
     for attempt in range(3):
         try:
-            seconds = (synth or (lambda t, v, o: asyncio.run(_synthesize_segments(segments, v, o))))(script, voice, out)
+            result = (synth or (lambda t, v, o: asyncio.run(_synthesize_segments(segments, v, o))))(script, voice, out)
+            seconds, durations = result if isinstance(result, tuple) else (result, [])
             last_error = None
             break
         except Exception as exc:  # network blips and rate limits: retry, then give up quietly
@@ -253,7 +273,8 @@ def make_audio(site_dir: Path, voice: str = DEFAULT_VOICE, force: bool = False, 
         raise last_error
     if not seconds:
         seconds = len(script.split()) * SECONDS_PER_WORD
-    info = {"file": f"audio/{date}.mp3", "seconds": round(seconds), "voice": voice, "hash": digest}
+    info = {"file": f"audio/{date}.mp3", "seconds": round(seconds), "voice": voice, "hash": digest,
+            "marks": _marks(durations, urls) if len(durations) == len(segments) else []}
     payload["audio"] = info
     body = json.dumps(payload, ensure_ascii=False, indent=1)
     latest.write_text(body)

@@ -23,6 +23,8 @@ _CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}", re.I)
 _STOP = {"the", "a", "an", "of", "to", "in", "on", "for", "and", "is", "as", "at", "by", "with", "from", "how", "why", "what"}
 NO_TIER = 9
 _RELEASE_NOTE = re.compile(r"^[\w\-. ]{1,40}\s+v?\d+\.\d+(\.\d+)*(\s|$)")  # 'sqlite-utils 4.2.2' is a changelog, not news
+# Newsletters and roundups ("Bug Bytes #242", "[tl;dr sec] #301", "Week in review") mention critical bugs without being one
+_ROUNDUP = re.compile(r"\b(bug bytes|newsletter|week in review|this week in|roundup|round-up|recap)\b|(^|\s)#\d{2,}\b", re.I)
 _CLICKBAIT = re.compile(r"!|\b(you won'?t believe|shocking|jaw-dropping|here'?s why|must[- ]see|mind-blowing)\b", re.I)
 _CAP_WORD = re.compile(r"\b[A-Z][A-Za-z0-9&'\u2019-]{3,}\b")
 _TOPIC_STOP = {w.lower() for w in (
@@ -143,6 +145,8 @@ def load_candidates(
         if age_h > (cat.window_hours or window_hours):
             continue
         points, hits = match_signals(f"{r['title']} {r['summary']}", catalog, r["category"])
+        if _ROUNDUP.search(r["title"]):
+            hits = []  # still eligible on its own merit, but never urgent and never wearing an alarm chip
         if _CLICKBAIT.search(r["title"]):
             points -= 4  # trusted outlets rarely shout; when a headline does, it's usually bait
         if _RELEASE_NOTE.search(r["title"]):

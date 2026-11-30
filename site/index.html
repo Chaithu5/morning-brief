@@ -9,6 +9,7 @@
 <title>Curated News</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2338bdf8'/%3E%3Cpath d='M8 20l5-6 4 4 7-9' fill='none' stroke='%2308111f' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script>
   // Telegram's script only when opened inside Telegram (launch data in the URL, its webview bridge, or its web client's frame).
   window.__tgReady = (() => {
@@ -19,7 +20,11 @@
   })();
 </script>
 <style>
-  /* Inter (SIL OFL, fonts/OFL.txt), self-hosted so opening the briefing makes no request to Google */
+  /* Inter and Newsreader (SIL OFL, fonts/OFL.txt), self-hosted so opening the briefing makes no request to Google */
+  @font-face { font-family: Newsreader; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/newsreader-latin.woff2) format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: Newsreader; font-style: normal; font-weight: 400 700; font-display: swap; src: url(fonts/newsreader-latin-ext.woff2) format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
   @font-face { font-family: Inter; font-style: normal; font-weight: 400 800; font-display: swap; src: url(fonts/inter-latin.woff2) format("woff2");
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
   @font-face { font-family: Inter; font-style: normal; font-weight: 400 800; font-display: swap; src: url(fonts/inter-latin-ext.woff2) format("woff2");
@@ -34,11 +39,13 @@
     --line: color-mix(in srgb, var(--hint) 22%, transparent);
     --red: #ef4444; --amber: #f59e0b;
     --r: 16px; --glow: #38bdf8;
+    --serif: Newsreader, "Iowan Old Style", Charter, Georgia, serif;
     transition: --glow .6s ease;
   }
-  html[data-theme="light"] { --bg: #f3f5fa; --card: #ffffff; --fg: #0f172a; --hint: #5b6b86; --line: rgba(15, 23, 42, .12); color-scheme: light; }
+  /* light = newsprint: warm paper, ink-dark text */
+  html[data-theme="light"] { --bg: #f5f1e8; --card: #fffdf8; --fg: #1c1915; --hint: #6c6558; --line: rgba(40, 32, 20, .13); color-scheme: light; }
   html[data-theme="dark"] { --bg: #0b1120; --card: #151d33; --fg: #eef2f8; --hint: #8896b3; --line: rgba(255, 255, 255, .11); color-scheme: dark; }
-  html[data-theme="light"] body::before { opacity: .45; }
+  html[data-theme="light"] body::before { opacity: .3; }
   html[data-theme="light"] .chip { color: color-mix(in srgb, var(--cc, var(--fg)) 55%, #0f172a); }
   html[data-theme="light"] .eyebrow, html[data-theme="light"] .stat b { color: color-mix(in srgb, var(--glow) 62%, #0f172a); }
   html[data-theme="light"] .chip.hot1 { --cc: #b91c1c; } html[data-theme="light"] .chip.hot2 { --cc: #b45309; } html[data-theme="light"] .chip.new { --cc: #047857; }
@@ -85,7 +92,7 @@
   .dhead { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--hint); font-weight: 600; }
   .dtag { font-size: 10.5px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; padding: 2px 7px; border-radius: 6px; color: #34d399; background: color-mix(in srgb, #34d399 16%, transparent); }
   .dtag.miss { color: #fbbf24; background: color-mix(in srgb, #fbbf24 16%, transparent); } .dtag.view { color: #c4b5fd; background: color-mix(in srgb, #a78bfa 20%, transparent); }
-  .dtitle { margin-top: 4px; font-weight: 650; font-size: 15px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .dtitle { margin-top: 4px; font-family: var(--serif); font-weight: 600; font-size: 16.5px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .dmeta { margin-top: 4px; font-size: 12.5px; color: var(--hint); }
   .results h3.sub { margin-top: 0; }
 
@@ -108,7 +115,7 @@
     padding: 18px 14px calc(36px + env(safe-area-inset-bottom)); }
 
   /* hero */
-  .hero h1 { margin: 2px 4px 0; font-size: 30px; line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
+  .hero h1 { margin: 2px 4px 0; font-family: var(--serif); font-weight: 600; font-size: 35px; line-height: 1.06; letter-spacing: -.018em; text-wrap: balance; }
   .hero p { margin: 6px 4px 0; color: var(--hint); font-size: 14px; }
   .stats { display: flex; gap: 10px; margin: 18px 0 8px; }
   .stat { flex: 1; border-radius: var(--r); padding: 12px 14px; background: color-mix(in srgb, var(--card) 80%, transparent); backdrop-filter: blur(8px);
@@ -119,7 +126,7 @@
   @media (max-width: 359px) { .stats { display: grid; grid-template-columns: 1fr 1fr; } }
   .sec-head { display: flex; align-items: center; gap: 10px; margin: 4px 4px 14px; }
   .sec-head .bar { width: 5px; height: 26px; border-radius: 4px; background: var(--c); box-shadow: 0 0 18px var(--c); }
-  .sec-head h2 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
+  .sec-head h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: -.01em; }
   .sec-head span { margin-left: auto; color: var(--hint); font-size: 13px; }
   h3.sub { margin: 20px 4px 10px; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--hint); }
   h3.sub:first-child { margin-top: 4px; }
@@ -137,9 +144,9 @@
   @keyframes pulse { 50% { filter: brightness(1.6); box-shadow: 0 0 14px var(--rail); } }
   .num { float: left; width: 26px; height: 26px; margin: 1px 11px 0 0; border-radius: 9px; text-align: center; line-height: 26px; font-size: 13px; font-weight: 800;
     color: var(--rail); background: color-mix(in srgb, var(--rail) 18%, transparent); }
-  .title { font-weight: 650; font-size: 16.5px; line-height: 1.3; position: relative; z-index: 1; text-wrap: pretty; }
+  .title { font-family: var(--serif); font-weight: 600; font-size: 18.5px; line-height: 1.24; letter-spacing: -.004em; position: relative; z-index: 1; text-wrap: pretty; }
   /* the whole card is the title link (stretched), so the bookmark button can sit beside it rather than inside it */
-  .card .title { position: static; }
+  .card .title { position: static; display: flow-root; }   /* a column of its own beside the number badge */
   .title-link { color: inherit; text-decoration: none; outline: none; }
   .title-link::before { content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit; }
   .card:has(.title-link:focus-visible) { outline: 2px solid var(--rail); outline-offset: 2px; }
@@ -147,7 +154,7 @@
   .kicker { position: relative; z-index: 1; margin-bottom: 8px; font-size: 11px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; color: var(--rail); }
   .card.lead { padding: 18px 18px 16px 20px; }
   .card.lead::after { opacity: .9; }
-  .card.lead .title { font-size: 21px; line-height: 1.22; letter-spacing: -.012em; font-weight: 700; }
+  .card.lead .title { font-size: 25px; line-height: 1.16; letter-spacing: -.014em; font-weight: 650; }
   .card.lead .summary { font-size: 15.5px; }
   .chips { position: relative; z-index: 1; margin-top: 9px; display: flex; flex-wrap: wrap; gap: 6px; clear: both; }
   .chip { font-size: 10.5px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px;
@@ -165,7 +172,7 @@
     background: color-mix(in srgb, var(--card) 70%, transparent); box-shadow: inset 0 0 0 1px var(--line); transition: transform .15s, opacity .3s; }
   .row::before { content: ""; position: absolute; left: 0; top: 8px; bottom: 8px; width: 3px; border-radius: 3px; background: var(--rail); }
   .row:active { transform: scale(.985); } .row.read { opacity: .5; }
-  .row .title { font-size: 15px; font-weight: 560; }
+  .row .title { font-size: 16px; font-weight: 520; }
   .row .meta { margin-top: 6px; }
 
   .empty, .err { text-align: center; color: var(--hint); padding: 48px 20px; }
@@ -261,13 +268,13 @@
     .panel > .morebtn, .panel > .more, .panel > .pastbar, .panel > .notice, .panel > .card.lead, .panel > .sk, .panel > .sk-stats, .panel .pastnote, .panel .searchbox, .panel .results, .panel .days, .panel .view .empty { grid-column: 1 / -1; }
     .panel > .more.open { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; }
     .subtabs { margin: 0 -28px 14px; padding: 10px 28px 12px; }
-    .hero h1 { font-size: 42px; } .hero p { font-size: 16px; max-width: 760px; }
+    .hero h1 { font-size: 48px; } .hero p { font-size: 16px; max-width: 760px; }
     .stats { max-width: 760px; } .stat b { font-size: 32px; }
     .player { max-width: 760px; }
     .hero-r .player { max-width: 760px; margin-left: 4px; }
-    .sec-head h2 { font-size: 26px; }
-    .card { padding: 18px 20px 16px 22px; margin-bottom: 18px; } .title { font-size: 18px; } .summary { font-size: 15.5px; }
-    .card.lead { padding: 24px 28px 20px 30px; } .card.lead .title { font-size: 27px; max-width: 34ch; } .card.lead .summary { font-size: 16.5px; max-width: 75ch; }
+    .sec-head h2 { font-size: 30px; }
+    .card { padding: 18px 20px 16px 22px; margin-bottom: 18px; } .title { font-size: 20px; } .summary { font-size: 15.5px; }
+    .card.lead { padding: 24px 28px 20px 30px; } .card.lead .title { font-size: 32px; max-width: 30ch; } .card.lead .summary { font-size: 16.5px; max-width: 75ch; }
     .card:hover, .row:hover { transform: translateY(-2px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--rail) 55%, var(--line)), 0 8px 24px rgba(0,0,0,.28); }
     .card, .row { cursor: pointer; }
   }
@@ -293,12 +300,109 @@
     .side-foot .theme { width: 32px; height: 32px; }
     .main { border-left: 0; } .panel { padding: 30px 40px 64px; }
     .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(330px, 1fr); gap: 0 34px; align-items: start; margin-bottom: 8px; }
-    .hero .hero-r { padding-top: 6px; } .hero-r .player { max-width: none; margin: 0 0 0 4px; } .hero-l .stats { max-width: none; } .hero h1 { font-size: 46px; }
+    .hero .hero-r { padding-top: 6px; } .hero-r .player { max-width: none; margin: 0 0 0 4px; } .hero-l .stats { max-width: none; } .hero h1 { font-size: 54px; }
     .panel { grid-template-columns: repeat(2, minmax(0, 1fr)); } .panel > .more.open { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .panel > .pastbar, .panel .pastnote, .panel .searchbox, .panel .results, .panel .days, .panel .view .empty { grid-column: 1 / -1; }
     .subtabs { margin: 0 -40px 14px; padding: 10px 40px 12px; }
   }
   @media (min-width: 1750px) { .panel > .card.lead { grid-column: span 2; } .panel { grid-template-columns: repeat(3, minmax(0, 1fr)); } .panel > .more.open { grid-template-columns: repeat(3, minmax(0, 1fr)); } .days { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  /* masthead: the edition line of a newspaper front page */
+  .edition { display: flex; justify-content: space-between; gap: 12px; margin: 0 4px 12px; padding: 7px 0 6px; font-size: 11px; font-weight: 800; letter-spacing: .16em;
+    text-transform: uppercase; color: var(--hint); border-top: 2px solid color-mix(in srgb, var(--fg) 70%, transparent); border-bottom: 1px solid var(--line); }
+  .edition b { color: var(--fg); font-weight: 800; } .edition span:last-child { text-align: right; }
+  .sec-head { padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  h3.sub { display: flex; align-items: center; gap: 12px; } h3.sub::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+  /* threat level: one glanceable line */
+  .threat { display: flex; align-items: center; gap: 10px; width: calc(100% - 8px); margin: 14px 4px 0; padding: 10px 12px 10px 13px; border: 0; border-radius: 12px; font: inherit; font-size: 14px;
+    text-align: left; color: var(--fg); background: color-mix(in srgb, var(--lv) 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lv) 40%, transparent); }
+  button.threat { cursor: pointer; } button.threat:hover { background: color-mix(in srgb, var(--lv) 18%, transparent); }
+  .threat i { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--lv); box-shadow: 0 0 0 4px color-mix(in srgb, var(--lv) 22%, transparent); }
+  .threat b { flex: none; font-weight: 800; color: var(--lvt); } .threat span { flex: 1; min-width: 0; color: color-mix(in srgb, var(--fg) 85%, var(--hint)); }
+  .threat svg { flex: none; width: 16px; height: 16px; fill: none; stroke: var(--hint); stroke-width: 2; }
+  .threat.lv-severe { --lv: #ef4444; --lvt: #fca5a5; } .threat.lv-elevated { --lv: #f59e0b; --lvt: #fcd34d; } .threat.lv-guarded { --lv: #34d399; --lvt: #6ee7b7; }
+  html[data-theme="light"] .threat.lv-severe { --lvt: #b91c1c; } html[data-theme="light"] .threat.lv-elevated { --lvt: #b45309; } html[data-theme="light"] .threat.lv-guarded { --lvt: #047857; }
+  .threat.lv-severe i { animation: pulse 2.4s ease-in-out infinite; --rail: #ef4444; }
+  button.stat { font: inherit; color: inherit; text-align: left; border: 0; cursor: pointer; } button.stat:hover { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--red) 55%, transparent); }
+
+  /* bottom sheet (urgent stories) */
+  .sheet { width: min(100vw, 600px); max-width: 100vw; max-height: 82dvh; margin: auto auto 0; padding: 0; border: 0; border-radius: 22px 22px 0 0; color: var(--fg); background: var(--bg);
+    box-shadow: 0 -10px 40px rgba(0, 0, 0, .4), inset 0 0 0 1px var(--line); overflow: hidden; }
+  .sheet[open] { display: flex; flex-direction: column; animation: sheetup .32s cubic-bezier(.2,.9,.25,1); }
+  .sheet::backdrop { background: rgba(3, 7, 18, .55); backdrop-filter: blur(3px); }
+  @keyframes sheetup { from { transform: translateY(40px); opacity: 0; } }
+  .sheet .grab { width: 40px; height: 4px; margin: 10px auto 2px; border-radius: 4px; background: var(--line); flex: none; }
+  .sheet header { display: flex; align-items: flex-start; gap: 12px; padding: 10px 18px 12px; border-bottom: 1px solid var(--line); flex: none; }
+  .sheet header div { flex: 1; } .sheet h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 23px; } .sheet header p { margin: 3px 0 0; font-size: 13px; color: var(--hint); }
+  .sheet .x { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: none; color: var(--fg); font-size: 20px; line-height: 1; cursor: pointer; }
+  .sheet .list { overflow-y: auto; padding: 14px 14px calc(18px + env(safe-area-inset-bottom)); }
+  .sheet .row .chips { margin-top: 7px; }
+  @media (min-width: 700px) { .sheet { margin: auto; border-radius: 22px; } }
+
+  /* why it matters (must-reads) */
+  .why { position: relative; z-index: 1; margin: 11px 0 0; padding: 9px 12px; border-radius: 10px; font-size: 14px; line-height: 1.42; text-wrap: pretty;
+    background: color-mix(in srgb, var(--rail) 9%, transparent); color: color-mix(in srgb, var(--fg) 88%, var(--hint)); }
+  .why b { display: block; margin-bottom: 1px; font-size: 10.5px; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; color: var(--rail); }
+
+  /* must-reads as a 60-second swipe-through */
+  .mr-head { display: flex; align-items: center; gap: 12px; margin: 20px 4px 10px; } .mr-head h3.sub { flex: 1; margin: 0; }
+  .storybtn { flex: none; display: inline-flex; align-items: center; gap: 7px; border: 0; cursor: pointer; font: inherit; font-size: 13px; font-weight: 700; min-height: 36px; padding: 7px 14px 7px 11px;
+    border-radius: 999px; color: var(--fg); background: color-mix(in srgb, var(--glow) 18%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--glow) 50%, transparent); }
+  .storybtn svg { width: 14px; height: 14px; fill: currentColor; }
+  .stories { position: fixed; inset: 0; z-index: 70; display: flex; flex-direction: column; color: var(--fg); background: var(--bg); overflow: hidden;
+    padding: calc(10px + env(safe-area-inset-top)) 0 calc(14px + env(safe-area-inset-bottom)); touch-action: none; user-select: none; -webkit-user-select: none; }
+  .stories::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(80% 50% at 20% 0%, color-mix(in srgb, var(--rail) 30%, transparent), transparent 70%), radial-gradient(60% 40% at 100% 100%, color-mix(in srgb, var(--rail) 14%, transparent), transparent 70%); transition: background .5s; }
+  .stories > * { position: relative; width: min(100%, 680px); margin-left: auto; margin-right: auto; padding-left: 20px; padding-right: 20px; }
+  .sbars { display: flex; gap: 4px; padding-top: 4px; } .sbars i { flex: 1; height: 3px; border-radius: 3px; overflow: hidden; background: color-mix(in srgb, var(--fg) 20%, transparent); }
+  .sbars b { display: block; height: 100%; width: 0; background: var(--fg); }
+  .shead { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--hint); }
+  .shead button { width: 44px; height: 44px; margin-right: -10px; border: 0; border-radius: 50%; background: none; color: var(--fg); font-size: 26px; line-height: 1; cursor: pointer; }
+  .sbody { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; overflow: hidden; cursor: pointer; }
+  .sbody.in { animation: storyin .42s cubic-bezier(.2,.8,.2,1); } .sbody.back { animation: storyback .42s cubic-bezier(.2,.8,.2,1); }
+  @keyframes storyin { from { opacity: 0; transform: translateX(28px); } } @keyframes storyback { from { opacity: 0; transform: translateX(-28px); } }
+  .sbody .kicker { margin-bottom: 14px; font-size: 12px; } .sbody .chips { margin: 0 0 14px; }
+  .sbody h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(27px, 7.4vw, 44px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sbody p.s { margin: 16px 0 0; font-size: 16.5px; line-height: 1.5; color: color-mix(in srgb, var(--fg) 80%, var(--hint)); text-wrap: pretty;
+    display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+  .sbody .why { margin-top: 18px; font-size: 15px; padding: 12px 14px; } .sbody .meta { margin-top: 16px; font-size: 13px; }
+  .sfoot { display: flex; gap: 10px; padding-top: 12px; }
+  .sfoot button { flex: 1; min-height: 50px; border: 0; border-radius: 14px; cursor: pointer; font: inherit; font-size: 15px; font-weight: 750; color: #08111f; background: var(--fg); }
+  .sfoot button.ghost { flex: none; width: 50px; color: var(--fg); background: color-mix(in srgb, var(--fg) 10%, transparent); display: grid; place-items: center; }
+  .sfoot button.ghost svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; } .sfoot button.ghost.on { color: #fbbf24; } .sfoot button.ghost.on svg { fill: currentColor; }
+  html[data-theme="light"] .sfoot button:not(.ghost) { color: #fffdf8; }
+  .stories .hint { text-align: center; font-size: 12px; color: var(--hint); padding-top: 10px; }
+  .stories.paused .sbars b { opacity: .6; }
+
+  /* new since you last looked */
+  .fresh { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; vertical-align: 1px;
+    color: #2dd4bf; background: color-mix(in srgb, #2dd4bf 16%, transparent); transition: opacity .6s; }
+  html[data-theme="light"] .fresh { color: #0f766e; }
+  .fresh.gone { opacity: 0; }
+  .tabs button.fresh-tab i { box-shadow: 0 0 0 3px color-mix(in srgb, #2dd4bf 45%, transparent); }
+  .notice.back { background: color-mix(in srgb, #2dd4bf 11%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #2dd4bf 40%, transparent); align-items: center; }
+  .notice.back::before { background: #2dd4bf; box-shadow: 0 0 10px #2dd4bf; margin-top: 0; } .notice.back span { flex: 1; }
+  .notice button { flex: none; border: 0; cursor: pointer; font: inherit; font-size: 13px; font-weight: 700; padding: 7px 13px; border-radius: 999px; color: var(--fg); background: color-mix(in srgb, var(--fg) 10%, transparent); }
+
+  /* voice follow-along: the story being read lights up, the rest steps back (like lyrics) */
+  .panel.following .card, .panel.following .row { transition: opacity .45s, box-shadow .45s, transform .15s; }
+  .panel.following .card:not(.speaking), .panel.following .row:not(.speaking) { opacity: .5; }
+  .card.speaking, .row.speaking { opacity: 1 !important; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--rail) 80%, transparent), 0 0 0 4px color-mix(in srgb, var(--rail) 16%, transparent), 0 12px 32px rgba(0,0,0,.25); }
+  @media (min-width: 900px) { .panel > .mr-head { grid-column: 1 / -1; } }
+  .mini { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 40; display: flex; align-items: center; gap: 4px; width: min(calc(100vw - 24px), 520px);
+    padding: 6px; border-radius: 18px; background: color-mix(in srgb, var(--card) 92%, var(--fg)); box-shadow: 0 14px 36px rgba(0, 0, 0, .38), inset 0 0 0 1px var(--line);
+    transform: translate(-50%, 0); transition: opacity .25s, transform .25s; }
+  .mini.off { opacity: 0; transform: translate(-50%, 20px); pointer-events: none; }
+  .mini .go { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; padding: 6px 8px; border-radius: 12px; }
+  .mini .go span { min-width: 0; } .mini .go small { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--hint); }
+  .mini .go b { display: block; font-family: var(--serif); font-weight: 600; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mini .eq { flex: none; height: 14px; margin: 0; } .mini .eq i { animation: eq .9s ease-in-out infinite alternate; } .mini .eq i:nth-child(2) { animation-delay: -.3s; } .mini .eq i:nth-child(3) { animation-delay: -.6s; }
+  .mini .pp { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center; color: #08111f; background: linear-gradient(135deg, #7dd3fc, #38bdf8 55%, #818cf8); }
+  .mini .pp svg { width: 20px; height: 20px; fill: currentColor; }
+  .mini.paused .eq i { animation: none; height: 40%; }
+  body.has-mini .toast { bottom: calc(88px + env(safe-area-inset-bottom)); }
+  body.has-mini .panel { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+
   @media (prefers-reduced-motion: reduce) {
     *, body::before { animation: none !important; transition: none !important; }
     .panel:not(.seen) .reveal { opacity: 1; }
@@ -358,8 +462,9 @@ window.__tgReady.then(() => {
   // ---- read state: remembered on this device, dims what you've opened and drives the progress bar
   const READ_KEY = "cn_read_v1";
   const readSet = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
+  const sameStory = (url) => [...document.querySelectorAll(".card[data-url], .row[data-url]")].filter((n) => n.dataset.url === url);
   const markRead = (url, node) => {
-    readSet.add(url); node.classList.add("read");
+    readSet.add(url); if (node) node.classList.add("read"); sameStory(url).forEach((n) => n.classList.add("read"));
     localStorage.setItem(READ_KEY, JSON.stringify([...readSet].slice(-600)));
     updateProgress();
   };
@@ -379,6 +484,53 @@ window.__tgReady.then(() => {
   }
   const BOOKMARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11a1 1 0 011 1v16l-6.5-4.2-6.5 4.2v-16a1 1 0 011-1z"/></svg>';
   const setStar = (b, url) => { const on = isSaved(url); b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); b.setAttribute("aria-label", on ? "Remove from saved" : "Save for later"); };
+
+  // ---- "new since you last looked": a story counts as seen once it has been on screen for about a second.
+  // The briefing is built once a day, so on a second visit the markers show what you scrolled past or never reached.
+  const SEEN_KEY = "cn_seen_v1";
+  let seenStore = {}; try { seenStore = JSON.parse(localStorage.getItem(SEEN_KEY) || "{}"); } catch (e) {}
+  let seenBefore = new Set(), seenNow = new Set(), seenSave = 0;
+  const seenTimers = new Map();
+  const isFresh = (url) => !viewingPast && seenBefore.size > 0 && !seenBefore.has(url);
+  const saveSeen = () => {
+    const keep = {}; Object.keys(seenStore).filter((k) => k !== data.date).sort().slice(-2).forEach((k) => { keep[k] = seenStore[k]; });
+    keep[data.date] = [...seenNow]; seenStore = keep;
+    try { localStorage.setItem(SEEN_KEY, JSON.stringify(keep)); } catch (e) {}
+  };
+  const seenObs = "IntersectionObserver" in window ? new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      const n = e.target, on = e.isIntersecting && (e.intersectionRatio >= 0.6 || e.intersectionRect.height >= innerHeight * 0.4);
+      if (on && !seenTimers.has(n)) seenTimers.set(n, setTimeout(() => { seenTimers.delete(n); markSeen(n); }, 1000));
+      else if (!on && seenTimers.has(n)) { clearTimeout(seenTimers.get(n)); seenTimers.delete(n); }
+    });
+  }, { threshold: [0, 0.3, 0.6, 1] }) : null;
+  function markSeen(n) {
+    if (seenObs) seenObs.unobserve(n);
+    if (viewingPast || !data) return;
+    seenNow.add(n.dataset.url);
+    n.querySelectorAll(".fresh").forEach((f) => f.classList.add("gone"));
+    clearTimeout(seenSave); seenSave = setTimeout(() => { saveSeen(); freshTabs(); }, 400);
+  }
+  function freshTabs() {
+    secs.forEach((s, k) => { if (tabEls[k]) tabEls[k].classList.toggle("fresh-tab", s.id !== "saved" && s.items.some((x) => isFresh(x.url) && !seenNow.has(x.url))); });
+  }
+  function watchSeen() {
+    if (!seenObs) return;
+    seenObs.disconnect(); seenTimers.forEach(clearTimeout); seenTimers.clear();
+    if (viewingPast) return;
+    panels.forEach((p, k) => { if (secs[k].id !== "saved") p.querySelectorAll(".card[data-url], .row[data-url]").forEach((n) => seenObs.observe(n)); });
+  }
+
+  // bring a story into view: switch to its tab, then scroll its panel so the story sits near the top
+  function bringIntoView(node, behavior) {
+    const p = node.closest(".panel"); if (!p) return;
+    const k = +p.dataset.idx; if (k !== active) goto(k);
+    const pr = p.getBoundingClientRect(), r = node.getBoundingClientRect();
+    p.scrollTo({ top: p.scrollTop + r.top - pr.top - Math.min(p.clientHeight * 0.22, 140), behavior: reduceMotion ? "auto" : behavior || "smooth" });
+  }
+  const shown = (n) => n.getClientRects().length > 0;
+  const urgentItems = () => { const seen = new Set(); return [].concat(data.must_read, ...data.sections.map((s) => s.items)).filter((x) => x.tier === 1 && !seen.has(x.url) && seen.add(x.url)); };
+  const CHEV = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
 
   let toastTimer = 0;
   function toast(msg, undo) {
@@ -417,12 +569,16 @@ window.__tgReady.then(() => {
     m.appendChild(Object.assign(el("span", "mono", monogram(item.source)), { ariaHidden: "true" }));
     const when = item.saved ? "saved " + item.saved : viewingPast ? dayLabel(data.date) : item.age + " ago";
     m.appendChild(document.createTextNode(item.source + (item.also && item.also.length ? " \u00b7 also " + item.also.slice(0, 2).join(", ") : "") + " \u00b7 " + when));
+    if (!item.saved && isFresh(item.url)) m.appendChild(el("span", "fresh", "New to you"));
     return m;
+  }
+  function why(item) {
+    const w = el("p", "why"); w.appendChild(el("b", null, "Why it matters")); w.appendChild(document.createTextNode(item.why)); return w;
   }
 
   function card(item, color, n, i, showSection, lead) {
     const a = el("article", "card reveal" + (item.tier ? " hot" : "") + (lead ? " lead" : ""));
-    a.style.setProperty("--rail", rail(item, color)); a.style.setProperty("--i", i);
+    a.style.setProperty("--rail", rail(item, color)); a.style.setProperty("--i", i); a.dataset.url = item.url;
     if (item.sub) a.dataset.sub = item.sub;
     if (lead) a.appendChild(el("div", "kicker", "Lead story"));
     else if (n) a.appendChild(el("span", "num", n));
@@ -432,16 +588,111 @@ window.__tgReady.then(() => {
     const t = el("div", "title"); t.appendChild(link(el("a", "title-link", item.title), item, a)); a.appendChild(t);
     const c = chips(item, color, showSection); if (c) a.appendChild(c);
     if (item.summary) a.appendChild(el("p", "summary", item.summary));
+    if (item.why && (lead || n)) a.appendChild(why(item));
     a.appendChild(meta(item));
     return a;
   }
   function row(item, color, i) {
     const a = link(el("a", "row reveal"), item);
-    a.style.setProperty("--rail", rail(item, color)); a.style.setProperty("--i", i);
+    a.style.setProperty("--rail", rail(item, color)); a.style.setProperty("--i", i); a.dataset.url = item.url;
     if (item.sub) a.dataset.sub = item.sub;
     a.appendChild(el("div", "title", item.title));
     a.appendChild(meta(item));
     return a;
+  }
+
+  // ---- urgent stories in a bottom sheet (from the urgent stat or the threat line)
+  function openUrgent() {
+    const items = urgentItems(); if (!items.length) return;
+    const d = el("dialog", "sheet"); d.setAttribute("aria-label", "Urgent stories");
+    d.appendChild(el("div", "grab"));
+    const h = el("header"), t = el("div");
+    t.appendChild(el("h2", null, items.length + " urgent " + (items.length === 1 ? "story" : "stories")));
+    t.appendChild(el("p", null, "Actively exploited or critical. Worth acting on first."));
+    const x = el("button", "x", "\u00d7"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.addEventListener("click", () => d.close());
+    h.append(t, x); d.appendChild(h);
+    const list = el("div", "list");
+    items.forEach((it, k) => {
+      const r = row(it, colors[it.group] || TOP_COLOR, k); r.classList.remove("reveal");
+      const c = chips(it, colors[it.group] || TOP_COLOR, true); if (c) r.insertBefore(c, r.lastChild);
+      list.appendChild(r);
+    });
+    d.appendChild(list);
+    d.addEventListener("close", () => d.remove());
+    d.addEventListener("click", (e) => { if (e.target === d) d.close(); });   // tap on the backdrop
+    document.body.appendChild(d); d.showModal(); x.focus(); haptic();
+  }
+
+  // ---- must-reads as a 60-second swipe-through: full-screen cards with progress segments
+  let storiesOpen = false;
+  function openStories() {
+    const items = data.must_read; if (!items.length || storiesOpen) return;
+    storiesOpen = true;
+    const ms = Math.min(15000, Math.max(9000, 60000 / items.length));
+    const ov = el("div", "stories"); ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-label", "Must-reads in 60 seconds");
+    const bars = el("div", "sbars"); const fills = items.map(() => { const i = el("i"), b = el("b"); i.appendChild(b); bars.appendChild(i); return b; });
+    const head = el("div", "shead"), pos = el("span"), x = el("button", null, "\u00d7"); x.type = "button"; x.setAttribute("aria-label", "Close"); head.append(pos, x);
+    const body = el("div", "sbody"); body.setAttribute("aria-live", "polite");
+    const foot = el("div", "sfoot"), sv = el("button", "ghost"), go = el("button", null, "Read the full story");
+    sv.type = go.type = "button"; sv.innerHTML = BOOKMARK; foot.append(sv, go);
+    ov.append(bars, head, body, foot, el("div", "hint", "Tap the sides to skip \u00b7 hold to pause \u00b7 swipe down to close"));
+    let k = 0, t0 = 0, elapsed = 0, paused = false, raf = 0, holdTimer = 0, held = false, sx = 0, sy = 0;
+    const back = document.activeElement;
+    const setSv = () => { const on = isSaved(items[k].url); sv.classList.toggle("on", on); sv.setAttribute("aria-pressed", String(on)); sv.setAttribute("aria-label", on ? "Remove from saved" : "Save for later"); };
+    const show = (to, dir) => {
+      k = to; elapsed = 0; t0 = performance.now();
+      const it = items[k], color = rail(it, colors[it.group] || TOP_COLOR);
+      ov.style.setProperty("--rail", color);
+      fills.forEach((f, j) => { f.style.width = j < k ? "100%" : "0%"; });
+      pos.textContent = "Must read \u00b7 " + (k + 1) + " of " + items.length;
+      body.replaceChildren(el("div", "kicker", k === 0 ? "Lead story" : "Number " + (k + 1)));
+      body.querySelector(".kicker").style.color = color;
+      const c = chips(it, color, true); if (c) body.appendChild(c);
+      body.appendChild(el("h2", null, it.title));
+      if (it.summary) body.appendChild(el("p", "s", it.summary));
+      if (it.why) { const w = why(it); w.style.setProperty("--rail", color); body.appendChild(w); }
+      body.appendChild(meta(it));
+      body.classList.remove("in", "back"); void body.offsetWidth; body.classList.add(dir < 0 ? "back" : "in");
+      setSv();
+    };
+    const pause = () => { if (paused) return; paused = true; elapsed += performance.now() - t0; ov.classList.add("paused"); };
+    const resume = () => { if (!paused) return; paused = false; t0 = performance.now(); ov.classList.remove("paused"); };
+    const close = () => {
+      cancelAnimationFrame(raf); document.removeEventListener("keydown", onKey, true); document.removeEventListener("visibilitychange", onVis);
+      ov.remove(); storiesOpen = false; if (back && back.focus) back.focus();
+    };
+    const next = () => { if (k < items.length - 1) { show(k + 1, 1); haptic(); } else { close(); toast("That\u2019s the must-reads. The full list is on the page."); } };
+    const prev = () => { if (k > 0) { show(k - 1, -1); haptic(); } else { elapsed = 0; t0 = performance.now(); } };
+    const tick = (now) => {
+      if (!paused) { const p = Math.min(1, (elapsed + now - t0) / ms); fills[k].style.width = p * 100 + "%"; if (p >= 1) next(); }
+      if (ov.isConnected) raf = requestAnimationFrame(tick);
+    };
+    const onKey = (e) => {
+      if (e.key === "Escape") close(); else if (e.key === "ArrowRight") next(); else if (e.key === "ArrowLeft") prev();
+      else if (e.key === " ") { paused ? resume() : pause(); e.preventDefault(); } else return;
+      e.stopPropagation();
+    };
+    const onVis = () => { if (document.hidden) pause(); else if (!held) resume(); };
+    ov.addEventListener("pointerdown", (e) => {
+      if (e.target.closest("button")) return;
+      sx = e.clientX; sy = e.clientY; held = false; holdTimer = setTimeout(() => { held = true; pause(); }, 220);
+    });
+    ov.addEventListener("pointermove", (e) => { if (Math.hypot(e.clientX - sx, e.clientY - sy) > 12) clearTimeout(holdTimer); });
+    ov.addEventListener("pointerup", (e) => {
+      if (e.target.closest("button")) return;
+      clearTimeout(holdTimer);
+      const dx = e.clientX - sx, dy = e.clientY - sy;
+      if (held) { held = false; resume(); return; }
+      if (dy > 80 && dy > Math.abs(dx)) close();
+      else if (Math.abs(dx) > 50) dx < 0 ? next() : prev();
+      else if (e.target.closest(".sbody, .sbars, .hint")) e.clientX < innerWidth / 3 ? prev() : next();
+    });
+    ov.addEventListener("pointercancel", () => { clearTimeout(holdTimer); if (held) { held = false; resume(); } });
+    x.addEventListener("click", close);
+    go.addEventListener("click", () => { const it = items[k]; pause(); markRead(it.url, null); haptic("impactOccurred"); open(it.url); });
+    sv.addEventListener("click", () => { toggleSave(items[k], true); setSv(); toast(isSaved(items[k].url) ? "Saved for later" : "Removed from saved"); });
+    document.addEventListener("keydown", onKey, true); document.addEventListener("visibilitychange", onVis);
+    document.body.appendChild(ov); show(0, 1); x.focus(); raf = requestAnimationFrame(tick);
   }
 
   function counter(node, to) {
@@ -465,8 +716,57 @@ window.__tgReady.then(() => {
     return vs.sort((a, b) => rank(a) - rank(b))[0] || null;
   }
 
+  // ---- follow-along: while the briefing plays, the story being read lights up and the page scrolls with it.
+  // Scrolling yourself pauses that for a few seconds; the mini player brings you back.
+  const follow = (() => {
+    let url = null, node = null, playing = false, live = false, awayUntil = 0, toggle = null, playerSeen = true, mini = null, mt = null, mpp = null, obs = null;
+    const nodeFor = (u) => {
+      const all = panels.filter((p, k) => secs[k] && secs[k].id !== "saved").flatMap((p) => [...p.querySelectorAll(".card[data-url], .row[data-url]")]).filter((n) => n.dataset.url === u && shown(n));
+      return all.find((n) => n.closest(".panel") === panels[active]) || all[0] || null;
+    };
+    const ensureMini = () => {
+      if (mini) return;
+      mini = el("div", "mini off"); mini.inert = true; mini.setAttribute("role", "region"); mini.setAttribute("aria-label", "Now playing");
+      const go = el("button", "go"); go.type = "button"; const eq = el("span", "eq"); for (let k = 0; k < 4; k++) eq.appendChild(el("i"));
+      const txt = el("span"); txt.appendChild(el("small", null, "Now reading")); mt = el("b"); txt.appendChild(mt); go.append(eq, txt);
+      go.addEventListener("click", () => { awayUntil = 0; haptic(); if (node) bringIntoView(node); else { goto(0); panels[0] && panels[0].scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }); } });
+      mpp = el("button", "pp"); mpp.type = "button"; mpp.addEventListener("click", () => toggle && toggle());
+      mini.append(go, mpp); document.body.appendChild(mini);
+    };
+    const paint = () => {
+      document.querySelectorAll(".speaking").forEach((n) => { if (n !== node) n.classList.remove("speaking"); });
+      if (node) node.classList.add("speaking");
+      panels.forEach((p) => p.classList.toggle("following", playing && !!node && p.contains(node)));
+      if (!mini) return;
+      const on = live && (!playerSeen || active !== 0);
+      mini.classList.toggle("off", !on); mini.inert = !on; mini.classList.toggle("paused", !playing); document.body.classList.toggle("has-mini", on);
+      mpp.innerHTML = playing ? PAUSE : PLAY; mpp.setAttribute("aria-label", playing ? "Pause briefing" : "Play briefing");
+      const t = node && node.querySelector(".title"); mt.textContent = t ? t.textContent : "Today\u2019s briefing";
+    };
+    const away = () => { if (playing) awayUntil = Date.now() + 7000; };
+    ["wheel", "touchmove"].forEach((ev) => pager.addEventListener(ev, away, { passive: true }));
+    nav.addEventListener("pointerdown", away);
+    pager.addEventListener("keydown", (e) => { if (/^(Arrow|Page|Home|End| )/.test(e.key)) away(); });
+    return {
+      attach(box, fn) {
+        toggle = fn; ensureMini(); playerSeen = true;
+        if (obs) obs.disconnect();
+        if ("IntersectionObserver" in window) { obs = new IntersectionObserver((es) => { playerSeen = es[es.length - 1].isIntersecting; paint(); }); obs.observe(box); }
+      },
+      state(on) { playing = on; live = true; if (on) awayUntil = 0; paint(); if (on && node) bringIntoView(node); },
+      set(u) {
+        if (u === url) return;
+        url = u; node = u ? nodeFor(u) : null; paint();
+        if (node && playing && Date.now() > awayUntil) bringIntoView(node);
+      },
+      stop() { playing = live = false; url = node = null; paint(); },
+      tab() { paint(); },
+    };
+  })();
+
   function buildPlayer(hero) {
     if (stopVoice) stopVoice();
+    follow.stop();
     const info = viewingPast ? null : data.audio, script = data.script || "";
     const canSpeak = !!script && "speechSynthesis" in window;
     if (!info && !canSpeak) return;
@@ -489,17 +789,26 @@ window.__tgReady.then(() => {
     idle();
 
     let mode = info ? "audio" : "device", audio = null, speeds = [1, 1.25, 1.5], si = 0;
+    const marks = (info && info.marks) || [];   // [start second, story url]: when the voice moves to the next story
+    const urlAt = (t) => { let u = null; for (const [s, url] of marks) { if (s <= t + 0.2) u = url; else break; } return u; };
+    follow.attach(box, () => play.click());
 
     // ---- device-voice fallback (no seeking; resumes from the sentence it stopped at) ----
+    // spoken line by line, each tagged with the story it's about, so the page can follow along
     let chunks = [], ci = 0, speaking = false;
     const prepSpeech = () => {
       if (chunks.length) return;
-      let buf = ""; script.split(/(?<=[.!?])\s+/).forEach((s) => { if ((buf + " " + s).length > 220 && buf) { chunks.push(buf); buf = s; } else buf = (buf + " " + s).trim(); });
-      if (buf) chunks.push(buf);
+      const segs = data.script_segments && data.script_urls && data.script_segments.length === data.script_urls.length
+        ? data.script_segments.map((s, k) => [s[1], data.script_urls[k]]) : [[script, null]];
+      segs.forEach(([text, url]) => {
+        let buf = ""; text.split(/(?<=[.!?])\s+/).forEach((s) => { if ((buf + " " + s).length > 220 && buf) { chunks.push({ text: buf, url }); buf = s; } else buf = (buf + " " + s).trim(); });
+        if (buf) chunks.push({ text: buf, url });
+      });
     };
     const say = () => {
-      if (!speaking || ci >= chunks.length) { if (ci >= chunks.length) { speaking = false; ci = 0; ui(false); setBar(0, 1); idle(); } return; }
-      const u = new SpeechSynthesisUtterance(chunks[ci]); const v = deviceVoice(); if (v) { u.voice = v; u.lang = v.lang; }
+      if (!speaking || ci >= chunks.length) { if (ci >= chunks.length) { speaking = false; ci = 0; ui(false); setBar(0, 1); idle(); follow.stop(); } return; }
+      follow.set(chunks[ci].url);
+      const u = new SpeechSynthesisUtterance(chunks[ci].text); const v = deviceVoice(); if (v) { u.voice = v; u.lang = v.lang; }
       u.rate = speeds[si]; u.onend = () => { ci++; setBar(ci, chunks.length); say(); }; u.onerror = () => { if (speaking) { speaking = false; ui(false); } };
       speechSynthesis.speak(u);
     };
@@ -513,10 +822,10 @@ window.__tgReady.then(() => {
       if (audio) return audio;
       audio = new Audio(); audio.preload = "metadata"; audio.src = info.file + "?v=" + (data.date || "");
       audio.addEventListener("loadedmetadata", () => { if (isFinite(audio.duration)) { bar.max = Math.round(audio.duration); tot.textContent = mmss(audio.duration); } });
-      audio.addEventListener("timeupdate", () => { cur.textContent = mmss(audio.currentTime); setBar(Math.round(audio.currentTime), Number(bar.max)); });
-      audio.addEventListener("play", () => { ui(true); subText.nodeValue = "Playing\u2026"; if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
-      audio.addEventListener("pause", () => { ui(false); idle(); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; });
-      audio.addEventListener("ended", () => { audio.currentTime = 0; ui(false); subText.nodeValue = "That\u2019s the briefing. The full stories are below."; });
+      audio.addEventListener("timeupdate", () => { cur.textContent = mmss(audio.currentTime); setBar(Math.round(audio.currentTime), Number(bar.max)); follow.set(urlAt(audio.currentTime)); });
+      audio.addEventListener("play", () => { ui(true); subText.nodeValue = marks.length ? "Playing \u00b7 the page follows along" : "Playing\u2026"; follow.state(true); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
+      audio.addEventListener("pause", () => { ui(false); idle(); if (!audio.ended) follow.state(false); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; });
+      audio.addEventListener("ended", () => { follow.stop(); audio.currentTime = 0; ui(false); subText.nodeValue = "That\u2019s the briefing. The full stories are below."; });
       audio.addEventListener("error", () => { ui(false); if (canSpeak) { toDevice(); } else { box.remove(); } });
       audio.playbackRate = speeds[si];
       if ("mediaSession" in navigator) {
@@ -533,8 +842,8 @@ window.__tgReady.then(() => {
     play.addEventListener("click", () => {
       if (mode === "audio") { const a = ensureAudio(); a.paused ? a.play().catch(() => { if (canSpeak) { toDevice(); play.click(); } }) : a.pause(); return; }
       prepSpeech();
-      if (speaking) { speaking = false; speechSynthesis.cancel(); ui(false); idle(); subText.nodeValue = "Device voice \u00b7 paused"; }
-      else { speaking = true; ui(true); subText.nodeValue = "Playing\u2026"; speechSynthesis.cancel(); say(); }
+      if (speaking) { speaking = false; speechSynthesis.cancel(); ui(false); idle(); subText.nodeValue = "Device voice \u00b7 paused"; follow.state(false); }
+      else { speaking = true; ui(true); subText.nodeValue = "Playing \u00b7 the page follows along"; speechSynthesis.cancel(); follow.state(true); say(); }
     });
     back.addEventListener("click", () => { const a = ensureAudio(); a.currentTime = Math.max(0, a.currentTime - 15); });
     fwd.addEventListener("click", () => { const a = ensureAudio(); a.currentTime = Math.min(a.duration || 1e9, a.currentTime + 15); });
@@ -544,7 +853,7 @@ window.__tgReady.then(() => {
       if (mode === "device" && speaking) { speechSynthesis.cancel(); say(); }
     });
     if (mode === "device") toDevice();
-    stopVoice = () => { speaking = false; if (audio) { audio.pause(); audio.removeAttribute("src"); audio.load(); audio = null; } if (canSpeak) speechSynthesis.cancel(); if ("mediaSession" in navigator) { try { navigator.mediaSession.metadata = null; } catch (e) {} } stopVoice = null; };
+    stopVoice = () => { speaking = false; follow.stop(); if (audio) { audio.pause(); audio.removeAttribute("src"); audio.load(); audio = null; } if (canSpeak) speechSynthesis.cancel(); if ("mediaSession" in navigator) { try { navigator.mediaSession.metadata = null; } catch (e) {} } stopVoice = null; };
   }
 
   // ---- past briefings: the last 15 days, by date; a day you never opened is flagged; search runs across all of them
@@ -669,16 +978,38 @@ window.__tgReady.then(() => {
         : "Today\u2019s briefing hasn\u2019t arrived yet, so you\u2019re reading the one from " + dayLabel(data.date) + ". If the daily run failed, you\u2019ll get an alert.");
       n.style.setProperty("--i", i); p.appendChild(n);
     }
+    const fresh = viewingPast ? [] : [...new Set([].concat(data.must_read, ...data.sections.map((s) => s.items)).map((x) => x.url))].filter(isFresh);
+    if (fresh.length) {
+      const n = el("div", "notice back reveal"); n.style.setProperty("--i", i);
+      n.appendChild(el("span", null, "Welcome back. " + fresh.length + (fresh.length === 1 ? " story you haven\u2019t seen yet is" : " stories you haven\u2019t seen yet are") + " marked \u201cNew to you\u201d."));
+      const b = el("button", null, "Show me"); b.type = "button";
+      b.addEventListener("click", () => { haptic(); const t = panels.flatMap((q) => [...q.querySelectorAll(".card[data-url], .row[data-url]")]).find((x) => shown(x) && fresh.includes(x.dataset.url) && !seenNow.has(x.dataset.url)); if (t) bringIntoView(t); });
+      n.appendChild(b); p.appendChild(n);
+    }
     const hero = el("div", "hero reveal"); hero.style.setProperty("--i", i);
     const left = el("div", "hero-l"), right = el("div", "hero-r");
-    left.appendChild(el("div", "eyebrow", viewingPast ? "Past briefing" : "Daily briefing"));
+    const hr = new Date().getHours();
+    const edition = el("div", "edition"), ed = el("span");
+    ed.appendChild(el("b", null, viewingPast ? "Archive edition" : hr < 4 || hr >= 21 ? "Night edition" : hr < 12 ? "Morning edition" : hr < 17 ? "Afternoon edition" : "Evening edition"));
+    edition.append(ed, el("span", null, parseDay(data.date).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "long" })));
+    left.appendChild(edition);
     left.appendChild(el("h1", null, viewingPast ? String(data.label).replace(/\s\d{4}$/, "") : greeting() + (data.owner ? ", " + data.owner : "")));
-    left.appendChild(el("p", null, (viewingPast ? "What was sent on " + data.label : "Your news for today \u00b7 " + data.label) + ". Filtered from " + data.stats.scanned + " articles across " + data.stats.sources + " trusted sources."));
+    left.appendChild(el("p", null, (viewingPast ? "What was sent on " + data.label + ". " : "") + "Filtered from " + data.stats.scanned + " articles across " + data.stats.sources + " trusted sources."));
+    const urgent = urgentItems().length;
+    if (data.threat) {
+      const lv = data.threat.level, th = el(urgent ? "button" : "div", "threat lv-" + lv.toLowerCase());
+      th.append(el("i"), el("b", null, lv), el("span", null, data.threat.text));
+      if (urgent) {
+        th.type = "button"; th.insertAdjacentHTML("beforeend", CHEV); th.setAttribute("aria-label", lv + ": " + data.threat.text + ". Show the urgent stories");
+        th.addEventListener("click", () => { haptic(); openUrgent(); });
+      }
+      left.appendChild(th);
+    }
     const st = el("div", "stats");
-    const urgent = new Set([].concat(data.must_read, ...data.sections.map((s) => s.items)).filter((x) => x.tier === 1).map((x) => x.url)).size;
-    [[data.stats.must_read, "must-read"], [urgent, "urgent", "urg"], [data.stats.stories, "stories"], [data.stats.minutes || Math.round(data.stats.stories / 2), "min read"]].forEach(([n, l, cls]) => {
+    [[data.stats.must_read, "must-read"], [urgent, "urgent \u203a", "urg"], [data.stats.stories, "stories"], [data.stats.minutes || Math.round(data.stats.stories / 2), "min read"]].forEach(([n, l, cls]) => {
       if (cls && !n) return;
-      const box = el("div", "stat" + (cls ? " " + cls : "")); const b = el("b", null, "0"); box.appendChild(b); box.appendChild(el("span", null, l)); st.appendChild(box); b.dataset.to = n;
+      const box = el(cls ? "button" : "div", "stat" + (cls ? " " + cls : "")); const b = el("b", null, "0"); box.appendChild(b); box.appendChild(el("span", null, l)); st.appendChild(box); b.dataset.to = n;
+      if (cls) { box.type = "button"; box.setAttribute("aria-label", n + " urgent " + (n === 1 ? "story" : "stories") + ". Show them"); box.addEventListener("click", () => { haptic(); openUrgent(); }); }
     });
     left.appendChild(st);
     hero.append(left, right);
@@ -694,7 +1025,13 @@ window.__tgReady.then(() => {
     let i = 0;
     if (sec.id === "top") {
       buildHero(p, sec, i++);
-      p.appendChild(el("h3", "sub", "Must read"));
+      const mh = el("div", "mr-head"); mh.appendChild(el("h3", "sub", "Must read"));
+      if (sec.items.length > 1) {
+        const sb = el("button", "storybtn"); sb.type = "button"; sb.innerHTML = PLAY; sb.appendChild(document.createTextNode("60-second brief"));
+        sb.setAttribute("aria-label", "Swipe through the must-reads in 60 seconds"); sb.addEventListener("click", () => { haptic(); openStories(); });
+        mh.appendChild(sb);
+      }
+      p.appendChild(mh);
       if (!sec.items.length) p.appendChild(el("div", "empty", "Nothing met the quality bar today."));
       sec.items.forEach((it, n) => p.appendChild(card(it, colors[it.group] || sec.color, n + 1, i++, true, n === 0)));
       return p;
@@ -790,7 +1127,7 @@ window.__tgReady.then(() => {
     tabEls.forEach((t, k) => t.setAttribute("aria-selected", String(k === i)));
     const c = secs[i].color; ind.style.setProperty("--ic", c); document.documentElement.style.setProperty("--glow", c);
     const t = tabEls[i]; nav.scrollTo({ left: t.offsetLeft - (nav.clientWidth - t.offsetWidth) / 2, behavior: reduceMotion ? "auto" : "smooth" });
-    reveal(i); haptic();
+    reveal(i); haptic(); follow.tab();
   }
   function reveal(i) {
     const p = panels[i]; if (!p || p.classList.contains("seen")) return;
@@ -808,6 +1145,7 @@ window.__tgReady.then(() => {
     });
   }, { passive: true });
   document.addEventListener("keydown", (e) => {
+    if (storiesOpen || document.querySelector("dialog[open]") || /^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
     if (e.key === "ArrowRight") goto(Math.min(active + 1, secs.length - 1));
     if (e.key === "ArrowLeft") goto(Math.max(active - 1, 0));
   });
@@ -822,6 +1160,7 @@ window.__tgReady.then(() => {
   function mount(d) {
     data = d; colors = {}; labels = {}; viewingPast = !!latestDate && d.date !== latestDate;
     markOpened(d.date);
+    seenBefore = new Set(viewingPast ? [] : seenStore[d.date] || []); seenNow = new Set(seenBefore);
     d.sections.forEach((s) => { colors[s.id] = s.color; labels[s.id] = SHORT[s.id] || s.label; });
     secs = [{ id: "top", label: "Top", color: TOP_COLOR, items: d.must_read, more: [] }].concat(d.sections)
       .concat([{ id: "saved", label: "Saved", color: SAVED_COLOR, items: saved.slice(), more: [] }]);
@@ -841,7 +1180,7 @@ window.__tgReady.then(() => {
       tabs.appendChild(b); tabEls.push(b);
       const p = buildPanel(s, i); pager.appendChild(p); panels.push(p);
     });
-    active = -1; resetPager(); setActive(0, false); placeIndicator(0); reveal(0); updateProgress();
+    active = -1; resetPager(); setActive(0, false); placeIndicator(0); reveal(0); updateProgress(); freshTabs(); watchSeen();
     requestAnimationFrame(() => { resetPager(); placeIndicator(0); });
   }
 

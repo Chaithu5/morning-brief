@@ -11,7 +11,7 @@ from curated_news.delivery_service import send_digest
 from curated_news.ingest.normalize import canonical_url, normalize_entry, url_hash
 from curated_news.ingest.runner import sync_sources
 from curated_news.ranking.select import (
-    Digest, build_digest, cluster_stories, load_candidates, match_signals,
+    NO_TIER, Digest, build_digest, cluster_stories, load_candidates, match_signals,
 )
 
 NOW = datetime(2026, 11, 30, 12, 0, tzinfo=timezone.utc)
@@ -711,4 +711,65 @@ def test_page_makes_no_third_party_requests_outside_telegram():
     html = (site / "index.html").read_text()
     hosts = set(re.findall(r"https?://([a-z0-9.-]+)", html)) - {"www.w3.org"}   # the SVG namespace is not a request
     assert hosts == {"telegram.org"}  # loaded only inside Telegram
-    assert (site / "fonts" / "inter-latin.woff2").exists() and (site / "fonts" / "OFL.txt").exists()
+    for font in ("inter-latin", "inter-latin-ext", "newsreader-latin", "newsreader-latin-ext"):
+        assert (site / "fonts" / f"{font}.woff2").exists() and f"fonts/{font}.woff2" in html
+    assert (site / "fonts" / "OFL.txt").exists()
+
+
+# ---------------------------------------------------------------- urgency, threat line, why it matters, follow-along
+def test_newsletters_and_roundups_are_never_urgent():
+    cat = make_catalog()
+    conn = make_db(cat)
+    add(conn, 1, "s1", "Bug Bytes #242: a critical bug actively exploited in the wild")
+    add(conn, 2, "s1", "[tl;dr sec] #301 - Actively exploited Exchange bug and more")
+    add(conn, 3, "s1", "Digest authentication bug actively exploited")  # a real bug that happens to contain "digest"
+    tiers = {c.title: (c.tier, c.reasons) for c in load_candidates(conn, cat, NOW, 36)}
+    assert tiers["Bug Bytes #242: a critical bug actively exploited in the wild"] == (NO_TIER, ())
+    assert tiers["[tl;dr sec] #301 - Actively exploited Exchange bug and more"] == (NO_TIER, ())
+    assert tiers["Digest authentication bug actively exploited"] == (1, ("Exploited",))
+
+
+def test_threat_line_and_why_it_matters():
+    from types import SimpleNamespace
+
+    from curated_news.export import digest_payload, why_it_matters
+
+    cat = _cyber_catalog()
+    conn = make_db(cat)
+    add(conn, 1, "c1", "Zero-day actively exploited in the wild")
+    add(conn, 2, "c2", "Parser bug lets attackers crash servers")
+    payload = digest_payload(build_digest(conn, cat, NOW, 24), cat, NOW, NOW, "Chaithu")
+    assert payload["threat"]["level"] == "Elevated" and payload["threat"]["text"] == "1 actively exploited flaw"
+    lead = next(m for m in payload["must_read"] if "exploited" in m["title"])
+    assert lead["why"].startswith("Attackers are using this right now. If you run the affected product,")
+
+    kev = SimpleNamespace(reasons=("Exploited",), lead=SimpleNamespace(title="Actively exploited: Cisco IOS XE (CVE-2026-1234)", category="cve"))
+    used: set[str] = set()
+    first, second, third = (why_it_matters(kev, used) for _ in range(3))
+    assert "If you run Cisco IOS XE," in first and second != first and "Cisco IOS XE" in second
+    assert third == ""  # nothing honest left to say: no line beats a repeated one
+    quiet = SimpleNamespace(reasons=(), lead=SimpleNamespace(title="Something happened", category="space"))
+    assert why_it_matters(quiet) == ""
+
+
+def test_voice_marks_point_at_the_story_being_read(_site_tmp):
+    import json
+
+    from curated_news.audio import make_audio
+
+    _voiced_site(_site_tmp)
+    latest = json.loads((_site_tmp / "data" / "latest.json").read_text())
+    urls, segs = latest["script_urls"], latest["script_segments"]
+    shown = {i["url"] for i in latest["must_read"]} | {i["url"] for s in latest["sections"] for i in s["items"]}
+    assert len(urls) == len(segs) and urls[0] is None and {u for u in urls if u} <= shown
+
+    def fake(text, voice, out):
+        out.write_bytes(b"ID3")
+        return float(len(segs)), [1.0] * len(segs)  # every line lasts one second
+
+    marks = make_audio(_site_tmp, synth=fake)["marks"]
+    assert marks[0] == [0.0, None]
+    assert [m[0] for m in marks] == sorted(m[0] for m in marks)
+    first_story = next(k for k, u in enumerate(urls) if u)
+    assert [float(first_story), urls[first_story]] in marks  # starts exactly when its first line does
+    assert all(a[1] != b[1] for a, b in zip(marks, marks[1:]))  # one mark per change of story, not per line

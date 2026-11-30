@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
 <meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <meta name="color-scheme" content="dark light">
 <title>Curated News</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
@@ -108,6 +109,32 @@
   .empty, .err { text-align: center; color: var(--hint); padding: 48px 20px; }
   .arch { display: flex; gap: 10px; align-items: center; margin: 22px 4px 0; color: var(--hint); font-size: 13px; }
   .arch select { flex: 1; font: inherit; color: var(--fg); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; }
+  /* sub-tabs inside a section (Cyber): sticky chips */
+  .subtabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -14px 12px; padding: 8px 14px 10px;
+    background: linear-gradient(var(--bg) 78%, transparent); }
+  .subtabs::-webkit-scrollbar { display: none; }
+  .subtabs button { flex: none; border: 0; cursor: pointer; font: inherit; font-size: 13px; font-weight: 650; padding: 7px 13px; border-radius: 999px; white-space: nowrap;
+    color: var(--hint); background: color-mix(in srgb, var(--card) 85%, transparent); box-shadow: inset 0 0 0 1px var(--line); transition: background .2s, color .2s, box-shadow .2s; }
+  .subtabs button small { margin-left: 6px; font-size: 11px; opacity: .7; }
+  .subtabs button[aria-pressed="true"] { color: var(--fg); background: color-mix(in srgb, var(--c) 28%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 70%, transparent); }
+
+  /* progress + completion */
+  .prog { height: 2px; } .prog b { display: block; height: 100%; width: 0; background: var(--glow); box-shadow: 0 0 10px var(--glow); transition: width .5s ease, background .6s; }
+  .tabs button.done small { color: #34d399; opacity: 1; }
+  .caught { margin: 4px 4px 14px; padding: 10px 14px; border-radius: 12px; font-size: 13.5px; font-weight: 650; color: #34d399;
+    background: color-mix(in srgb, #34d399 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #34d399 40%, transparent); }
+  /* the day's mix: one segment per section, tap to jump */
+  .pulse { display: flex; gap: 3px; height: 12px; margin: 16px 4px 4px; }
+  .pulse i { flex: var(--n) 1 0; min-width: 6px; border-radius: 6px; background: var(--c); cursor: pointer; transform-origin: bottom; animation: grow .8s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--k) * 70ms); }
+  @keyframes grow { from { transform: scaleY(.1); opacity: 0; } to { transform: none; opacity: .95; } }
+  .pulse-cap { margin: 0 4px 6px; font-size: 11.5px; color: var(--hint); letter-spacing: .04em; }
+  .chip.new { --cc: #34d399; animation: blink 2.2s ease-in-out infinite; }
+  @keyframes blink { 50% { opacity: .55; } }
+  .fav { width: 14px; height: 14px; border-radius: 4px; vertical-align: -2px; margin-right: 6px; }
+  .star { position: absolute; top: 6px; right: 6px; z-index: 3; width: 38px; height: 38px; border: 0; background: none; cursor: pointer; font-size: 20px; line-height: 1;
+    color: var(--hint); border-radius: 50%; transition: transform .2s, color .2s; }
+  .star.on { color: #fbbf24; text-shadow: 0 0 12px #fbbf24; transform: scale(1.12); }
+  .card .title { padding-right: 30px; }
   [hidden] { display: none !important; }
   .skeleton { height: 96px; border-radius: var(--r); background: linear-gradient(100deg, var(--card) 30%, color-mix(in srgb, var(--card) 70%, var(--fg)) 50%, var(--card) 70%);
     background-size: 200% 100%; animation: shimmer 1.3s linear infinite; margin: 10px 14px; }
@@ -128,6 +155,7 @@
   <div class="top"><div class="brand">Curated News</div><div class="stamp" id="stamp"></div></div>
   <nav id="nav" aria-label="Sections"><div class="tabs" id="tabs" role="tablist"><div class="ind" id="ind"></div></div></nav>
   <div class="hairline"></div>
+  <div class="prog"><b id="prog"></b></div>
   <div id="pager"><div class="panel seen"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div></div>
 </div>
 
@@ -142,20 +170,36 @@
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
   const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#");
-  const RED = "#ef4444", AMBER = "#f59e0b", TOP_COLOR = "#38bdf8";
-  const SHORT = { cyber: "Cyber", ai: "AI", india: "India", tech: "Tech", stocks: "Stocks", economy: "Markets", space: "Space", world: "World" };
+  const RED = "#ef4444", AMBER = "#f59e0b", TOP_COLOR = "#38bdf8", SAVED_COLOR = "#fbbf24";
+  const SHORT = { cyber: "Cyber", ai: "AI", india: "India", tech: "Tech", stocks: "Stocks", economy: "Markets", space: "Space", world: "World", saved: "Saved" };
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const pager = $("pager"), tabs = $("tabs"), ind = $("ind"), nav = $("nav");
 
   let data = null, secs = [], tabEls = [], panels = [], active = 0, colors = {}, labels = {};
+  const haptic = (kind) => { try { tg && tg.HapticFeedback && tg.HapticFeedback[kind || "selectionChanged"](); } catch (e) {} };
+  const open = (url) => (tg && tg.openLink ? tg.openLink(url) : window.open(url, "_blank", "noopener"));
+
+  // ---- read state: remembered on this device, dims what you've opened and drives the progress bar
   const READ_KEY = "cn_read_v1";
   const readSet = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
   const markRead = (url, node) => {
     readSet.add(url); node.classList.add("read");
     localStorage.setItem(READ_KEY, JSON.stringify([...readSet].slice(-600)));
+    updateProgress();
   };
-  const haptic = (kind) => { try { tg && tg.HapticFeedback && tg.HapticFeedback[kind || "selectionChanged"](); } catch (e) {} };
-  const open = (url) => (tg && tg.openLink ? tg.openLink(url) : window.open(url, "_blank", "noopener"));
+
+  // ---- saved stories: kept on this device across days
+  const SAVE_KEY = "cn_saved_v1";
+  let saved = []; try { saved = JSON.parse(localStorage.getItem(SAVE_KEY) || "[]"); } catch (e) {}
+  const isSaved = (u) => saved.some((x) => x.url === u);
+  function toggleSave(item) {
+    if (isSaved(item.url)) saved = saved.filter((x) => x.url !== item.url);
+    else saved.unshift(Object.assign({}, item, { saved: data ? data.date : "" }));
+    saved = saved.slice(0, 80); localStorage.setItem(SAVE_KEY, JSON.stringify(saved)); haptic("impactOccurred");
+    document.querySelectorAll(".star").forEach((b) => { if (b.dataset.url === item.url) setStar(b, item.url); });
+    refreshSaved();
+  }
+  const setStar = (b, url) => { const on = isSaved(url); b.classList.toggle("on", on); b.textContent = on ? "\u2605" : "\u2606"; b.setAttribute("aria-label", on ? "Remove from saved" : "Save for later"); };
 
   function link(node, item) {
     node.href = safeUrl(item.url); node.rel = "noopener";
@@ -167,17 +211,32 @@
 
   function chips(item, color, showSection) {
     const box = el("div", "chips");
+    if (/^\d+m$/.test(item.age)) box.appendChild(el("span", "chip new", "New"));   // under an hour old
     if (showSection && labels[item.group]) { const c = el("span", "chip", labels[item.group]); c.style.setProperty("--cc", colors[item.group] || color); box.appendChild(c); }
     item.chips.forEach((t) => { const c = el("span", "chip" + (item.tier ? " hot" + item.tier : ""), t); if (!item.tier) c.style.setProperty("--cc", color); box.appendChild(c); });
     if (item.n_sources >= 3) box.appendChild(el("span", "chip", item.n_sources + " outlets"));
     return box.childNodes.length ? box : null;
   }
-  const meta = (item) => el("div", "meta", item.source + (item.also.length ? " · also " + item.also.slice(0, 2).join(", ") : "") + " · " + item.age + " ago");
+  function meta(item) {
+    const m = el("div", "meta");
+    let host = ""; try { host = new URL(item.url).hostname; } catch (e) {}
+    if (host && !/(^|\.)google\./.test(host)) {   // Google News wrapper links have no useful favicon
+      const f = new Image(); f.className = "fav"; f.alt = ""; f.loading = "lazy"; f.referrerPolicy = "no-referrer";
+      f.src = "https://www.google.com/s2/favicons?sz=32&domain=" + encodeURIComponent(host); f.onerror = () => f.remove(); m.appendChild(f);
+    }
+    const when = item.saved ? "saved " + item.saved : item.age + " ago";
+    m.appendChild(document.createTextNode(item.source + (item.also && item.also.length ? " \u00b7 also " + item.also.slice(0, 2).join(", ") : "") + " \u00b7 " + when));
+    return m;
+  }
 
   function card(item, color, n, i, showSection) {
     const a = link(el("a", "card reveal" + (item.tier ? " hot" : "")), item);
     a.style.setProperty("--rail", rail(item, color)); a.style.setProperty("--i", i);
+    if (item.sub) a.dataset.sub = item.sub;
     if (n) a.appendChild(el("span", "num", n));
+    const s = el("button", "star"); s.type = "button"; s.dataset.url = item.url; setStar(s, item.url);
+    s.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); toggleSave(item); });
+    a.appendChild(s);
     a.appendChild(el("div", "title", item.title));
     const c = chips(item, color, showSection); if (c) a.appendChild(c);
     if (item.summary) a.appendChild(el("p", "summary", item.summary));
@@ -187,6 +246,7 @@
   function row(item, color, i) {
     const a = link(el("a", "row reveal"), item);
     a.style.setProperty("--rail", rail(item, color)); a.style.setProperty("--i", i);
+    if (item.sub) a.dataset.sub = item.sub;
     a.appendChild(el("div", "title", item.title));
     a.appendChild(meta(item));
     return a;
@@ -199,51 +259,124 @@
     requestAnimationFrame(tick);
   }
 
+  const prettyLabel = (s) => s.label.replace(/^(.)(.*)$/, (m, a, b) => a + b.toLowerCase()).replace(/\bai\b/gi, "AI").replace(/\bus\b/gi, "US").replace(/\bipos\b/gi, "IPOs");
+  const greeting = () => { const h = new Date().getHours(); return h < 5 ? "Still up" : h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : h < 22 ? "Good evening" : "Good night"; };
+
+  function buildHero(p, sec, i) {
+    const hero = el("div", "hero reveal"); hero.style.setProperty("--i", i);
+    hero.appendChild(el("h1", null, greeting() + (data.owner ? ", " + data.owner : "")));
+    hero.appendChild(el("p", null, "Your news for today \u00b7 " + data.label + ". Filtered from " + data.stats.scanned + " articles across " + data.stats.sources + " trusted sources."));
+    const st = el("div", "stats");
+    [[data.stats.must_read, "must-read"], [data.stats.stories, "stories"], [data.stats.minutes || Math.round(data.stats.stories / 2), "min read"]].forEach(([n, l]) => {
+      const box = el("div", "stat"); const b = el("b", null, "0"); box.appendChild(b); box.appendChild(el("span", null, l)); st.appendChild(box); b.dataset.to = n;
+    });
+    hero.appendChild(st);
+    // the day's mix: tap a segment to jump to that section
+    const pulse = el("div", "pulse");
+    secs.forEach((s, k) => {
+      if (s.id === "top" || s.id === "saved" || !s.items.length) return;
+      const seg = el("i"); seg.style.setProperty("--n", s.items.length); seg.style.setProperty("--c", s.color); seg.style.setProperty("--k", k);
+      seg.title = labelOf(s) + " \u00b7 " + s.items.length; seg.addEventListener("click", () => goto(k)); pulse.appendChild(seg);
+    });
+    hero.appendChild(pulse); hero.appendChild(el("div", "pulse-cap", "Today's mix \u00b7 tap a colour to jump"));
+    const sw = el("div", "swipe"); sw.appendChild(el("b", null, "\u2192")); sw.appendChild(el("span", null, "Swipe left for " + (secs[1] ? labelOf(secs[1]) : "more") + ", " + (secs[2] ? labelOf(secs[2]) : "") + "\u2026"));
+    hero.appendChild(sw);
+    p.appendChild(hero);
+    const caught = el("div", "caught", "\u2713 Must-reads done. The rest is optional."); caught.id = "caught"; caught.hidden = true; p.appendChild(caught);
+  }
+
   function buildPanel(sec, idx) {
     const p = el("div", "panel"); p.dataset.idx = idx; p.style.setProperty("--c", sec.color);
     let i = 0;
     if (sec.id === "top") {
-      const hero = el("div", "hero reveal"); hero.style.setProperty("--i", i++);
-      hero.appendChild(el("h1", null, data.label));
-      hero.appendChild(el("p", null, "Filtered from " + data.stats.scanned + " articles across " + data.stats.sources + " trusted sources."));
-      const st = el("div", "stats");
-      [[data.stats.must_read, "must-read"], [data.stats.stories, "stories"], [data.stats.minutes || Math.round(data.stats.stories / 2), "min read"]].forEach(([n, l]) => {
-        const box = el("div", "stat"); const b = el("b", null, "0"); box.appendChild(b); box.appendChild(el("span", null, l)); st.appendChild(box); b.dataset.to = n;
-      });
-      hero.appendChild(st);
-      const sw = el("div", "swipe"); sw.appendChild(el("b", null, "\u2192")); sw.appendChild(el("span", null, "Swipe left for " + (secs[1] ? labelOf(secs[1]) : "more") + ", " + (secs[2] ? labelOf(secs[2]) : "") + "\u2026"));
-      hero.appendChild(sw);
-      p.appendChild(hero);
+      buildHero(p, sec, i++);
       p.appendChild(el("h3", "sub", "Must read"));
       if (!sec.items.length) p.appendChild(el("div", "empty", "Nothing met the quality bar today."));
       sec.items.forEach((it, n) => p.appendChild(card(it, colors[it.group] || sec.color, n + 1, i++, true)));
       const foot = el("div", "arch"); foot.id = "arch"; foot.hidden = true; p.appendChild(foot);
-    } else {
-      const h = el("div", "sec-head reveal"); h.style.setProperty("--i", i++);
-      h.appendChild(el("div", "bar")); h.appendChild(el("h2", null, sec.label.replace(/^(.)(.*)$/, (m, a, b) => a + b.toLowerCase()).replace(/\bai\b/gi, "AI").replace(/\bus\b/gi, "US").replace(/\bipos\b/gi, "IPOs")));
-      h.appendChild(el("span", null, sec.items.length + " stories"));
-      p.appendChild(h);
-      let lastSub = null;
-      sec.items.forEach((it) => {
-        if (it.sub && it.sub !== lastSub) { const sh = el("h3", "sub reveal", it.sub); sh.style.setProperty("--i", i++); sh.style.color = sec.color; p.appendChild(sh); }
-        lastSub = it.sub;
-        p.appendChild(card(it, sec.color, 0, i++));
-      });
-      if (sec.more.length) {
-        const list = el("div", "more");
-        sec.more.forEach((it, k) => list.appendChild(row(it, sec.color, k)));
-        const btn = el("button", "morebtn reveal", "Beyond today's briefing (" + sec.more.length + ")"); btn.type = "button"; btn.style.setProperty("--i", i++);
-        btn.addEventListener("click", () => {
-          const on = list.classList.toggle("open"); haptic();
-          btn.textContent = on ? "Hide extras" : "Beyond today's briefing (" + sec.more.length + ")";
-        });
-        p.appendChild(btn); p.appendChild(list);
-      }
-      if (!sec.items.length && !sec.more.length) p.appendChild(el("div", "empty", "Quiet here today."));
+      return p;
     }
+    const h = el("div", "sec-head reveal"); h.style.setProperty("--i", i++);
+    h.appendChild(el("div", "bar")); h.appendChild(el("h2", null, sec.id === "saved" ? "Saved for later" : prettyLabel(sec)));
+    h.appendChild(el("span", null, sec.items.length + (sec.id === "saved" ? " saved" : " stories")));
+    p.appendChild(h);
+    if (sec.id === "saved") {
+      if (!sec.items.length) p.appendChild(el("div", "empty", "Tap \u2606 on any story to keep it here."));
+      sec.items.forEach((it) => p.appendChild(card(it, colors[it.group] || sec.color, 0, i++, true)));
+      return p;
+    }
+
+    // sections with sub-headings (Cybersecurity) get clickable sub-tabs on top
+    const subs = sec.subs || [];
+    let bar = null;
+    if (subs.length > 1) {
+      bar = el("div", "subtabs"); bar.setAttribute("role", "group"); bar.setAttribute("aria-label", "Filter by type"); p.appendChild(bar);
+    }
+    let lastSub = null;
+    sec.items.forEach((it) => {
+      if (it.sub && it.sub !== lastSub) { const sh = el("h3", "sub reveal", it.sub); sh.dataset.sub = it.sub; sh.style.setProperty("--i", i++); sh.style.color = sec.color; p.appendChild(sh); }
+      lastSub = it.sub;
+      p.appendChild(card(it, sec.color, 0, i++));
+    });
+    let list = null, btn = null;
+    if (sec.more.length) {
+      list = el("div", "more");
+      sec.more.forEach((it, k) => list.appendChild(row(it, sec.color, k)));
+      btn = el("button", "morebtn reveal", ""); btn.type = "button"; btn.style.setProperty("--i", i++);
+      btn.addEventListener("click", () => { list.classList.toggle("open"); haptic(); label(); });
+      p.appendChild(btn); p.appendChild(list);
+    }
+    const label = () => {
+      if (!btn) return;
+      const n = list.querySelectorAll(".row:not([hidden])").length, on = list.classList.contains("open");
+      btn.hidden = n === 0; btn.textContent = on ? "Hide extras" : "Beyond today's briefing (" + n + ")";
+    };
+    const pick = (sub) => {
+      p.querySelectorAll(".card[data-sub], .row[data-sub], h3[data-sub]").forEach((n) => { n.hidden = n.tagName === "H3" ? !!sub : !!sub && n.dataset.sub !== sub; });
+      if (bar) bar.querySelectorAll("button").forEach((b) => {
+        const on = (b.dataset.sub || "") === (sub || ""); b.setAttribute("aria-pressed", String(on));
+        if (on) bar.scrollTo({ left: b.offsetLeft - (bar.clientWidth - b.offsetWidth) / 2, behavior: reduceMotion ? "auto" : "smooth" });
+      });
+      label(); p.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+    };
+    if (bar) {
+      const mk = (name, count, key) => {
+        const b = el("button", null, name); b.type = "button"; b.dataset.sub = key;
+        if (count) b.appendChild(el("small", null, count));
+        b.addEventListener("click", () => { haptic(); pick(key); }); bar.appendChild(b);
+      };
+      mk("All", sec.items.length, "");
+      subs.forEach((s) => mk(s, sec.items.filter((x) => x.sub === s).length, s));
+    }
+    label(); if (bar) pick("");
+    if (!sec.items.length && !sec.more.length) p.appendChild(el("div", "empty", "Quiet here today."));
     return p;
   }
   const labelOf = (sec) => SHORT[sec.id] || sec.label;
+
+  // ---- progress bar, section ticks, "caught up"
+  function updateProgress() {
+    const all = new Set(); let done = 0;
+    secs.forEach((s, k) => {
+      if (s.id === "saved") return;
+      const urls = s.items.map((x) => x.url); urls.forEach((u) => all.add(u));
+      const complete = urls.length > 0 && urls.every((u) => readSet.has(u));
+      if (tabEls[k]) {
+        tabEls[k].classList.toggle("done", complete);
+        const sm = tabEls[k].querySelector("small"); if (sm) sm.textContent = complete ? "\u2713" : (s.id === "saved" ? saved.length : s.items.length);
+      }
+    });
+    all.forEach((u) => { if (readSet.has(u)) done++; });
+    $("prog").style.width = (all.size ? Math.round((done / all.size) * 100) : 0) + "%";
+    const c = $("caught"); if (c && secs[0]) { const must = secs[0].items; c.hidden = !(must.length && must.every((x) => readSet.has(x.url))); c.textContent = all.size && done === all.size ? "\u2713 All caught up. See you tomorrow." : "\u2713 Must-reads done. The rest is optional."; }
+  }
+  function refreshSaved() {
+    const k = secs.findIndex((s) => s.id === "saved"); if (k < 0) return;
+    secs[k].items = saved.slice();
+    const np = buildPanel(secs[k], k); np.classList.add("seen");
+    panels[k].replaceWith(np); panels[k] = np;
+    const sm = tabEls[k].querySelector("small"); if (sm) sm.textContent = saved.length || "";
+  }
 
   function placeIndicator(pos) {
     const a = Math.max(0, Math.min(tabEls.length - 1, Math.floor(pos))), b = Math.min(tabEls.length - 1, a + 1), f = pos - a;
@@ -283,20 +416,22 @@
   function mount(d) {
     data = d; colors = {}; labels = {};
     d.sections.forEach((s) => { colors[s.id] = s.color; labels[s.id] = SHORT[s.id] || s.label; });
-    secs = [{ id: "top", label: "Top", color: TOP_COLOR, items: d.must_read, more: [] }].concat(d.sections);
+    secs = [{ id: "top", label: "Top", color: TOP_COLOR, items: d.must_read, more: [] }].concat(d.sections)
+      .concat([{ id: "saved", label: "Saved", color: SAVED_COLOR, items: saved.slice(), more: [] }]);
     $("stamp").textContent = "Updated " + d.generated;
+    const brand = document.querySelector(".brand"); if (d.owner) { brand.textContent = d.owner + "\u2019s news"; document.title = d.owner + "\u2019s news"; }
     tabs.querySelectorAll("button").forEach((b) => b.remove()); pager.replaceChildren();
     tabEls = []; panels = [];
     secs.forEach((s, i) => {
       const b = el("button", null, null); b.type = "button"; b.setAttribute("role", "tab");
       const dot = el("i"); dot.style.setProperty("--c", s.color);
       b.appendChild(dot); b.appendChild(document.createTextNode(labelOf(s)));
-      if (s.id !== "top") b.appendChild(el("small", null, s.items.length));
+      if (s.id !== "top") b.appendChild(el("small", null, s.id === "saved" ? (saved.length || "") : s.items.length));
       b.addEventListener("click", () => goto(i));
       tabs.appendChild(b); tabEls.push(b);
       const p = buildPanel(s, i); pager.appendChild(p); panels.push(p);
     });
-    active = -1; pager.scrollTo({ left: 0 }); setActive(0, false); placeIndicator(0); reveal(0);
+    active = -1; pager.scrollTo({ left: 0 }); setActive(0, false); placeIndicator(0); reveal(0); updateProgress();
     requestAnimationFrame(() => placeIndicator(0));
   }
 

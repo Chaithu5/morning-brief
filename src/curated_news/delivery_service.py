@@ -48,6 +48,8 @@ def send_digest(
     force: bool = False,
     with_card: bool = True,
     webapp_url: str = "",
+    owner: str = "",
+    enrich: bool = False,
 ) -> SendResult:
     date = now.astimezone(IST).date().isoformat()
     row = conn.execute("SELECT id, status FROM digests WHERE digest_date = ?", (date,)).fetchone()
@@ -57,10 +59,10 @@ def send_digest(
         _delete_digest(conn, row["id"])
         conn.commit()
 
-    digest = build_digest(conn, catalog, now, window_hours)
+    digest = build_digest(conn, catalog, now, window_hours, enrich=enrich)
     messages = render(digest, catalog, now, app_hint=bool(webapp_url))
     try:  # the Mini App is an enhancement: an export problem must never block the chat briefing
-        write_site(digest_payload(digest, catalog, now.astimezone(IST), now))
+        write_site(digest_payload(digest, catalog, now.astimezone(IST), now, owner))
     except Exception as exc:
         log.warning("site export skipped: %s", type(exc).__name__)
     cur = conn.execute(
@@ -77,19 +79,22 @@ def send_digest(
 
     first_id = None
     sent_count = 0
-    button = {"inline_keyboard": [[{"text": "Open today's briefing", "web_app": {"url": webapp_url}}]]} if webapp_url else None
+    # ?v=<date> makes Telegram's in-app browser fetch the current page instead of a cached older version
+    app_url = f"{webapp_url.rstrip('/')}/?v={date}" if webapp_url else ""
+    button = {"inline_keyboard": [[{"text": "Open today's briefing", "web_app": {"url": app_url}}]]} if webapp_url else None
     try:
         card_png = None
         if with_card and digest.must_read:
             try:
                 from curated_news.compose.card import render_card
-                card_png = render_card(digest, now.astimezone(IST), catalog)
+                card_png = render_card(digest, now.astimezone(IST), catalog, owner)
             except Exception as exc:  # image is optional; fall back to text, never block the briefing
                 log.warning("briefing image skipped: %s", type(exc).__name__)
         if card_png and webapp_url:
             # image-only mode: one glanceable picture + the button. The detail lives in the Mini App.
             n_stories = len(digest.must_read) + sum(len(v) for v in digest.radar.values())
-            caption = f"<b>{now.astimezone(IST).strftime('%A, %d %B')}</b> \u00b7 {n_stories} stories"
+            who = f"{owner}, your news for today" if owner else "Your news for today"
+            caption = f"<b>{who}</b>\n{now.astimezone(IST).strftime('%A, %d %B')} \u00b7 {n_stories} stories \u00b7 about {max(round(n_stories * 0.5), 1)} min"
             result = client.send_photo(chat_id, card_png, caption, reply_markup=button)
             first_id, sent_count, messages = result["message_id"], 1, []
         elif card_png:

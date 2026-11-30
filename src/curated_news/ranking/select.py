@@ -147,6 +147,8 @@ def load_candidates(
             points -= 4  # trusted outlets rarely shout; when a headline does, it's usually bait
         if _RELEASE_NOTE.search(r["title"]):
             points -= 6
+        if len(r["summary"]) >= 60 and not r["summary"].lower().startswith(r["title"].lower()[:40]):
+            points += 1  # a 20-minute read favours items that come with a usable summary
         score = score_article(
             base=cat.weight * r["weight"], age_hours=age_h, half_life=cat.half_life_hours, points=points
         )
@@ -297,10 +299,16 @@ def select_digest(stories: list[Story], catalog: Catalog) -> Digest:
 
 
 def build_digest(
-    conn: sqlite3.Connection, catalog: Catalog, now: datetime, window_hours: float, exclude_sent: bool = True
+    conn: sqlite3.Connection, catalog: Catalog, now: datetime, window_hours: float, exclude_sent: bool = True,
+    enrich: bool = False,
 ) -> Digest:
     candidates = load_candidates(conn, catalog, now, window_hours, exclude_sent=exclude_sent)
     digest = select_digest(cluster_stories(candidates, catalog), catalog)
+    if enrich:  # fetch missing summaries for what will be shown, then select again with them in place
+        from curated_news.ingest.enrich import enrich_summaries
+        if enrich_summaries(conn, [s for s, _, _ in digest.shown()] + list(digest.more or [])):
+            candidates = load_candidates(conn, catalog, now, window_hours, exclude_sent=exclude_sent)
+            digest = select_digest(cluster_stories(candidates, catalog), catalog)
     digest.scanned_articles = len(candidates)
     digest.scanned_sources = len({c.source_id for c in candidates})
     return digest

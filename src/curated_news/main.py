@@ -104,14 +104,14 @@ def cmd_digest(args: argparse.Namespace) -> int:
             print("TELEGRAM_CHAT_ID missing. Run: uv run curated-news get-chat-id")
             return 1
         result = send_digest(conn, catalog, now, args.hours, TelegramClient(s.telegram_bot_token),
-                             s.telegram_chat_id, force=args.force, with_card=not args.no_card, webapp_url=s.webapp_url)
+                             s.telegram_chat_id, force=args.force, with_card=not args.no_card, webapp_url=s.webapp_url, owner=s.owner_name, enrich=True)
         if result.status == "already_sent":
             print(f"Digest for {result.digest_date} was already sent. Use --force to rebuild and re-send.")
         else:
             print(f"Sent {result.messages} message(s) for {result.digest_date}.")
         return 0
 
-    digest = build_digest(conn, catalog, now, args.hours, exclude_sent=not args.include_sent)  # dry-run: nothing persisted
+    digest = build_digest(conn, catalog, now, args.hours, exclude_sent=not args.include_sent, enrich=True)  # dry-run: nothing persisted
     messages = render(digest, catalog, now)
     n_radar = sum(len(v) for v in digest.radar.values())
     print(f"[dry-run] scanned {digest.scanned_articles} articles / {digest.scanned_sources} sources -> "
@@ -123,11 +123,11 @@ def cmd_digest(args: argparse.Namespace) -> int:
         print()
     if args.export:
         from curated_news.export import digest_payload, write_site
-        path = write_site(digest_payload(digest, catalog, now.astimezone(IST), now))
+        path = write_site(digest_payload(digest, catalog, now.astimezone(IST), now, get_settings().owner_name))
         print(f"Mini App data written to {path}")
     if args.save_card:
         from curated_news.compose.card import render_card
-        Path(args.save_card).write_bytes(render_card(digest, now.astimezone(IST), catalog))
+        Path(args.save_card).write_bytes(render_card(digest, now.astimezone(IST), catalog, get_settings().owner_name))
         print(f"Header card saved to {args.save_card}")
     return 0
 

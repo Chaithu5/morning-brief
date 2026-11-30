@@ -30,6 +30,7 @@ class Signal(BaseModel):
     boost: float
     terms: list[str]
     only_in: list[str] = []              # restrict to these categories (empty = everywhere)
+    sub: str = ""                         # re-files a story under this sub-heading (only inside sections that have sub-headings)
 
 
 class DigestConfig(BaseModel):
@@ -49,12 +50,14 @@ class Source(BaseModel):
     weight: float = 1.0
     enabled: bool = True
     must_match: list[str] = []      # keep only entries mentioning one of these terms
+    block_domains: list[str] = []   # drop links to these sites (e.g. Reddit via an aggregator feed)
     trusted_only: bool = False      # Google News queries: keep only publishers on `trusted_publishers`
     browser_ua: bool = False        # some sites 403 the bot UA, others 403 browser UAs; opt in per source
 
 
 class Catalog(BaseModel):
     groups: dict[str, str] = {}
+    sub_order: list[str] = []           # display order of sub-headings inside a section
     group_caps: dict[str, int] = {}     # max top-list stories per section: keeps the whole briefing ~20 min
     trusted_publishers: list[str] = []  # allowlist for aggregator (Google News) results
     group_colors: dict[str, str] = {}  # section accent colour (hex) for the image + Mini App

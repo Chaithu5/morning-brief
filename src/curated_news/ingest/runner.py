@@ -6,6 +6,7 @@ import sqlite3
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field, replace
 from datetime import datetime, timezone
+from urllib.parse import urlsplit
 
 import feedparser
 import httpx
@@ -73,6 +74,10 @@ def fetch_source(
             if from_google_news and " - " in article.title:  # split "Title - Publisher"
                 title, publisher = article.title.rsplit(" - ", 1)
                 article = replace(article, title=title, publisher=publisher.strip())
+            if source.block_domains:
+                host = urlsplit(article.url).netloc.lower()
+                if any(host == d or host.endswith("." + d) for d in source.block_domains):
+                    continue
             if source.trusted_only and from_google_news:
                 publisher = (article.publisher or "").lower()
                 if not any(t in publisher for t in trusted):

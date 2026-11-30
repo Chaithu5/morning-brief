@@ -67,7 +67,7 @@ def _story_count(digest: Digest) -> int:
     return len(digest.must_read) + sum(len(v) for v in digest.radar.values())
 
 
-def render_card(digest: Digest, when: datetime, catalog: Catalog | None = None) -> bytes:
+def render_card(digest: Digest, when: datetime, catalog: Catalog | None = None, name: str = "") -> bytes:
     title_font = _font(37, True)
     probe = ImageDraw.Draw(Image.new("RGB", (W, 10)))
     text_w = W - 2 * PAD - 92
@@ -92,7 +92,11 @@ def render_card(digest: Digest, when: datetime, catalog: Catalog | None = None) 
     d.rectangle([0, 0, 10, height], fill=ACCENT)
 
     # --- header
-    d.text((PAD, 48), "CURATED NEWS", font=_font(62, True), fill=TEXT)
+    headline = f"{name}, your news for today" if name else "Your news for today"
+    size = 62
+    while size > 40 and d.textlength(headline, font=_font(size, True)) > W - 2 * PAD:
+        size -= 2  # keep the personal headline on one line
+    d.text((PAD, 52 + (62 - size) // 2), headline, font=_font(size, True), fill=TEXT)
     d.text((PAD, 128), when.strftime("%A, %d %B %Y"), font=_font(32), fill=MUTED)
     n_stories = _story_count(digest)
     pill = f"{n_stories} stories  \u00b7  about {max(round(n_stories * 0.5), 1)} min"

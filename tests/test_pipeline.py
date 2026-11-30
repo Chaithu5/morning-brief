@@ -277,7 +277,7 @@ def test_export_and_webapp_button(_site_tmp):
     client = FakeClient()
     send_digest(conn, cat, NOW, 36, client, "1", with_card=False, webapp_url="https://example.com/app/")
     btn = client.markups[0]["inline_keyboard"][0][0]
-    assert btn["web_app"]["url"] == "https://example.com/app/" and all(m is None for m in client.markups[1:])
+    assert btn["web_app"]["url"] == "https://example.com/app/?v=2026-11-30" and all(m is None for m in client.markups[1:])
     latest = json.loads((_site_tmp / "data" / "latest.json").read_text())
     assert latest["version"] == 1 and latest["must_read"] and latest["stats"]["scanned"] >= 2
     assert json.loads((_site_tmp / "data" / "index.json").read_text()) == [latest["date"]]
@@ -289,7 +289,7 @@ def test_image_only_mode_sends_one_photo_with_button():
     client = FakeClient()
     r = send_digest(conn, cat, NOW, 36, client, "1", webapp_url="https://example.com/app/")
     assert (r.status, r.messages, client.photos, client.sent) == ("sent", 1, 1, [])
-    assert client.markups[0]["inline_keyboard"][0][0]["web_app"]["url"] == "https://example.com/app/"
+    assert client.markups[0]["inline_keyboard"][0][0]["web_app"]["url"] == "https://example.com/app/?v=2026-11-30"
 
 
 def test_prune_keeps_shown_articles(monkeypatch):
@@ -368,3 +368,93 @@ def test_front_page_card_is_portrait_and_fixed_width():
     cat = make_catalog()
     img = Image.open(io.BytesIO(render_card(_digest_with(cat, 12), NOW, cat)))
     assert img.width == 1080 and 1.2 <= img.height / img.width <= 1.5  # ~4:5: phone-friendly, not a sliver
+
+
+def _cyber_catalog() -> Catalog:
+    return Catalog.model_validate({
+        "groups": {"cyber": "CYBER"},
+        "sub_order": ["Threats", "Exploits & zero-days", "Vulnerabilities"],
+        "categories": {
+            "cyber": {"label": "Cyber", "weight": 10, "cap": 6, "min_score": 1, "emoji": "C", "group": "cyber", "sub": "Threats"},
+            "cve": {"label": "CVE", "weight": 10, "cap": 6, "min_score": 1, "emoji": "V", "group": "cyber", "sub": "Vulnerabilities"},
+        },
+        "signals": [{"label": "Exploited", "emoji": "X", "tier": 1, "boost": 8, "terms": ["actively exploited"], "sub": "Exploits & zero-days"}],
+        "sources": [{"id": "c1", "name": "C1", "url": "http://x/c1", "category": "cyber"},
+                    {"id": "c2", "name": "C2", "url": "http://x/c2", "category": "cve"}],
+    })
+
+
+def test_cyber_sub_tabs_are_ordered_and_signals_refile():
+    from curated_news.export import digest_payload
+
+    cat = _cyber_catalog()
+    conn = make_db(cat)
+    add(conn, 1, "c1", "Gang breaches a bank")
+    add(conn, 2, "c1", "Zero-day actively exploited in the wild")  # strong signal -> Exploits & zero-days, not Threats
+    add(conn, 3, "c2", "Parser bug lets attackers crash servers")
+    for k, (src, name) in enumerate([("c1", "Bank"), ("c2", "Router"), ("c1", "Hospital"), ("c2", "Browser"), ("c1", "Airline"), ("c2", "Kernel")]):
+        add(conn, 10 + k, src, f"{name} incident reported by researchers", hours_old=2 + k)  # push the story count past the must-read slots
+    payload = digest_payload(build_digest(conn, cat, NOW, 24), cat, NOW, NOW, "Chaithu")
+    sec = payload["sections"][0]
+    subs_by_title = {i["title"]: i["sub"] for i in sec["items"] + sec["more"] + payload["must_read"]}
+    assert subs_by_title["Zero-day actively exploited in the wild"] == "Exploits & zero-days"
+    assert subs_by_title["Gang breaches a bank"] == "Threats"
+    present = {i["sub"] for i in sec["items"] + sec["more"]}
+    assert sec["subs"] == [s for s in cat.sub_order if s in present]  # only sub-headings that have stories, in the configured order
+    from curated_news.export import _sub_rank
+    assert sorted(["Vulnerabilities", "Threats", "Exploits & zero-days"], key=lambda s: _sub_rank(s, cat)) == cat.sub_order
+    assert payload["owner"] == "Chaithu"
+
+
+def test_blocked_domains_are_dropped_from_aggregator_feeds():
+    from curated_news.catalog import Source
+    from curated_news.ingest.runner import fetch_source
+
+    rss = """<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>
+    <item><title>Kernel bug found in the wild</title><link>https://lwn.net/a</link><pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate></item>
+    <item><title>Someone posted this to Reddit</title><link>https://www.reddit.com/r/x/comments/1</link><pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate></item>
+    <item><title>Look at this thread</title><link>https://x.com/someone/status/1</link><pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate></item>
+    <item><title>Notreddit is a real blog</title><link>https://notreddit.com/post</link><pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate></item>
+    </channel></rss>""".encode()
+
+    class Resp:
+        content = rss
+
+        def raise_for_status(self):
+            pass
+
+    class Client:
+        def get(self, url, headers=None):
+            return Resp()
+
+    src = Source(id="h", name="H", url="http://hn/rss", category="a", block_domains=["reddit.com", "x.com"])
+    titles = [a.title for a in fetch_source(src, Client(), NOW).articles]
+    assert titles == ["Kernel bug found in the wild", "Notreddit is a real blog"]  # exact host or subdomain only
+
+
+def test_briefing_never_exceeds_fifty_stories():
+    cfg = load_catalog()
+    assert 5 + sum(cfg.group_caps.values()) <= 50 and cfg.digest.radar_total + cfg.digest.must_read <= 50
+
+
+def test_personal_headline_on_image_and_caption():
+    cat, conn = _seeded()
+    client = FakeClient()
+    captions = []
+    client.send_photo = lambda chat_id, png, caption="", parse_mode="HTML", reply_markup=None: captions.append(caption) or {"message_id": 1}
+    send_digest(conn, cat, NOW, 36, client, "1", webapp_url="https://example.com/app/", owner="Chaithu")
+    assert captions and captions[0].startswith("<b>Chaithu, your news for today</b>")
+
+
+def test_missing_summary_detection_treats_headline_echo_as_missing(monkeypatch):
+    from curated_news.ingest import enrich
+
+    cat = make_catalog()
+    conn = make_db(cat)
+    add(conn, 1, "s1", "Rocket test succeeds", summary="Rocket test succeeds Reuters")  # Google News style: title + publisher
+    add(conn, 2, "s1", "Chip maker unveils new GPU", summary="The company announced a new accelerator aimed at training large models, with shipping due next quarter.")
+    stories = [s for s in cluster_stories(load_candidates(conn, cat, NOW, 24), cat)]
+    monkeypatch.setattr(enrich, "_lookup", lambda url: "A fuller description fetched from the real article page, long enough to be useful.")
+    assert enrich.enrich_summaries(conn, stories) == 1  # only the headline-echo story needed a lookup
+    got = conn.execute("SELECT summary FROM articles WHERE id = 1").fetchone()[0]
+    assert got.startswith("A fuller description")

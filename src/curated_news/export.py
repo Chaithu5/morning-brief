@@ -13,11 +13,20 @@ SITE_DIR = ROOT / "site"
 MORE_PER_SECTION = 6
 
 
+def story_sub(story: Story, catalog: Catalog) -> str:
+    """Sub-heading for a story: its category's, unless a strong signal re-files it (exploited -> Exploits & zero-days)."""
+    base = catalog.categories[story.lead.category].sub
+    if not base:
+        return ""
+    by_label = {s.label: s.sub for s in catalog.signals if s.sub}
+    return next((by_label[label] for label in story.reasons if label in by_label), base)  # reasons: strongest first
+
+
 def _item(story: Story, now: datetime, catalog: Catalog, summary_len: int = 240) -> dict:
     group = catalog.categories[story.lead.category].group
     return {
         "group": group,
-        "sub": catalog.categories[story.lead.category].sub,
+        "sub": story_sub(story, catalog),
         "n_sources": len(story.sources),
         "title": story.lead.title,
         "url": story.lead.url,
@@ -30,27 +39,49 @@ def _item(story: Story, now: datetime, catalog: Catalog, summary_len: int = 240)
     }
 
 
-def digest_payload(digest: Digest, catalog: Catalog, when: datetime, now: datetime) -> dict:
+def _sub_rank(sub: str, catalog: Catalog) -> int:
+    return catalog.sub_order.index(sub) if sub in catalog.sub_order else len(catalog.sub_order)
+
+
+def _spread(more: list[Story], catalog: Catalog) -> list[Story]:
+    """Extras for a section: top few overall, or a few per sub-heading so every sub-tab has something beyond the briefing."""
+    if not any(story_sub(s, catalog) for s in more):
+        return more[:MORE_PER_SECTION]
+    taken: dict[str, int] = {}
+    out = []
+    for s in more:  # already ordered by sub-heading, then score
+        sub = story_sub(s, catalog)
+        if taken.get(sub, 0) < 3:
+            taken[sub] = taken.get(sub, 0) + 1
+            out.append(s)
+    return out
+
+
+def digest_payload(digest: Digest, catalog: Catalog, when: datetime, now: datetime, owner: str = "") -> dict:
     sections = []
-    subs = list(dict.fromkeys(c.sub for c in catalog.categories.values()))
     more_by_group: dict[str, list[Story]] = {}
     for s in digest.more or []:
         more_by_group.setdefault(catalog.categories[s.lead.category].group, []).append(s)
     for group_id, label in catalog.groups.items():
-        top = sorted(digest.radar.get(group_id, []), key=lambda s: subs.index(catalog.categories[s.lead.category].sub))  # stable: score order kept inside each sub-heading
-        more = [s for s in more_by_group.get(group_id, []) if all(s is not t for t in top)]
+        top = sorted(digest.radar.get(group_id, []), key=lambda s: _sub_rank(story_sub(s, catalog), catalog))  # stable: score order kept inside each sub-heading
+        more = sorted((s for s in more_by_group.get(group_id, []) if all(s is not t for t in top)), key=lambda s: _sub_rank(story_sub(s, catalog), catalog))
         if not top and not more:
             continue
+        items = [_item(s, now, catalog) for s in top]
+        extras = [_item(s, now, catalog, 160) for s in _spread(more, catalog)]
+        present = {i["sub"] for i in items + extras if i["sub"]}
         sections.append({
             "id": group_id,
             "label": label,
             "color": catalog.group_colors.get(group_id, "#60a5fa"),
-            "items": [_item(s, now, catalog) for s in top],
-            "more": [_item(s, now, catalog, 160) for s in more[:MORE_PER_SECTION]],
+            "subs": sorted(present, key=lambda x: _sub_rank(x, catalog)),  # drives the clickable sub-tabs
+            "items": items,
+            "more": extras,
         })
     n_stories = len(digest.must_read) + sum(len(x["items"]) for x in sections)
     return {
         "version": 1,
+        "owner": owner,
         "date": when.date().isoformat(),
         "label": when.strftime("%A, %d %B %Y"),
         "generated": when.strftime("%H:%M IST"),

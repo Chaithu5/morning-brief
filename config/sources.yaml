@@ -27,8 +27,12 @@ group_colors:
   space:   "#818cf8"
   world:   "#94a3b8"
 
-# Reading budget: stories per section in the top list (+5 must-read) = ~40 stories = ~20 min at 30 s each.
-group_caps: {cyber: 12, ai: 3, india: 5, tech: 3, stocks: 5, economy: 4, space: 3, world: 2}
+# Reading budget: a MAXIMUM of 50 stories (5 must-read + up to 45 below). A quiet day is simply shorter:
+# only stories that clear their category's quality bar are shown, the caps never pad.
+group_caps: {cyber: 13, ai: 4, india: 5, tech: 4, stocks: 6, economy: 5, space: 4, world: 4}
+
+# Display order of the sub-headings inside the Cybersecurity tab.
+sub_order: ["Threats", "Ransomware", "Exploits & zero-days", "Vulnerabilities", "Research & cloud"]
 
 # Aggregator (Google News) results are kept only from outlets we vouch for.
 trusted_publishers:
@@ -78,7 +82,7 @@ trusted_publishers:
 categories:
   # --- cybersecurity: threats ---
   cyber:        {label: "Cyber news",        emoji: "\U0001F510", group: cyber, sub: "Threats", weight: 8, cap: 4, min_score: 5.5}
-  ransomware:   {label: "Ransomware",        emoji: "\U0001F480", group: cyber, sub: "Threats", weight: 7, cap: 2, min_score: 4, window_hours: 48}
+  ransomware:   {label: "Ransomware",        emoji: "\U0001F480", group: cyber, sub: "Ransomware", weight: 7, cap: 2, min_score: 4, window_hours: 48}
   # --- cybersecurity: vulnerabilities & vendor advisories ---
   cve:          {label: "Vulnerabilities",   emoji: "\U0001F6E1\uFE0F", group: cyber, sub: "Vulnerabilities", weight: 8, cap: 2, min_score: 6.3, window_hours: 96, half_life_hours: 48, topic_cap: 2}
   vendor_patch: {label: "Vendor advisories", emoji: "\U0001FA79", group: cyber, sub: "Vulnerabilities", weight: 8, cap: 1, min_score: 4.5, window_hours: 96, half_life_hours: 48}
@@ -102,24 +106,24 @@ categories:
   markets_us:   {label: "US & global markets", emoji: "\U0001F30E", group: economy, weight: 5, cap: 3, min_score: 6.0, half_life_hours: 14, topic_cap: 2}
   economy:      {label: "Economy & energy",  emoji: "\u26FD", group: economy, weight: 5, cap: 2, min_score: 7, topic_cap: 2}
   # --- space (worldwide) & world ---
-  space:        {label: "Space",             emoji: "\U0001F680", group: space, weight: 5, cap: 3, min_score: 6, window_hours: 72, half_life_hours: 30, topic_cap: 3}
-  geopolitics:  {label: "World & conflict",  emoji: "\U0001F310", group: world, weight: 3, cap: 2, min_score: 5.5, topic_cap: 2}
+  space:        {label: "Space",             emoji: "\U0001F680", group: space, weight: 5, cap: 4, min_score: 5, window_hours: 72, half_life_hours: 30, topic_cap: 3}
+  geopolitics:  {label: "World & conflict",  emoji: "\U0001F310", group: world, weight: 3, cap: 4, min_score: 4.5, topic_cap: 2}
 
 digest:
   must_read: 5
   must_read_per_category: 2
-  radar_total: 37
+  radar_total: 45
   also_noted: 8
   cluster_similarity: 0.55
   coverage_boost: 2.0
 
 # tier: 1 = red (act now), 2 = orange (important), 3 = yellow (relevant), 0 = noise (negative boost)
 signals:
-  - {label: "Exploited", emoji: "\U0001F525", tier: 1, boost: 8,
+  - {label: "Exploited", emoji: "\U0001F525", tier: 1, boost: 8, sub: "Exploits & zero-days",
      terms: ["actively exploited", "exploited in the wild", "known exploited", "zero-day", "zero day", "0-day", "emergency patch", "emergency update", "cisa adds", "being exploited", "under attack"]}
   - {label: "Critical", emoji: "\U0001F6A8", tier: 1, boost: 4,
      terms: ["critical vulnerability", "critical flaw", "critical severity", "critical bug", "cvss 9", "cvss 10", "remote code execution", "rce", "unauthenticated", "authentication bypass", "pre-auth", "pre-authentication"]}
-  - {label: "Ransomware", emoji: "\U0001F480", tier: 2, boost: 4,
+  - {label: "Ransomware", emoji: "\U0001F480", tier: 2, boost: 4, sub: "Ransomware",
      terms: ["ransomware", "extortion", "leak site", "new victim"]}
   - {label: "Breach", emoji: "\U0001F4A5", tier: 2, boost: 3,
      terms: ["data breach", "breach", "data leak", "exposes", "stolen data", "cyberattack", "cyber attack", "hacked"]}
@@ -150,7 +154,7 @@ signals:
   - {label: "Noise", emoji: "", tier: 0, boost: -5, only_in: [space],
      terms: ["stock", "stocks", "shares", "tsla", "tesla", "odds of", "price i'd", "valuation", "market cap", "etf"]}
   - {label: "Noise", emoji: "", tier: 0, boost: -4,
-     terms: ["sponsored", "webinar", "podcast", "giveaway", "astronomy picture of the day", "apod", "best deals", "newsletter:", "weekly roundup", "celebrations", "jubilee", "academia day", "anniversary", "evening brief", "morning brief", "recruitment", "walkin", "walk-in", "vacancy", "apprentice", "admit card", "result declared", "cyber monday", "black friday", "deals under", "cricket", "ipl", "bollywood", "box office", "horoscope", "how to back up"]}
+     terms: ["sponsored", "webinar", "podcast", "giveaway", "astronomy picture of the day", "apod", "best deals", "newsletter:", "weekly roundup", "celebrations", "jubilee", "academia day", "anniversary", "evening brief", "morning brief", "recruitment", "walkin", "walk-in", "vacancy", "apprentice", "admit card", "result declared", "ask hn", "show hn", "cyber monday", "black friday", "deals under", "cricket", "ipl", "bollywood", "box office", "horoscope", "how to back up"]}
 
 sources:
   # ===================== SECURITY =====================
@@ -195,7 +199,7 @@ sources:
   # --- India cyber & policy ---
   - {id: medianama,   name: "MediaNama",         url: "https://www.medianama.com/feed/", category: india_cyber, weight: 1.0}
   - {id: certin_news, trusted_only: true, name: "CERT-In watch", url: "https://news.google.com/rss/search?q=%22CERT-In%22+when:7d&hl=en-IN&gl=IN&ceid=IN:en", category: india_cyber, weight: 1.1}
-  - {id: ie_tech, browser_ua: true,     name: "Indian Express Tech", url: "https://indianexpress.com/section/technology/feed/", category: india_cyber, weight: 0.6}
+  - {id: ie_tech, enabled: false, browser_ua: true,     name: "Indian Express Tech", url: "https://indianexpress.com/section/technology/feed/", category: india_cyber, weight: 0.6}
 
   # --- India regulatory (RBI / SEBI: BFSI sets the compliance agenda) ---
   - {id: rbi_press,   name: "RBI Press Releases", url: "https://rbi.org.in/pressreleases_rss.xml", category: regulatory_in, weight: 1.0, must_match: ["cyber", "fraud", "kyc", "digital", "payment", "payments", "upi", "data", "outsourcing", "information technology", "security", "mule", "authentication", "master direction", "ai", "cloud", "sandbox", "monetary policy", "repo rate", "mpc"]}
@@ -221,7 +225,7 @@ sources:
   - {id: mit_tr_ai,   name: "MIT Technology Review AI", url: "https://www.technologyreview.com/topic/artificial-intelligence/feed", category: ai_news, weight: 1.1}
   - {id: ars_ai,      name: "Ars Technica AI",   url: "https://arstechnica.com/ai/feed/", category: ai_news, weight: 1.0}
   - {id: verge_ai,    name: "The Verge AI",      url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", category: ai_news, weight: 0.9}
-  - {id: import_ai, browser_ua: true,   name: "Import AI",         url: "https://importai.substack.com/feed", category: ai_news, weight: 1.0}
+  - {id: import_ai, enabled: false, browser_ua: true,   name: "Import AI",         url: "https://importai.substack.com/feed", category: ai_news, weight: 1.0}
 
   # --- Tech ---
   - {id: ars,         name: "Ars Technica",      url: "https://feeds.arstechnica.com/arstechnica/index", category: tech, weight: 1.0}
@@ -239,11 +243,11 @@ sources:
   - {id: econ_news, trusted_only: true,   name: "Energy & Fed", url: "https://news.google.com/rss/search?q=oil+prices+OR+OPEC+OR+%22Federal+Reserve%22+when:1d&hl=en-IN&gl=IN&ceid=IN:en", category: economy, weight: 0.7}
 
   # ===================== WORLD & SPACE =====================
-  - {id: spacenews,   name: "SpaceNews",         url: "https://spacenews.com/feed/", category: space, weight: 1.2}
-  - {id: spaceflightnow, name: "Spaceflight Now", url: "https://spaceflightnow.com/feed/", category: space, weight: 1.1}
-  - {id: space_com,   name: "Space.com",         url: "https://www.space.com/feeds/all", category: space, weight: 0.8}
-  - {id: ars_space,   name: "Ars Technica Space", url: "https://arstechnica.com/space/feed/", category: space, weight: 1.1}
-  - {id: isro_news, trusted_only: true,   name: "ISRO watch", url: "https://news.google.com/rss/search?q=ISRO+when:3d&hl=en-IN&gl=IN&ceid=IN:en", category: space, weight: 1.2}
+  - {id: spacenews,   name: "SpaceNews",         url: "https://spacenews.com/feed/", category: space, weight: 1.3}
+  - {id: spaceflightnow, name: "Spaceflight Now", url: "https://spaceflightnow.com/feed/", category: space, weight: 1.3}
+  - {id: space_com,   name: "Space.com",         url: "https://www.space.com/feeds/all", category: space, weight: 0.9}
+  - {id: ars_space,   name: "Ars Technica Space", url: "https://arstechnica.com/space/feed/", category: space, weight: 1.2}
+  - {id: isro_news, trusted_only: true,   name: "ISRO watch", url: "https://news.google.com/rss/search?q=ISRO+when:3d&hl=en-IN&gl=IN&ceid=IN:en", category: space, weight: 0.8}
   - {id: nasa,        name: "NASA",              url: "https://www.nasa.gov/news-release/feed/", category: space, weight: 0.8}
   - {id: nsf,         name: "NASASpaceflight",   url: "https://www.nasaspaceflight.com/feed/", category: space, weight: 1.1, enabled: false}  # 403 bot-blocked; revisit
 
@@ -260,7 +264,7 @@ sources:
   - {id: msft_sec,    name: "Microsoft Security Blog", url: "https://www.microsoft.com/en-us/security/blog/feed/", category: cloud_sec, weight: 1.0}
 
   - {id: hindu_national, name: "The Hindu",     url: "https://www.thehindu.com/news/national/feeder/default.rss", category: india_news, weight: 1.0}
-  - {id: ie_india, browser_ua: true,    name: "Indian Express",    url: "https://indianexpress.com/section/india/feed/", category: india_news, weight: 1.0}
+  - {id: ie_india, enabled: false, browser_ua: true,    name: "Indian Express",    url: "https://indianexpress.com/section/india/feed/", category: india_news, weight: 1.0}
   - {id: ndtv,        name: "NDTV",              url: "https://feeds.feedburner.com/ndtvnews-top-stories", category: india_news, weight: 0.9}
   - {id: hindu_tech,  name: "The Hindu Tech",    url: "https://www.thehindu.com/sci-tech/technology/feeder/default.rss", category: india_cyber, weight: 0.7}
 
@@ -275,5 +279,25 @@ sources:
   - {id: marketwatch, name: "MarketWatch",       url: "https://feeds.content.dowjones.io/public/rss/mw_topstories", category: markets_us, weight: 1.0}
   - {id: wsj_markets, name: "WSJ Markets",       url: "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain", category: markets_us, weight: 1.1}
 
-  - {id: spacex_watch, trusted_only: true, name: "SpaceX watch",     url: "https://news.google.com/rss/search?q=SpaceX+OR+Starship+when:2d&hl=en-US&gl=US&ceid=US:en", category: space, weight: 1.1}
-  - {id: nasa_watch, trusted_only: true,  name: "NASA & Artemis watch", url: "https://news.google.com/rss/search?q=NASA+OR+Artemis+OR+%22Blue+Origin%22+when:2d&hl=en-US&gl=US&ceid=US:en", category: space, weight: 1.0}
+  - {id: spacex_watch, trusted_only: true, name: "SpaceX watch",     url: "https://news.google.com/rss/search?q=SpaceX+OR+Starship+when:2d&hl=en-US&gl=US&ceid=US:en", category: space, weight: 0.6}
+  - {id: nasa_watch, trusted_only: true,  name: "NASA & Artemis watch", url: "https://news.google.com/rss/search?q=NASA+OR+Artemis+OR+%22Blue+Origin%22+when:2d&hl=en-US&gl=US&ceid=US:en", category: space, weight: 0.6}
+
+  # ===================== ADDED: tech/security staples, with filters =====================
+  # Hacker News (news.ycombinator.com, the tech aggregator; NOT The Hacker News security site, which is already above).
+  # 300+ points, tech topics only, and never a Reddit/social link.
+  - id: hn
+    name: "Hacker News"
+    url: "https://hnrss.org/frontpage?points=300"
+    category: tech
+    weight: 0.9
+    block_domains: ["reddit.com", "twitter.com", "x.com", "youtube.com", "youtu.be", "facebook.com", "linkedin.com", "medium.com"]
+    must_match: ["ai", "llm", "security", "vulnerability", "exploit", "linux", "kernel", "apple", "google", "microsoft", "amazon", "aws", "openai", "anthropic", "nvidia", "open source", "rust", "python", "cloud", "chip", "gpu", "browser", "android", "encryption", "privacy", "malware", "breach", "database", "compiler", "software"]
+  # WIRED: security section only (the main feed is mostly deals, reviews and culture).
+  - {id: wired_sec,   name: "WIRED Security",    url: "https://www.wired.com/feed/category/security/latest/rss", category: cyber, weight: 0.8}
+  # ISRO has no feed; The Hindu's science desk covers it (and space generally) with real summaries.
+  - id: hindu_science
+    name: "The Hindu Science"
+    url: "https://www.thehindu.com/sci-tech/science/feeder/default.rss"
+    category: space
+    weight: 1.1
+    must_match: ["isro", "space", "rocket", "satellite", "nasa", "launch", "mars", "moon", "lunar", "gaganyaan", "chandrayaan", "astronaut", "orbit", "spacex", "telescope", "comet", "asteroid"]

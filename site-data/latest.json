@@ -3,13 +3,13 @@
  "owner": "Chaithu",
  "date": "2026-11-30",
  "label": "Monday, 30 November 2026",
- "generated": "21:45 IST",
+ "generated": "22:08 IST",
  "stats": {
-  "scanned": 981,
+  "scanned": 977,
   "sources": 72,
   "must_read": 5,
-  "stories": 47,
-  "minutes": 24
+  "stories": 46,
+  "minutes": 23
  },
  "must_read": [
   {
@@ -75,20 +75,19 @@
    "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline."
   },
   {
-   "group": "stocks",
-   "sub": "Markets",
+   "group": "india",
+   "sub": "",
    "n_sources": 1,
-   "title": "Nifty reclaims 26,000 as foreign buying fuels November rally",
-   "url": "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html",
-   "source": "Mint Markets",
+   "title": "Delhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC",
+   "url": "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc",
+   "source": "MediaNama",
    "also": [],
-   "age": "1h",
+   "age": "3h",
    "tier": 3,
    "chips": [
-    "Markets",
-    "Stock move"
+    "India"
    ],
-   "summary": "The Nifty has gained 13.4% in November, its best monthly performance since April 2020, supported by nearly $16 billion in foreign inflows during the month."
+   "summary": "Delhi HC barred Bajaj Finance from sharing the facial recognition data with any entities including group companies and restricted its use beyond KYC, as \"profiling customers\" like this matching it with Aadhaar data \"raises a serious question of privacy\"."
   }
  ],
  "sections": [
@@ -113,7 +112,7 @@
      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
      "source": "The Hacker News",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 1,
      "chips": [
       "Critical"
@@ -159,7 +158,7 @@
      "url": "https://therecord.media/japan-jera-cyberattack-energy",
      "source": "The Record",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 2,
      "chips": [
       "Breach"
@@ -190,7 +189,7 @@
      "url": "https://www.ransomware.live/id/UmVhbCBUaW1lIERhdGEgU2VydmljZXNAdGhlZ2VudGxlbWVu",
      "source": "Ransomware.live (India)",
      "also": [],
-     "age": "7h",
+     "age": "8h",
      "tier": 2,
      "chips": [
       "Ransomware"
@@ -265,7 +264,7 @@
      "url": "https://isc.sans.edu/diary/rss/33544",
      "source": "SANS ISC",
      "also": [],
-     "age": "30h",
+     "age": "31h",
      "tier": 0,
      "chips": [],
      "summary": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here."
@@ -278,7 +277,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQenlad3lkYzhQMW1CUWh5WXNJVVJSSzgtUldLQ0E4UF9SMHJKUXNXbU9IN0hNVy1xY3FfTjhvQk9ydTR5VnRucnlFUzEwVTJhNVFZR1VzRGg5WWtiZkZHemxkSGpEeWdpQkxQc2FCajFXckVMbGlBYm9MV0wtOWktLXJsOWVDSGdhRkMwajQ2N2lMRzdyMUxOQlVkNmRYM3NxZ2RXS0FyZFFaVUdSOU55WXFfN29kcDh1QUt0R3U4OE1RTDdXRjd5SUlOZHFmX3pGcGs40gHYAUFVX3lxTE9rR3BEajg5aGJNaWJvLUpfMlltOUN4Nk5xLVJPOFVNOG1aSnpnSHk3ZW9iVEd6WU1VVmhCV1RhRG9hNUJqM0dGQlVEcXlzcW1ZU1NvRnJSSTZlQlBoT3Riai1qa19Bckd4NDBFREVSdkptcFljV0ZackFVeDFZeHhRS3lrdm4wbDlhT3A3MlZ6TlM5MmYyMndBTDVZNTdXWm43QWd2OXkwNmVfeUJoX0RmSGNyeWZ0TEVjRzF6Wm5sblJoT2tnVFpCX2E1ZGZJeVRNaktkdU5hdw?oc=5",
      "source": "DPDP & data protection",
      "also": [],
-     "age": "23h",
+     "age": "24h",
      "tier": 3,
      "chips": [
       "India"
@@ -383,7 +382,7 @@
      "url": "https://isc.sans.edu/diary/rss/33542",
      "source": "SANS ISC",
      "also": [],
-     "age": "30h",
+     "age": "31h",
      "tier": 0,
      "chips": [],
      "summary": "YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes."
@@ -409,7 +408,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWw3dUxOcUs0OEJYdVJKQm1VZ2xvRFQwWmdSVTJLR1c0RzZmNGU1QWdFU3ltMnd1QjlVLUNOeWd2eHh0VWxOeVpQYjVwbnJSNXhHXzc2YWY5SE9iRS03a3dwWHJoNXhZdGRJbnRKX1lZNXBDUzJ6aWh4NGxqSFhGMWZ1cDRON3JWNWxJM2tlNGNoSUtNZENnajhCUUQwNWhiMjNzVjZTSlAwRjNXSE9SMUh6ZzhITnNQaWNJdEhJUVpIUzlHUlZDYXc1dVJXdmEzR0ZJ0gHYAUFVX3lxTE8ycE5VbXRsN2UxYXd6SWxDa3k2b2VLQnd5WFRZa19TeWNNcGNTaXJ1SGlod09GZVd1VjFqWEljMzlSOTYwTER5WkRMUE1ocU0za1p2MDgwdzJvQTlYdFlLYk9XNjZjRzJGRXl2OFhMZmZFNl90Sm9MZkRBbWVsZ1hLTFp5SlhNeTM1OXF0U2paTGdFaGJzNFI0azN3TXZ2dTk5YnFidkN4NjZETWc0cFMzRHBKZ2ZfQlN5Ukg1WGZSX3FDb3Y5bmk3dlM2NEdsQm95eVhCbGF2eQ?oc=5",
      "source": "DPDP & data protection",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 0,
      "chips": [],
      "summary": "The Supreme Court also asked the RBI to consider additional safeguards, including the identification of suspicious transactions and velocity checks, in its…"
@@ -448,7 +447,7 @@
      "also": [
       "TechCrunch AI"
      ],
-     "age": "59m",
+     "age": "1h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -469,21 +468,6 @@
       "Frontier AI"
      ],
      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware."
-    },
-    {
-     "group": "ai",
-     "sub": "",
-     "n_sources": 1,
-     "title": "datasette-charts 0.4a0",
-     "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
-     "source": "Simon Willison",
-     "also": [],
-     "age": "2d",
-     "tier": 3,
-     "chips": [
-      "Frontier AI"
-     ],
-     "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins…"
     }
    ],
    "more": [
@@ -538,7 +522,7 @@
      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
      "source": "TechCrunch AI",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 0,
      "chips": [],
      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts"
@@ -577,21 +561,6 @@
    "color": "#fbbf24",
    "subs": [],
    "items": [
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Delhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC",
-     "url": "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc",
-     "source": "MediaNama",
-     "also": [],
-     "age": "2h",
-     "tier": 3,
-     "chips": [
-      "India"
-     ],
-     "summary": "Delhi HC barred Bajaj Finance from sharing the facial recognition data with any entities including group companies and restricted its use beyond KYC, as \"profiling customers\" like this matching it with Aadhaar data \"raises a serious…"
-    },
     {
      "group": "india",
      "sub": "",
@@ -640,6 +609,24 @@
       "India"
      ],
      "summary": ""
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Tata Sons Board Meeting LIVE Updates: Crucial Meeting Discusses IPO Roadmap, N Chandrasekaran Reappointment, Noel Tata's Plan",
+     "url": "https://www.ndtv.com/business-news/tata-sons-board-meeting-live-updates-crucial-meeting-to-discuss-ipo-roadmap-n-chandrasekaran-reappointment-noel-tatas-plan-12394434",
+     "source": "NDTV",
+     "also": [
+      "IPO watch"
+     ],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "National",
+      "Markets"
+     ],
+     "summary": "Tata Sons Board Meeting LIVE Updates: Noel Tata, who heads Tata Trusts, has opposed some key proposals."
     }
    ],
    "more": [
@@ -666,30 +653,12 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWnNqVGU1ZERndS1qQjEwaXdXTE9vZk03VG52cm9yVTc5RUs0c1J0M3V3TFVVREx5M1pHdTJlbHhQVlZfY2F0eEs2ZVdZakZ6anZfOHREUUpVQl9jSk9EYlEySHFuYXVfQmZ4b0NqMFUyY2Q0MWpjcUtvQkZhN29wZzc4cnfSAYoBQVVfeXFMUEZOSzBTekZwZHZGQ0lRT205TWtjOVZ0dFdaeXA1NFNTVm9wc2ZPbk5xQ05NZ1hKZHotM3RjLVpqcUFxZWJRc3pHWXFFaVNVdm1iTHhqWWxWbG1mUkNzbERvYXlnc3RMSEtTYWx5SnN2YlhBbFZ4UkR6RmpoNzF3bkR6YU9xN2FqMUtn?oc=5",
      "source": "CERT-In watch",
      "also": [],
-     "age": "10h",
+     "age": "11h",
      "tier": 3,
      "chips": [
       "India"
      ],
      "summary": ""
-    },
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 2,
-     "title": "Tata Sons Board Meeting LIVE Updates: Crucial Meeting Discusses IPO Roadmap, N Chandrasekaran Reappointment, Noel Tata's Plan",
-     "url": "https://www.ndtv.com/business-news/tata-sons-board-meeting-live-updates-crucial-meeting-to-discuss-ipo-roadmap-n-chandrasekaran-reappointment-noel-tatas-plan-12394434",
-     "source": "NDTV",
-     "also": [
-      "IPO watch"
-     ],
-     "age": "4h",
-     "tier": 3,
-     "chips": [
-      "National",
-      "Markets"
-     ],
-     "summary": "Tata Sons Board Meeting LIVE Updates: Noel Tata, who heads Tata Trusts, has opposed some key proposals."
     },
     {
      "group": "india",
@@ -735,6 +704,21 @@
       "National"
      ],
      "summary": "Tariff proposals for the five-year period starting 2027-28 should have been filed on November 30, 2026"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Seizure of elephant tusks: Karnataka police carry out searches at Aliyar, Valparai",
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/karnataka-police-conduct-searches-at-aliyar-valparai-for-probe-into-seizure-of-elephant-tusks/article71761249.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "A man from a place near Malakkappara on the Tamil Nadu-Keralam border was among the three persons arrested by the Anekal police in Karnataka a few days ago for…"
     }
    ]
   },
@@ -785,7 +769,7 @@
      "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard",
      "source": "TechCrunch",
      "also": [],
-     "age": "45m",
+     "age": "1h",
      "tier": 0,
      "chips": [],
      "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature."
@@ -878,7 +862,7 @@
      "url": "https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design",
      "source": "Tom's Hardware",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 0,
      "chips": [],
      "summary": "Samsung will present a 500-plus-layer, 1.5Tb TLC 3D NAND die at ISSCC 2027 with 42 Gb/mm² density and 6.8 Gb/s per-pin I/O."
@@ -898,6 +882,22 @@
     {
      "group": "stocks",
      "sub": "Markets",
+     "n_sources": 1,
+     "title": "Nifty reclaims 26,000 as foreign buying fuels November rally",
+     "url": "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "The Nifty has gained 13.4% in November, its best monthly performance since April 2020, supported by nearly $16 billion in foreign inflows during the month."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
      "n_sources": 2,
      "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms",
@@ -905,7 +905,7 @@
      "also": [
       "Energy & Fed"
      ],
-     "age": "5h",
+     "age": "6h",
      "tier": 3,
      "chips": [
       "Markets",
@@ -921,7 +921,7 @@
      "url": "https://www.business-standard.com/markets/news/tata-group-stocks-rise-ahead-of-board-meeting-as-ipo-buzz-gathers-pace-126113001066_1.html",
      "source": "Business Standard Markets",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets",
@@ -937,7 +937,7 @@
      "url": "https://www.livemint.com/market/stock-market-news/tata-chemicals-tata-motors-tata-power-shares-in-focus-after-tata-sons-board-approves-listing-plans-details-here-11796046078572.html",
      "source": "Mint Markets",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -954,7 +954,7 @@
      "also": [
       "IPO watch"
      ],
-     "age": "1h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -975,21 +975,6 @@
       "Funding"
      ],
      "summary": "As AI tools increasingly use agents - autonomous software that can take actions on behalf of a user - demand for central processors (CPUs) has surged. Intel and Advanced Micro Devices both reported a surge in data center CPU sales based on…"
-    },
-    {
-     "group": "stocks",
-     "sub": "Startups & funding",
-     "n_sources": 1,
-     "title": "Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
-     "url": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors",
-     "source": "Inc42",
-     "also": [],
-     "age": "6h",
-     "tier": 3,
-     "chips": [
-      "Funding"
-     ],
-     "summary": "Ripik.ai, a Delhi NCR-based physical AI startup, has raised $14 Mn (about ₹130 Cr) in Series B round led by…"
     }
    ],
    "more": [
@@ -1016,7 +1001,7 @@
      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ultratopcolux-sells-urban-company-shares-worth-rs-122-crore/articleshow/136300576.cms",
      "source": "ET Stocks",
      "also": [],
-     "age": "58m",
+     "age": "1h",
      "tier": 3,
      "chips": [
       "Stock move"
@@ -1048,7 +1033,7 @@
      "also": [
       "IPO watch"
      ],
-     "age": "1h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1094,11 +1079,26 @@
      "group": "stocks",
      "sub": "Startups & funding",
      "n_sources": 1,
+     "title": "Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
+     "url": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors",
+     "source": "Inc42",
+     "also": [],
+     "age": "7h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "Ripik.ai, a Delhi NCR-based physical AI startup, has raised $14 Mn (about ₹130 Cr) in Series B round led by…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
      "title": "Nvidea-backed UK quantum start-up Riverlane valued at $1.2 billion after fund raising",
      "url": "https://economictimes.indiatimes.com/tech/technology/nvidea-backed-uk-quantum-start-up-riverlane-valued-at-1-2-billion-after-fund-raising/articleshow/136288248.cms",
      "source": "ET Startups",
      "also": [],
-     "age": "7h",
+     "age": "8h",
      "tier": 3,
      "chips": [
       "Funding"
@@ -1121,21 +1121,6 @@
       "Funding"
      ],
      "summary": "Astrobase will use the funds to develop its first flight vehicle, test its EVEREST rocket engine and build manufacturing and testing facilities."
-    },
-    {
-     "group": "stocks",
-     "sub": "Startups & funding",
-     "n_sources": 1,
-     "title": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
-     "url": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets",
-     "source": "Inc42",
-     "also": [],
-     "age": "12h",
-     "tier": 3,
-     "chips": [
-      "Funding"
-     ],
-     "summary": "Bengaluru-based spacetech startup Astrobase Space Technologies has raised $75 Mn (about ₹700 Cr) in a Series A funding round led…"
     }
    ]
   },
@@ -1153,7 +1138,7 @@
      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
      "source": "WSJ Markets",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets",
@@ -1171,7 +1156,7 @@
      "also": [
       "Energy & Fed"
      ],
-     "age": "3h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1186,7 +1171,7 @@
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html",
      "source": "OilPrice.com",
      "also": [],
-     "age": "45m",
+     "age": "1h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1201,7 +1186,7 @@
      "url": "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main",
      "source": "WSJ Markets",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1233,7 +1218,7 @@
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html",
      "source": "OilPrice.com",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1248,7 +1233,7 @@
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
      "source": "OilPrice.com",
      "also": [],
-     "age": "9h",
+     "age": "10h",
      "tier": 2,
      "chips": [
       "Markets",
@@ -1266,7 +1251,7 @@
      "also": [
       "The Verge AI"
      ],
-     "age": "5h",
+     "age": "6h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1296,7 +1281,7 @@
      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "also": [],
-     "age": "5h",
+     "age": "6h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1322,7 +1307,7 @@
       "SpaceX watch",
       "TechCrunch"
      ],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1490,7 +1475,7 @@
      "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
      "source": "Al Jazeera",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1515,17 +1500,17 @@
     {
      "group": "world",
      "sub": "World & conflict",
-     "n_sources": 1,
-     "title": "UK pensions department deploys extra staff to cope with cyberattack fallout",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWZ4Mjk5bVJ3aXRoSm41UUVWaUJveVBDU0hQTks3Znl2LU9ZclFsRm1INkFuSVhxVEhTek1UaUJ1MzNZaGpJWDFfUWExbE5menpDZFNsVkM1RWxSUlEzZ19FTzVXS2xwazZmYzhBUkdoODBkYzl5eDdxa3NGcV8tdVhfRTNlRzFRWFpaYkl6VzBMUnJSU0kzeHR0cFRUeThacjZTNkI0UjdXWDVhWWZJMEQ5aFZMbWxy?oc=5",
-     "source": "Reuters",
-     "also": [],
-     "age": "6h",
-     "tier": 2,
-     "chips": [
-      "Breach"
+     "n_sources": 2,
+     "title": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
+     "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "also": [
+      "The Guardian"
      ],
-     "summary": ""
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
     },
     {
      "group": "world",
@@ -1575,17 +1560,17 @@
     {
      "group": "world",
      "sub": "World & conflict",
-     "n_sources": 2,
-     "title": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
-     "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "also": [
-      "The Guardian"
+     "n_sources": 1,
+     "title": "UK pensions department deploys extra staff to cope with cyberattack fallout",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWZ4Mjk5bVJ3aXRoSm41UUVWaUJveVBDU0hQTks3Znl2LU9ZclFsRm1INkFuSVhxVEhTek1UaUJ1MzNZaGpJWDFfUWExbE5menpDZFNsVkM1RWxSUlEzZ19FTzVXS2xwazZmYzhBUkdoODBkYzl5eDdxa3NGcV8tdVhfRTNlRzFRWFpaYkl6VzBMUnJSU0kzeHR0cFRUeThacjZTNkI0UjdXWDVhWWZJMEQ5aFZMbWxy?oc=5",
+     "source": "Reuters",
+     "also": [],
+     "age": "7h",
+     "tier": 2,
+     "chips": [
+      "Breach"
      ],
-     "age": "2h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+     "summary": ""
     },
     {
      "group": "world",
@@ -1606,11 +1591,11 @@
  "script_segments": [
   [
    "warm",
-   "Hey boss, good evening. Settle in, here's your news for the day."
+   "Hey boss, burning the midnight oil? Here's your news for the day."
   ],
   [
    "head",
-   "It's Monday, 30 November. I went through 981 articles from 72 trusted sources, and kept what matters."
+   "It's Monday, 30 November. I went through 977 articles from 72 trusted sources, and kept what matters."
   ],
   [
    "label",
@@ -1670,11 +1655,7 @@
   ],
   [
    "head",
-   "Nifty reclaims 26,000 as foreign buying fuels November rally."
-  ],
-  [
-   "body",
-   "The Nifty has gained 13.4% in November, its best monthly performance since April 2020, supported by nearly $16 billion in foreign inflows during the month."
+   "Delhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC."
   ],
   [
    "label",
@@ -1729,28 +1710,24 @@
    "The former AI partners are trading accusations as they prepare to compete in hardware."
   ],
   [
-   "head",
-   "And finally, datasette-charts 0.4a0."
-  ],
-  [
    "label",
    "Moving on, India."
   ],
   [
    "head",
-   "Delhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC."
+   "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies."
   ],
   [
    "head",
-   "Also, Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies."
-  ],
-  [
-   "head",
-   "And finally, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection."
+   "Also, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection."
   ],
   [
    "body",
    "The board also confirmed the minutes of its September 17 meeting."
+  ],
+  [
+   "head",
+   "And finally, India’s space sector gets cybersecurity boost as CERT-In, SIA-India release joint guidelines."
   ],
   [
    "label",
@@ -1774,7 +1751,11 @@
   ],
   [
    "head",
-   "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint."
+   "Nifty reclaims 26,000 as foreign buying fuels November rally."
+  ],
+  [
+   "head",
+   "Also, Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint."
   ],
   [
    "body",
@@ -1782,11 +1763,7 @@
   ],
   [
    "head",
-   "Also, Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace."
-  ],
-  [
-   "head",
-   "And finally, Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans Details here."
+   "And finally, Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace."
   ],
   [
    "label",
@@ -1846,18 +1823,22 @@
   ],
   [
    "head",
-   "And finally, UK pensions department deploys extra staff to cope with cyberattack fallout."
+   "And finally, Spain's right wing heads for power as Sánchez resigns as Socialist Party leader."
+  ],
+  [
+   "body",
+   "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
   ],
   [
    "close",
    "That's the lot for today, boss. Stay sharp out there."
   ]
  ],
- "script": "Hey boss, good evening. Settle in, here's your news for the day.\nIt's Monday, 30 November. I went through 981 articles from 72 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one.\nKnow the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe.\nCERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards.\nNumber two.\nNew Ransomware Gang Racks Up 365 Victims In Three Months Using AI Agents To Breach Financial Giants.\nA previously obscure cybercriminal outfit has claimed 365 victims in just ninety days, signalling a sharp escalation in the pace of AI-powered ransomware attacks.\nNumber three.\nMoscow court orders psychiatric treatment for programmer behind Russian Post hack.\nA Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.\nNumber four.\nInsurance provider Pacific Blue Cross investigates cyberattack.\nCanadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline.\nNumber five.\nNifty reclaims 26,000 as foreign buying fuels November rally.\nThe Nifty has gained 13.4% in November, its best monthly performance since April 2020, supported by nearly $16 billion in foreign inflows during the month.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nCritical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials.\nAlso, Boston Scientific Data Breach Exposes 177,000 People.\nThe data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack.\nNext, AI-powered React2Keys campaign steals secrets from 400 organizations.\nAn automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.\nAnd, Japan’s JERA power company says it was hacked.\nAnd finally, Ransomware Suspected in Reykjavík City Cyberattack.\nNext up, AI and AI security.\nApple’s improving Siri AI responses through licensing deals with several news publishers.\nAlso, OpenAI says Apple is trying to crush its hardware ambitions.\nThe former AI partners are trading accusations as they prepare to compete in hardware.\nAnd finally, datasette-charts 0.4a0.\nMoving on, India.\nDelhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC.\nAlso, Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies.\nAnd finally, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection.\nThe board also confirmed the minutes of its September 17 meeting.\nOver to tech and chips.\nPeople report Claude sabotages any ML-related projects/tasks.\nAlso, Amazon takes on Microsoft with AI-powered Word, Excel and PowerPoint rivals: What can its new apps do?\nAnd finally, Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard.\nTurning to Indian stocks, IPOs and startups.\nRupee logs best month in eight years on foreign inflows, lower oil and RBI restraint.\nIn November, the Indian rupee achieved its best monthly performance in eight years due to foreign investments.\nAlso, Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace.\nAnd finally, Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans Details here.\nAnd now, global and US markets.\nU.S. Stocks Set to Extend Rally With Nvidia Conference in Focus.\nAlso, Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting.\nAnd finally, Iraq Weighs Freezing OPEC Membership After Saudi Snub.\nNow, space.\nIndian Startup Astrobase Raises 700 Crore rupees To Build SpaceX-Style Reusable Rockets.\nAlso, Ripples in space-time detected by NASA spacecraft could reveal alien worlds.\nLISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.\nAnd finally, SpaceX denies report Iran used Starlink to attack U.S. forces.\nNext up, world and defence.\nIsrael clears ‘stabilisation’ force to enter Gaza: What happens next?\nIsrael insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'.\nAlso, Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis.\nThe proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade.\nAnd finally, UK pensions department deploys extra staff to cope with cyberattack fallout.\nThat's the lot for today, boss. Stay sharp out there.",
+ "script": "Hey boss, burning the midnight oil? Here's your news for the day.\nIt's Monday, 30 November. I went through 977 articles from 72 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one.\nKnow the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe.\nCERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards.\nNumber two.\nNew Ransomware Gang Racks Up 365 Victims In Three Months Using AI Agents To Breach Financial Giants.\nA previously obscure cybercriminal outfit has claimed 365 victims in just ninety days, signalling a sharp escalation in the pace of AI-powered ransomware attacks.\nNumber three.\nMoscow court orders psychiatric treatment for programmer behind Russian Post hack.\nA Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.\nNumber four.\nInsurance provider Pacific Blue Cross investigates cyberattack.\nCanadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline.\nNumber five.\nDelhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nCritical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials.\nAlso, Boston Scientific Data Breach Exposes 177,000 People.\nThe data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack.\nNext, AI-powered React2Keys campaign steals secrets from 400 organizations.\nAn automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations.\nAnd, Japan’s JERA power company says it was hacked.\nAnd finally, Ransomware Suspected in Reykjavík City Cyberattack.\nNext up, AI and AI security.\nApple’s improving Siri AI responses through licensing deals with several news publishers.\nAlso, OpenAI says Apple is trying to crush its hardware ambitions.\nThe former AI partners are trading accusations as they prepare to compete in hardware.\nMoving on, India.\nSimplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies.\nAlso, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection.\nThe board also confirmed the minutes of its September 17 meeting.\nAnd finally, India’s space sector gets cybersecurity boost as CERT-In, SIA-India release joint guidelines.\nOver to tech and chips.\nPeople report Claude sabotages any ML-related projects/tasks.\nAlso, Amazon takes on Microsoft with AI-powered Word, Excel and PowerPoint rivals: What can its new apps do?\nAnd finally, Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard.\nTurning to Indian stocks, IPOs and startups.\nNifty reclaims 26,000 as foreign buying fuels November rally.\nAlso, Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint.\nIn November, the Indian rupee achieved its best monthly performance in eight years due to foreign investments.\nAnd finally, Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace.\nAnd now, global and US markets.\nU.S. Stocks Set to Extend Rally With Nvidia Conference in Focus.\nAlso, Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting.\nAnd finally, Iraq Weighs Freezing OPEC Membership After Saudi Snub.\nNow, space.\nIndian Startup Astrobase Raises 700 Crore rupees To Build SpaceX-Style Reusable Rockets.\nAlso, Ripples in space-time detected by NASA spacecraft could reveal alien worlds.\nLISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.\nAnd finally, SpaceX denies report Iran used Starlink to attack U.S. forces.\nNext up, world and defence.\nIsrael clears ‘stabilisation’ force to enter Gaza: What happens next?\nIsrael insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'.\nAlso, Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis.\nThe proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade.\nAnd finally, Spain's right wing heads for power as Sánchez resigns as Socialist Party leader.\nAlberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.\nThat's the lot for today, boss. Stay sharp out there.",
  "audio": {
   "file": "audio/2026-11-30.mp3",
-  "seconds": 321,
+  "seconds": 312,
   "voice": "en-US-AvaMultilingualNeural",
-  "hash": "66a5acf9d680"
+  "hash": "729b049e441d"
  }
 }

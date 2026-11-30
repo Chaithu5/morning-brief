@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Curated News</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  /* Telegram injects --tg-theme-* so the app follows the user's chat theme; fallbacks = dark. */
+  :root {
+    --bg: var(--tg-theme-bg-color, #0d1424);
+    --card: var(--tg-theme-secondary-bg-color, #151e33);
+    --fg: var(--tg-theme-text-color, #eef2f8);
+    --hint: var(--tg-theme-hint-color, #8a98b3);
+    --link: var(--tg-theme-link-color, #55c1ff);
+    --accent: var(--tg-theme-button-color, #3b82f6);
+    --line: color-mix(in srgb, var(--hint) 22%, transparent);
+    --red: #ef4444; --amber: #f59e0b;
+    --r: 14px;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { background: var(--bg); }
+  body { margin: 0 auto; max-width: 720px; color: var(--fg); background: var(--bg);
+         font: 16px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+         padding-bottom: env(safe-area-inset-bottom); }
+  header { padding: 22px 18px 6px; }
+  .brand { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--hint); font-weight: 600; }
+  h1 { margin: 4px 0 2px; font-size: 28px; line-height: 1.15; letter-spacing: -.01em; }
+  .sub { color: var(--hint); font-size: 14px; }
+  .stats { display: flex; gap: 10px; margin: 16px 0 4px; }
+  .stat { flex: 1; background: var(--card); border-radius: var(--r); padding: 10px 12px; }
+  .stat b { display: block; font-size: 22px; color: var(--accent); line-height: 1.1; }
+  .stat span { font-size: 12px; color: var(--hint); }
+  nav { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line);
+        display: flex; gap: 6px; overflow-x: auto; padding: 10px 14px; scrollbar-width: none; }
+  nav::-webkit-scrollbar { display: none; }
+  nav button { flex: none; border: 0; cursor: pointer; font: inherit; font-size: 14px; font-weight: 600;
+        padding: 7px 13px; border-radius: 999px; color: var(--hint); background: transparent; }
+  nav button[aria-selected="true"] { background: var(--accent); color: var(--tg-theme-button-text-color, #fff); }
+  nav small { opacity: .75; font-weight: 500; margin-left: 4px; }
+  main { padding: 14px 14px 8px; }
+  h2 { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--hint); margin: 6px 4px 12px; }
+  .card { display: block; text-decoration: none; color: inherit; background: var(--card);
+          border-radius: var(--r); padding: 14px 15px; margin-bottom: 10px; border-left: 4px solid transparent; }
+  .card:active { opacity: .8; }
+  .card.t1 { border-left-color: var(--red); } .card.t2 { border-left-color: var(--amber); }
+  .num { float: left; width: 26px; height: 26px; margin: 1px 10px 0 0; border-radius: 8px; text-align: center;
+         line-height: 26px; font-size: 13px; font-weight: 700; background: color-mix(in srgb, var(--accent) 22%, transparent); color: var(--accent); }
+  .title { font-weight: 650; font-size: 16.5px; line-height: 1.32; }
+  .chips { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; clear: both; }
+  .chip { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px;
+          border-radius: 6px; background: color-mix(in srgb, var(--hint) 20%, transparent); color: var(--fg); }
+  .chip.t1 { background: color-mix(in srgb, var(--red) 24%, transparent); color: #fca5a5; }
+  .chip.t2 { background: color-mix(in srgb, var(--amber) 24%, transparent); color: #fcd34d; }
+  .summary { margin: 9px 0 0; color: color-mix(in srgb, var(--fg) 80%, var(--hint)); font-size: 14.5px; }
+  .meta { margin-top: 9px; color: var(--hint); font-size: 12.5px; }
+  details { margin: 4px 0 12px; }
+  summary { cursor: pointer; color: var(--link); font-size: 14px; font-weight: 600; padding: 8px 4px; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  .row { display: block; text-decoration: none; color: inherit; padding: 10px 4px; border-bottom: 1px solid var(--line); }
+  .row .title { font-weight: 500; font-size: 15px; }
+  .empty, .err { text-align: center; color: var(--hint); padding: 48px 20px; }
+  footer { padding: 14px 18px 30px; display: flex; gap: 10px; align-items: center; color: var(--hint); font-size: 13px; }
+  [hidden] { display: none !important; }
+  select { flex: 1; font: inherit; color: var(--fg); background: var(--card); border: 1px solid var(--line);
+           border-radius: 10px; padding: 8px 10px; }
+  .skeleton { height: 92px; border-radius: var(--r); background: var(--card); margin-bottom: 10px; opacity: .6; }
+  @media (prefers-reduced-motion: no-preference) { main > * { animation: in .25s ease both; } }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Curated News</div>
+  <h1 id="date">&nbsp;</h1>
+  <div class="sub" id="gen"></div>
+  <div class="stats" id="stats"></div>
+</header>
+<nav id="tabs" role="tablist" aria-label="Sections"></nav>
+<main id="view"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></main>
+<footer id="foot" hidden><label for="arch">Archive</label><select id="arch"></select></footer>
+
+<script>
+(() => {
+  const tg = window.Telegram && window.Telegram.WebApp;
+  if (tg) { tg.ready(); tg.expand(); }
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#");
+  const open = (url) => (tg && tg.openLink ? tg.openLink(url) : window.open(url, "_blank", "noopener"));
+  let data = null, current = "top";
+
+  function link(node, url) {
+    node.href = safeUrl(url); node.rel = "noopener";
+    node.addEventListener("click", (e) => { e.preventDefault(); open(url); });
+    return node;
+  }
+  function chips(item) {
+    if (!item.chips.length) return null;
+    const box = el("div", "chips");
+    item.chips.forEach((c) => box.appendChild(el("span", "chip" + (item.tier ? " t" + item.tier : ""), c)));
+    return box;
+  }
+  function meta(item) {
+    const also = item.also.length ? " · also " + item.also.slice(0, 2).join(", ") : "";
+    return el("div", "meta", item.source + also + " · " + item.age + " ago");
+  }
+  function card(item, n) {
+    const a = link(el("a", "card" + (item.tier ? " t" + item.tier : "")), item.url);
+    if (n) a.appendChild(el("span", "num", n));
+    a.appendChild(el("div", "title", item.title));
+    const c = chips(item); if (c) a.appendChild(c);
+    if (item.summary) a.appendChild(el("p", "summary", item.summary));
+    a.appendChild(meta(item));
+    return a;
+  }
+  function row(item) {
+    const a = link(el("a", "row"), item.url);
+    a.appendChild(el("div", "title", item.title));
+    a.appendChild(meta(item));
+    return a;
+  }
+
+  function render() {
+    const view = $("view"); view.replaceChildren();
+    if (current === "top") {
+      view.appendChild(el("h2", null, "Must read"));
+      if (!data.must_read.length) view.appendChild(el("div", "empty", "Nothing met the quality bar today."));
+      data.must_read.forEach((it, i) => view.appendChild(card(it, i + 1)));
+    } else {
+      const s = data.sections.find((x) => x.id === current);
+      view.appendChild(el("h2", null, s.label));
+      s.items.forEach((it) => view.appendChild(card(it)));
+      if (s.more.length) {
+        const d = el("details");
+        d.appendChild(el("summary", null, "More in this section (" + s.more.length + ")"));
+        s.more.forEach((it) => d.appendChild(row(it)));
+        view.appendChild(d);
+      }
+    }
+    window.scrollTo({ top: 0 });
+  }
+
+  function tabs() {
+    const nav = $("tabs"); nav.replaceChildren();
+    const add = (id, label, n) => {
+      const b = el("button", null, label); b.type = "button"; b.setAttribute("role", "tab");
+      b.setAttribute("aria-selected", String(id === current));
+      if (n != null) b.appendChild(el("small", null, n));
+      b.addEventListener("click", () => {
+        current = id; if (tg && tg.HapticFeedback) tg.HapticFeedback.selectionChanged();
+        tabs(); render();
+      });
+      nav.appendChild(b);
+    };
+    add("top", "Top", data.must_read.length);
+    data.sections.forEach((s) => add(s.id, s.label.replace(/ & .*| : .*|:.*/, "").replace(/\b(\w)(\w*)/g, (_, a, b) => a + b.toLowerCase()), s.items.length + s.more.length));
+  }
+
+  function load(date) {
+    const url = "data/" + (date || "latest") + ".json?t=" + Date.now();
+    return fetch(url).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((d) => {
+      data = d; current = "top";
+      $("date").textContent = d.label; $("gen").textContent = "Updated " + d.generated;
+      const st = $("stats"); st.replaceChildren();
+      [[d.stats.must_read, "must-read"], [d.stats.stories, "stories"], [d.stats.scanned, "scanned"]].forEach(([n, l]) => {
+        const box = el("div", "stat"); box.appendChild(el("b", null, n)); box.appendChild(el("span", null, l)); st.appendChild(box);
+      });
+      tabs(); render();
+    });
+  }
+
+  load().catch(() => {
+    $("view").replaceChildren(el("div", "err", "Couldn't load today's briefing. Pull to refresh or try again shortly."));
+  });
+  fetch("data/index.json?t=" + Date.now()).then((r) => r.json()).then((dates) => {
+    if (dates.length < 2) return;
+    const sel = $("arch");
+    dates.forEach((d) => { const o = el("option", null, d); o.value = d; sel.appendChild(o); });
+    sel.addEventListener("change", () => load(sel.value));
+    $("foot").hidden = false;
+  }).catch(() => {});
+})();
+</script>
+</body>
+</html>

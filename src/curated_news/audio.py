@@ -18,18 +18,29 @@ log = logging.getLogger(__name__)
 DEFAULT_VOICE = "en-IN-NeerjaNeural"   # warm Indian-English female; handles names like Tata, SEBI, crore naturally
 MAX_WORDS = 590   # measured: Neerja at +12% speaks ~2 words/second, so 590 words is about 4m50s
 RATE = "+12%"      # slightly brisker than default; a briefing, not an audiobook
+ADDRESS = "boss"   # how the voice addresses you
+
+# Delivery per kind of line, as (pitch, rate). Varying these a little from line to line is what stops a TTS voice sounding flat:
+# greetings are brighter, the headline carries the energy, the supporting detail is softer and slower.
+STYLES = {
+    "warm": ("+3Hz", "+4%"),
+    "label": ("+2Hz", "+8%"),
+    "head": ("+0Hz", "+10%"),
+    "body": ("-2Hz", "+6%"),
+    "close": ("+3Hz", "+2%"),
+}
 SECONDS_PER_WORD = 0.5                 # used only to estimate length when the TTS service gives no timing
 
 _NUM = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"]
 _SPOKEN_SECTION = {
-    "cyber": "Cybersecurity",
+    "cyber": "cybersecurity",
     "ai": "AI and AI security",
     "india": "India",
-    "tech": "Tech and chips",
+    "tech": "tech and chips",
     "stocks": "Indian stocks, IPOs and startups",
-    "economy": "Global and US markets",
-    "space": "Space",
-    "world": "World and defence",
+    "economy": "global and US markets",
+    "space": "space",
+    "world": "world and defence",
 }
 # (words per must-read summary, cyber items, cyber items with a summary, items per other section, words per summary there). Tried in order
 # until the script fits MAX_WORDS, so a heavy news day gets tighter rather than longer.
@@ -86,77 +97,128 @@ def _brief(text: str, max_words: int) -> str:
     return " ".join(out)
 
 
-def _greeting(payload: dict) -> str:
+_NUMW = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+_OPENERS = {
+    "morning": ["Hey {a}! Good morning. Coffee in hand? Here's your news for the day.",
+                "Morning, {a}. Let's see what the world got up to overnight.",
+                "Hey {a}, rise and shine. Here's your news for the day."],
+    "afternoon": ["Hey {a}, good afternoon. Here's your news for the day.",
+                  "Afternoon, {a}. Got a minute? Here's what you need to know."],
+    "evening": ["Hey {a}, good evening. Settle in, here's your news for the day.",
+                "Evening, {a}. Here's what moved today."],
+    "night": ["Hey {a}, burning the midnight oil? Here's your news for the day."],
+}
+_CLOSERS = ["And that's your news for the day, {a}. The full stories are in the app. Go get 'em.",
+            "That's the lot for today, {a}. Stay sharp out there.",
+            "And that's a wrap, {a}. Everything else is waiting in the app. Have a great one."]
+_CONNECT = ["Now, ", "Next up, ", "Moving on, ", "Over to ", "Turning to ", "And now, "]
+_ENTRY = ("Also, ", "Next, ", "And, ")
+
+
+def _period(payload: dict) -> str:
     try:
         hour = int(str(payload.get("generated", "07:00"))[:2])
     except ValueError:
         hour = 7
-    return "Good morning" if hour < 12 else "Good afternoon" if hour < 17 else "Good evening"
+    return "morning" if hour < 12 else "afternoon" if hour < 17 else "evening" if hour < 22 else "night"
 
 
-def _compose(payload: dict, owner: str, level: tuple) -> str:
+def _pick(options: list[str], payload: dict, salt: int = 0) -> str:
+    """Deterministic variety: the same day always gets the same wording, different days get different wording."""
+    digits = re.sub(r"\D", "", str(payload.get("date", "0"))) or "0"
+    return options[(int(digits) + salt) % len(options)]
+
+
+def _compose(payload: dict, address: str, level: tuple) -> list[tuple[str, str]]:
     must_words, cyber_n, cyber_sum, other_n, other_sum = level
     st = payload.get("stats", {})
     day = " ".join(str(payload.get("label", "")).split()[:3])  # "Monday, 30 November"
-    who = f", {owner}" if owner else ""
-    parts = [f"{_greeting(payload)}{who}. This is your briefing for {day}.",
-             f"I looked through {st.get('scanned', 'hundreds of')} articles from {st.get('sources', 'many')} trusted sources. Here is what matters."]
+    seg: list[tuple[str, str]] = []
+    add = lambda style, text: seg.append((style, " ".join(text.split()))) if text.strip() else None  # noqa: E731
+
+    add("warm", _pick(_OPENERS[_period(payload)], payload).format(a=address))
+    add("head", f"It's {day}. I went through {st.get('scanned', 'hundreds of')} articles from {st.get('sources', 'many')} trusted sources, "
+                f"and kept what matters.")
     must = payload.get("must_read", [])
     if must:
-        parts.append(f"First, the {len(must)} must reads." if len(must) > 1 else "First, the must read.")
+        n = len(must)
+        add("label", f"Let's start with the {_NUMW[n] if n < len(_NUMW) else n} must reads." if n > 1 else "Let's start with the must read.")
         for k, it in enumerate(must, 1):
-            urgent = "Urgent. " if it.get("tier") == 1 else ""
-            parts.append(f"Number {_NUM[k] if k < len(_NUM) else k}. {urgent}{_sentence(it['title'])} {_brief(it.get('summary', ''), must_words)}".strip())
-    parts.append("Now, the rest of today, section by section.")
-    for sec in payload.get("sections", []):
+            add("label", f"Number {_NUMW[k] if k < len(_NUMW) else k}." + (" Heads up, this one's urgent." if it.get("tier") == 1 else ""))
+            add("head", _sentence(it["title"]))
+            add("body", _brief(it.get("summary", ""), must_words))
+    add("label", "That's the must reads. Now, the rest of the day, section by section.")
+    for si, sec in enumerate(payload.get("sections", [])):
         items = sec.get("items", [])
         if not items:
             continue
         main = sec["id"] == "cyber"
         n, with_summary = (cyber_n, cyber_sum) if main else (other_n, other_n if other_sum else 0)
-        name = _SPOKEN_SECTION.get(sec["id"], str(sec.get("label", "")).title())
-        lines = [f"{name}."]
+        name = _SPOKEN_SECTION.get(sec["id"], str(sec.get("label", "")).lower())
+        add("label", "First up, cybersecurity." if main else _pick(_CONNECT, payload, si) + name + ".")
         for k, it in enumerate(items[:n]):
-            lead = "" if k == 0 else ("And finally, " if k == min(n, len(items)) - 1 and k >= 2 else ("Also, ", "Next, ", "And, ")[min(k, 3) - 1])
-            body = _brief(it.get("summary", ""), 20 if main else other_sum) if k < with_summary else ""
-            lines.append(f"{lead}{_sentence(it['title'])} {body}".strip())
-        parts.append(" ".join(lines))
-    parts.append(f"That is your briefing. The full stories, summaries and extra reading are in the app. Have a great day{who}.")
-    return "\n\n".join(parts)
+            last = k == min(n, len(items)) - 1
+            lead = "" if k == 0 else ("And finally, " if last and k >= 2 else _ENTRY[min(k, 3) - 1])
+            add("head", lead + _sentence(it["title"]))
+            if k < with_summary:
+                add("body", _brief(it.get("summary", ""), 20 if main else other_sum))
+    add("close", _pick(_CLOSERS, payload, 1).format(a=address))
+    return seg
 
 
-def build_script(payload: dict, owner: str = "") -> str:
-    """The voiceover text: always within MAX_WORDS, tightening detail on heavy days."""
-    owner = owner or payload.get("owner", "")
-    script = ""
+def build_segments(payload: dict, address: str = ADDRESS) -> list[tuple[str, str]]:
+    """The voiceover as (style, text) lines: always within MAX_WORDS, tightening detail on heavy days."""
+    seg: list[tuple[str, str]] = []
     for level in _LEVELS:
-        script = _compose(payload, owner, level)
-        if len(script.split()) <= MAX_WORDS:
+        seg = _compose(payload, address or ADDRESS, level)
+        if sum(len(text.split()) for _, text in seg) <= MAX_WORDS:
             break
-    return script
+    return seg
 
 
-def _script_hash(script: str, voice: str) -> str:
-    return hashlib.sha1(f"{voice}\n{RATE}\n{script}".encode()).hexdigest()[:12]
+def build_script(payload: dict, address: str = ADDRESS) -> str:
+    """Plain text of the voiceover (one line per spoken segment); also what the device-voice fallback reads."""
+    return "\n".join(text for _, text in build_segments(payload, address))
 
 
-async def _synthesize(text: str, voice: str, out: Path, rate: str = RATE) -> float:
+def _script_hash(segments: list, voice: str) -> str:
+    body = "\n".join(f"{style}|{text}" for style, text in segments)
+    return hashlib.sha1(f"{voice}\n{RATE}\n{body}".encode()).hexdigest()[:12]
+
+
+async def _speak(text: str, voice: str, pitch: str, rate: str) -> bytes:
     import edge_tts  # imported lazily: only the audio step needs it
 
-    seconds = 0.0
-    tmp = out.with_suffix(".part")
-    comm = edge_tts.Communicate(text, voice, rate=rate)
-    with tmp.open("wb") as f:
-        async for chunk in comm.stream():
-            if chunk["type"] == "audio":
-                f.write(chunk["data"])
-            elif chunk["type"] in ("WordBoundary", "SentenceBoundary"):
-                seconds = max(seconds, (chunk["offset"] + chunk["duration"]) / 1e7)  # 100 ns units
-    if tmp.stat().st_size < 10_000:
-        tmp.unlink(missing_ok=True)
+    buf = bytearray()
+    async for chunk in edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).stream():
+        if chunk["type"] == "audio":
+            buf += chunk["data"]
+    if len(buf) < 500:
         raise RuntimeError("voice service returned no audio")
+    return bytes(buf)
+
+
+async def _synthesize_segments(segments: list, voice: str, out: Path) -> float:
+    """Voice every line with its own pitch and pace, then join the MP3 streams (they share one encoding, so they concatenate cleanly)."""
+    gate = asyncio.Semaphore(4)
+
+    async def one(style: str, text: str) -> bytes:
+        pitch, rate = STYLES.get(style, STYLES["body"])
+        for attempt in range(3):
+            try:
+                async with gate:
+                    return await _speak(text, voice, pitch, rate)
+            except Exception:
+                if attempt == 2:
+                    raise
+                await asyncio.sleep(1.5 * (attempt + 1))
+        raise RuntimeError("unreachable")
+
+    parts = await asyncio.gather(*(one(s, t) for s, t in segments))
+    tmp = out.with_suffix(".part")
+    tmp.write_bytes(b"".join(parts))
     tmp.replace(out)
-    return seconds
+    return out.stat().st_size * 8 / 48_000  # the service streams constant 48 kbps audio
 
 
 def make_audio(site_dir: Path, voice: str = DEFAULT_VOICE, force: bool = False, synth=None) -> dict | None:
@@ -171,7 +233,8 @@ def make_audio(site_dir: Path, voice: str = DEFAULT_VOICE, force: bool = False, 
         return None
     date = payload["date"]
     out = site_dir / "audio" / f"{date}.mp3"
-    digest = _script_hash(script, voice)
+    segments = [tuple(s) for s in payload.get("script_segments") or []] or [("body", ln) for ln in script.split("\n") if ln.strip()]
+    digest = _script_hash(segments, voice)
     current = payload.get("audio") or {}
     if out.exists() and current.get("hash") == digest and not force:
         return current  # already voiced this exact script
@@ -180,7 +243,7 @@ def make_audio(site_dir: Path, voice: str = DEFAULT_VOICE, force: bool = False, 
     seconds = 0.0
     for attempt in range(3):
         try:
-            seconds = (synth or (lambda t, v, o: asyncio.run(_synthesize(t, v, o, RATE))))(script, voice, out)
+            seconds = (synth or (lambda t, v, o: asyncio.run(_synthesize_segments(segments, v, o))))(script, voice, out)
             last_error = None
             break
         except Exception as exc:  # network blips and rate limits: retry, then give up quietly

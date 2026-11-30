@@ -474,7 +474,7 @@ def test_script_is_short_clean_and_personal(_site_tmp):
 
     _voiced_site(_site_tmp)
     script = json.loads((_site_tmp / "data" / "latest.json").read_text())["script"]
-    assert script.startswith(("Good morning, Chaithu", "Good afternoon, Chaithu", "Good evening, Chaithu", "Good night, Chaithu", "Still up, Chaithu"))
+    assert "boss" in script.splitlines()[0]  # the voice talks to you, not at you
     assert 0 < len(script.split()) <= MAX_WORDS
     assert "http" not in script and "www." not in script and "\n\n\n" not in script
 
@@ -545,3 +545,74 @@ def test_new_interest_sub_tabs_exist_in_real_catalog():
     subs = {c.sub for c in cfg.categories.values() if c.sub}
     assert {"Bug bounty & research", "Privacy & law", "Chips & hardware", "Startups & funding", "Defence"} <= subs
     assert subs <= set(cfg.sub_order) | {"Exploits & zero-days"}
+
+
+# ---------------------------------------------------------------- past briefings
+def _day(date, stories=40):
+    return {"date": date, "label": f"Day {date}", "stats": {"stories": stories, "minutes": 20, "must_read": 1},
+            "must_read": [{"title": f"Top story {date}", "source": "S"}], "sections": []}
+
+
+def test_archive_keeps_fifteen_days_and_drops_older_ones(tmp_path):
+    import json
+    from datetime import date, timedelta
+
+    from curated_news.export import KEEP_DAYS, write_site
+
+    site = tmp_path / "site"
+    start = date(2026, 11, 1)
+    (site / "audio").mkdir(parents=True)
+    for k in range(20):
+        d = (start + timedelta(days=k)).isoformat()
+        (site / "audio" / f"{d}.mp3").write_bytes(b"x")
+        write_site(_day(d), site)
+    index = json.loads((site / "data" / "index.json").read_text())
+    archive = json.loads((site / "data" / "archive.json").read_text())
+    assert KEEP_DAYS == 15 and len(index) == 15 and index[0] == "2026-11-20" and index[-1] == "2026-11-06"
+    assert [a["date"] for a in archive] == index  # newest first, same days
+    assert archive[0]["top"][0]["title"] == "Top story 2026-11-20" and archive[0]["stories"] == 40
+    assert not (site / "data" / "2026-11-05.json").exists() and not (site / "audio" / "2026-11-05.mp3").exists()
+    assert (site / "data" / "2026-11-06.json").exists() and (site / "audio" / "2026-11-06.mp3").exists()
+
+
+def test_archive_survives_a_damaged_day_file(tmp_path):
+    import json
+
+    from curated_news.export import write_site
+
+    site = tmp_path / "site"
+    write_site(_day("2026-11-01"), site)
+    (site / "data" / "2026-11-01.json").write_text("{not json")
+    write_site(_day("2026-11-02"), site)
+    assert [a["date"] for a in json.loads((site / "data" / "archive.json").read_text())] == ["2026-11-02"]
+
+
+def test_voice_lines_carry_a_delivery_style_and_a_human_opening(_site_tmp):
+    import json
+
+    from curated_news.audio import STYLES, build_segments
+
+    _voiced_site(_site_tmp)
+    payload = json.loads((_site_tmp / "data" / "latest.json").read_text())
+    segs = payload["script_segments"]
+    assert segs[0][0] == "warm" and "boss" in segs[0][1] and segs[-1][0] == "close"
+    assert {s for s, _ in segs} <= set(STYLES) and {"warm", "head", "label"} <= {s for s, _ in segs}
+    assert payload["script"] == "\n".join(t for _, t in segs)
+    assert build_segments(payload) == build_segments(payload)  # deterministic for the same day
+
+
+def test_changing_the_voice_or_delivery_re_voices(_site_tmp):
+    from curated_news.audio import make_audio
+
+    _voiced_site(_site_tmp)
+    calls = []
+
+    def fake(text, voice, out):
+        calls.append(voice)
+        out.write_bytes(b"ID3")
+        return 60.0
+
+    make_audio(_site_tmp, voice="en-US-AvaMultilingualNeural", synth=fake)
+    make_audio(_site_tmp, voice="en-US-AvaMultilingualNeural", synth=fake)
+    make_audio(_site_tmp, voice="en-GB-SoniaNeural", synth=fake)
+    assert calls == ["en-US-AvaMultilingualNeural", "en-GB-SoniaNeural"]

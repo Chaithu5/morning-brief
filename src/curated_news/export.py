@@ -4,7 +4,7 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from curated_news.audio import build_script
+from curated_news.audio import build_segments
 from curated_news.catalog import Catalog
 from curated_news.compose.telegram_html import _ago, _useful_summary
 from curated_news.config import ROOT
@@ -98,8 +98,26 @@ def digest_payload(digest: Digest, catalog: Catalog, when: datetime, now: dateti
         "must_read": [_item(s, now, catalog, 320) for s in digest.must_read],
         "sections": sections,
     }
-    payload["script"] = build_script(payload, owner)  # spoken version, 3-5 min; voiced by `curated-news audio`
+    segments = build_segments(payload)  # spoken version, 3-5 min; voiced by `curated-news audio`
+    payload["script_segments"] = [[style, text] for style, text in segments]
+    payload["script"] = "\n".join(text for _, text in segments)  # plain text: what the device-voice fallback reads
     return payload
+
+
+KEEP_DAYS = 15  # how many past briefings stay readable in the app
+
+
+def _archive_entry(day: dict) -> dict:
+    must = day.get("must_read", [])
+    st = day.get("stats", {})
+    return {
+        "date": day["date"],
+        "label": day.get("label", day["date"]),
+        "stories": st.get("stories", 0),
+        "minutes": st.get("minutes", 0),
+        "must": st.get("must_read", len(must)),
+        "top": [{"title": m["title"], "source": m.get("source", "")} for m in must[:3]],
+    }
 
 
 def write_site(payload: dict, site_dir: Path | None = None) -> Path:
@@ -109,8 +127,18 @@ def write_site(payload: dict, site_dir: Path | None = None) -> Path:
     body = json.dumps(payload, ensure_ascii=False, indent=1)
     (data / f"{payload['date']}.json").write_text(body)
     (data / "latest.json").write_text(body)
-    index_file = data / "index.json"
-    dates = set(json.loads(index_file.read_text())) if index_file.exists() else set()
-    dates.add(payload["date"])
-    index_file.write_text(json.dumps(sorted(dates, reverse=True)))
+    # The files on disk are the truth: keep the newest KEEP_DAYS, drop the rest (and their voiceovers), rebuild the indexes.
+    days = sorted((f.stem for f in data.glob("????-??-??.json")), reverse=True)
+    for old in days[KEEP_DAYS:]:
+        (data / f"{old}.json").unlink(missing_ok=True)
+        (site_dir / "audio" / f"{old}.mp3").unlink(missing_ok=True)
+    days = days[:KEEP_DAYS]
+    (data / "index.json").write_text(json.dumps(days))
+    entries = []
+    for d in days:
+        try:
+            entries.append(_archive_entry(json.loads((data / f"{d}.json").read_text())))
+        except (ValueError, KeyError):
+            continue  # a damaged day never breaks the archive
+    (data / "archive.json").write_text(json.dumps(entries, ensure_ascii=False))
     return data / f"{payload['date']}.json"

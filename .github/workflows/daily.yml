@@ -81,7 +81,7 @@ jobs:
         if: always()   # keep ingested articles and the sent ledger even if a later step failed
         run: |
           cp data/curated_news.db state/curated_news.db
-          mkdir -p state/site-data && cp -R site/data/. state/site-data/
+          rm -rf state/site-data && mkdir -p state/site-data && cp -R site/data/. state/site-data/   # replace, so days older than 15 are dropped
           cd state
           git config user.name "briefing-bot"
           git config user.email "briefing-bot@users.noreply.github.com"

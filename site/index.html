@@ -7,6 +7,9 @@
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <meta name="color-scheme" content="dark light">
 <title>Curated News</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2338bdf8'/%3E%3Cpath d='M8 20l5-6 4 4 7-9' fill='none' stroke='%2308111f' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
   /* Telegram injects --tg-theme-*; the fallbacks give a dark theme in a plain browser. */
@@ -21,9 +24,16 @@
     --r: 16px; --glow: #38bdf8;
     transition: --glow .6s ease;
   }
+  html[data-theme="light"] { --bg: #f3f5fa; --card: #ffffff; --fg: #0f172a; --hint: #5b6b86; --line: rgba(15, 23, 42, .12); color-scheme: light; }
+  html[data-theme="dark"] { --bg: #0b1120; --card: #151d33; --fg: #eef2f8; --hint: #8896b3; --line: rgba(255, 255, 255, .11); color-scheme: dark; }
+  html[data-theme="light"] body::before { opacity: .45; }
+  html[data-theme="light"] .chip { color: color-mix(in srgb, var(--cc, var(--fg)) 55%, #0f172a); }
+  html[data-theme="light"] .eyebrow, html[data-theme="light"] .stat b { color: color-mix(in srgb, var(--glow) 62%, #0f172a); }
+  html[data-theme="light"] .chip.hot1 { --cc: #b91c1c; } html[data-theme="light"] .chip.hot2 { --cc: #b45309; } html[data-theme="light"] .chip.new { --cc: #047857; }
+  html[data-theme="light"] .card, html[data-theme="light"] .row, html[data-theme="light"] .player, html[data-theme="light"] .day { box-shadow: 0 1px 2px rgba(15, 23, 42, .06), inset 0 0 0 1px var(--line); }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { height: 100%; margin: 0; background: var(--bg); color: var(--fg); overflow: hidden; }
-  body { font: 16px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; }
+  body { font: 16px/1.45 Inter, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiased; }
   body::before { /* ambient glow that takes the colour of the current section */
     content: ""; position: fixed; inset: -20% -20% auto -20%; height: 60%; pointer-events: none; z-index: 0;
     background: radial-gradient(60% 70% at 30% 20%, color-mix(in srgb, var(--glow) 26%, transparent), transparent 70%),
@@ -33,9 +43,40 @@
   @keyframes drift { to { transform: translate3d(4%, 6%, 0) scale(1.08); } }
 
   #app { position: relative; z-index: 1; height: 100dvh; max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; }
-  .top { padding: calc(10px + env(safe-area-inset-top)) 16px 0; display: flex; align-items: baseline; justify-content: space-between; }
+  .top { padding: calc(10px + env(safe-area-inset-top)) 16px 0; display: flex; align-items: center; justify-content: space-between; }
   .brand { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--hint); }
   .stamp { font-size: 12px; color: var(--hint); }
+  .top .lhs { display: flex; align-items: center; gap: 9px; min-width: 0; } .top .rhs { display: flex; align-items: center; gap: 10px; }
+  .logo { width: 24px; height: 24px; flex: none; } .tagline { display: none; font-size: 12px; color: var(--hint); margin-top: 1px; }
+  .theme { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line); background: none; color: var(--hint); cursor: pointer; display: grid; place-items: center; padding: 0; }
+  .theme:hover { color: var(--fg); } .theme svg { width: 15px; height: 15px; fill: currentColor; }
+  .side { flex: none; } .main { flex: 1; min-height: 0; display: flex; flex-direction: column; } .side-foot { display: none; }
+  .eyebrow { margin: 0 4px 4px; font-size: 11.5px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--glow); }
+  .hero-r .player { margin-left: 4px; margin-right: 4px; }
+  .about { margin: 26px 4px 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--hint); font-size: 12.5px; line-height: 1.6; }
+  .about b { color: var(--fg); font-weight: 650; }
+  .pastbar { display: flex; align-items: center; gap: 12px; margin: 0 4px 14px; padding: 11px 14px; border-radius: 14px; font-size: 13.5px;
+    background: color-mix(in srgb, #a78bfa 14%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #a78bfa 45%, transparent); }
+  .pastbar span { flex: 1; min-width: 0; } .pastbar b { font-weight: 700; }
+  .pastbar button { flex: none; border: 0; cursor: pointer; font: inherit; font-size: 13px; font-weight: 700; padding: 8px 14px; border-radius: 999px; color: #08111f; background: #c4b5fd; }
+  /* past briefings */
+  .pastnote { margin: 0 4px 14px; color: var(--hint); font-size: 14px; }
+  .searchbox { margin: 0 4px 16px; } .searchbox input { width: 100%; font: inherit; font-size: 15px; color: var(--fg); background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 12px 14px; outline: none; } .searchbox input:focus { border-color: color-mix(in srgb, var(--c) 70%, transparent); }
+  .days { display: grid; gap: 10px; } .days .empty { grid-column: 1 / -1; }
+  .day { display: grid; grid-template-columns: 62px 1fr; gap: 14px; align-items: center; width: 100%; text-align: left; font: inherit; color: inherit; cursor: pointer;
+    padding: 12px 14px; border-radius: var(--r); border: 0; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); transition: transform .15s, box-shadow .2s; }
+  .day:active { transform: scale(.985); }
+  .day.cur { box-shadow: inset 0 0 0 1.5px #a78bfa; }
+  .dtile { text-align: center; padding: 8px 0 7px; border-radius: 12px; background: color-mix(in srgb, #a78bfa 16%, transparent); color: #c4b5fd; line-height: 1.1; }
+  html[data-theme="light"] .dtile { color: #6d28d9; }
+  .dtile small { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; } .dtile b { display: block; font-size: 24px; font-weight: 800; margin: 2px 0; color: var(--fg); }
+  .dhead { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--hint); font-weight: 600; }
+  .dtag { font-size: 10.5px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; padding: 2px 7px; border-radius: 6px; color: #34d399; background: color-mix(in srgb, #34d399 16%, transparent); }
+  .dtag.miss { color: #fbbf24; background: color-mix(in srgb, #fbbf24 16%, transparent); } .dtag.view { color: #c4b5fd; background: color-mix(in srgb, #a78bfa 20%, transparent); }
+  .dtitle { margin-top: 4px; font-weight: 650; font-size: 15px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .dmeta { margin-top: 4px; font-size: 12.5px; color: var(--hint); }
+  .results h3.sub { margin-top: 0; }
 
   nav { overflow-x: auto; scrollbar-width: none; padding: 8px 10px 0; }
   nav::-webkit-scrollbar { display: none; }
@@ -104,8 +145,6 @@
   .row .meta { margin-top: 6px; }
 
   .empty, .err { text-align: center; color: var(--hint); padding: 48px 20px; }
-  .arch { display: flex; gap: 10px; align-items: center; margin: 22px 4px 0; color: var(--hint); font-size: 13px; }
-  .arch select { flex: 1; font: inherit; color: var(--fg); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; }
   /* sub-tabs inside a section (Cyber): sticky chips */
   .subtabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -14px 12px; padding: 8px 14px 10px;
     background: linear-gradient(var(--bg) 78%, transparent); }
@@ -169,13 +208,14 @@
     .top, nav { padding-left: 28px; padding-right: 28px; }
     .brand { font-size: 13px; } .tabs button { font-size: 15px; padding: 9px 15px; }
     .panel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; grid-auto-rows: max-content; align-content: start; padding: 26px 28px 56px; }
-    .panel > .hero, .panel > .sec-head, .panel > .subtabs, .panel > h3.sub, .panel > .caught, .panel > .arch, .panel > .empty,
-    .panel > .morebtn, .panel > .more { grid-column: 1 / -1; }
+    .panel > .hero, .panel > .sec-head, .panel > .subtabs, .panel > h3.sub, .panel > .caught, .panel > .empty,
+    .panel > .morebtn, .panel > .more, .panel > .pastbar, .panel > .pastnote, .panel > .searchbox, .panel > .results, .panel > .days, .panel > .about { grid-column: 1 / -1; }
     .panel > .more.open { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; }
     .subtabs { margin: 0 -28px 14px; padding: 10px 28px 12px; }
     .hero h1 { font-size: 42px; } .hero p { font-size: 16px; max-width: 760px; }
     .stats { max-width: 760px; } .stat b { font-size: 32px; }
     .player { max-width: 760px; }
+    .hero-r .player { max-width: 760px; margin-left: 4px; }
     .sec-head h2 { font-size: 26px; }
     .card { padding: 18px 20px 16px 22px; margin-bottom: 18px; } .title { font-size: 18px; } .summary { font-size: 15.5px; }
     .card:hover, .row:hover { transform: translateY(-2px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--rail) 55%, var(--line)), 0 8px 24px rgba(0,0,0,.28); }
@@ -186,6 +226,29 @@
     .panel { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .panel > .more.open { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
+  @media (min-width: 900px) { .days { grid-template-columns: repeat(2, minmax(0, 1fr)); } .results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; } .results h3.sub, .results .empty { grid-column: 1 / -1; } .searchbox { max-width: 640px; } .day:hover { transform: translateY(-2px); } }
+  /* wide screens: app shell. Sidebar navigation on the left, the briefing on the right. */
+  @media (min-width: 1100px) {
+    #app { max-width: 1680px; flex-direction: row; }
+    .side { width: 270px; display: flex; flex-direction: column; padding: 22px 14px 18px; border-right: 1px solid var(--line); background: color-mix(in srgb, var(--card) 38%, transparent); backdrop-filter: blur(12px); }
+    .top { padding: 4px 8px 20px; } .logo { width: 34px; height: 34px; } .brand { font-size: 14px; letter-spacing: .02em; text-transform: none; font-weight: 750; color: var(--fg); }
+    .tagline { display: block; } .top .rhs { display: none; } .hairline { display: none; }
+    nav { overflow: visible; padding: 0; } .tabs { flex-direction: column; width: 100%; gap: 3px; padding: 0; } .ind { display: none; }
+    .tabs button { display: flex; align-items: center; width: 100%; text-align: left; padding: 10px 12px; font-size: 14.5px; border-radius: 10px; }
+    .tabs button i { width: 8px; height: 8px; margin-right: 11px; } .tabs button small { margin-left: auto; }
+    .tabs button:hover { background: color-mix(in srgb, var(--fg) 6%, transparent); }
+    .tabs button[aria-selected="true"] { background: color-mix(in srgb, var(--c) 17%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 42%, transparent); }
+    .side-foot { display: block; margin-top: auto; padding: 14px 8px 0; border-top: 1px solid var(--line); font-size: 12px; color: var(--hint); line-height: 1.6; }
+    .side-foot .row2 { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+    .side-foot .theme { width: 32px; height: 32px; }
+    .main { border-left: 0; } .panel { padding: 30px 40px 64px; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(330px, 1fr); gap: 0 34px; align-items: start; margin-bottom: 8px; }
+    .hero .hero-r { padding-top: 6px; } .hero-r .player { max-width: none; margin: 0 0 0 4px; } .hero-l .stats { max-width: none; } .hero h1 { font-size: 46px; }
+    .panel { grid-template-columns: repeat(2, minmax(0, 1fr)); } .panel > .more.open { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .panel > .pastbar, .panel > .pastnote, .panel > .searchbox, .panel > .results, .panel > .days, .panel > .about { grid-column: 1 / -1; }
+    .subtabs { margin: 0 -40px 14px; padding: 10px 40px 12px; }
+  }
+  @media (min-width: 1750px) { .panel { grid-template-columns: repeat(3, minmax(0, 1fr)); } .panel > .more.open { grid-template-columns: repeat(3, minmax(0, 1fr)); } .days { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   @media (prefers-reduced-motion: reduce) {
     *, body::before { animation: none !important; transition: none !important; }
     .panel:not(.seen) .reveal { opacity: 1; }
@@ -194,11 +257,22 @@
 </head>
 <body>
 <div id="app">
-  <div class="top"><div class="brand">Curated News</div><div class="stamp" id="stamp"></div></div>
-  <nav id="nav" aria-label="Sections"><div class="tabs" id="tabs" role="tablist"><div class="ind" id="ind"></div></div></nav>
-  <div class="hairline"></div>
-  <div class="prog"><b id="prog"></b></div>
-  <div id="pager"><div class="panel seen"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div></div>
+  <aside class="side">
+    <div class="top">
+      <div class="lhs">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M8 20l5-6 4 4 7-9" fill="none" stroke="#08111f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><div class="brand">Curated News</div><div class="tagline">Your daily intelligence briefing</div></div>
+      </div>
+      <div class="rhs"><div class="stamp" id="stamp"></div><button class="theme" id="theme" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm0 2v14a7 7 0 010-14z"/></svg></button></div>
+    </div>
+    <nav id="nav" aria-label="Sections"><div class="tabs" id="tabs" role="tablist"><div class="ind" id="ind"></div></div></nav>
+    <div class="hairline"></div>
+    <div class="side-foot"><div class="row2"><span id="stamp2"></span><button class="theme" id="theme2" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm0 2v14a7 7 0 010-14z"/></svg></button></div><div id="foot-note"></div></div>
+  </aside>
+  <main class="main">
+    <div class="prog"><b id="prog"></b></div>
+    <div id="pager"><div class="panel seen"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div></div>
+  </main>
 </div>
 
 <script>
@@ -212,12 +286,20 @@
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
   const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#");
-  const RED = "#ef4444", AMBER = "#f59e0b", TOP_COLOR = "#38bdf8", SAVED_COLOR = "#fbbf24";
-  const SHORT = { cyber: "Cyber", ai: "AI", india: "India", tech: "Tech", stocks: "Stocks", economy: "Markets", space: "Space", world: "World", saved: "Saved" };
+  const RED = "#ef4444", AMBER = "#f59e0b", TOP_COLOR = "#38bdf8", SAVED_COLOR = "#fbbf24", PAST_COLOR = "#a78bfa";
+  const SHORT = { cyber: "Cyber", ai: "AI", india: "India", tech: "Tech", stocks: "Stocks", economy: "Markets", space: "Space", world: "World", saved: "Saved", past: "Past" };
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const pager = $("pager"), tabs = $("tabs"), ind = $("ind"), nav = $("nav");
 
-  let data = null, secs = [], tabEls = [], panels = [], active = 0, colors = {}, labels = {};
+  // ---- theme: follows Telegram / the system; the button overrides and is remembered
+  const root = document.documentElement, THEME_KEY = "cn_theme";
+  const storedTheme = localStorage.getItem(THEME_KEY);
+  if (storedTheme) root.dataset.theme = storedTheme; else if (!tg && matchMedia("(prefers-color-scheme: light)").matches) root.dataset.theme = "light";
+  const isDark = () => { if (root.dataset.theme) return root.dataset.theme === "dark"; const m = (getComputedStyle(document.body).backgroundColor.match(/\d+/g) || [0, 0, 0]).map(Number); return (0.299 * m[0] + 0.587 * m[1] + 0.114 * m[2]) / 255 < 0.5; };
+  const flipTheme = () => { const next = isDark() ? "light" : "dark"; root.dataset.theme = next; localStorage.setItem(THEME_KEY, next); };
+  $("theme").addEventListener("click", flipTheme); $("theme2").addEventListener("click", flipTheme);
+
+  let data = null, viewingPast = false, secs = [], tabEls = [], panels = [], active = 0, colors = {}, labels = {};
   const haptic = (kind) => { try { tg && tg.HapticFeedback && tg.HapticFeedback[kind || "selectionChanged"](); } catch (e) {} };
   const open = (url) => (tg && tg.openLink ? tg.openLink(url) : window.open(url, "_blank", "noopener"));
 
@@ -253,7 +335,7 @@
 
   function chips(item, color, showSection) {
     const box = el("div", "chips");
-    if (/^\d+m$/.test(item.age)) box.appendChild(el("span", "chip new", "New"));   // under an hour old
+    if (!viewingPast && /^\d+m$/.test(item.age)) box.appendChild(el("span", "chip new", "New"));   // under an hour old
     if (showSection && labels[item.group]) { const c = el("span", "chip", labels[item.group]); c.style.setProperty("--cc", colors[item.group] || color); box.appendChild(c); }
     item.chips.forEach((t) => { const c = el("span", "chip" + (item.tier ? " hot" + item.tier : ""), t); if (!item.tier) c.style.setProperty("--cc", color); box.appendChild(c); });
     if (item.n_sources >= 3) box.appendChild(el("span", "chip", item.n_sources + " outlets"));
@@ -266,7 +348,7 @@
       const f = new Image(); f.className = "fav"; f.alt = ""; f.loading = "lazy"; f.referrerPolicy = "no-referrer";
       f.src = "https://www.google.com/s2/favicons?sz=32&domain=" + encodeURIComponent(host); f.onerror = () => f.remove(); m.appendChild(f);
     }
-    const when = item.saved ? "saved " + item.saved : item.age + " ago";
+    const when = item.saved ? "saved " + item.saved : viewingPast ? dayLabel(data.date) : item.age + " ago";
     m.appendChild(document.createTextNode(item.source + (item.also && item.also.length ? " \u00b7 also " + item.also.slice(0, 2).join(", ") : "") + " \u00b7 " + when));
     return m;
   }
@@ -317,13 +399,13 @@
 
   function buildPlayer(hero) {
     if (stopVoice) stopVoice();
-    const info = data.audio, script = data.script || "";
+    const info = viewingPast ? null : data.audio, script = data.script || "";
     const canSpeak = !!script && "speechSynthesis" in window;
     if (!info && !canSpeak) return;
 
     const box = el("div", "player");
     const play = el("button", "play"); play.type = "button"; play.setAttribute("aria-label", "Play today\u2019s briefing"); play.innerHTML = PLAY;
-    const head = el("div", "pinfo"); head.appendChild(el("b", null, "Listen to today\u2019s briefing"));
+    const head = el("div", "pinfo"); head.appendChild(el("b", null, viewingPast ? "Listen to this briefing" : "Listen to today\u2019s briefing"));
     const sub = el("span"); const eq = el("span", "eq"); for (let k = 0; k < 4; k++) eq.appendChild(el("i"));
     const subText = document.createTextNode(""); sub.appendChild(eq); sub.appendChild(subText); head.appendChild(sub);
     const scrub = el("div", "scrub"); const cur = el("span", null, "0:00"), tot = el("span", null, info ? mmss(info.seconds) : "");
@@ -371,7 +453,7 @@
       audio.playbackRate = speeds[si];
       if ("mediaSession" in navigator) {
         try {
-          navigator.mediaSession.metadata = new MediaMetadata({ title: "Today\u2019s briefing", artist: (data.owner ? data.owner + "\u2019s news" : "Curated News"), album: data.label || "" });
+          navigator.mediaSession.metadata = new MediaMetadata({ title: (viewingPast ? "Briefing \u00b7 " + dayLabel(data.date) : "Today\u2019s briefing"), artist: (data.owner ? data.owner + "\u2019s news" : "Curated News"), album: data.label || "" });
           navigator.mediaSession.setActionHandler("play", () => audio.play()); navigator.mediaSession.setActionHandler("pause", () => audio.pause());
           navigator.mediaSession.setActionHandler("seekbackward", () => { audio.currentTime = Math.max(0, audio.currentTime - 15); });
           navigator.mediaSession.setActionHandler("seekforward", () => { audio.currentTime = Math.min(audio.duration || 1e9, audio.currentTime + 15); });
@@ -397,21 +479,109 @@
     stopVoice = () => { speaking = false; if (audio) { audio.pause(); audio.removeAttribute("src"); audio.load(); audio = null; } if (canSpeak) speechSynthesis.cancel(); if ("mediaSession" in navigator) { try { navigator.mediaSession.metadata = null; } catch (e) {} } stopVoice = null; };
   }
 
+  // ---- past briefings: the last 15 days, by date; a day you never opened is flagged; search runs across all of them
+  const DAYS_KEY = "cn_days_v1", FIRST_KEY = "cn_first_v1";
+  const openedDays = new Set(JSON.parse(localStorage.getItem(DAYS_KEY) || "[]"));
+  let firstDay = localStorage.getItem(FIRST_KEY) || "", archive = [], latestDate = "";
+  const dayCache = {};
+  const markOpened = (date) => {
+    if (!firstDay) { firstDay = date; localStorage.setItem(FIRST_KEY, date); }
+    openedDays.add(date); localStorage.setItem(DAYS_KEY, JSON.stringify([...openedDays].slice(-40)));
+  };
+  const missedDay = (d) => d.date !== latestDate && !openedDays.has(d.date) && d.date >= firstDay;
+  const parseDay = (s) => new Date(s + "T00:00:00");
+  const dayLabel = (s) => parseDay(s).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
+  const getJson = (u) => fetch(u + "?t=" + Date.now()).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const fetchDay = (date) => dayCache[date] || (dayCache[date] = getJson("data/" + date + ".json"));
+
+  function openDay(date) {
+    const go = date === latestDate ? getJson("data/latest.json") : getJson("data/" + date + ".json");
+    return go.then((d) => {
+      try { history.replaceState(null, "", date === latestDate ? location.pathname + location.search : "#" + date); } catch (e) {}
+      mount(d);
+    }).catch(() => { const s = $("stamp"); s.textContent = "Couldn\u2019t open that day"; });
+  }
+
+  async function searchPast(q, inp, res, grid, color) {
+    if (q.length < 2) { res.hidden = true; grid.hidden = false; res.replaceChildren(); return; }
+    grid.hidden = true; res.hidden = false; res.replaceChildren(el("div", "empty", "Searching\u2026"));
+    const days = await Promise.all(archive.map((d) => fetchDay(d.date).catch(() => null)));
+    if (inp.value.trim() !== q) return;   // typed on while loading
+    const terms = q.toLowerCase().split(/\s+/), seen = new Set(), hits = [];
+    days.forEach((day) => {
+      if (!day) return;
+      [].concat(day.must_read, ...day.sections.map((s) => s.items.concat(s.more))).forEach((it) => {
+        if (seen.has(it.url)) return;
+        const hay = (it.title + " " + (it.summary || "") + " " + it.source).toLowerCase();
+        if (terms.every((w) => hay.includes(w))) { seen.add(it.url); hits.push([day.date, it]); }
+      });
+    });
+    res.replaceChildren();
+    if (!hits.length) { res.appendChild(el("div", "empty", "Nothing found in the last " + archive.length + " days.")); return; }
+    res.appendChild(el("h3", "sub", hits.length + (hits.length === 1 ? " result" : " results")));
+    hits.slice(0, 60).forEach(([date, it]) => {
+      const a = link(el("a", "row"), it); a.style.setProperty("--rail", rail(it, colors[it.group] || color));
+      a.appendChild(el("div", "title", it.title)); a.appendChild(el("div", "meta", it.source + " \u00b7 " + dayLabel(date))); res.appendChild(a);
+    });
+  }
+
+  function buildPast(sec, idx) {
+    const p = el("div", "panel"); p.dataset.idx = idx; p.style.setProperty("--c", sec.color);
+    let i = 0;
+    const h = el("div", "sec-head reveal"); h.style.setProperty("--i", i++);
+    h.appendChild(el("div", "bar")); h.appendChild(el("h2", null, "Past briefings")); h.appendChild(el("span", null, archive.length + (archive.length === 1 ? " day" : " days")));
+    p.appendChild(h);
+    p.appendChild(el("p", "pastnote reveal", "Missed a day? Open it to read exactly what was sent. The last 15 days are kept."));
+    const box = el("div", "searchbox"); const inp = el("input"); inp.type = "search"; inp.placeholder = "Search the last 15 days\u2026"; inp.setAttribute("aria-label", "Search past briefings");
+    box.appendChild(inp); p.appendChild(box);
+    const res = el("div", "results"); res.hidden = true; p.appendChild(res);
+    const grid = el("div", "days"); p.appendChild(grid);
+    if (!archive.length) grid.appendChild(el("div", "empty", "Past briefings appear here after the next daily run."));
+    archive.forEach((d) => {
+      const b = el("button", "day reveal" + (viewingPast && d.date === data.date ? " cur" : "")); b.type = "button"; b.style.setProperty("--i", i++);
+      const dt = parseDay(d.date);
+      const tile = el("div", "dtile"); tile.appendChild(el("small", null, dt.toLocaleDateString("en-GB", { weekday: "short" })));
+      tile.appendChild(el("b", null, dt.getDate())); tile.appendChild(el("small", null, dt.toLocaleDateString("en-GB", { month: "short" })));
+      const body = el("div"); const head = el("div", "dhead");
+      head.appendChild(document.createTextNode(String(d.label || d.date).replace(/\s\d{4}$/, "")));
+      if (viewingPast && d.date === data.date) head.appendChild(el("span", "dtag view", "Viewing"));
+      else if (d.date === latestDate) head.appendChild(el("span", "dtag", "Latest"));
+      else if (missedDay(d)) head.appendChild(el("span", "dtag miss", "Not opened"));
+      body.appendChild(head);
+      if (d.top && d.top[0]) body.appendChild(el("div", "dtitle", d.top[0].title));
+      body.appendChild(el("div", "dmeta", d.stories + " stories \u00b7 " + (d.minutes || Math.round(d.stories / 2)) + " min read \u00b7 " + d.must + " must-reads"));
+      b.append(tile, body); b.addEventListener("click", () => { haptic(); openDay(d.date); }); grid.appendChild(b);
+    });
+    let timer = 0;
+    inp.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => searchPast(inp.value.trim(), inp, res, grid, sec.color), 220); });
+    return p;
+  }
+
   function buildHero(p, sec, i) {
+    if (viewingPast) {
+      const bar = el("div", "pastbar reveal"); bar.style.setProperty("--i", i);
+      const msg = el("span"); msg.appendChild(document.createTextNode("Viewing the briefing from ")); msg.appendChild(el("b", null, String(data.label).replace(/\s\d{4}$/, ""))); bar.appendChild(msg);
+      const back = el("button", null, "Back to today"); back.type = "button"; back.addEventListener("click", () => { haptic(); openDay(latestDate); }); bar.appendChild(back); p.appendChild(bar);
+    }
     const hero = el("div", "hero reveal"); hero.style.setProperty("--i", i);
-    hero.appendChild(el("h1", null, greeting() + (data.owner ? ", " + data.owner : "")));
-    hero.appendChild(el("p", null, "Your news for today \u00b7 " + data.label + ". Filtered from " + data.stats.scanned + " articles across " + data.stats.sources + " trusted sources."));
+    const left = el("div", "hero-l"), right = el("div", "hero-r");
+    left.appendChild(el("div", "eyebrow", viewingPast ? "Past briefing" : "Daily briefing"));
+    left.appendChild(el("h1", null, viewingPast ? String(data.label).replace(/\s\d{4}$/, "") : greeting() + (data.owner ? ", " + data.owner : "")));
+    left.appendChild(el("p", null, (viewingPast ? "What was sent on " + data.label : "Your news for today \u00b7 " + data.label) + ". Filtered from " + data.stats.scanned + " articles across " + data.stats.sources + " trusted sources."));
     const st = el("div", "stats");
     [[data.stats.must_read, "must-read"], [data.stats.stories, "stories"], [data.stats.minutes || Math.round(data.stats.stories / 2), "min read"]].forEach(([n, l]) => {
       const box = el("div", "stat"); const b = el("b", null, "0"); box.appendChild(b); box.appendChild(el("span", null, l)); st.appendChild(box); b.dataset.to = n;
     });
-    hero.appendChild(st);
-    buildPlayer(hero);
+    left.appendChild(st);
+    hero.append(left, right);
+    buildPlayer(right);
+    if (!right.childNodes.length) right.remove();
     p.appendChild(hero);
     const caught = el("div", "caught", "\u2713 Must-reads done. The rest is optional."); caught.id = "caught"; caught.hidden = true; p.appendChild(caught);
   }
 
   function buildPanel(sec, idx) {
+    if (sec.id === "past") return buildPast(sec, idx);
     const p = el("div", "panel"); p.dataset.idx = idx; p.style.setProperty("--c", sec.color);
     let i = 0;
     if (sec.id === "top") {
@@ -419,7 +589,11 @@
       p.appendChild(el("h3", "sub", "Must read"));
       if (!sec.items.length) p.appendChild(el("div", "empty", "Nothing met the quality bar today."));
       sec.items.forEach((it, n) => p.appendChild(card(it, colors[it.group] || sec.color, n + 1, i++, true)));
-      const foot = el("div", "arch"); foot.id = "arch"; foot.hidden = true; p.appendChild(foot);
+      const about = el("div", "about");
+      const who = data.owner ? "Curated for " + data.owner : "Curated for you";
+      const b1 = el("b", null, who); about.appendChild(b1);
+      about.appendChild(document.createTextNode(" from " + data.stats.sources + " trusted sources. Stories are ranked by source reliability, recency, how many outlets carry them and what matters to you, with cybersecurity first. No ads, no tracking. Updated " + data.generated + "."));
+      p.appendChild(about);
       return p;
     }
     const h = el("div", "sec-head reveal"); h.style.setProperty("--i", i++);
@@ -484,7 +658,7 @@
   function updateProgress() {
     const all = new Set(); let done = 0;
     secs.forEach((s, k) => {
-      if (s.id === "saved") return;
+      if (s.id === "saved" || s.id === "past") return;
       const urls = s.items.map((x) => x.url); urls.forEach((u) => all.add(u));
       const complete = urls.length > 0 && urls.every((u) => readSet.has(u));
       if (tabEls[k]) {
@@ -539,42 +713,47 @@
   });
   window.addEventListener("resize", () => { goto(active); placeIndicator(active); });
 
+  // back to the first panel instantly: snapping off for a moment so the browser doesn't re-snap to a stale offset
+  function resetPager() {
+    pager.style.scrollSnapType = "none"; pager.style.scrollBehavior = "auto"; pager.scrollLeft = 0;
+    requestAnimationFrame(() => { pager.scrollLeft = 0; pager.style.scrollSnapType = ""; pager.style.scrollBehavior = ""; });
+  }
+
   function mount(d) {
-    data = d; colors = {}; labels = {};
+    data = d; colors = {}; labels = {}; viewingPast = !!latestDate && d.date !== latestDate;
+    markOpened(d.date);
     d.sections.forEach((s) => { colors[s.id] = s.color; labels[s.id] = SHORT[s.id] || s.label; });
     secs = [{ id: "top", label: "Top", color: TOP_COLOR, items: d.must_read, more: [] }].concat(d.sections)
-      .concat([{ id: "saved", label: "Saved", color: SAVED_COLOR, items: saved.slice(), more: [] }]);
-    $("stamp").textContent = "Updated " + d.generated;
+      .concat([{ id: "saved", label: "Saved", color: SAVED_COLOR, items: saved.slice(), more: [] }, { id: "past", label: "Past", color: PAST_COLOR, items: [], more: [] }]);
+    $("stamp").textContent = viewingPast ? dayLabel(d.date) : "Updated " + d.generated; $("stamp2").textContent = viewingPast ? "Briefing of " + dayLabel(d.date) : "Updated " + d.generated;
+    $("foot-note").textContent = d.stats.sources + " trusted sources \u00b7 " + d.stats.scanned + " articles read";
     const brand = document.querySelector(".brand"); if (d.owner) { brand.textContent = d.owner + "\u2019s news"; document.title = d.owner + "\u2019s news"; }
+    if (tg && tg.BackButton) { try { viewingPast ? tg.BackButton.show() : tg.BackButton.hide(); } catch (e) {} }
     tabs.querySelectorAll("button").forEach((b) => b.remove()); pager.replaceChildren();
     tabEls = []; panels = [];
     secs.forEach((s, i) => {
-      const b = el("button", null, null); b.type = "button"; b.setAttribute("role", "tab");
+      const b = el("button", null, null); b.type = "button"; b.setAttribute("role", "tab"); b.style.setProperty("--c", s.color);
       const dot = el("i"); dot.style.setProperty("--c", s.color);
       b.appendChild(dot); b.appendChild(document.createTextNode(labelOf(s)));
-      if (s.id !== "top") b.appendChild(el("small", null, s.id === "saved" ? (saved.length || "") : s.items.length));
+      if (s.id === "past") { const n = archive.filter(missedDay).length; b.appendChild(el("small", null, n || "")); }
+      else if (s.id !== "top") b.appendChild(el("small", null, s.id === "saved" ? (saved.length || "") : s.items.length));
       b.addEventListener("click", () => goto(i));
       tabs.appendChild(b); tabEls.push(b);
       const p = buildPanel(s, i); pager.appendChild(p); panels.push(p);
     });
-    active = -1; pager.scrollTo({ left: 0 }); setActive(0, false); placeIndicator(0); reveal(0); updateProgress();
-    requestAnimationFrame(() => placeIndicator(0));
+    active = -1; resetPager(); setActive(0, false); placeIndicator(0); reveal(0); updateProgress();
+    requestAnimationFrame(() => { resetPager(); placeIndicator(0); });
   }
 
-  function load(date) {
-    return fetch("data/" + (date || "latest") + ".json?t=" + Date.now()).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(mount);
-  }
-  load().then(loadArchive).catch(() => {
+  if (tg && tg.BackButton) { try { tg.BackButton.onClick(() => { if (viewingPast) openDay(latestDate); }); } catch (e) {} }
+  Promise.all([getJson("data/latest.json"), getJson("data/archive.json").catch(() => [])]).then(([d, a]) => {
+    archive = a; latestDate = d.date;
+    const want = location.hash.slice(1);
+    if (/^\d{4}-\d\d-\d\d$/.test(want) && want !== d.date && archive.some((x) => x.date === want)) return getJson("data/" + want + ".json").then(mount).catch(() => mount(d));
+    mount(d);
+  }).catch(() => {
     pager.replaceChildren(Object.assign(el("div", "err"), { textContent: "Couldn't load today's briefing. Close and reopen in a moment." }));
   });
-  function loadArchive() {
-    fetch("data/index.json?t=" + Date.now()).then((r) => r.json()).then((dates) => {
-      const foot = $("arch"); if (!foot || dates.length < 2) return;
-      foot.appendChild(el("label", null, "Past briefings"));
-      const sel = el("select"); dates.forEach((d) => { const o = el("option", null, d); o.value = d; sel.appendChild(o); });
-      sel.addEventListener("change", () => load(sel.value).then(loadArchive)); foot.appendChild(sel); foot.hidden = false;
-    }).catch(() => {});
-  }
 })();
 </script>
 </body>

@@ -7,4 +7,5 @@ __pycache__/
 .pytest_cache/
 dist/
 site/data/
+site/audio/
 data/

@@ -11,11 +11,11 @@ groups:            # order here = tab order in the Mini App
   cyber:      "CYBERSECURITY"
   ai:         "AI & AI SECURITY"
   india:      "INDIA"
-  tech:       "TECH"
-  stocks:     "INDIAN STOCKS & IPOs"
+  tech:       "TECH & CHIPS"
+  stocks:     "INDIAN STOCKS, IPOs & STARTUPS"
   economy:    "GLOBAL & US MARKETS"
   space:      "SPACE"
-  world:      "WORLD"
+  world:      "WORLD & DEFENCE"
 
 group_colors:
   cyber:   "#fb7185"
@@ -29,10 +29,25 @@ group_colors:
 
 # Reading budget: a MAXIMUM of 50 stories (5 must-read + up to 45 below). A quiet day is simply shorter:
 # only stories that clear their category's quality bar are shown, the caps never pad.
-group_caps: {cyber: 13, ai: 4, india: 5, tech: 4, stocks: 6, economy: 5, space: 4, world: 4}
+group_caps: {cyber: 14, ai: 4, india: 4, tech: 5, stocks: 6, economy: 4, space: 4, world: 4}
 
-# Display order of the sub-headings inside the Cybersecurity tab.
-sub_order: ["Threats", "Ransomware", "Exploits & zero-days", "Vulnerabilities", "Research & cloud"]
+# Display order of the clickable sub-tabs inside a tab (a tab shows chips only when it has 2+ sub-tabs with stories).
+# Rather than adding more tabs, new interests live as sub-tabs of the tab they belong to.
+sub_order:
+  - "Threats"
+  - "Ransomware"
+  - "Exploits & zero-days"
+  - "Vulnerabilities"
+  - "Bug bounty & research"
+  - "Supply chain & cloud"
+  - "Privacy & law"
+  - "Tech"
+  - "Chips & hardware"
+  - "Markets"
+  - "IPOs"
+  - "Startups & funding"
+  - "World & conflict"
+  - "Defence"
 
 # Aggregator (Google News) results are kept only from outlets we vouch for.
 trusted_publishers:
@@ -78,6 +93,20 @@ trusted_publishers:
   - isro
   - cert-in
   - medianama
+  - inc42
+  - entrackr
+  - yourstory
+  - defense news
+  - breaking defense
+  - the war zone
+  - army technology
+  - eff
+  - iapp
+  - livemint
+  - the print
+  - eetimes
+  - semiconductor engineering
+  - tom's hardware
 
 categories:
   # --- cybersecurity: threats ---
@@ -87,27 +116,31 @@ categories:
   cve:          {label: "Vulnerabilities",   emoji: "\U0001F6E1\uFE0F", group: cyber, sub: "Vulnerabilities", weight: 8, cap: 2, min_score: 6.3, window_hours: 96, half_life_hours: 48, topic_cap: 2}
   vendor_patch: {label: "Vendor advisories", emoji: "\U0001FA79", group: cyber, sub: "Vulnerabilities", weight: 8, cap: 1, min_score: 4.5, window_hours: 96, half_life_hours: 48}
   # --- cybersecurity: research, supply chain, cloud ---
-  supply_chain: {label: "Supply chain",      emoji: "\U0001F4E6", group: cyber, sub: "Research & cloud", weight: 7, cap: 1, min_score: 5.5, window_hours: 72, half_life_hours: 36}
-  vuln_research: {label: "Security research", emoji: "\U0001F9EA", group: cyber, sub: "Research & cloud", weight: 6, cap: 1, min_score: 4.0, window_hours: 96, half_life_hours: 48}
-  cloud_sec:    {label: "Cloud security",    emoji: "\u2601\uFE0F", group: cyber, sub: "Research & cloud", weight: 6, cap: 1, min_score: 5.0, window_hours: 72, half_life_hours: 36}
+  supply_chain: {label: "Supply chain",      emoji: "\U0001F4E6", group: cyber, sub: "Supply chain & cloud", weight: 7, cap: 1, min_score: 5.5, window_hours: 72, half_life_hours: 36}
+  vuln_research: {label: "Security research", emoji: "\U0001F9EA", group: cyber, sub: "Bug bounty & research", weight: 6, cap: 3, min_score: 3.5, window_hours: 168, half_life_hours: 96}
+  cloud_sec:    {label: "Cloud security",    emoji: "\u2601\uFE0F", group: cyber, sub: "Supply chain & cloud", weight: 6, cap: 1, min_score: 5.0, window_hours: 72, half_life_hours: 36}
+  # --- cybersecurity: privacy & data-protection law (DPDP Act, GDPR, surveillance) ---
+  privacy:      {label: "Privacy & law",     emoji: "\U0001F50F", group: cyber, sub: "Privacy & law", weight: 6, cap: 2, min_score: 4.5, window_hours: 96, half_life_hours: 48, topic_cap: 2}
   # --- AI ---
   ai_sec:       {label: "AI security",       emoji: "\U0001F916", group: ai, weight: 7, cap: 1, min_score: 3.5, window_hours: 96, half_life_hours: 48}
   ai_news:      {label: "AI news",           emoji: "\U0001F9E0", group: ai, weight: 6, cap: 2, min_score: 5.0, topic_cap: 2}
   # --- India ---
   india_cyber:  {label: "India cyber",       emoji: "\U0001F50E", group: india, weight: 7, cap: 2, min_score: 7, window_hours: 72, half_life_hours: 36}
   regulatory_in: {label: "India regulatory", emoji: "\U0001F3DB\uFE0F", group: india, weight: 7, cap: 1, min_score: 9, window_hours: 72, half_life_hours: 36}
-  privacy:      {label: "Privacy",           emoji: "\U0001F50F", group: india, weight: 5, cap: 1, min_score: 6, window_hours: 72}
   india_news:   {label: "India headlines",   emoji: "\U0001F1EE\U0001F1F3", group: india, weight: 4, cap: 3, min_score: 6.3, window_hours: 48, half_life_hours: 24, topic_cap: 2}
   # --- tech ---
-  tech:         {label: "Tech",              emoji: "\U0001F4BB", group: tech, weight: 5, cap: 3, min_score: 2.8, topic_cap: 2}
+  tech:         {label: "Tech",              emoji: "\U0001F4BB", group: tech, sub: "Tech", weight: 5, cap: 3, min_score: 2.8, topic_cap: 2}
+  chips:        {label: "Chips & hardware",  emoji: "\U0001F9E0", group: tech, sub: "Chips & hardware", weight: 5, cap: 2, min_score: 4.0, window_hours: 72, half_life_hours: 36, topic_cap: 2}
   # --- markets ---
-  markets_in:   {label: "India markets",     emoji: "\U0001F4C8", group: stocks, weight: 5, cap: 4, min_score: 6.5, half_life_hours: 14, topic_cap: 2}
-  ipo_in:       {label: "India IPOs",        emoji: "\U0001F195", group: stocks, weight: 4, cap: 2, min_score: 6, half_life_hours: 14, topic_cap: 2}
+  markets_in:   {label: "India markets",     emoji: "\U0001F4C8", group: stocks, sub: "Markets", weight: 5, cap: 4, min_score: 6.5, half_life_hours: 14, topic_cap: 2}
+  ipo_in:       {label: "India IPOs",        emoji: "\U0001F195", group: stocks, sub: "IPOs", weight: 4, cap: 2, min_score: 6, half_life_hours: 14, topic_cap: 2}
+  startups:     {label: "Startups & funding", emoji: "\U0001F331", group: stocks, sub: "Startups & funding", weight: 5, cap: 2, min_score: 6, window_hours: 48, half_life_hours: 24, topic_cap: 2}
   markets_us:   {label: "US & global markets", emoji: "\U0001F30E", group: economy, weight: 5, cap: 3, min_score: 6.0, half_life_hours: 14, topic_cap: 2}
   economy:      {label: "Economy & energy",  emoji: "\u26FD", group: economy, weight: 5, cap: 2, min_score: 7, topic_cap: 2}
   # --- space (worldwide) & world ---
   space:        {label: "Space",             emoji: "\U0001F680", group: space, weight: 5, cap: 4, min_score: 5, window_hours: 72, half_life_hours: 30, topic_cap: 3}
-  geopolitics:  {label: "World & conflict",  emoji: "\U0001F310", group: world, weight: 3, cap: 4, min_score: 4.5, topic_cap: 2}
+  geopolitics:  {label: "World & conflict",  emoji: "\U0001F310", group: world, sub: "World & conflict", weight: 3, cap: 3, min_score: 4.5, topic_cap: 2}
+  defence:      {label: "Defence",           emoji: "\U0001F6E1\uFE0F", group: world, sub: "Defence", weight: 4, cap: 2, min_score: 4.5, window_hours: 72, half_life_hours: 36, topic_cap: 2}
 
 digest:
   must_read: 5
@@ -119,11 +152,11 @@ digest:
 
 # tier: 1 = red (act now), 2 = orange (important), 3 = yellow (relevant), 0 = noise (negative boost)
 signals:
-  - {label: "Exploited", emoji: "\U0001F525", tier: 1, boost: 8, sub: "Exploits & zero-days",
+  - {label: "Exploited", emoji: "\U0001F525", tier: 1, boost: 8, sub: "Exploits & zero-days", sub_groups: [cyber],
      terms: ["actively exploited", "exploited in the wild", "known exploited", "zero-day", "zero day", "0-day", "emergency patch", "emergency update", "cisa adds", "being exploited", "under attack"]}
   - {label: "Critical", emoji: "\U0001F6A8", tier: 1, boost: 4,
      terms: ["critical vulnerability", "critical flaw", "critical severity", "critical bug", "cvss 9", "cvss 10", "remote code execution", "rce", "unauthenticated", "authentication bypass", "pre-auth", "pre-authentication"]}
-  - {label: "Ransomware", emoji: "\U0001F480", tier: 2, boost: 4, sub: "Ransomware",
+  - {label: "Ransomware", emoji: "\U0001F480", tier: 2, boost: 4, sub: "Ransomware", sub_groups: [cyber],
      terms: ["ransomware", "extortion", "leak site", "new victim"]}
   - {label: "Breach", emoji: "\U0001F4A5", tier: 2, boost: 3,
      terms: ["data breach", "breach", "data leak", "exposes", "stolen data", "cyberattack", "cyber attack", "hacked"]}
@@ -147,10 +180,15 @@ signals:
      terms: ["rate cut", "rate hike", "mpc", "fomc", "repo rate", "market crash", "record high", "gdp", "inflation", "opec", "sensex", "nifty", "ipo", "gmp", "subscription", "listing", "oil prices", "s&p 500", "nasdaq", "dow jones", "wall street", "treasury yield", "nvidia", "fed", "federal reserve", "earnings"]}
   - {label: "Stock move", emoji: "", tier: 3, boost: 2, only_in: [markets_in, ipo_in, markets_us],
      terms: ["52-week high", "52-week low", "target price", "q2 results", "q3 results", "dividend", "block deal", "order win", "upper circuit", "brokerage", "rally", "tumble", "plunge", "surge", "slumps", "jumps", "stocks to watch", "buy rating"]}
-  - {label: "Escalation", emoji: "\u26A0\uFE0F", tier: 2, boost: 3, only_in: [geopolitics, economy],
+  - {label: "Escalation", emoji: "\u26A0\uFE0F", tier: 2, boost: 3, only_in: [geopolitics, economy, defence],
      terms: ["ceasefire", "missile", "airstrike", "air strike", "nuclear", "sanctions", "invasion", "escalation", "escalates", "troops", "strait of hormuz"]}
   - {label: "Frontier AI", emoji: "\u2728", tier: 3, boost: 3, only_in: [ai_news, ai_sec, tech],
      terms: ["gpt", "claude", "gemini", "llama", "deepseek", "openai", "anthropic", "deepmind", "model release", "new model", "agi"]}
+  - {label: "Funding", emoji: "", tier: 3, boost: 3, only_in: [startups],
+     terms: ["raises", "raised", "funding", "series a", "series b", "series c", "seed round", "unicorn", "acquires", "acquisition", "valuation", "ipo", "pre-ipo"]}
+  - {label: "Noise", emoji: "", tier: 0, boost: -8, only_in: [vuln_research], terms: ["stormcast"]}
+  - {label: "Noise", emoji: "", tier: 0, boost: -8, only_in: [defence], terms: ["apprenticeship", "recruitment", "registration", "vacancy", "admit card", "agniveer", "salary", "syllabus"]}
+  - {label: "Noise", emoji: "", tier: 0, boost: -6, only_in: [chips], terms: ["deal", "deals", "gaming", "laptop", "rgb", "review", "cooler", "discount", "price drop", "cable", "best"]}
   - {label: "Noise", emoji: "", tier: 0, boost: -5, only_in: [space],
      terms: ["stock", "stocks", "shares", "tsla", "tesla", "odds of", "price i'd", "valuation", "market cap", "etf"]}
   - {label: "Noise", emoji: "", tier: 0, boost: -4,
@@ -301,3 +339,46 @@ sources:
     category: space
     weight: 1.1
     must_match: ["isro", "space", "rocket", "satellite", "nasa", "launch", "mars", "moon", "lunar", "gaganyaan", "chandrayaan", "astronaut", "orbit", "spacex", "telescope", "comet", "asteroid"]
+
+  # ===================== ADDED: bug bounty & offensive research (Cyber > "Bug bounty & research") =====================
+  # PortSwigger, Project Zero, Trail of Bits and SANS ISC above share this sub-tab (category vuln_research).
+  - {id: intigriti,   name: "Intigriti Bug Bytes", url: "https://blog.intigriti.com/feed/", category: vuln_research, weight: 1.2}
+  - {id: tldrsec,     name: "tl;dr sec",         url: "https://tldrsec.com/feed.xml", category: vuln_research, weight: 1.0}
+  - {id: projectdiscovery, name: "ProjectDiscovery", url: "https://blog.projectdiscovery.io/rss/", category: vuln_research, weight: 0.9}
+  - {id: starlabs,    name: "STAR Labs",         url: "https://starlabs.sg/blog/index.xml", category: vuln_research, weight: 1.0}
+
+  # ===================== ADDED: privacy & data-protection law (Cyber > "Privacy & law") =====================
+  - id: eff
+    name: "EFF"
+    url: "https://www.eff.org/rss/updates.xml"
+    category: privacy
+    weight: 1.0
+    must_match: ["privacy", "surveillance", "data protection", "encryption", "gdpr", "biometric", "facial recognition", "spyware", "age verification", "data broker", "tracking"]
+  - {id: dpdp_watch, trusted_only: true, name: "DPDP & data protection", url: "https://news.google.com/rss/search?q=DPDP+OR+%22Digital+Personal+Data+Protection%22+OR+%22Data+Protection+Board%22+when:7d&hl=en-IN&gl=IN&ceid=IN:en", category: privacy, weight: 1.2}
+
+  # ===================== ADDED: defence & military tech (World > "Defence") =====================
+  - {id: defensenews, name: "Defense News",      url: "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml", category: defence, weight: 1.1}
+  - {id: breakingdefense, name: "Breaking Defense", url: "https://breakingdefense.com/feed/", category: defence, weight: 1.2}
+  - {id: twz,         name: "The War Zone",      url: "https://www.twz.com/feed", category: defence, weight: 1.0}
+  - {id: livefist,    name: "Livefist",          url: "https://www.livefistdefence.com/feed/", category: defence, weight: 0.9}
+  - {id: india_defence, trusted_only: true, name: "India defence watch", url: "https://news.google.com/rss/search?q=%22Indian+Army%22+OR+DRDO+OR+%22Indian+Navy%22+OR+%22Indian+Air+Force%22+OR+%22defence+ministry%22+when:2d&hl=en-IN&gl=IN&ceid=IN:en", category: defence, weight: 1.0}
+
+  # ===================== ADDED: semiconductors & hardware (Tech > "Chips & hardware") =====================
+  - {id: semieng,     name: "Semiconductor Engineering", url: "https://semiengineering.com/feed/", category: chips, weight: 1.1}
+  - id: tomshw
+    name: "Tom's Hardware"
+    url: "https://www.tomshardware.com/feeds/all"
+    category: chips
+    weight: 0.8
+    must_match: ["gpu", "nvidia", "amd", "intel", "tsmc", "chip", "chips", "semiconductor", "cpu", "samsung", "hbm", "wafer", "foundry", "arm", "qualcomm"]
+  - {id: india_chips, trusted_only: true, name: "India chips watch", url: "https://news.google.com/rss/search?q=%22India+Semiconductor+Mission%22+OR+semiconductor+fab+India+OR+Micron+Tata+semiconductor+when:5d&hl=en-IN&gl=IN&ceid=IN:en", category: chips, weight: 1.1}
+
+  # ===================== ADDED: India startups & funding (Stocks > "Startups & funding") =====================
+  - {id: inc42,       name: "Inc42",             url: "https://inc42.com/feed/", category: startups, weight: 1.1}
+  - {id: et_startups, name: "ET Startups",       url: "https://economictimes.indiatimes.com/tech/startups/rssfeeds/78570561.cms", category: startups, weight: 1.0}
+  - id: yourstory
+    name: "YourStory"
+    url: "https://yourstory.com/feed"
+    category: startups
+    weight: 0.7
+    must_match: ["raises", "funding", "series a", "series b", "series c", "seed round", "unicorn", "acquires", "acquisition", "valuation", "ipo"]

@@ -70,6 +70,13 @@ jobs:
         if: github.event.inputs.send != 'false'
         run: uv run curated-news prune --days 21
 
+      # Voiceover (free Edge neural voice). Runs on every run, including redeploys: the MP3 lives only in the
+      # Pages artifact (site/audio, gitignored), so it is regenerated whenever it is missing. Never fails the run:
+      # without audio the app falls back to the device voice reading the same script.
+      - name: Voice briefing
+        continue-on-error: true
+        run: uv run curated-news audio
+
       - name: Save state
         if: always()   # keep ingested articles and the sent ledger even if a later step failed
         run: |

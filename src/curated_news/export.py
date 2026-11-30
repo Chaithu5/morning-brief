@@ -4,6 +4,7 @@ import json
 from datetime import datetime
 from pathlib import Path
 
+from curated_news.audio import build_script
 from curated_news.catalog import Catalog
 from curated_news.compose.telegram_html import _ago, _useful_summary
 from curated_news.config import ROOT
@@ -15,11 +16,13 @@ MORE_PER_SECTION = 6
 
 def story_sub(story: Story, catalog: Catalog) -> str:
     """Sub-heading for a story: its category's, unless a strong signal re-files it (exploited -> Exploits & zero-days)."""
-    base = catalog.categories[story.lead.category].sub
-    if not base:
+    cat = catalog.categories[story.lead.category]
+    if not cat.sub:
         return ""
-    by_label = {s.label: s.sub for s in catalog.signals if s.sub}
-    return next((by_label[label] for label in story.reasons if label in by_label), base)  # reasons: strongest first
+    # a signal may only re-file into a sub-tab of the SAME tab (a ransomware story in Tech must not invent a Ransomware chip there)
+    own = {c.sub for c in catalog.categories.values() if c.group == cat.group and c.sub}
+    by_label = {s.label: s.sub for s in catalog.signals if s.sub and (s.sub in own or cat.group in s.sub_groups)}
+    return next((by_label[label] for label in story.reasons if label in by_label), cat.sub)  # reasons: strongest first
 
 
 def _item(story: Story, now: datetime, catalog: Catalog, summary_len: int = 240) -> dict:
@@ -79,7 +82,7 @@ def digest_payload(digest: Digest, catalog: Catalog, when: datetime, now: dateti
             "more": extras,
         })
     n_stories = len(digest.must_read) + sum(len(x["items"]) for x in sections)
-    return {
+    payload = {
         "version": 1,
         "owner": owner,
         "date": when.date().isoformat(),
@@ -95,6 +98,8 @@ def digest_payload(digest: Digest, catalog: Catalog, when: datetime, now: dateti
         "must_read": [_item(s, now, catalog, 320) for s in digest.must_read],
         "sections": sections,
     }
+    payload["script"] = build_script(payload, owner)  # spoken version, 3-5 min; voiced by `curated-news audio`
+    return payload
 
 
 def write_site(payload: dict, site_dir: Path | None = None) -> Path:

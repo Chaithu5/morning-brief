@@ -30,7 +30,8 @@ class Signal(BaseModel):
     boost: float
     terms: list[str]
     only_in: list[str] = []              # restrict to these categories (empty = everywhere)
-    sub: str = ""                         # re-files a story under this sub-heading (only inside sections that have sub-headings)
+    sub: str = ""                         # re-files a story under this sub-tab...
+    sub_groups: list[str] = []            # ...but only for stories in these tabs (or when the tab already owns that sub-tab)
 
 
 class DigestConfig(BaseModel):

@@ -14,6 +14,7 @@ class Settings(BaseSettings):
     telegram_bot_token: str = ""
     telegram_chat_id: str = ""
     owner_name: str = "Chaithu"  # greeting on the image and in the Mini App
+    voice: str = "en-IN-NeerjaNeural"  # neural voice for the spoken briefing (edge-tts voice name)
     webapp_url: str = ""  # https URL of the hosted site/ (Mini App); empty = chat-only
 
 

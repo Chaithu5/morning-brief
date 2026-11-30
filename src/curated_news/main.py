@@ -132,6 +132,24 @@ def cmd_digest(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_audio(args: argparse.Namespace) -> int:
+    """Voice today's briefing (MP3 for the Mini App). Never fatal: the text briefing does not depend on it."""
+    from curated_news.audio import make_audio
+    from curated_news.export import SITE_DIR
+
+    voice = args.voice or get_settings().voice
+    try:
+        info = make_audio(SITE_DIR, voice=voice, force=args.force)
+    except Exception as exc:
+        print(f"Voice briefing skipped: {type(exc).__name__}: {exc}")
+        return 0
+    if info is None:
+        print("Nothing to voice yet (run `digest --send` or `digest --export` first).")
+    else:
+        print(f"Voice briefing ready: {info['file']} (~{info['seconds'] // 60} min {info['seconds'] % 60:02d} s, {info['voice']})")
+    return 0
+
+
 def cmd_prune(args: argparse.Namespace) -> int:
     """Delete old articles that were never shown. Shown ones stay: the sent-ledger needs them."""
     conn = connect()
@@ -153,6 +171,10 @@ def main() -> None:
     sub.add_parser("telegram-test", help="send a test message").set_defaults(func=cmd_telegram_test)
     sub.add_parser("ingest", help="fetch all enabled feeds into the DB").set_defaults(func=cmd_ingest)
     sub.add_parser("status", help="per-source health").set_defaults(func=cmd_status)
+    p_audio = sub.add_parser("audio", help="voice today's briefing as an MP3 for the Mini App (needs a prior digest export)")
+    p_audio.add_argument("--voice", default="", help="edge-tts voice name (default from VOICE in .env)")
+    p_audio.add_argument("--force", action="store_true", help="re-synthesise even if today's audio is current")
+    p_audio.set_defaults(func=cmd_audio)
     p_prune = sub.add_parser("prune", help="delete old, never-shown articles")
     p_prune.add_argument("--days", type=int, default=21)
     p_prune.set_defaults(func=cmd_prune)

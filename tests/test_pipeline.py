@@ -378,7 +378,7 @@ def _cyber_catalog() -> Catalog:
             "cyber": {"label": "Cyber", "weight": 10, "cap": 6, "min_score": 1, "emoji": "C", "group": "cyber", "sub": "Threats"},
             "cve": {"label": "CVE", "weight": 10, "cap": 6, "min_score": 1, "emoji": "V", "group": "cyber", "sub": "Vulnerabilities"},
         },
-        "signals": [{"label": "Exploited", "emoji": "X", "tier": 1, "boost": 8, "terms": ["actively exploited"], "sub": "Exploits & zero-days"}],
+        "signals": [{"label": "Exploited", "emoji": "X", "tier": 1, "boost": 8, "terms": ["actively exploited"], "sub": "Exploits & zero-days", "sub_groups": ["cyber"]}],
         "sources": [{"id": "c1", "name": "C1", "url": "http://x/c1", "category": "cyber"},
                     {"id": "c2", "name": "C2", "url": "http://x/c2", "category": "cve"}],
     })
@@ -458,3 +458,90 @@ def test_missing_summary_detection_treats_headline_echo_as_missing(monkeypatch):
     assert enrich.enrich_summaries(conn, stories) == 1  # only the headline-echo story needed a lookup
     got = conn.execute("SELECT summary FROM articles WHERE id = 1").fetchone()[0]
     assert got.startswith("A fuller description")
+
+
+# ---------------------------------------------------------------- voice briefing
+def _voiced_site(site, owner="Chaithu"):
+    cat, conn = _seeded()
+    send_digest(conn, cat, NOW, 36, FakeClient(), "1", with_card=False, webapp_url="https://example.com/app/", owner=owner)
+    return site
+
+
+def test_script_is_short_clean_and_personal(_site_tmp):
+    import json
+
+    from curated_news.audio import MAX_WORDS
+
+    _voiced_site(_site_tmp)
+    script = json.loads((_site_tmp / "data" / "latest.json").read_text())["script"]
+    assert script.startswith(("Good morning, Chaithu", "Good afternoon, Chaithu", "Good evening, Chaithu", "Good night, Chaithu", "Still up, Chaithu"))
+    assert 0 < len(script.split()) <= MAX_WORDS
+    assert "http" not in script and "www." not in script and "\n\n\n" not in script
+
+
+def test_speakable_cleans_money_urls_and_markup():
+    from curated_news.audio import speakable
+
+    assert speakable("Raises Rs 700 crore https://x.com/a <b>now</b> &amp; more") == "Raises 700 crore rupees now & more"
+    assert speakable("Firm A vs Firm B") == "Firm A versus Firm B"
+
+
+def test_brief_returns_whole_sentences_only():
+    from curated_news.audio import _brief
+
+    clipped = "The U.S. Treasury sanctioned the group. It also froze assets across three countries and warned that further action is comi\u2026"
+    assert _brief(clipped, 40) == "The U.S. Treasury sanctioned the group."  # abbreviation kept, cut-off tail dropped
+    assert _brief("One very long opening sentence " + "word " * 40 + "ends here.", 10) == ""  # never truncated mid-sentence
+    assert _brief("Cut off before it ends and nothing complete\u2026", 40) == ""
+
+
+def test_make_audio_writes_mp3_once_and_records_it(_site_tmp):
+    import json
+
+    from curated_news.audio import make_audio
+
+    _voiced_site(_site_tmp)
+    calls = []
+
+    def fake(text, voice, out):
+        calls.append(voice)
+        out.write_bytes(b"ID3")
+        return 241.6
+
+    info = make_audio(_site_tmp, synth=fake)
+    assert info["file"].startswith("audio/") and info["seconds"] == 242 and (_site_tmp / info["file"]).exists()
+    latest = json.loads((_site_tmp / "data" / "latest.json").read_text())
+    dated = json.loads((_site_tmp / "data" / f"{latest['date']}.json").read_text())
+    assert latest["audio"] == dated["audio"] == info
+    assert make_audio(_site_tmp, synth=fake) == info and len(calls) == 1  # same script and file: nothing re-synthesised
+    (_site_tmp / info["file"]).unlink()  # a redeploy from the state branch has no MP3: regenerate it
+    make_audio(_site_tmp, synth=fake)
+    assert len(calls) == 2
+
+
+def test_make_audio_failure_raises_after_retries_and_nothing_is_recorded(_site_tmp):
+    import json
+
+    from curated_news.audio import make_audio
+
+    _voiced_site(_site_tmp)
+
+    def boom(text, voice, out):
+        raise ConnectionError("tts down")
+
+    with pytest.raises(ConnectionError):
+        make_audio(_site_tmp, synth=boom)
+    assert "audio" not in json.loads((_site_tmp / "data" / "latest.json").read_text())
+
+
+def test_make_audio_without_a_digest_does_nothing(_site_tmp):
+    from curated_news.audio import make_audio
+
+    assert make_audio(_site_tmp, synth=lambda *a: 1) is None
+
+
+def test_new_interest_sub_tabs_exist_in_real_catalog():
+    cfg = load_catalog()
+    subs = {c.sub for c in cfg.categories.values() if c.sub}
+    assert {"Bug bounty & research", "Privacy & law", "Chips & hardware", "Startups & funding", "Defence"} <= subs
+    assert subs <= set(cfg.sub_order) | {"Exploits & zero-days"}

@@ -616,3 +616,14 @@ def test_changing_the_voice_or_delivery_re_voices(_site_tmp):
     make_audio(_site_tmp, voice="en-US-AvaMultilingualNeural", synth=fake)
     make_audio(_site_tmp, voice="en-GB-SoniaNeural", synth=fake)
     assert calls == ["en-US-AvaMultilingualNeural", "en-GB-SoniaNeural"]
+
+
+# ---------------------------------------------------------------- page layout guards
+def test_page_columns_can_shrink_and_past_lives_inside_saved():
+    from pathlib import Path
+    import re
+
+    html = (Path(__file__).resolve().parents[1] / "site" / "index.html").read_text()
+    # flex children default to min-width:auto, which let the content column grow wider than the window on laptops
+    assert re.search(r"\.main \{[^}]*min-width: 0", html) and re.search(r"#pager \{[^}]*min-width: 0", html)
+    assert 'id: "past"' not in html and "chip-past" in html and "Past briefings" in html  # a chip in Saved, not its own tab

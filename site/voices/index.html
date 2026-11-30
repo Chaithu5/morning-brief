@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Pick a voice</title>
+<title>Pick a style</title>
 <style>
   :root { color-scheme: dark; --bg: #0b1120; --card: #151d33; --fg: #eef2f8; --hint: #8896b3; --line: #ffffff1f; }
   * { box-sizing: border-box; }
@@ -12,9 +12,9 @@
   main { max-width: 760px; margin: 0 auto; padding: 28px 16px 60px; }
   h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -.02em; }
   p.lead { color: var(--hint); margin: 0 0 22px; }
-  .v { display: grid; grid-template-columns: 44px 1fr; gap: 4px 14px; align-items: center; padding: 14px; margin-bottom: 12px; border-radius: 16px;
+  .v { display: grid; grid-template-columns: 48px 1fr; gap: 4px 14px; align-items: center; padding: 14px; margin-bottom: 12px; border-radius: 16px;
     background: var(--card); border: 1px solid var(--line); }
-  .id { grid-row: span 2; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; font-size: 20px; color: #08111f;
+  .id { grid-row: span 2; width: 48px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; font-size: 20px; color: #08111f;
     background: linear-gradient(135deg, #7dd3fc, #818cf8); }
   .v b { font-size: 16px; } .v small { color: var(--hint); display: block; }
   audio { grid-column: 1 / -1; width: 100%; margin-top: 8px; height: 40px; }
@@ -22,27 +22,24 @@
 </head>
 <body>
 <main>
-  <h1>Pick a voice</h1>
-  <p class="lead">Same short briefing, nine female voices. Tell me the letter you like.</p>
+  <h1>Pick a style</h1>
+  <p class="lead">Voice A and five variations of it. Same short briefing each time. Tell me which one (A, A1 to A5).</p>
   <div id="list"></div>
 </main>
 <script>
   const V = [
-    ["A", "American", "Warm and expressive; the most human-sounding of the set"],
-    ["B", "American", "Cheerful, clear, conversational"],
-    ["C", "American", "Friendly and calm, easy to listen to for long stretches"],
-    ["D", "American", "Confident, newsroom feel"],
-    ["E", "British", "Polished and composed"],
-    ["F", "Indian", "The current voice: warm, handles Indian names and places naturally"],
-    ["G", "Indian", "Same Indian accent, a little more expressive"],
-    ["H", "Australian", "Bright and friendly"],
-    ["I", "Canadian", "Soft, gentle and clear"],
+    ["A", "A \u00b7 Your pick (current)", "The voice you chose, with the delivery used so far"],
+    ["A1", "A1 \u00b7 Calmer and warmer", "Slightly lower and slower; a relaxed, reassuring morning read"],
+    ["A2", "A2 \u00b7 Brighter and livelier", "Higher and quicker; upbeat and energetic"],
+    ["A3", "A3 \u00b7 More expressive", "Bigger ups and downs between headline and detail; the most human rise and fall"],
+    ["A4", "A4 \u00b7 Steady and professional", "Almost no pitch change; a calm newsreader with the least emotion"],
+    ["A5", "A5 \u00b7 Ava, standard edition", "Same speaker family in its earlier version; slightly crisper, less breathy"],
   ];
   const list = document.getElementById("list");
-  V.forEach(([id, accent, note]) => {
+  V.forEach(([id, title, note]) => {
     const d = document.createElement("div"); d.className = "v";
     d.innerHTML = '<div class="id"></div><div><b></b><small></small></div><audio controls preload="none"></audio>';
-    d.querySelector(".id").textContent = id; d.querySelector("b").textContent = "Voice " + id + " \u00b7 " + accent; d.querySelector("small").textContent = note;
+    d.querySelector(".id").textContent = id; d.querySelector("b").textContent = title; d.querySelector("small").textContent = note;
     d.querySelector("audio").src = id + ".mp3";
     list.appendChild(d);
   });

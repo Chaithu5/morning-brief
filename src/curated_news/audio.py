@@ -15,7 +15,7 @@ from pathlib import Path
 
 log = logging.getLogger(__name__)
 
-DEFAULT_VOICE = "en-IN-NeerjaNeural"   # warm Indian-English female; handles names like Tata, SEBI, crore naturally
+DEFAULT_VOICE = "en-US-AvaMultilingualNeural"   # warm, expressive American female (picked by ear from nine candidates)
 MAX_WORDS = 590   # measured: Neerja at +12% speaks ~2 words/second, so 590 words is about 4m50s
 RATE = "+12%"      # slightly brisker than default; a briefing, not an audiobook
 ADDRESS = "boss"   # how the voice addresses you
@@ -198,12 +198,13 @@ async def _speak(text: str, voice: str, pitch: str, rate: str) -> bytes:
     return bytes(buf)
 
 
-async def _synthesize_segments(segments: list, voice: str, out: Path) -> float:
+async def _synthesize_segments(segments: list, voice: str, out: Path, styles: dict | None = None) -> float:
     """Voice every line with its own pitch and pace, then join the MP3 streams (they share one encoding, so they concatenate cleanly)."""
     gate = asyncio.Semaphore(4)
 
     async def one(style: str, text: str) -> bytes:
-        pitch, rate = STYLES.get(style, STYLES["body"])
+        table = styles or STYLES
+        pitch, rate = table.get(style, table["body"])
         for attempt in range(3):
             try:
                 async with gate:

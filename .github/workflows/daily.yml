@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       send:
-        description: "Run the pipeline and send (false = only redeploy the existing site: no ingest, no Telegram)"
+        description: "Run the pipeline and send (false = no ingest, no Telegram: rebuild today's site data from stored articles and redeploy)"
         type: boolean
         default: true
       force:
@@ -65,6 +65,12 @@ jobs:
           ARGS=""
           if [ "${{ github.event.inputs.force }}" = "true" ]; then ARGS="--force"; fi
           uv run curated-news digest --send $ARGS
+
+      # Redeploy-only runs: rebuild the site JSON (stories, voice script, archive index) from what is already stored. Nothing is sent
+      # and the sent-ledger is untouched, so this is safe to repeat.
+      - name: Rebuild site data
+        if: github.event.inputs.send == 'false'
+        run: uv run curated-news digest --include-sent --export --no-card
 
       - name: Prune old articles
         if: github.event.inputs.send != 'false'

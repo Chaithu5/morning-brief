@@ -1,4 +1,4 @@
-"""Render the same short briefing in several female voices so one can be picked by ear.
+"""Render the same short briefing in several voices / delivery styles so one can be picked by ear.
 
     uv run python tools/voice_samples.py        # writes site/voices/*.mp3
 """
@@ -11,18 +11,27 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from curated_news.audio import ADDRESS, _synthesize_segments  # noqa: E402
+from curated_news.audio import ADDRESS, STYLES, _synthesize_segments  # noqa: E402
 
-VOICES = [  # (id, voice, accent, character)
-    ("A", "en-US-AvaMultilingualNeural", "American", "Warm and expressive; the most human-sounding of the set"),
-    ("B", "en-US-EmmaMultilingualNeural", "American", "Cheerful, clear, conversational"),
-    ("C", "en-US-JennyNeural", "American", "Friendly and calm, easy to listen to for long stretches"),
-    ("D", "en-US-AriaNeural", "American", "Confident, newsroom feel"),
-    ("E", "en-GB-SoniaNeural", "British", "Polished and composed"),
-    ("F", "en-IN-NeerjaNeural", "Indian", "The current voice: warm, handles Indian names and places naturally"),
-    ("G", "en-IN-NeerjaExpressiveNeural", "Indian", "Same Indian accent, a little more expressive"),
-    ("H", "en-AU-NatashaNeural", "Australian", "Bright and friendly"),
-    ("I", "en-CA-ClaraNeural", "Canadian", "Soft, gentle and clear"),
+AVA, AVA_OLD = "en-US-AvaMultilingualNeural", "en-US-AvaNeural"
+
+
+def _style(**over):
+    """STYLES with some entries replaced: kind -> (pitch, rate)."""
+    return {**STYLES, **over}
+
+
+# (id, voice, delivery, title, note). Delivery is (pitch, rate) per kind of line.
+SAMPLES = [
+    ("A", AVA, STYLES, "A \u00b7 Your pick (current)", "The voice you chose, with the delivery used so far"),
+    ("A1", AVA, _style(warm=("+2Hz", "+0%"), label=("+1Hz", "+4%"), head=("-1Hz", "+6%"), body=("-3Hz", "+2%"), close=("+2Hz", "-2%")),
+     "A1 \u00b7 Calmer and warmer", "Slightly lower and slower; a relaxed, reassuring morning read"),
+    ("A2", AVA, _style(warm=("+5Hz", "+8%"), label=("+4Hz", "+12%"), head=("+2Hz", "+14%"), body=("-1Hz", "+8%"), close=("+5Hz", "+4%")),
+     "A2 \u00b7 Brighter and livelier", "Higher and quicker; upbeat and energetic"),
+    ("A3", AVA, _style(warm=("+6Hz", "+2%"), label=("+3Hz", "+10%"), head=("+1Hz", "+14%"), body=("-5Hz", "+2%"), close=("+6Hz", "+0%")),
+     "A3 \u00b7 More expressive", "Bigger ups and downs between headline and detail; the most 'human' rise and fall"),
+    ("A4", AVA, {k: ("+0Hz", "+8%") for k in STYLES}, "A4 \u00b7 Steady and professional", "Almost no pitch change; a calm newsreader with the least emotion"),
+    ("A5", AVA_OLD, STYLES, "A5 \u00b7 Ava, standard edition", "Same speaker family as A in its earlier version; slightly crisper, less breathy"),
 ]
 
 
@@ -44,9 +53,9 @@ async def main() -> None:
     out = ROOT / "site" / "voices"
     out.mkdir(parents=True, exist_ok=True)
     lines = sample_lines()
-    for vid, voice, _, _ in VOICES:
-        secs = await _synthesize_segments(lines, voice, out / f"{vid}.mp3")
-        print(vid, voice, f"{secs:.0f}s")
+    for sid, voice, styles, title, _ in SAMPLES:
+        secs = await _synthesize_segments(lines, voice, out / f"{sid}.mp3", styles)
+        print(sid, voice, f"{secs:.0f}s", title)
 
 
 if __name__ == "__main__":

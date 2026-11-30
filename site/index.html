@@ -50,7 +50,7 @@
   .logo { width: 24px; height: 24px; flex: none; } .tagline { display: none; font-size: 12px; color: var(--hint); margin-top: 1px; }
   .theme { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line); background: none; color: var(--hint); cursor: pointer; display: grid; place-items: center; padding: 0; }
   .theme:hover { color: var(--fg); } .theme svg { width: 15px; height: 15px; fill: currentColor; }
-  .side { flex: none; } .main { flex: 1; min-height: 0; display: flex; flex-direction: column; } .side-foot { display: none; }
+  .side { flex: none; } .main { flex: 1; min-height: 0; min-width: 0; display: flex; flex-direction: column; } .side-foot { display: none; }
   .eyebrow { margin: 0 4px 4px; font-size: 11.5px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--glow); }
   .hero-r .player { margin-left: 4px; margin-right: 4px; }
   .about { margin: 26px 4px 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--hint); font-size: 12.5px; line-height: 1.6; }
@@ -60,6 +60,7 @@
   .pastbar span { flex: 1; min-width: 0; } .pastbar b { font-weight: 700; }
   .pastbar button { flex: none; border: 0; cursor: pointer; font: inherit; font-size: 13px; font-weight: 700; padding: 8px 14px; border-radius: 999px; color: #08111f; background: #c4b5fd; }
   /* past briefings */
+  .view { display: contents; } .pip { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-left: 7px; background: #fbbf24; vertical-align: 1px; }
   .pastnote { margin: 0 4px 14px; color: var(--hint); font-size: 14px; }
   .searchbox { margin: 0 4px 16px; } .searchbox input { width: 100%; font: inherit; font-size: 15px; color: var(--fg); background: var(--card); border: 1px solid var(--line);
     border-radius: 12px; padding: 12px 14px; outline: none; } .searchbox input:focus { border-color: color-mix(in srgb, var(--c) 70%, transparent); }
@@ -90,7 +91,7 @@
     background: color-mix(in srgb, var(--ic, #38bdf8) 24%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ic, #38bdf8) 55%, transparent); transition: background .3s, box-shadow .3s; }
   .hairline { height: 1px; background: var(--line); }
 
-  #pager { flex: 1; min-height: 0; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
+  #pager { flex: 1; min-height: 0; min-width: 0; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
     overscroll-behavior-x: contain; scrollbar-width: none; scroll-behavior: auto; }
   #pager::-webkit-scrollbar { display: none; }
   .panel { flex: 0 0 100%; width: 100%; scroll-snap-align: start; scroll-snap-stop: always; overflow-y: auto; overscroll-behavior-y: contain;
@@ -209,7 +210,7 @@
     .brand { font-size: 13px; } .tabs button { font-size: 15px; padding: 9px 15px; }
     .panel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; grid-auto-rows: max-content; align-content: start; padding: 26px 28px 56px; }
     .panel > .hero, .panel > .sec-head, .panel > .subtabs, .panel > h3.sub, .panel > .caught, .panel > .empty,
-    .panel > .morebtn, .panel > .more, .panel > .pastbar, .panel > .pastnote, .panel > .searchbox, .panel > .results, .panel > .days, .panel > .about { grid-column: 1 / -1; }
+    .panel > .morebtn, .panel > .more, .panel > .pastbar, .panel .pastnote, .panel .searchbox, .panel .results, .panel .days, .panel > .about, .panel .view .empty { grid-column: 1 / -1; }
     .panel > .more.open { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; }
     .subtabs { margin: 0 -28px 14px; padding: 10px 28px 12px; }
     .hero h1 { font-size: 42px; } .hero p { font-size: 16px; max-width: 760px; }
@@ -230,7 +231,7 @@
   /* wide screens: app shell. Sidebar navigation on the left, the briefing on the right. */
   @media (min-width: 1100px) {
     #app { max-width: 1680px; flex-direction: row; }
-    .side { width: 270px; display: flex; flex-direction: column; padding: 22px 14px 18px; border-right: 1px solid var(--line); background: color-mix(in srgb, var(--card) 38%, transparent); backdrop-filter: blur(12px); }
+    .side { width: 270px; display: flex; flex-direction: column; overflow-y: auto; scrollbar-width: thin; padding: 22px 14px 18px; border-right: 1px solid var(--line); background: color-mix(in srgb, var(--card) 38%, transparent); backdrop-filter: blur(12px); }
     .top { padding: 4px 8px 20px; } .logo { width: 34px; height: 34px; } .brand { font-size: 14px; letter-spacing: .02em; text-transform: none; font-weight: 750; color: var(--fg); }
     .tagline { display: block; } .top .rhs { display: none; } .hairline { display: none; }
     nav { overflow: visible; padding: 0; } .tabs { flex-direction: column; width: 100%; gap: 3px; padding: 0; } .ind { display: none; }
@@ -245,7 +246,7 @@
     .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(330px, 1fr); gap: 0 34px; align-items: start; margin-bottom: 8px; }
     .hero .hero-r { padding-top: 6px; } .hero-r .player { max-width: none; margin: 0 0 0 4px; } .hero-l .stats { max-width: none; } .hero h1 { font-size: 46px; }
     .panel { grid-template-columns: repeat(2, minmax(0, 1fr)); } .panel > .more.open { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .panel > .pastbar, .panel > .pastnote, .panel > .searchbox, .panel > .results, .panel > .days, .panel > .about { grid-column: 1 / -1; }
+    .panel > .pastbar, .panel .pastnote, .panel .searchbox, .panel .results, .panel .days, .panel > .about, .panel .view .empty { grid-column: 1 / -1; }
     .subtabs { margin: 0 -40px 14px; padding: 10px 40px 12px; }
   }
   @media (min-width: 1750px) { .panel { grid-template-columns: repeat(3, minmax(0, 1fr)); } .panel > .more.open { grid-template-columns: repeat(3, minmax(0, 1fr)); } .days { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -525,24 +526,21 @@
     });
   }
 
-  function buildPast(sec, idx) {
-    const p = el("div", "panel"); p.dataset.idx = idx; p.style.setProperty("--c", sec.color);
+  // The past-briefings view lives inside the Saved tab, as a second chip next to "Saved for later".
+  function fillPast(box, color) {
     let i = 0;
-    const h = el("div", "sec-head reveal"); h.style.setProperty("--i", i++);
-    h.appendChild(el("div", "bar")); h.appendChild(el("h2", null, "Past briefings")); h.appendChild(el("span", null, archive.length + (archive.length === 1 ? " day" : " days")));
-    p.appendChild(h);
-    p.appendChild(el("p", "pastnote reveal", "Missed a day? Open it to read exactly what was sent. The last 15 days are kept."));
-    const box = el("div", "searchbox"); const inp = el("input"); inp.type = "search"; inp.placeholder = "Search the last 15 days\u2026"; inp.setAttribute("aria-label", "Search past briefings");
-    box.appendChild(inp); p.appendChild(box);
-    const res = el("div", "results"); res.hidden = true; p.appendChild(res);
-    const grid = el("div", "days"); p.appendChild(grid);
+    box.appendChild(el("p", "pastnote reveal", "Missed a day? Open it to read exactly what was sent. The last 15 days are kept."));
+    const sb = el("div", "searchbox"); const inp = el("input"); inp.type = "search"; inp.placeholder = "Search the last 15 days\u2026"; inp.setAttribute("aria-label", "Search past briefings");
+    sb.appendChild(inp); box.appendChild(sb);
+    const res = el("div", "results"); res.hidden = true; box.appendChild(res);
+    const grid = el("div", "days"); box.appendChild(grid);
     if (!archive.length) grid.appendChild(el("div", "empty", "Past briefings appear here after the next daily run."));
     archive.forEach((d) => {
       const b = el("button", "day reveal" + (viewingPast && d.date === data.date ? " cur" : "")); b.type = "button"; b.style.setProperty("--i", i++);
       const dt = parseDay(d.date);
       const tile = el("div", "dtile"); tile.appendChild(el("small", null, dt.toLocaleDateString("en-GB", { weekday: "short" })));
       tile.appendChild(el("b", null, dt.getDate())); tile.appendChild(el("small", null, dt.toLocaleDateString("en-GB", { month: "short" })));
-      const body = el("div"); const head = el("div", "dhead");
+      const body = el("div", "dbody"); const head = el("div", "dhead");
       head.appendChild(document.createTextNode(String(d.label || d.date).replace(/\s\d{4}$/, "")));
       if (viewingPast && d.date === data.date) head.appendChild(el("span", "dtag view", "Viewing"));
       else if (d.date === latestDate) head.appendChild(el("span", "dtag", "Latest"));
@@ -553,7 +551,40 @@
       b.append(tile, body); b.addEventListener("click", () => { haptic(); openDay(d.date); }); grid.appendChild(b);
     });
     let timer = 0;
-    inp.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => searchPast(inp.value.trim(), inp, res, grid, sec.color), 220); });
+    inp.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => searchPast(inp.value.trim(), inp, res, grid, color), 220); });
+  }
+
+  function fillSaved(box, sec) {
+    box.replaceChildren();
+    if (!sec.items.length) box.appendChild(el("div", "empty", "Tap \u2606 on any story to keep it here."));
+    sec.items.forEach((it, k) => box.appendChild(card(it, colors[it.group] || sec.color, 0, k, true)));
+  }
+
+  let savedPane = "saved";   // which chip of the Saved tab is showing
+  function buildSaved(sec, idx) {
+    const p = el("div", "panel"); p.dataset.idx = idx; p.style.setProperty("--c", sec.color);
+    const h = el("div", "sec-head reveal"); h.style.setProperty("--i", 0);
+    const title = el("h2"), count = el("span");
+    h.appendChild(el("div", "bar")); h.appendChild(title); h.appendChild(count); p.appendChild(h);
+    const bar = el("div", "subtabs"); bar.setAttribute("role", "group"); bar.setAttribute("aria-label", "Saved or past briefings"); p.appendChild(bar);
+    const savedBox = el("div", "view view-saved"), pastBox = el("div", "view view-past");
+    fillSaved(savedBox, sec); fillPast(pastBox, sec.color); p.append(savedBox, pastBox);
+    const chip = (key, name) => {
+      const b = el("button", "chip-" + key, name); b.type = "button"; b.dataset.pane = key; b.appendChild(el("small", null, ""));
+      b.addEventListener("click", () => { haptic(); show(key); p.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }); }); bar.appendChild(b);
+    };
+    chip("saved", "Saved for later"); chip("past", "Past briefings");
+    const show = (key) => {
+      savedPane = key;
+      savedBox.hidden = key !== "saved"; pastBox.hidden = key !== "past";
+      bar.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.pane === key)));
+      title.textContent = key === "saved" ? "Saved for later" : "Past briefings";
+      count.textContent = key === "saved" ? sec.items.length + " saved" : archive.length + (archive.length === 1 ? " day" : " days");
+    };
+    const miss = archive.filter(missedDay).length;
+    bar.querySelector(".chip-saved small").textContent = saved.length || "";
+    bar.querySelector(".chip-past small").textContent = miss ? miss + " new" : (archive.length || "");
+    show(savedPane);
     return p;
   }
 
@@ -581,7 +612,7 @@
   }
 
   function buildPanel(sec, idx) {
-    if (sec.id === "past") return buildPast(sec, idx);
+    if (sec.id === "saved") return buildSaved(sec, idx);
     const p = el("div", "panel"); p.dataset.idx = idx; p.style.setProperty("--c", sec.color);
     let i = 0;
     if (sec.id === "top") {
@@ -597,14 +628,9 @@
       return p;
     }
     const h = el("div", "sec-head reveal"); h.style.setProperty("--i", i++);
-    h.appendChild(el("div", "bar")); h.appendChild(el("h2", null, sec.id === "saved" ? "Saved for later" : prettyLabel(sec)));
-    h.appendChild(el("span", null, sec.items.length + (sec.id === "saved" ? " saved" : " stories")));
+    h.appendChild(el("div", "bar")); h.appendChild(el("h2", null, prettyLabel(sec)));
+    h.appendChild(el("span", null, sec.items.length + " stories"));
     p.appendChild(h);
-    if (sec.id === "saved") {
-      if (!sec.items.length) p.appendChild(el("div", "empty", "Tap \u2606 on any story to keep it here."));
-      sec.items.forEach((it) => p.appendChild(card(it, colors[it.group] || sec.color, 0, i++, true)));
-      return p;
-    }
 
     // sections with sub-headings (Cybersecurity) get clickable sub-tabs on top
     const subs = sec.subs || [];
@@ -673,9 +699,11 @@
   function refreshSaved() {
     const k = secs.findIndex((s) => s.id === "saved"); if (k < 0) return;
     secs[k].items = saved.slice();
-    const np = buildPanel(secs[k], k); np.classList.add("seen");
-    panels[k].replaceWith(np); panels[k] = np;
-    const sm = tabEls[k].querySelector("small"); if (sm) sm.textContent = saved.length || "";
+    const p = panels[k], box = p.querySelector(".view-saved"); if (!box) return;
+    fillSaved(box, secs[k]);
+    const sm = p.querySelector(".chip-saved small"); if (sm) sm.textContent = saved.length || "";
+    if (savedPane === "saved") p.querySelector(".sec-head span").textContent = saved.length + " saved";
+    const ts = tabEls[k].querySelector("small"); if (ts) ts.textContent = saved.length || "";
   }
 
   function placeIndicator(pos) {
@@ -724,7 +752,7 @@
     markOpened(d.date);
     d.sections.forEach((s) => { colors[s.id] = s.color; labels[s.id] = SHORT[s.id] || s.label; });
     secs = [{ id: "top", label: "Top", color: TOP_COLOR, items: d.must_read, more: [] }].concat(d.sections)
-      .concat([{ id: "saved", label: "Saved", color: SAVED_COLOR, items: saved.slice(), more: [] }, { id: "past", label: "Past", color: PAST_COLOR, items: [], more: [] }]);
+      .concat([{ id: "saved", label: "Saved", color: SAVED_COLOR, items: saved.slice(), more: [] }]);
     $("stamp").textContent = viewingPast ? dayLabel(d.date) : "Updated " + d.generated; $("stamp2").textContent = viewingPast ? "Briefing of " + dayLabel(d.date) : "Updated " + d.generated;
     $("foot-note").textContent = d.stats.sources + " trusted sources \u00b7 " + d.stats.scanned + " articles read";
     const brand = document.querySelector(".brand"); if (d.owner) { brand.textContent = d.owner + "\u2019s news"; document.title = d.owner + "\u2019s news"; }
@@ -735,8 +763,8 @@
       const b = el("button", null, null); b.type = "button"; b.setAttribute("role", "tab"); b.style.setProperty("--c", s.color);
       const dot = el("i"); dot.style.setProperty("--c", s.color);
       b.appendChild(dot); b.appendChild(document.createTextNode(labelOf(s)));
-      if (s.id === "past") { const n = archive.filter(missedDay).length; b.appendChild(el("small", null, n || "")); }
-      else if (s.id !== "top") b.appendChild(el("small", null, s.id === "saved" ? (saved.length || "") : s.items.length));
+      if (s.id !== "top") b.appendChild(el("small", null, s.id === "saved" ? (saved.length || "") : s.items.length));
+      if (s.id === "saved" && archive.some(missedDay)) { const pip = el("span", "pip"); pip.title = "You have unopened past briefings"; b.appendChild(pip); }
       b.addEventListener("click", () => goto(i));
       tabs.appendChild(b); tabEls.push(b);
       const p = buildPanel(s, i); pager.appendChild(p); panels.push(p);

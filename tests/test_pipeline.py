@@ -1,0 +1,306 @@
+from datetime import datetime, timedelta, timezone
+
+import feedparser
+import pytest
+
+from curated_news.catalog import Catalog, load_catalog
+from curated_news.compose.telegram_html import compose_digest
+from curated_news.db.connection import connect
+from curated_news.deliver.telegram import MAX_LEN, TelegramError
+from curated_news.delivery_service import send_digest
+from curated_news.ingest.normalize import canonical_url, normalize_entry, url_hash
+from curated_news.ingest.runner import sync_sources
+from curated_news.ranking.select import (
+    Candidate, Digest, build_digest, cluster_stories, load_candidates, match_signals, select_digest,
+)
+
+NOW = datetime(2026, 11, 30, 12, 0, tzinfo=timezone.utc)
+
+RSS = """<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>
+<item><title>  Critical &amp; urgent   RCE </title><link>https://x.com/a/?utm_source=z&amp;id=1#frag</link>
+<description>&lt;p&gt;Hello &lt;b&gt;world&lt;/b&gt;&lt;/p&gt;</description>
+<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate></item>
+<item><title></title><link>https://x.com/empty</link></item>
+<item><title>No link</title></item>
+</channel></rss>"""
+
+
+def make_catalog(**digest_over) -> Catalog:
+    return Catalog.model_validate({
+        "categories": {
+            "a": {"label": "A", "weight": 10, "cap": 4, "min_score": 1, "emoji": "A"},
+            "b": {"label": "B", "weight": 5, "cap": 3, "min_score": 1, "emoji": "B"},
+        },
+        "signals": [
+            {"label": "Exploited", "emoji": "X", "tier": 1, "boost": 8, "terms": ["actively exploited"]},
+            {"label": "Launch", "tier": 3, "boost": 3, "terms": ["launch"], "only_in": ["b"]},
+        ],
+        "digest": digest_over,
+        "sources": [{"id": "s1", "name": "S1", "url": "http://x/1", "category": "a"},
+                    {"id": "s2", "name": "S2", "url": "http://x/2", "category": "a"},
+                    {"id": "s3", "name": "S3", "url": "http://x/3", "category": "b"}],
+    })
+
+
+def make_db(catalog):
+    conn = connect(":memory:")  # type: ignore[arg-type]
+    sync_sources(conn, catalog)
+    return conn
+
+
+def add(conn, i, source, title, hours_old=1, summary=""):
+    pub = (NOW - timedelta(hours=hours_old)).isoformat(timespec="seconds")
+    conn.execute(
+        "INSERT INTO articles (source_id,url,url_hash,title,summary,published_at,fetched_at) VALUES (?,?,?,?,?,?,?)",
+        (source, f"https://x/{i}", f"h{i}", title, summary, pub, pub),
+    )
+    conn.commit()
+
+
+@pytest.fixture(autouse=True)
+def _site_tmp(tmp_path, monkeypatch):
+    """Sending writes the Mini App JSON; never touch the real site/ during tests."""
+    monkeypatch.setattr("curated_news.export.SITE_DIR", tmp_path / "site")
+    return tmp_path / "site"
+
+
+class FakeClient:
+    def __init__(self, fail_first=False):
+        self.sent, self.photos, self.fail_first, self.markups = [], 0, fail_first, []
+
+    def send_message(self, chat_id, text, parse_mode="HTML", reply_markup=None):
+        if self.fail_first:
+            self.fail_first = False
+            raise TelegramError("boom")
+        self.sent.append(text)
+        self.markups.append(reply_markup)
+        return {"message_id": len(self.sent)}
+
+    def send_photo(self, chat_id, png, caption="", parse_mode="HTML", reply_markup=None):
+        self.photos += 1
+        self.markups.append(reply_markup)
+        return {"message_id": 0}
+
+
+# ---------------------------------------------------------------- config & ingest
+def test_real_catalog_is_valid():
+    cat = load_catalog()
+    assert len(cat.sources) >= 50 and {"cve", "ransomware", "ai_news", "ai_sec"} <= set(cat.categories)
+    assert all(s.category in cat.categories for s in cat.sources)
+
+
+def test_canonical_url_strips_tracking():
+    assert canonical_url("https://X.com/a/?utm_source=z&id=1#f") == "https://x.com/a?id=1"
+    assert url_hash("https://x.com/a/?utm_x=1") == url_hash("https://x.com/a")
+
+
+def test_normalize_skips_junk_and_cleans():
+    arts = [a for a in (normalize_entry(e, NOW) for e in feedparser.parse(RSS).entries) if a]
+    assert len(arts) == 1
+    a = arts[0]
+    assert (a.title, a.summary, a.url) == ("Critical & urgent RCE", "Hello world", "https://x.com/a?id=1")
+    assert a.published_at == datetime(2026, 11, 30, 8, 0, tzinfo=timezone.utc)
+
+
+# ---------------------------------------------------------------- signals
+def test_signal_word_boundary_and_scope():
+    cat = make_catalog()
+    points, hits = match_signals("Bug is actively exploited", cat, "a")
+    assert points == 8 and hits[0].label == "Exploited"
+    assert match_signals("preactively exploitedx", cat, "a")[0] == 0           # word boundary
+    assert match_signals("Rocket launch today", cat, "a")[0] == 0               # scoped to b only
+    assert match_signals("Rocket launch today", cat, "b")[0] == 3
+
+
+# ---------------------------------------------------------------- clustering & selection
+def test_cluster_merges_same_story_and_boosts_coverage():
+    cat = make_catalog()
+    conn = make_db(cat)
+    add(conn, 1, "s1", "Apache fixes critical flaw in Tomcat server")
+    add(conn, 2, "s2", "Apache patches critical Tomcat server flaw")
+    add(conn, 3, "s1", "Totally unrelated story about routers")
+    stories = cluster_stories(load_candidates(conn, cat, NOW, 36), cat)
+    assert len(stories) == 2
+    merged = next(s for s in stories if len(s.source_ids) == 2)
+    assert merged.score > merged.lead.score  # multi-source coverage ranks higher
+
+
+def test_cve_ids_decide_merging():
+    cat = make_catalog()
+    conn = make_db(cat)
+    add(conn, 1, "s1", "CVE-2026-0001 - Foo router command injection flaw")
+    add(conn, 2, "s2", "CVE-2026-0002 - Foo router command injection flaw")  # same template, other CVE
+    add(conn, 3, "s1", "CVE-2026-0003 - Bar widget overflow", summary="")
+    add(conn, 4, "s2", "Attackers hit Bar widget through CVE-2026-0003 overflow")
+    stories = cluster_stories(load_candidates(conn, cat, NOW, 36), cat)
+    assert len(stories) == 3  # 0001 and 0002 stay apart; the two 0003 reports merge
+
+
+def test_must_read_is_diverse_and_signal_driven():
+    cat = make_catalog(must_read=5, must_read_per_category=2)
+    conn = make_db(cat)
+    add(conn, 1, "s1", "Alpha vendor bug actively exploited")      # boosted
+    add(conn, 2, "s2", "Bravo quarterly security report released")
+    add(conn, 3, "s1", "Charlie firmware update notes published")
+    add(conn, 4, "s3", "Delta rocket launch window announced")
+    d = build_digest(conn, cat, NOW, 36)
+    assert d.must_read[0].lead.title.startswith("Alpha")
+    assert sum(s.lead.category == "a" for s in d.must_read) <= 2
+    assert any(s.lead.category == "b" for s in d.must_read)
+
+
+def test_min_score_filters_low_quality():
+    cat = make_catalog()
+    cat.categories["b"].min_score = 100
+    conn = make_db(cat)
+    add(conn, 1, "s3", "Nothing special happened here today")
+    d = build_digest(conn, cat, NOW, 36)
+    assert not list(d.shown())
+
+
+def test_selection_is_deterministic_and_capped():
+    cat = make_catalog(must_read=1, radar_total=3, also_noted=1)
+    conn = make_db(cat)
+    for i in range(10):
+        add(conn, i, "s1" if i % 2 else "s2", f"Distinct headline number{i} about subject{i} topic{i} item{i}", hours_old=i + 1)
+    d1, d2 = build_digest(conn, cat, NOW, 36), build_digest(conn, cat, NOW, 36)
+    ids = lambda d: [(s.lead.article_id, sec) for s, sec, _ in d.shown()]
+    assert ids(d1) == ids(d2)
+    assert len(d1.must_read) == 1 and sum(len(v) for v in d1.radar.values()) <= 3 and len(d1.also) <= 1
+
+
+def test_category_window_overrides_global():
+    cat = make_catalog()
+    cat.categories["a"].window_hours = 100
+    conn = make_db(cat)
+    add(conn, 1, "s1", "Three days old but slow publisher", hours_old=72)
+    assert len(load_candidates(conn, cat, NOW, 36)) == 1
+
+
+# ---------------------------------------------------------------- compose
+def _digest_with(cat, n):
+    conn = make_db(cat)
+    for i in range(n):
+        add(conn, i, "s1" if i % 2 else "s2",
+            f"<script>x</script> & headline{i} word{i} thing{i} " + "w" * 140 + " actively exploited", hours_old=1)
+    return build_digest(conn, cat, NOW, 36)
+
+
+def test_compose_escapes_and_splits():
+    cat = make_catalog(must_read=5, radar_total=40, also_noted=40)
+    for c in cat.categories.values():
+        c.cap = 40
+    msgs = compose_digest(_digest_with(cat, 60), cat, NOW, NOW)
+    assert len(msgs) >= 2 and all(len(m) <= MAX_LEN for m in msgs)
+    joined = "".join(msgs)
+    assert "<script>" not in joined and "&amp;" in joined
+    assert "MUST READ" in joined and "<blockquote expandable>" in joined
+
+
+def test_compose_empty_day():
+    cat = make_catalog()
+    out = compose_digest(Digest([], {}, [], scanned_articles=12), cat, NOW, NOW)
+    assert len(out) == 1 and "Nothing met the quality bar" in out[0]
+
+
+def test_card_renders_png():
+    from curated_news.compose.card import render_card
+
+    cat = make_catalog()
+    png = render_card(_digest_with(cat, 4), NOW)
+    assert png[:8] == b"\x89PNG\r\n\x1a\n"
+
+
+# ---------------------------------------------------------------- exactly-once delivery
+def _seeded():
+    cat = make_catalog()
+    conn = make_db(cat)
+    add(conn, 1, "s1", "Alpha vendor bug actively exploited")
+    add(conn, 2, "s3", "Delta rocket launch window announced")
+    return cat, conn
+
+
+def test_digest_is_sent_exactly_once_per_day():
+    cat, conn = _seeded()
+    client = FakeClient()
+    r1 = send_digest(conn, cat, NOW, 36, client, "1", with_card=False)
+    n = len(client.sent)
+    r2 = send_digest(conn, cat, NOW, 36, client, "1", with_card=False)
+    assert r1.status == "sent" and r2.status == "already_sent"
+    assert len(client.sent) == n  # nothing re-sent
+    assert conn.execute("SELECT COUNT(*) FROM deliveries WHERE status='sent'").fetchone()[0] == 1
+
+
+def test_sent_articles_never_repeat_next_day():
+    cat, conn = _seeded()
+    send_digest(conn, cat, NOW, 36, FakeClient(), "1", with_card=False)
+    tomorrow = NOW + timedelta(days=1)
+    assert conn.execute("SELECT COUNT(*) FROM digest_items").fetchone()[0] == 2  # both were shown
+    assert load_candidates(conn, cat, tomorrow, 72) == []  # ...so neither is offered again
+
+
+def test_failed_send_is_retryable_and_reoffers_items():
+    cat, conn = _seeded()
+    with pytest.raises(TelegramError):
+        send_digest(conn, cat, NOW, 36, FakeClient(fail_first=True), "1", with_card=False)
+    assert conn.execute("SELECT status FROM digests").fetchone()[0] == "failed"
+    good = FakeClient()
+    assert send_digest(conn, cat, NOW, 36, good, "1", with_card=False).status == "sent"
+    assert good.sent and conn.execute("SELECT COUNT(*) FROM digests").fetchone()[0] == 1
+
+
+def test_force_rebuilds_and_resends():
+    cat, conn = _seeded()
+    client = FakeClient()
+    send_digest(conn, cat, NOW, 36, client, "1", with_card=False)
+    before = len(client.sent)
+    assert send_digest(conn, cat, NOW, 36, client, "1", force=True, with_card=False).status == "sent"
+    assert len(client.sent) > before
+
+
+# ---------------------------------------------------------------- look & Mini App
+def test_compose_is_sectioned_and_quiet():
+    cat = make_catalog()
+    conn = make_db(cat)
+    add(conn, 1, "s1", "Alpha vendor bug actively exploited")
+    add(conn, 2, "s3", "Delta rocket launch window announced")
+    text = "\n".join(compose_digest(build_digest(conn, cat, NOW, 36), cat, NOW, NOW))
+    assert "\u258c MUST READ" in text
+    non_ascii = {ch for ch in text if ord(ch) > 0x2500 and ch not in "\u258c\u00b7\u2192\u2026\u2022\u00d7"}
+    assert non_ascii <= {"\U0001F534", "\U0001F7E0"}  # only urgency dots; no decorative emoji
+
+
+def test_export_and_webapp_button(_site_tmp):
+    import json
+
+    cat, conn = _seeded()
+    client = FakeClient()
+    send_digest(conn, cat, NOW, 36, client, "1", with_card=False, webapp_url="https://example.com/app/")
+    btn = client.markups[0]["inline_keyboard"][0][0]
+    assert btn["web_app"]["url"] == "https://example.com/app/" and all(m is None for m in client.markups[1:])
+    latest = json.loads((_site_tmp / "data" / "latest.json").read_text())
+    assert latest["version"] == 1 and latest["must_read"] and latest["stats"]["scanned"] >= 2
+    assert json.loads((_site_tmp / "data" / "index.json").read_text()) == [latest["date"]]
+    assert all(set(i) >= {"title", "url", "source", "tier", "chips", "summary"} for i in latest["must_read"])
+
+
+def test_image_only_mode_sends_one_photo_with_button():
+    cat, conn = _seeded()
+    client = FakeClient()
+    r = send_digest(conn, cat, NOW, 36, client, "1", webapp_url="https://example.com/app/")
+    assert (r.status, r.messages, client.photos, client.sent) == ("sent", 1, 1, [])
+    assert client.markups[0]["inline_keyboard"][0][0]["web_app"]["url"] == "https://example.com/app/"
+
+
+def test_prune_keeps_shown_articles(monkeypatch):
+    import argparse
+
+    from curated_news import main as cli
+
+    cat, conn = _seeded()
+    add(conn, 9, "s1", "Old never shown thing", hours_old=24 * 40)
+    send_digest(conn, cat, NOW, 36, FakeClient(), "1", with_card=False)  # shows articles 1 and 2
+    monkeypatch.setattr(cli, "connect", lambda: conn)
+    cli.cmd_prune(argparse.Namespace(days=21))
+    left = {r[0] for r in conn.execute("SELECT title FROM articles")}
+    assert "Old never shown thing" not in left and "Alpha vendor bug actively exploited" in left

@@ -1,0 +1,83 @@
+"""Loads and validates config/sources.yaml (config as data)."""
+
+from pathlib import Path
+
+import yaml
+from pydantic import BaseModel, Field, model_validator
+
+from curated_news.config import SOURCES_FILE
+
+
+class Category(BaseModel):
+    label: str
+    weight: float
+    cap: int = Field(gt=0)               # max radar items from this category
+    emoji: str = "\u25aa\ufe0f"
+    group: str = "other"                 # which radar block it renders under
+    min_score: float = 3.0               # quality bar: below this, never shown
+    topic_cap: int = 0                   # max top-list stories sharing a named topic (0 = off)
+    window_hours: float | None = None    # overrides global lookback (slow publishers)
+    half_life_hours: float = 18.0        # freshness decay speed
+
+
+class Signal(BaseModel):
+    """A named reason an item deserves attention (drives score + the 'why' chip)."""
+
+    label: str
+    emoji: str = ""
+    tier: int = Field(default=3, ge=0, le=3)  # 1 = red, 2 = orange, 3 = yellow, 0 = noise
+    boost: float
+    terms: list[str]
+    only_in: list[str] = []              # restrict to these categories (empty = everywhere)
+
+
+class DigestConfig(BaseModel):
+    must_read: int = 5
+    must_read_per_category: int = 2
+    radar_total: int = 16
+    also_noted: int = 8
+    cluster_similarity: float = 0.55
+    coverage_boost: float = 2.0          # points * ln(distinct sources)
+
+
+class Source(BaseModel):
+    id: str
+    name: str
+    url: str
+    category: str
+    weight: float = 1.0
+    enabled: bool = True
+    must_match: list[str] = []      # keep only entries mentioning one of these terms
+    browser_ua: bool = False        # some sites 403 the bot UA, others 403 browser UAs; opt in per source
+
+
+class Catalog(BaseModel):
+    groups: dict[str, str] = {}
+    group_colors: dict[str, str] = {}  # section accent colour (hex) for the image + Mini App
+    categories: dict[str, Category]
+    signals: list[Signal] = []
+    digest: DigestConfig = DigestConfig()
+    sources: list[Source]
+
+    @model_validator(mode="after")
+    def _check_refs(self) -> "Catalog":
+        ids = [s.id for s in self.sources]
+        dupes = {i for i in ids if ids.count(i) > 1}
+        if dupes:
+            raise ValueError(f"duplicate source ids: {sorted(dupes)}")
+        unknown = {s.category for s in self.sources} - set(self.categories)
+        if unknown:
+            raise ValueError(f"sources reference unknown categories: {sorted(unknown)}")
+        bad_groups = {c.group for c in self.categories.values()} - set(self.groups) - {"other"}
+        if bad_groups:
+            raise ValueError(f"categories reference unknown groups: {sorted(bad_groups)}")
+        if set(self.group_colors) - set(self.groups):
+            raise ValueError(f"group_colors reference unknown groups: {sorted(set(self.group_colors) - set(self.groups))}")
+        bad_scope = {c for s in self.signals for c in s.only_in} - set(self.categories)
+        if bad_scope:
+            raise ValueError(f"signals reference unknown categories: {sorted(bad_scope)}")
+        return self
+
+
+def load_catalog(path: Path = SOURCES_FILE) -> Catalog:
+    return Catalog.model_validate(yaml.safe_load(path.read_text()))

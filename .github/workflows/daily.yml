@@ -1,0 +1,90 @@
+name: daily-briefing
+
+# 07:15 IST (01:45 UTC). GitHub may start scheduled runs 5-30 min late; the send is idempotent per IST day.
+on:
+  schedule:
+    - cron: "45 1 * * *"
+  workflow_dispatch:
+    inputs:
+      send:
+        description: "Run the pipeline and send (false = only redeploy the existing site: no ingest, no Telegram)"
+        type: boolean
+        default: true
+      force:
+        description: "Rebuild and re-send today's digest even if already sent"
+        type: boolean
+        default: false
+
+# One run at a time: the SQLite state is a single file.
+concurrency:
+  group: briefing
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # push the `state` branch
+  pages: write
+  id-token: write
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      WEBAPP_URL: ${{ vars.WEBAPP_URL }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # State (SQLite DB + published JSON archive) lives on its own branch, never mixed with code.
+      - uses: actions/checkout@v4
+        with:
+          ref: state
+          path: state
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Restore state
+        run: |
+          mkdir -p data site/data
+          cp state/curated_news.db data/ 2>/dev/null || echo "no DB yet: starting fresh"
+          cp -R state/site-data/. site/data/ 2>/dev/null || true
+
+      - name: Ingest feeds
+        if: github.event.inputs.send != 'false'
+        run: uv run curated-news ingest
+
+      - name: Build and send
+        if: github.event.inputs.send != 'false'
+        run: |
+          ARGS=""
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then ARGS="--force"; fi
+          uv run curated-news digest --send $ARGS
+
+      - name: Prune old articles
+        if: github.event.inputs.send != 'false'
+        run: uv run curated-news prune --days 21
+
+      - name: Save state
+        if: always()   # keep ingested articles and the sent ledger even if a later step failed
+        run: |
+          cp data/curated_news.db state/curated_news.db
+          mkdir -p state/site-data && cp -R site/data/. state/site-data/
+          cd state
+          git config user.name "briefing-bot"
+          git config user.email "briefing-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "state $(date -u +%F)"
+          git push origin HEAD:state
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -10,6 +10,8 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 TRACKING_PARAMS = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref", "ref_src", "guccounter"}
 _TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")
+_ENTITY_RE = re.compile(r"&(#x?[0-9a-f]+|[a-z]{2,8});", re.I)
+_BROKEN_ENTITY = re.compile(r"&#;x26;#;(\d{2,4});")  # SANS ISC sends an apostrophe as "&#;x26;#;39;"
 _LEAD_JUNK = re.compile(r"^[^\w\"'\[(\u2018\u201c]+")
 SUMMARY_MAX = 500
 
@@ -40,8 +42,27 @@ def url_hash(url: str) -> str:
     return hashlib.sha256(canonical_url(url).encode()).hexdigest()
 
 
+# UTF-8 bytes that a feed decoded as Windows-1252 ("â€™" for "’", "â„¢" for "™"): a lead byte plus 1-3 continuation chars
+_MOJIBAKE = re.compile("[\u00c2-\u00f4][\u0080-\u00bf\u0152\u0153\u0160\u0161\u0178\u017d\u017e\u0192\u02c6\u02dc\u2013\u2014\u2018-\u201e\u2020-\u2022\u2026\u2030\u2039\u203a\u20ac\u2122]{1,3}")
+# what a repair may produce: Latin letters, punctuation, currency, ™/℠, Devanagari. Anything else means the text was genuine.
+_PLAUSIBLE = re.compile("[\u00a0-\u024f\u0900-\u097f\u2000-\u206f\u20a0-\u20cf\u2100-\u214f]+")
+
+
+def _unmangle(m: re.Match) -> str:
+    try:  # bytes 0x81/0x8d/0x8f/0x90/0x9d have no cp1252 glyph and survive as the raw control character
+        raw = b"".join(bytes([ord(c)]) if ord(c) < 256 else c.encode("cp1252") for c in m.group(0))
+        fixed = raw.decode("utf-8")
+    except (UnicodeEncodeError, UnicodeDecodeError):
+        return m.group(0)
+    return fixed if _PLAUSIBLE.fullmatch(fixed) else m.group(0)
+
+
 def clean_text(raw: str | None, limit: int | None = None) -> str:
     text = html.unescape(_TAG_RE.sub(" ", raw or ""))
+    if _ENTITY_RE.search(text):  # double-escaped feeds ("&amp;#xa;") leave entities behind after one pass
+        text = html.unescape(text)
+    text = _BROKEN_ENTITY.sub(lambda m: chr(int(m.group(1))), text)
+    text = _MOJIBAKE.sub(_unmangle, text)
     text = _WS_RE.sub(" ", text).strip()
     if limit and len(text) > limit:
         text = text[: limit - 1].rstrip() + "\u2026"

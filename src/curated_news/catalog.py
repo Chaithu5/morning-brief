@@ -1,6 +1,8 @@
 """Loads and validates config/sources.yaml (config as data)."""
 
+import re
 from pathlib import Path
+from typing import Literal
 
 import yaml
 from pydantic import BaseModel, Field, model_validator
@@ -51,9 +53,12 @@ class Source(BaseModel):
     weight: float = 1.0
     enabled: bool = True
     must_match: list[str] = []      # keep only entries mentioning one of these terms
+    exclude: list[str] = []         # ...and never entries whose title mentions one of these
+    title_rewrite: list[str] = []   # [regex, replacement]: reword a feed's machine-made titles
     block_domains: list[str] = []   # drop links to these sites (e.g. Reddit via an aggregator feed)
     trusted_only: bool = False      # Google News queries: keep only publishers on `trusted_publishers`
     browser_ua: bool = False        # some sites 403 the bot UA, others 403 browser UAs; opt in per source
+    format: Literal["feed", "cisa_kev"] = "feed"   # cisa_kev: CISA's Known Exploited Vulnerabilities JSON catalog
 
 
 class Catalog(BaseModel):
@@ -84,6 +89,11 @@ class Catalog(BaseModel):
         bad_scope = {c for s in self.signals for c in s.only_in} - set(self.categories)
         if bad_scope:
             raise ValueError(f"signals reference unknown categories: {sorted(bad_scope)}")
+        for s in self.sources:
+            if s.title_rewrite:
+                if len(s.title_rewrite) != 2:
+                    raise ValueError(f"{s.id}: title_rewrite is [regex, replacement]")
+                re.compile(s.title_rewrite[0])
         return self
 
 

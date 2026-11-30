@@ -3,6 +3,7 @@
 import logging
 import re
 import sqlite3
+import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field, replace
 from datetime import datetime, timezone
@@ -39,6 +40,26 @@ def _iso(dt: datetime) -> str:
     return dt.astimezone(timezone.utc).isoformat(timespec="seconds")
 
 
+def kev_entries(catalog: dict) -> list[dict]:
+    """CISA KEV JSON -> feed-like entries, newest first. Each addition is one story: what is exploited, and the fix-by date."""
+    out = []
+    for v in sorted(catalog.get("vulnerabilities", []), key=lambda x: x.get("dateAdded", ""), reverse=True)[:MAX_ENTRIES_PER_FEED]:
+        cve, vendor, product = v.get("cveID", ""), v.get("vendorProject", "").strip(), v.get("product", "").strip()
+        name = product if product.lower().startswith(vendor.lower()) else f"{vendor} {product}".strip()
+        summary = (v.get("shortDescription") or "").strip()
+        if v.get("dueDate"):
+            summary += f" CISA's fix-by date is {v['dueDate']}."
+        if v.get("knownRansomwareCampaignUse") == "Known":
+            summary += " Used in ransomware campaigns."
+        try:
+            added = time.strptime(v.get("dateAdded", ""), "%Y-%m-%d")
+        except ValueError:
+            continue
+        out.append({"title": f"Actively exploited: {name} ({cve})", "link": f"https://nvd.nist.gov/vuln/detail/{cve}",
+                    "summary": summary, "published_parsed": added})
+    return out
+
+
 def sync_sources(conn: sqlite3.Connection, catalog: Catalog) -> None:
     """Make the DB sources table mirror sources.yaml (keeps health columns)."""
     for s in catalog.sources:
@@ -63,11 +84,15 @@ def fetch_source(
     try:
         resp = client.get(source.url, headers={"User-Agent": BROWSER_UA} if source.browser_ua else None)
         resp.raise_for_status()
-        parsed = feedparser.parse(resp.content)
-        if parsed.bozo and not parsed.entries:
-            raise ValueError(f"unparseable feed: {type(parsed.bozo_exception).__name__}")
+        if source.format == "cisa_kev":
+            entries = kev_entries(resp.json())
+        else:
+            parsed = feedparser.parse(resp.content)
+            if parsed.bozo and not parsed.entries:
+                raise ValueError(f"unparseable feed: {type(parsed.bozo_exception).__name__}")
+            entries = parsed.entries
         from_google_news = "news.google.com" in source.url
-        for entry in parsed.entries[:MAX_ENTRIES_PER_FEED]:
+        for entry in entries[:MAX_ENTRIES_PER_FEED]:
             article = normalize_entry(entry, now)
             if not article:
                 continue
@@ -82,7 +107,12 @@ def fetch_source(
                 publisher = (article.publisher or "").lower()
                 if not any(t in publisher for t in trusted):
                     continue  # aggregator result from an outlet we don't vouch for
+            if source.title_rewrite:
+                pattern, repl = source.title_rewrite
+                article = replace(article, title=re.sub(pattern, repl, article.title, flags=re.I).strip())
             if source.must_match and not _matches_any(f"{article.title} {article.summary}", source.must_match):
+                continue
+            if source.exclude and _matches_any(article.title, source.exclude):
                 continue
             result.articles.append(article)
         if not result.articles and not source.must_match:

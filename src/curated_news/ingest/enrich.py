@@ -43,6 +43,16 @@ def _resolve_google_news(client: httpx.Client, url: str) -> str | None:
     return found.group(1) if found else None
 
 
+_WORD = re.compile(r"[a-z0-9]{5,}")
+_COMMON = {"about", "after", "their", "there", "these", "which", "would", "could", "under", "where", "while", "other", "first", "years"}
+
+
+def _about_the_story(text: str, title: str) -> bool:
+    """A site-wide description ("SEBI is made for protecting investors...") shares no real word with the headline."""
+    words = set(_WORD.findall(title.lower())) - _COMMON
+    return not words or bool(words & set(_WORD.findall(text.lower())))
+
+
 def _description(client: httpx.Client, url: str) -> str:
     if "news.google.com" in url:
         url = _resolve_google_news(client, url) or ""
@@ -60,25 +70,26 @@ def _description(client: httpx.Client, url: str) -> str:
     return ""
 
 
-def _lookup(url: str) -> str:
+def _lookup(url: str, title: str = "") -> str:
     if "news.google.com" in url:
         time.sleep(0.8)  # Google rate-limits bursts (HTTP 429); the lookups are few, so go gently
     try:
         with httpx.Client(headers=BROWSER, timeout=8.0, follow_redirects=True) as client:
-            return _description(client, url)
+            text = _description(client, url)
     except Exception:  # blocked, timed out, odd markup: leave the summary blank
         return ""
+    return text if _about_the_story(text, title) else ""
 
 
 def enrich_summaries(conn: sqlite3.Connection, stories) -> int:
     """Fill in missing summaries for the given stories (stored on the lead article). Returns how many were found."""
     from curated_news.compose.telegram_html import _useful_summary  # "missing" = nothing beyond the headline
-    wanted = {s.lead.article_id: s.lead.url for s in stories if not _useful_summary(s, 300)}
+    wanted = {s.lead.article_id: (s.lead.url, s.lead.title) for s in stories if not _useful_summary(s, 300)}
     wanted = dict(list(wanted.items())[:MAX_LOOKUPS])
     if not wanted:
         return 0
     with ThreadPoolExecutor(max_workers=3) as pool:
-        found = list(zip(wanted, pool.map(_lookup, wanted.values())))
+        found = list(zip(wanted, pool.map(lambda ut: _lookup(*ut), wanted.values())))
     filled = 0
     for article_id, text in found:
         if text:

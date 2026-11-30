@@ -249,6 +249,20 @@ def test_failed_send_is_retryable_and_reoffers_items():
     assert good.sent and conn.execute("SELECT COUNT(*) FROM digests").fetchone()[0] == 1
 
 
+def test_prepare_sends_nothing_and_deliver_sends_once(tmp_path):
+    from curated_news.delivery_service import deliver_digest, prepare_digest
+
+    cat, conn = _seeded()
+    client = FakeClient()
+    assert prepare_digest(conn, cat, NOW, 36, tmp_path, webapp_url="https://example.com/app/").status == "prepared"
+    assert (client.photos, client.sent) == (0, []) and (tmp_path / "card.png").exists()
+    assert conn.execute("SELECT status FROM digests").fetchone()[0] == "building"
+    r = deliver_digest(conn, client, "1", tmp_path, webapp_url="https://example.com/app/")
+    assert (r.status, client.photos) == ("sent", 1)
+    assert deliver_digest(conn, client, "1", tmp_path).status == "already_sent" and client.photos == 1
+    assert prepare_digest(conn, cat, NOW, 36, tmp_path).status == "already_sent"
+
+
 def test_force_rebuilds_and_resends():
     cat, conn = _seeded()
     client = FakeClient()
@@ -432,6 +446,56 @@ def test_blocked_domains_are_dropped_from_aggregator_feeds():
     assert titles == ["Kernel bug found in the wild", "Notreddit is a real blog"]  # exact host or subdomain only
 
 
+def test_feed_text_repairs_mojibake_and_double_escaping():
+    from curated_news.ingest.normalize import clean_text
+
+    assert clean_text("Challenge&#xe2;&#x201e;&#xa2;: The Pyramid") == "Challenge\u2122: The Pyramid"
+    assert clean_text("It\u00e2\u20ac\u2122s \u00e2\u20ac\u0153quoted\u00e2\u20ac\x9d") == "It\u2019s \u201cquoted\u201d"
+    assert clean_text("&amp;#xa;YARA-X&#;x26;#;39;s release") == "YARA-X's release"
+    for genuine in ("Caf\u00e9 M\u00fcller, na\u00efve", "S\u00e3o Paulo \u2014 Z\u00fcrich", "\u20b9130 Cr \u2013 \u092e\u0941\u0902\u092c\u0908", "\u00dc\u20ac price"):
+        assert clean_text(genuine) == genuine  # real accents, rupees and Devanagari are left alone
+
+
+def test_title_rewrite_and_exclude_per_source():
+    from curated_news.catalog import Source
+    from curated_news.ingest.runner import fetch_source
+
+    rss = """<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>
+    <item><title>\U0001F3F4 Akira has just published a new victim : Acme Pvt Ltd</title><link>https://r.live/1</link><pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate></item>
+    <item><title>Notice of Demand under Recovery Certificate 12</title><link>https://r.live/2</link><pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate></item>
+    </channel></rss>""".encode()
+
+    class Resp:
+        content = rss
+
+        def raise_for_status(self):
+            pass
+
+    class Client:
+        def get(self, url, headers=None):
+            return Resp()
+
+    src = Source(id="r", name="R", url="http://r/rss", category="a", exclude=["recovery certificate"],
+                 title_rewrite=[r"^\W*(.+?) has just published a new victim\s*:\s*(.+)$", r"\1 ransomware gang claims \2"])
+    assert [a.title for a in fetch_source(src, Client(), NOW).articles] == ["Akira ransomware gang claims Acme Pvt Ltd"]
+
+
+def test_cisa_kev_catalog_becomes_exploited_stories():
+    from curated_news.ingest.normalize import normalize_entry as norm
+    from curated_news.ingest.runner import kev_entries
+
+    entries = kev_entries({"vulnerabilities": [
+        {"cveID": "CVE-2026-1", "vendorProject": "Microsoft", "product": "Windows", "dateAdded": "2026-11-20", "dueDate": "2026-12-11",
+         "shortDescription": "Windows contains a flaw.", "knownRansomwareCampaignUse": "Known"},
+        {"cveID": "CVE-2026-2", "vendorProject": "Fortinet", "product": "FortiOS", "dateAdded": "2026-11-27", "dueDate": "2026-12-18",
+         "shortDescription": "FortiOS contains a flaw.", "knownRansomwareCampaignUse": "Unknown"},
+    ]})
+    first = norm(entries[0], NOW)
+    assert first.title == "Actively exploited: Fortinet FortiOS (CVE-2026-2)"  # newest first
+    assert first.url == "https://nvd.nist.gov/vuln/detail/CVE-2026-2" and "fix-by date is 2026-12-18" in first.summary
+    assert "ransomware" in norm(entries[1], NOW).summary
+
+
 def test_briefing_never_exceeds_fifty_stories():
     cfg = load_catalog()
     assert 5 + sum(cfg.group_caps.values()) <= 50 and cfg.digest.radar_total + cfg.digest.must_read <= 50
@@ -454,7 +518,7 @@ def test_missing_summary_detection_treats_headline_echo_as_missing(monkeypatch):
     add(conn, 1, "s1", "Rocket test succeeds", summary="Rocket test succeeds Reuters")  # Google News style: title + publisher
     add(conn, 2, "s1", "Chip maker unveils new GPU", summary="The company announced a new accelerator aimed at training large models, with shipping due next quarter.")
     stories = [s for s in cluster_stories(load_candidates(conn, cat, NOW, 24), cat)]
-    monkeypatch.setattr(enrich, "_lookup", lambda url: "A fuller description fetched from the real article page, long enough to be useful.")
+    monkeypatch.setattr(enrich, "_lookup", lambda url, title="": "A fuller description fetched from the real article page, long enough to be useful.")
     assert enrich.enrich_summaries(conn, stories) == 1  # only the headline-echo story needed a lookup
     got = conn.execute("SELECT summary FROM articles WHERE id = 1").fetchone()[0]
     assert got.startswith("A fuller description")
@@ -637,3 +701,14 @@ def test_page_accessibility_guards():
     assert ":focus-visible" in html
     # cards are an <article> with a stretched title link; the bookmark button must never sit inside the link
     assert 'el("article", "card' in html and "title-link" in html and 'el("a", "card' not in html
+
+
+def test_page_makes_no_third_party_requests_outside_telegram():
+    from pathlib import Path
+    import re
+
+    site = Path(__file__).resolve().parents[1] / "site"
+    html = (site / "index.html").read_text()
+    hosts = set(re.findall(r"https?://([a-z0-9.-]+)", html)) - {"www.w3.org"}   # the SVG namespace is not a request
+    assert hosts == {"telegram.org"}  # loaded only inside Telegram
+    assert (site / "fonts" / "inter-latin.woff2").exists() and (site / "fonts" / "OFL.txt").exists()

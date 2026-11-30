@@ -3,7 +3,7 @@
  "owner": "Chaithu",
  "date": "2026-11-30",
  "label": "Monday, 30 November 2026",
- "generated": "22:58 IST",
+ "generated": "23:03 IST",
  "stats": {
   "scanned": 1092,
   "sources": 77,
@@ -36,20 +36,6 @@
    "why": "Not known to be exploited yet, but flaws this severe usually are within days. Check your exposure before then."
   },
   {
-   "group": "cyber",
-   "sub": "Threats",
-   "n_sources": 1,
-   "title": "Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-   "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "source": "The Hacker News",
-   "also": [],
-   "age": "2h",
-   "tier": 0,
-   "chips": [],
-   "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years…",
-   "why": ""
-  },
-  {
    "group": "india",
    "sub": "",
    "n_sources": 1,
@@ -65,6 +51,20 @@
    ],
    "summary": "CERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards.",
    "why": "Ransomware is hitting Indian organisations. Check whether any of them are your vendors, customers or group companies."
+  },
+  {
+   "group": "cyber",
+   "sub": "Threats",
+   "n_sources": 1,
+   "title": "Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "2h",
+   "tier": 0,
+   "chips": [],
+   "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years…",
+   "why": ""
   },
   {
    "group": "cyber",
@@ -159,7 +159,7 @@
      "url": "https://therecord.media/cyberattack-college-board-ai",
      "source": "The Record",
      "also": [],
-     "age": "43m",
+     "age": "48m",
      "tier": 2,
      "chips": [
       "Breach"
@@ -496,7 +496,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWw3dUxOcUs0OEJYdVJKQm1VZ2xvRFQwWmdSVTJLR1c0RzZmNGU1QWdFU3ltMnd1QjlVLUNOeWd2eHh0VWxOeVpQYjVwbnJSNXhHXzc2YWY5SE9iRS03a3dwWHJoNXhZdGRJbnRKX1lZNXBDUzJ6aWh4NGxqSFhGMWZ1cDRON3JWNWxJM2tlNGNoSUtNZENnajhCUUQwNWhiMjNzVjZTSlAwRjNXSE9SMUh6ZzhITnNQaWNJdEhJUVpIUzlHUlZDYXc1dVJXdmEzR0ZJ0gHYAUFVX3lxTE8ycE5VbXRsN2UxYXd6SWxDa3k2b2VLQnd5WFRZa19TeWNNcGNTaXJ1SGlod09GZVd1VjFqWEljMzlSOTYwTER5WkRMUE1ocU0za1p2MDgwdzJvQTlYdFlLYk9XNjZjRzJGRXl2OFhMZmZFNl90Sm9MZkRBbWVsZ1hLTFp5SlhNeTM1OXF0U2paTGdFaGJzNFI0azN3TXZ2dTk5YnFidkN4NjZETWc0cFMzRHBKZ2ZfQlN5Ukg1WGZSX3FDb3Y5bmk3dlM2NEdsQm95eVhCbGF2eQ?oc=5",
      "source": "DPDP & data protection",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 0,
      "chips": [],
      "summary": "The Supreme Court also asked the RBI to consider additional safeguards, including the identification of suspicious transactions and velocity checks, in its…"
@@ -595,7 +595,7 @@
      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
      "source": "TechCrunch AI",
      "also": [],
-     "age": "43m",
+     "age": "49m",
      "tier": 0,
      "chips": [],
      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
@@ -751,7 +751,7 @@
      "url": "https://www.thehindu.com/news/national/kerala/k-sudhakaran-attends-parliament-says-nobody-can-stop-him-from-attending-session/article71761425.ece",
      "source": "The Hindu",
      "also": [],
-     "age": "39m",
+     "age": "45m",
      "tier": 3,
      "chips": [
       "National"
@@ -898,7 +898,7 @@
      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
      "source": "MIT Technology Review",
      "also": [],
-     "age": "47m",
+     "age": "53m",
      "tier": 0,
      "chips": [],
      "summary": "A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this…"
@@ -911,7 +911,7 @@
      "url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes",
      "source": "Ars Technica",
      "also": [],
-     "age": "56m",
+     "age": "1h",
      "tier": 0,
      "chips": [],
      "summary": "George Russell’s year-long streak of miserable luck continued in Qatar."
@@ -952,7 +952,7 @@
      "url": "https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design",
      "source": "Tom's Hardware",
      "also": [],
-     "age": "4h",
+     "age": "5h",
      "tier": 0,
      "chips": [],
      "summary": "Samsung will present a 500-plus-layer, 1.5Tb TLC 3D NAND die at ISSCC 2027 with 42 Gb/mm² density and 6.8 Gb/s per-pin I/O."
@@ -1262,7 +1262,7 @@
      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
      "source": "CNBC",
      "also": [],
-     "age": "37m",
+     "age": "43m",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1277,7 +1277,7 @@
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html",
      "source": "OilPrice.com",
      "also": [],
-     "age": "58m",
+     "age": "1h",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1326,7 +1326,7 @@
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html",
      "source": "OilPrice.com",
      "also": [],
-     "age": "1h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1526,7 +1526,7 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWTlGZFdTdjNPc1hRVE5VbEt3U01SN21ZZkZtVzc3VGs3NnhhVDBMVnJMb1Z2T2tSdkRVbWRDOWE3Z1NjYnRIUzFXNGFScTVESjhiaGJqNkpjYWdTZi1LM3FEenU5dVA5Q1Ztc1VvblhaN3BReUpTd0t5MG03dEZHWEQ0eERfM3BRRXp0WkpYQmV6WXhBZWltMU5ubVNubWNJYTQtaVBaUGVfdHdOSzlkZnBDOTdZcDdW?oc=5",
      "source": "NASA & Artemis watch",
      "also": [],
-     "age": "44m",
+     "age": "50m",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1612,7 +1612,7 @@
      "url": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes",
      "source": "Defense News",
      "also": [],
-     "age": "34m",
+     "age": "39m",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1726,11 +1726,11 @@
   ],
   [
    "head",
-   "Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle."
+   "Know the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe."
   ],
   [
    "body",
-   "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look."
+   "CERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards."
   ],
   [
    "label",
@@ -1738,11 +1738,11 @@
   ],
   [
    "head",
-   "Know the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe."
+   "Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle."
   ],
   [
    "body",
-   "CERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards."
+   "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look."
   ],
   [
    "label",
@@ -1952,12 +1952,12 @@
   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
-  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5",
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5",
@@ -2009,12 +2009,12 @@
   "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks",
   null
  ],
- "script": "Hey boss, burning the midnight oil? Here's your news for the day.\nIt's Monday, 30 November. I went through 1092 articles from 77 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's urgent.\nHackers exploit critical WordPress WP Rocket flaw to breach sites.\nHackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.\nNumber two.\nWeekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle.\nA job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look.\nNumber three.\nKnow the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe.\nCERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards.\nNumber four.\nNew Ransomware Gang Racks Up 365 Victims In Three Months Using AI Agents To Breach Financial Giants.\nA previously obscure cybercriminal outfit has claimed 365 victims in just ninety days, signalling a sharp escalation in the pace of AI-powered ransomware attacks.\nNumber five.\nApple’s improving Siri AI responses through licensing deals with several news publishers.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\n'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos.\nAttackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.\nAlso, easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported.\nNext, College Board says ‘sophisticated AI tools’ used to breach user accounts.\nThe nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”\nAnd, Kazakh education platform has 2nd cyberattack, this time aimed at students.\nAnd finally, Ransomware Suspected in Reykjavík City Cyberattack.\nNext up, AI and AI security.\nAnthropic delays its next AI model as Amodei calls for laws to slow the frontier.\nAlso, OpenAI says Apple is trying to crush its hardware ambitions.\nThe former AI partners are trading accusations as they prepare to compete in hardware.\nMoving on, India.\nDelhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC.\nAlso, Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies.\nAnd finally, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection.\nThe board also confirmed the minutes of its September 17 meeting.\nOver to tech and chips.\nMicrosoft keeps Agent Framework offline after malware mess.\nCredential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access\nAlso, People report Claude sabotages any ML-related projects/tasks.\nAnd finally, UKs Burnham warns AI could outpace human control, calls for global action.\nTurning to Indian stocks, IPOs and startups.\nNifty reclaims 26,000 as foreign buying fuels November rally.\nAlso, Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint.\nIn November, the Indian rupee achieved its best monthly performance in eight years due to foreign investments.\nAnd finally, Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace.\nAnd now, global and US markets.\nNvidia strengthens AI chip export controls as Jensen Huang heads to Congress.\nNvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.\nAlso, U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus.\nAnd finally, Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving.\nNow, space.\nIndian Startup Astrobase Raises 700 Crore rupees To Build SpaceX-Style Reusable Rockets.\nAlso, Hubble Studies Galaxy Similar to Milky Way.\nAnd finally, Ripples in space-time detected by NASA spacecraft could reveal alien worlds.\nLISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.\nNext up, world and defence.\nWill Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?\nPakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.\nAlso, Are Yemen’s warring parties any closer to peace as they trade attacks?\nDespite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.\nAnd finally, Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks.\nThat's the lot for today, boss. Stay sharp out there.",
+ "script": "Hey boss, burning the midnight oil? Here's your news for the day.\nIt's Monday, 30 November. I went through 1092 articles from 77 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's urgent.\nHackers exploit critical WordPress WP Rocket flaw to breach sites.\nHackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.\nNumber two.\nKnow the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe.\nCERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files. Here is how it spreads, which systems it targets, and the recommended safeguards.\nNumber three.\nWeekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle.\nA job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look.\nNumber four.\nNew Ransomware Gang Racks Up 365 Victims In Three Months Using AI Agents To Breach Financial Giants.\nA previously obscure cybercriminal outfit has claimed 365 victims in just ninety days, signalling a sharp escalation in the pace of AI-powered ransomware attacks.\nNumber five.\nApple’s improving Siri AI responses through licensing deals with several news publishers.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\n'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos.\nAttackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.\nAlso, easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported.\nNext, College Board says ‘sophisticated AI tools’ used to breach user accounts.\nThe nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”\nAnd, Kazakh education platform has 2nd cyberattack, this time aimed at students.\nAnd finally, Ransomware Suspected in Reykjavík City Cyberattack.\nNext up, AI and AI security.\nAnthropic delays its next AI model as Amodei calls for laws to slow the frontier.\nAlso, OpenAI says Apple is trying to crush its hardware ambitions.\nThe former AI partners are trading accusations as they prepare to compete in hardware.\nMoving on, India.\nDelhi HC restrains Bajaj Finance from using Aadhaar-matched facial recognition data beyond KYC.\nAlso, Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies.\nAnd finally, Tata Sons Board Backs Listing Plan Despite Noel Tata's Objection.\nThe board also confirmed the minutes of its September 17 meeting.\nOver to tech and chips.\nMicrosoft keeps Agent Framework offline after malware mess.\nCredential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access\nAlso, People report Claude sabotages any ML-related projects/tasks.\nAnd finally, UKs Burnham warns AI could outpace human control, calls for global action.\nTurning to Indian stocks, IPOs and startups.\nNifty reclaims 26,000 as foreign buying fuels November rally.\nAlso, Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint.\nIn November, the Indian rupee achieved its best monthly performance in eight years due to foreign investments.\nAnd finally, Tata Group stocks rise ahead of board meeting as IPO buzz gathers pace.\nAnd now, global and US markets.\nNvidia strengthens AI chip export controls as Jensen Huang heads to Congress.\nNvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.\nAlso, U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus.\nAnd finally, Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving.\nNow, space.\nIndian Startup Astrobase Raises 700 Crore rupees To Build SpaceX-Style Reusable Rockets.\nAlso, Hubble Studies Galaxy Similar to Milky Way.\nAnd finally, Ripples in space-time detected by NASA spacecraft could reveal alien worlds.\nLISA space observatory could detect a hidden population of planets orbiting dead stars using gravitational waves.\nNext up, world and defence.\nWill Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?\nPakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.\nAlso, Are Yemen’s warring parties any closer to peace as they trade attacks?\nDespite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.\nAnd finally, Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks.\nThat's the lot for today, boss. Stay sharp out there.",
  "audio": {
   "file": "audio/2026-11-30.mp3",
   "seconds": 320,
   "voice": "en-US-AvaMultilingualNeural",
-  "hash": "66618d240264",
+  "hash": "26c184db5c21",
   "marks": [
    [
     0.0,
@@ -2026,11 +2026,11 @@
    ],
    [
     35.47,
-    "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5"
    ],
    [
-    51.02,
-    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5"
+    55.39,
+    "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
    ],
    [
     70.94,

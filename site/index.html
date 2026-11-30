@@ -1070,14 +1070,6 @@ window.__tgReady.then(() => {
     let i = 0;
     if (sec.id === "top") {
       buildHero(p, sec, i++);
-      if (sec.since && sec.since.length) {
-        const sh = el("div", "mr-head since-head"); sh.appendChild(el("h3", "sub", "Since this morning"));
-        sh.appendChild(el("span", "when", data.updated ? "as of " + data.updated.replace(" IST", "") : ""));
-        const sp = el("button", "secplay"); sp.type = "button";
-        if (sectionVoice({ id: "since", label: "Since this morning", items: sec.since }, idx, sp)) sh.appendChild(sp);
-        p.appendChild(sh);
-        sec.since.forEach((it) => p.appendChild(card(it, colors[it.group] || TOP_COLOR, 0, i++)));
-      }
       const mh = el("div", "mr-head"); mh.appendChild(el("h3", "sub", "Must read"));
       if (sec.items.length > 1) {
         const sb = el("button", "storybtn"); sb.type = "button"; sb.innerHTML = PLAY; sb.appendChild(document.createTextNode("60-second brief"));
@@ -1087,6 +1079,14 @@ window.__tgReady.then(() => {
       p.appendChild(mh);
       if (!sec.items.length) p.appendChild(el("div", "empty", "Nothing met the quality bar today."));
       sec.items.forEach((it, n) => p.appendChild(card(it, colors[it.group] || sec.color, n + 1, i++, true, n === 0)));
+      if (sec.since && sec.since.length) {
+        const sh = el("div", "mr-head since-head"); sh.appendChild(el("h3", "sub", "Since this morning"));
+        sh.appendChild(el("span", "when", data.updated ? "as of " + data.updated.replace(" IST", "") : ""));
+        const sp = el("button", "secplay"); sp.type = "button";
+        if (sectionVoice({ id: "since", label: "Since this morning", items: sec.since }, idx, sp)) sh.appendChild(sp);
+        p.appendChild(sh);
+        sec.since.forEach((it) => p.appendChild(card(it, colors[it.group] || TOP_COLOR, 0, i++)));
+      }
       return p;
     }
     const h = el("div", "sec-head reveal"); h.style.setProperty("--i", i++);

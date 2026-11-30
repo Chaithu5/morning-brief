@@ -313,16 +313,6 @@
   .sec-head { padding-bottom: 12px; border-bottom: 1px solid var(--line); }
   h3.sub { display: flex; align-items: center; gap: 12px; } h3.sub::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 
-  /* threat level: one glanceable line */
-  .threat { display: flex; align-items: center; gap: 10px; width: calc(100% - 8px); margin: 14px 4px 0; padding: 10px 12px 10px 13px; border: 0; border-radius: 12px; font: inherit; font-size: 14px;
-    text-align: left; color: var(--fg); background: color-mix(in srgb, var(--lv) 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lv) 40%, transparent); }
-  button.threat { cursor: pointer; } button.threat:hover { background: color-mix(in srgb, var(--lv) 18%, transparent); }
-  .threat i { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--lv); box-shadow: 0 0 0 4px color-mix(in srgb, var(--lv) 22%, transparent); }
-  .threat b { flex: none; font-weight: 800; color: var(--lvt); } .threat span { flex: 1; min-width: 0; color: color-mix(in srgb, var(--fg) 85%, var(--hint)); }
-  .threat svg { flex: none; width: 16px; height: 16px; fill: none; stroke: var(--hint); stroke-width: 2; }
-  .threat.lv-severe { --lv: #ef4444; --lvt: #fca5a5; } .threat.lv-elevated { --lv: #f59e0b; --lvt: #fcd34d; } .threat.lv-guarded { --lv: #34d399; --lvt: #6ee7b7; }
-  html[data-theme="light"] .threat.lv-severe { --lvt: #b91c1c; } html[data-theme="light"] .threat.lv-elevated { --lvt: #b45309; } html[data-theme="light"] .threat.lv-guarded { --lvt: #047857; }
-  .threat.lv-severe i { animation: pulse 2.4s ease-in-out infinite; --rail: #ef4444; }
   button.stat { font: inherit; color: inherit; text-align: left; border: 0; cursor: pointer; } button.stat:hover { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--red) 55%, transparent); }
 
   /* bottom sheet (urgent stories) */
@@ -376,13 +366,9 @@
 
   /* new since you last looked */
   .fresh { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; vertical-align: 1px;
-    color: #2dd4bf; background: color-mix(in srgb, #2dd4bf 16%, transparent); transition: opacity .6s; }
-  html[data-theme="light"] .fresh { color: #0f766e; }
-  .fresh.gone { opacity: 0; }
-  .tabs button.fresh-tab i { box-shadow: 0 0 0 3px color-mix(in srgb, #2dd4bf 45%, transparent); }
-  .notice.back { background: color-mix(in srgb, #2dd4bf 11%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #2dd4bf 40%, transparent); align-items: center; }
-  .notice.back::before { background: #2dd4bf; box-shadow: 0 0 10px #2dd4bf; margin-top: 0; } .notice.back span { flex: 1; }
-  .notice button { flex: none; border: 0; cursor: pointer; font: inherit; font-size: 13px; font-weight: 700; padding: 7px 13px; border-radius: 999px; color: var(--fg); background: color-mix(in srgb, var(--fg) 10%, transparent); }
+    color: #60a5fa; background: color-mix(in srgb, #60a5fa 16%, transparent); }
+  html[data-theme="light"] .fresh { color: #1d4ed8; }
+  .tabs button.fresh-tab i { box-shadow: 0 0 0 3px color-mix(in srgb, #60a5fa 55%, transparent); }
 
   /* voice follow-along: the story being read lights up, the rest steps back (like lyrics) */
   .panel.following .card, .panel.following .row { transition: opacity .45s, box-shadow .45s, transform .15s; }
@@ -508,7 +494,6 @@ window.__tgReady.then(() => {
     if (seenObs) seenObs.unobserve(n);
     if (viewingPast || !data) return;
     seenNow.add(n.dataset.url);
-    n.querySelectorAll(".fresh").forEach((f) => f.classList.add("gone"));
     clearTimeout(seenSave); seenSave = setTimeout(() => { saveSeen(); freshTabs(); }, 400);
   }
   function freshTabs() {
@@ -530,7 +515,6 @@ window.__tgReady.then(() => {
   }
   const shown = (n) => n.getClientRects().length > 0;
   const urgentItems = () => { const seen = new Set(); return [].concat(data.must_read, ...data.sections.map((s) => s.items)).filter((x) => x.tier === 1 && !seen.has(x.url) && seen.add(x.url)); };
-  const CHEV = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
 
   let toastTimer = 0;
   function toast(msg, undo) {
@@ -601,14 +585,14 @@ window.__tgReady.then(() => {
     return a;
   }
 
-  // ---- urgent stories in a bottom sheet (from the urgent stat or the threat line)
+  // ---- urgent stories in a bottom sheet (from the urgent stat)
   function openUrgent() {
     const items = urgentItems(); if (!items.length) return;
     const d = el("dialog", "sheet"); d.setAttribute("aria-label", "Urgent stories");
     d.appendChild(el("div", "grab"));
     const h = el("header"), t = el("div");
     t.appendChild(el("h2", null, items.length + " urgent " + (items.length === 1 ? "story" : "stories")));
-    t.appendChild(el("p", null, "Actively exploited or critical. Worth acting on first."));
+    t.appendChild(el("p", null, data.threat ? data.threat.text.replace(/^./, (c) => c.toUpperCase()) + "." : "Actively exploited or critical."));
     const x = el("button", "x", "\u00d7"); x.type = "button"; x.setAttribute("aria-label", "Close"); x.addEventListener("click", () => d.close());
     h.append(t, x); d.appendChild(h);
     const list = el("div", "list");
@@ -978,14 +962,6 @@ window.__tgReady.then(() => {
         : "Today\u2019s briefing hasn\u2019t arrived yet, so you\u2019re reading the one from " + dayLabel(data.date) + ". If the daily run failed, you\u2019ll get an alert.");
       n.style.setProperty("--i", i); p.appendChild(n);
     }
-    const fresh = viewingPast ? [] : [...new Set([].concat(data.must_read, ...data.sections.map((s) => s.items)).map((x) => x.url))].filter(isFresh);
-    if (fresh.length) {
-      const n = el("div", "notice back reveal"); n.style.setProperty("--i", i);
-      n.appendChild(el("span", null, "Welcome back. " + fresh.length + (fresh.length === 1 ? " story you haven\u2019t seen yet is" : " stories you haven\u2019t seen yet are") + " marked \u201cNew to you\u201d."));
-      const b = el("button", null, "Show me"); b.type = "button";
-      b.addEventListener("click", () => { haptic(); const t = panels.flatMap((q) => [...q.querySelectorAll(".card[data-url], .row[data-url]")]).find((x) => shown(x) && fresh.includes(x.dataset.url) && !seenNow.has(x.dataset.url)); if (t) bringIntoView(t); });
-      n.appendChild(b); p.appendChild(n);
-    }
     const hero = el("div", "hero reveal"); hero.style.setProperty("--i", i);
     const left = el("div", "hero-l"), right = el("div", "hero-r");
     const hr = new Date().getHours();
@@ -996,20 +972,11 @@ window.__tgReady.then(() => {
     left.appendChild(el("h1", null, viewingPast ? String(data.label).replace(/\s\d{4}$/, "") : greeting() + (data.owner ? ", " + data.owner : "")));
     left.appendChild(el("p", null, (viewingPast ? "What was sent on " + data.label + ". " : "") + "Filtered from " + data.stats.scanned + " articles across " + data.stats.sources + " trusted sources."));
     const urgent = urgentItems().length;
-    if (data.threat) {
-      const lv = data.threat.level, th = el(urgent ? "button" : "div", "threat lv-" + lv.toLowerCase());
-      th.append(el("i"), el("b", null, lv), el("span", null, data.threat.text));
-      if (urgent) {
-        th.type = "button"; th.insertAdjacentHTML("beforeend", CHEV); th.setAttribute("aria-label", lv + ": " + data.threat.text + ". Show the urgent stories");
-        th.addEventListener("click", () => { haptic(); openUrgent(); });
-      }
-      left.appendChild(th);
-    }
     const st = el("div", "stats");
-    [[data.stats.must_read, "must-read"], [urgent, "urgent \u203a", "urg"], [data.stats.stories, "stories"], [data.stats.minutes || Math.round(data.stats.stories / 2), "min read"]].forEach(([n, l, cls]) => {
+    [[data.stats.must_read, "must-read"], [urgent, (data.threat ? data.threat.level : "urgent") + " \u203a", "urg"], [data.stats.stories, "stories"], [data.stats.minutes || Math.round(data.stats.stories / 2), "min read"]].forEach(([n, l, cls]) => {
       if (cls && !n) return;
       const box = el(cls ? "button" : "div", "stat" + (cls ? " " + cls : "")); const b = el("b", null, "0"); box.appendChild(b); box.appendChild(el("span", null, l)); st.appendChild(box); b.dataset.to = n;
-      if (cls) { box.type = "button"; box.setAttribute("aria-label", n + " urgent " + (n === 1 ? "story" : "stories") + ". Show them"); box.addEventListener("click", () => { haptic(); openUrgent(); }); }
+      if (cls) { box.type = "button"; box.setAttribute("aria-label", n + " urgent " + (n === 1 ? "story" : "stories") + (data.threat ? ", " + data.threat.level : "") + ". Show them"); box.addEventListener("click", () => { haptic(); openUrgent(); }); }
     });
     left.appendChild(st);
     hero.append(left, right);

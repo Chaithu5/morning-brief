@@ -96,8 +96,8 @@ def why_it_matters(story: Story, used: set[str] | None = None) -> str:
 def threat_level(digest: Digest) -> dict:
     """One honest line for the top of the page, counted from what the briefing actually shows."""
     seen, exploited, critical, ransom = set(), 0, 0, 0
-    for s, _, _ in digest.shown():
-        if s.lead.url in seen:
+    for s, section, _ in digest.shown():
+        if section == "also" or s.lead.url in seen:  # only what the page lists, so the count matches the urgent sheet
             continue
         seen.add(s.lead.url)
         if "Exploited" in s.reasons:

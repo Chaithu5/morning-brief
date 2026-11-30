@@ -172,6 +172,41 @@ def test_title_only_signals_ignore_the_summary():
     assert reasons == {1: (), 2: ("Breach",)}
 
 
+def test_same_event_in_different_words_merges_but_shared_jargon_does_not():
+    from curated_news.ranking.select import merge_same_events
+
+    cat = make_catalog()
+    conn = make_db(cat)
+    titles = [
+        "Tata Sons board backs listing; Noel opposes resolution in marathon meeting",
+        "Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans",
+        "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
+        "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+        "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+        "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+        "Texas blue wave threatens Elon Musk's SpaceX expansion",
+        "Elon Musk confirms Google interest in more SpaceX AI computing",
+        "easyDNS data breach exposes customer personal info, AWS keys",
+        "Boston Scientific data breach exposes 177,000 people",
+        "TMC Transformers' Rs 550 crore IPO to open on December 4. Check all details",
+        "Encube Ethicals to open Rs 2,830-crore IPO on December 3. Check price band",
+    ]
+    # a normal day: jargon and market words turn up in many headlines, names in very few
+    common = ["critical", "flaw", "could", "data", "breach", "exposes", "ipo", "crore", "december", "open", "check",
+              "shares", "focus", "power", "motors", "board", "startup", "raises", "build"]
+    titles_all = titles + [f"Item{k}a item{k}b item{k}c item{k}d " + " ".join(common[(3 * k + j) % len(common)] for j in range(3))
+                           for k in range(32)]
+    for k, t in enumerate(titles_all):
+        add(conn, k, "s1" if k % 2 else "s2", t)
+    stories = cluster_stories(load_candidates(conn, cat, NOW, 36), cat)
+    merged = merge_same_events(stories)
+    leads = {s.lead.title: s for s in merged}
+    kept = lambda *ts: sum(t in leads for t in ts)
+    assert kept(titles[0], titles[1]) == 1 and kept(titles[2], titles[3]) == 1  # one event each
+    assert kept(*titles[4:12]) == 8  # same jargon or the same famous names, different stories
+    assert len(next(leads[t] for t in titles[:2] if t in leads).source_ids) == 2  # both outlets are credited
+
+
 def test_min_score_filters_low_quality():
     cat = make_catalog()
     cat.categories["b"].min_score = 100

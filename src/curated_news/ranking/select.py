@@ -11,7 +11,7 @@ import math
 import re
 import sqlite3
 from collections import Counter, defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import datetime, timedelta, timezone
 from functools import lru_cache
 
@@ -235,6 +235,45 @@ def cluster_stories(candidates: list[Candidate], catalog: Catalog) -> list[Story
     return stories
 
 
+_DATE_WORD = re.compile(r"^(\d+(st|nd|rd|th)?|mon|tue|wed|thu|fri|sat|sun|jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec|20\d\d)$")
+
+
+def _event_words(title: str) -> frozenset[str]:
+    return frozenset(w for w in _tokens(title) if len(w) > 2 and w not in _TOPIC_STOP and not _DATE_WORD.match(w))
+
+
+def _same_event(a: frozenset[str], b: frozenset[str], df: Counter, idf: dict) -> bool:
+    shared = a & b
+    if len(shared) < 3 or sum(df[w] <= 4 for w in shared) < 2:
+        return False
+    weight = sum(idf[w] for w in shared) / min(sum(idf[w] for w in a), sum(idf[w] for w in b))
+    return weight >= (0.35 if len(shared) >= 4 else 0.5)  # three shared names alone ("Elon Musk SpaceX") need more
+
+
+def merge_same_events(stories: list[Story]) -> list[Story]:
+    """Second pass over stories the first clustering kept apart: two outlets covering one event in different words
+    ("Tata Sons board backs listing plan" / "Tata Power shares in focus after Tata Sons board approves listing plans").
+    Shared words are weighted by how rare they are today, so 'critical flaw could' or 'startup raises' never merge
+    two different stories: it takes three or more shared words, two of them rare (names like 'Nuvacore' or 'Noel', in at
+    most four of today's headlines), carrying a third of the shorter headline's weight (half, when only three are shared)."""
+    words = [_event_words(s.lead.title) for s in stories]
+    df = Counter(w for ws in words for w in ws)
+    idf = {w: math.log((len(stories) + 1) / (n + 1)) for w, n in df.items()}
+    order = sorted(range(len(stories)), key=lambda i: (-stories[i].score, stories[i].lead.article_id))
+    kept: list[int] = []
+    merged: dict[int, Story] = {}
+    for i in order:
+        wi = words[i]
+        home = next((k for k in kept if _same_event(wi, words[k], df, idf)), None)
+        if home is None:
+            kept.append(i)
+            continue
+        base, other = merged.get(home, stories[home]), stories[i]
+        merged[home] = replace(base, sources=base.sources + tuple(n for n in other.sources if n not in base.sources),
+                               source_ids=base.source_ids | other.source_ids)
+    return [merged.get(k, stories[k]) for k in kept]
+
+
 # ---------------------------------------------------------------- selection
 def topic_keys(title: str) -> set[str]:
     """Named things in a headline (Tata, Parliament, SpaceX, Reprise...). Stops one story owning a section."""
@@ -244,7 +283,7 @@ def topic_keys(title: str) -> set[str]:
 
 def select_digest(stories: list[Story], catalog: Catalog) -> Digest:
     cfg = catalog.digest
-    eligible = [s for s in stories if s.score >= catalog.categories[s.lead.category].min_score]
+    eligible = merge_same_events([s for s in stories if s.score >= catalog.categories[s.lead.category].min_score])
     eligible.sort(key=lambda s: (-s.score, s.lead.article_id))
 
     # 1) MUST READ: exploited/critical stories claim up to must_read_urgent slots, the rest go to the

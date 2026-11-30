@@ -36,6 +36,7 @@
     --card: color-mix(in srgb, var(--tg-theme-secondary-bg-color, #151d33) 92%, var(--fg));
     --fg: var(--tg-theme-text-color, #eef2f8);
     --hint: var(--tg-theme-hint-color, #8896b3);
+    --navy: #1e40af; --new: #2dd4bf;   /* tab dot centre; "new to you" */
     --line: color-mix(in srgb, var(--hint) 22%, transparent);
     --red: #ef4444; --amber: #f59e0b;
     --r: 16px; --glow: #38bdf8;
@@ -43,7 +44,7 @@
     transition: --glow .6s ease;
   }
   /* light = newsprint: warm paper, ink-dark text */
-  html[data-theme="light"] { --bg: #f5f1e8; --card: #fffdf8; --fg: #1c1915; --hint: #6c6558; --line: rgba(40, 32, 20, .13); color-scheme: light; }
+  html[data-theme="light"] { --navy: #1e3a8a; --new: #0f766e; --bg: #f5f1e8; --card: #fffdf8; --fg: #1c1915; --hint: #6c6558; --line: rgba(40, 32, 20, .13); color-scheme: light; }
   html[data-theme="dark"] { --bg: #0b1120; --card: #151d33; --fg: #eef2f8; --hint: #8896b3; --line: rgba(255, 255, 255, .11); color-scheme: dark; }
   html[data-theme="light"] body::before { opacity: .3; }
   html[data-theme="light"] .chip { color: color-mix(in srgb, var(--cc, var(--fg)) 55%, #0f172a); }
@@ -102,7 +103,9 @@
   .tabs button { position: relative; z-index: 1; border: 0; background: none; cursor: pointer; font: inherit; font-size: 14px; font-weight: 650;
     padding: 8px 12px; border-radius: 999px; color: var(--hint); transition: color .25s; white-space: nowrap; }
   .tabs button[aria-selected="true"] { color: var(--fg); }
-  .tabs button i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 6px; background: var(--c); opacity: .9; }
+  .tabs button i { display: inline-block; flex: none; width: 6px; height: 6px; border-radius: 50%; margin: 0 8px 0 2px; vertical-align: 1px;
+    background: var(--navy); box-shadow: 0 0 0 2.5px var(--ring, color-mix(in oklab, var(--c) 68%, #000)); }
+  .tabs button .newpip { display: inline-block; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: var(--new); vertical-align: 2px; }
   .tabs button small { margin-left: 5px; font-size: 11px; opacity: .6; font-weight: 600; }
   .ind { position: absolute; z-index: 0; left: 0; top: 0; height: calc(100% - 8px); border-radius: 999px; pointer-events: none;
     background: color-mix(in srgb, var(--ic, #38bdf8) 24%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ic, #38bdf8) 55%, transparent); transition: background .3s, box-shadow .3s; }
@@ -298,13 +301,14 @@
     .tagline { display: block; } .top .rhs { display: none; } .hairline { display: none; }
     nav { overflow: visible; padding: 0; } .tabs { flex-direction: column; width: 100%; gap: 3px; padding: 0; } .ind { display: none; }
     .tabs button { display: flex; align-items: center; width: 100%; text-align: left; padding: 10px 12px; font-size: 14.5px; border-radius: 10px; }
-    .tabs button i { width: 8px; height: 8px; margin-right: 11px; } .tabs button small { margin-left: auto; }
+    .tabs button i { width: 7px; height: 7px; margin: 0 12px 0 3px; } .tabs button small { margin-left: auto; }
     .tabs button:hover { background: color-mix(in srgb, var(--fg) 6%, transparent); }
     .tabs button[aria-selected="true"] { background: color-mix(in srgb, var(--c) 17%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 42%, transparent); }
     .side-foot { display: block; margin-top: auto; padding: 14px 8px 0; border-top: 1px solid var(--line); font-size: 12px; color: var(--hint); line-height: 1.6; }
     .side-foot .row2 { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
     .side-foot .theme { width: 32px; height: 32px; }
     .main { border-left: 0; } .panel { padding: 30px 40px 64px; }
+    .mini { left: calc(50% + 135px); width: min(calc(100vw - 318px), 560px); }
     .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(330px, 1fr); gap: 0 34px; align-items: start; margin-bottom: 8px; }
     .hero .hero-r { padding-top: 6px; } .hero-r .player { max-width: none; margin: 0 0 0 4px; } .hero-l .stats { max-width: none; } .hero h1 { font-size: 54px; }
     .panel { grid-template-columns: repeat(2, minmax(0, 1fr)); } .panel > .more.open { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -372,10 +376,8 @@
 
   /* new since you last looked */
   .fresh { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; vertical-align: 1px;
-    color: #60a5fa; background: color-mix(in srgb, #60a5fa 16%, transparent); }
-  html[data-theme="light"] .fresh { color: #1d4ed8; }
-  .tabs button.fresh-tab i { background: #60a5fa; box-shadow: 0 0 0 2.5px var(--c); opacity: 1; }
-  html[data-theme="light"] .tabs button.fresh-tab i { background: #2563eb; }
+    color: var(--new); background: color-mix(in srgb, var(--new) 16%, transparent); transition: opacity .6s; }
+  .fresh.gone { opacity: 0; }
 
   /* voice follow-along: the story being read lights up, the rest steps back (like lyrics) */
   .panel.following .card, .panel.following .row { transition: opacity .45s, box-shadow .45s, transform .15s; }
@@ -501,10 +503,18 @@ window.__tgReady.then(() => {
     if (seenObs) seenObs.unobserve(n);
     if (viewingPast || !data) return;
     seenNow.add(n.dataset.url);
+    n.querySelectorAll(".fresh").forEach((f) => { f.classList.add("gone"); setTimeout(() => f.remove(), 650); });
     clearTimeout(seenSave); seenSave = setTimeout(() => { saveSeen(); freshTabs(); }, 400);
   }
   function freshTabs() {
-    secs.forEach((s, k) => { if (tabEls[k]) tabEls[k].classList.toggle("fresh-tab", s.id !== "saved" && s.items.some((x) => isFresh(x.url) && !seenNow.has(x.url))); });
+    secs.forEach((s, k) => {
+      const b = tabEls[k]; if (!b) return;
+      const on = s.id !== "saved" && s.items.some((x) => isFresh(x.url) && !seenNow.has(x.url));
+      b.classList.toggle("fresh-tab", on);
+      const pip = b.querySelector(".newpip");
+      if (on && !pip) { const n = el("span", "newpip"); n.title = "New to you"; b.insertBefore(n, b.querySelector("small")); }
+      else if (!on && pip) pip.remove();
+    });
   }
   function watchSeen() {
     if (!seenObs) return;

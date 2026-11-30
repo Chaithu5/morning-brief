@@ -2,9 +2,9 @@
  "version": 1,
  "date": "2026-11-30",
  "label": "Monday, 30 November 2026",
- "generated": "19:50 IST",
+ "generated": "19:53 IST",
  "stats": {
-  "scanned": 809,
+  "scanned": 807,
   "sources": 44,
   "must_read": 5,
   "stories": 19
@@ -15,7 +15,7 @@
    "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
    "source": "The Hacker News",
    "also": [],
-   "age": "1h",
+   "age": "2h",
    "tier": 1,
    "chips": [
     "Critical"
@@ -51,7 +51,7 @@
    "url": "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc",
    "source": "MediaNama",
    "also": [],
-   "age": "44m",
+   "age": "47m",
    "tier": 3,
    "chips": [
     "India"
@@ -164,7 +164,7 @@
      "url": "https://therecord.media/japan-jera-cyberattack-energy",
      "source": "The Record",
      "also": [],
-     "age": "50m",
+     "age": "53m",
      "tier": 0,
      "chips": [],
      "summary": "Japan’s largest power generation company, JERA, said an unauthorized party accessed its systems."
@@ -234,7 +234,7 @@
      "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack",
      "source": "SecurityWeek",
      "also": [],
-     "age": "5h",
+     "age": "6h",
      "tier": 0,
      "chips": [],
      "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack."
@@ -250,7 +250,7 @@
      "url": "https://www.ransomware.live/id/UmVhbCBUaW1lIERhdGEgU2VydmljZXNAdGhlZ2VudGxlbWVu",
      "source": "Ransomware.live (India)",
      "also": [],
-     "age": "5h",
+     "age": "6h",
      "tier": 2,
      "chips": [
       "Ransomware"
@@ -269,7 +269,7 @@
      "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
      "source": "SEBI",
      "also": [],
-     "age": "15m",
+     "age": "18m",
      "tier": 3,
      "chips": [
       "Regulatory"
@@ -517,7 +517,7 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZXh4azVUOXhfdlRPTTBmVVc1aFZZYnlETWFpUzZtMlhQT2lfSmtGaXFBdm9DUHYyb3ZIYUowYkhoT2ZDb2sxTWNwZ05jN1RKLXpiN1ppWXZiODJMY2hPUDNUUEhrRzlOdHhQLUNjMHBnTGxXVzFnZ1ltbFR1dUR6YkV6czZSZ2ZxMTZEa2FPMVJrZTRFSGNocQ?oc=5",
      "source": "IPO watch",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -661,7 +661,7 @@
      "also": [
       "OilPrice.com"
      ],
-     "age": "50m",
+     "age": "53m",
      "tier": 3,
      "chips": [
       "Markets"

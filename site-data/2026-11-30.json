@@ -3,7 +3,7 @@
  "owner": "Chaithu",
  "date": "2026-11-30",
  "label": "Monday, 30 November 2026",
- "generated": "22:55 IST",
+ "generated": "22:58 IST",
  "stats": {
   "scanned": 1092,
   "sources": 77,
@@ -13,9 +13,9 @@
  },
  "threat": {
   "level": "Elevated",
-  "text": "2 actively exploited flaws and 4 critical bugs",
+  "text": "2 actively exploited flaws and 2 critical bugs",
   "exploited": 2,
-  "critical": 4
+  "critical": 2
  },
  "must_read": [
   {
@@ -159,7 +159,7 @@
      "url": "https://therecord.media/cyberattack-college-board-ai",
      "source": "The Record",
      "also": [],
-     "age": "40m",
+     "age": "43m",
      "tier": 2,
      "chips": [
       "Breach"
@@ -595,7 +595,7 @@
      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
      "source": "TechCrunch AI",
      "also": [],
-     "age": "40m",
+     "age": "43m",
      "tier": 0,
      "chips": [],
      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
@@ -751,7 +751,7 @@
      "url": "https://www.thehindu.com/news/national/kerala/k-sudhakaran-attends-parliament-says-nobody-can-stop-him-from-attending-session/article71761425.ece",
      "source": "The Hindu",
      "also": [],
-     "age": "36m",
+     "age": "39m",
      "tier": 3,
      "chips": [
       "National"
@@ -898,7 +898,7 @@
      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
      "source": "MIT Technology Review",
      "also": [],
-     "age": "44m",
+     "age": "47m",
      "tier": 0,
      "chips": [],
      "summary": "A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this…"
@@ -911,7 +911,7 @@
      "url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes",
      "source": "Ars Technica",
      "also": [],
-     "age": "53m",
+     "age": "56m",
      "tier": 0,
      "chips": [],
      "summary": "George Russell’s year-long streak of miserable luck continued in Qatar."
@@ -919,15 +919,17 @@
     {
      "group": "tech",
      "sub": "Tech",
-     "n_sources": 1,
-     "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
-     "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo",
-     "source": "TechCrunch",
-     "also": [],
-     "age": "1h",
+     "n_sources": 2,
+     "title": "Amazon takes on Microsoft with AI-powered Word, Excel and PowerPoint rivals: What can its new apps do?",
+     "url": "https://www.livemint.com/technology/amazon-takes-on-microsoft-with-ai-powered-word-excel-and-powerpoint-rivals-what-can-its-new-apps-do-11796035907817.html",
+     "source": "Mint Technology",
+     "also": [
+      "CNBC"
+     ],
+     "age": "6h",
      "tier": 0,
      "chips": [],
-     "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions."
+     "summary": "Amazon Web Services has launched AI-powered word processing, spreadsheet and presentation apps called Quick Docs, Quick Sheets and Quick Slides. The tools aim…"
     },
     {
      "group": "tech",
@@ -1042,7 +1044,7 @@
      "also": [
       "IPO watch"
      ],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1121,7 +1123,7 @@
      "also": [
       "IPO watch"
      ],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1244,7 +1246,7 @@
      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
      "source": "WSJ Markets",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Markets",
@@ -1260,7 +1262,7 @@
      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
      "source": "CNBC",
      "also": [],
-     "age": "34m",
+     "age": "37m",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1275,7 +1277,7 @@
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html",
      "source": "OilPrice.com",
      "also": [],
-     "age": "55m",
+     "age": "58m",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1524,7 +1526,7 @@
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWTlGZFdTdjNPc1hRVE5VbEt3U01SN21ZZkZtVzc3VGs3NnhhVDBMVnJMb1Z2T2tSdkRVbWRDOWE3Z1NjYnRIUzFXNGFScTVESjhiaGJqNkpjYWdTZi1LM3FEenU5dVA5Q1Ztc1VvblhaN3BReUpTd0t5MG03dEZHWEQ0eERfM3BRRXp0WkpYQmV6WXhBZWltMU5ubVNubWNJYTQtaVBaUGVfdHdOSzlkZnBDOTdZcDdW?oc=5",
      "source": "NASA & Artemis watch",
      "also": [],
-     "age": "41m",
+     "age": "44m",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1610,7 +1612,7 @@
      "url": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes",
      "source": "Defense News",
      "also": [],
-     "age": "31m",
+     "age": "34m",
      "tier": 2,
      "chips": [
       "Escalation"

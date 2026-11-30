@@ -14,6 +14,10 @@ on:
         description: "Rebuild and re-send today's digest even if already sent"
         type: boolean
         default: false
+      test_alert:
+        description: "Make this run fail on purpose, to check that the failure alert reaches Telegram and email"
+        type: boolean
+        default: false
 
 # One run at a time: the SQLite state is a single file.
 concurrency:
@@ -54,6 +58,12 @@ jobs:
           mkdir -p data site/data
           cp state/curated_news.db data/ 2>/dev/null || echo "no DB yet: starting fresh"
           cp -R state/site-data/. site/data/ 2>/dev/null || true
+
+      - name: Simulate a failure (alert test)
+        if: github.event.inputs.test_alert == 'true'
+        run: |
+          echo "Failing on purpose to test the alert."
+          exit 1
 
       - name: Ingest feeds
         if: github.event.inputs.send != 'false'
@@ -101,3 +111,15 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      # If anything above failed (or the run timed out), say so on Telegram. GitHub also emails the failure on its own; this is the
+      # second channel. If Telegram itself is the problem this step cannot help, and the email still arrives.
+      - name: Alert on failure
+        if: ${{ failure() || cancelled() }}
+        continue-on-error: true
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          curl -sS --max-time 20 -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            -d chat_id="${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=Today's news briefing did not run cleanly. Open the run to see why: ${RUN_URL}" > /dev/null

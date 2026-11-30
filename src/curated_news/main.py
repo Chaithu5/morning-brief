@@ -197,6 +197,15 @@ def cmd_refresh(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_csp(args: argparse.Namespace) -> int:
+    """Add the Content-Security-Policy to the Mini App before it is published."""
+    from curated_news.csp import harden
+    from curated_news.export import SITE_DIR
+
+    print(harden(SITE_DIR / "index.html"))
+    return 0
+
+
 def cmd_prune(args: argparse.Namespace) -> int:
     """Delete old articles that were never shown. Shown ones stay: the sent-ledger needs them."""
     conn = connect()
@@ -226,6 +235,7 @@ def main() -> None:
     p_refresh = sub.add_parser("refresh", help="add the best stories since this morning to today's page (sends nothing)")
     p_refresh.add_argument("--hours", type=float, default=36)
     p_refresh.set_defaults(func=cmd_refresh)
+    sub.add_parser("csp", help="add the Content-Security-Policy to site/index.html (run before publishing)").set_defaults(func=cmd_csp)
     p_prune = sub.add_parser("prune", help="delete old, never-shown articles")
     p_prune.add_argument("--days", type=int, default=21)
     p_prune.set_defaults(func=cmd_prune)

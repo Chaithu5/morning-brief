@@ -33,7 +33,11 @@ One GitHub Actions workflow (`.github/workflows/daily.yml`), every day of the ye
 - Workflow permissions default to none and each job asks only for what it needs.
 - Every Action is pinned to a full commit SHA, and Dependabot keeps those pins up to date.
 - Only the send and alert jobs can see the Telegram secrets.
-- The web app is a single static file with no third-party scripts. Story links are checked before they open.
+- The web app is a single static file. Its only outside script is Telegram's official Mini App script, which loads only inside Telegram.
+- The app is published with a Content-Security-Policy that allows only its own scripts (by hash), its own files and that Telegram script. Story links are checked before they open.
+- Dependabot security alerts, secret scanning and push protection are on. See [SECURITY.md](SECURITY.md) to report an issue.
+
+Licensed under the [MIT License](LICENSE).
 
 ## Run it locally
 
@@ -60,6 +64,7 @@ src/curated_news/
   compose/               Telegram card image and caption
   deliver/               Telegram client
   export.py, refresh.py  Mini App data: the morning build and the 4-hourly additions
+  csp.py                 Content-Security-Policy added to the page at deploy time
   audio.py               narration (Edge neural voice)
 site/index.html          the Mini App
 tests/                   pytest suite

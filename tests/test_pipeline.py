@@ -912,3 +912,24 @@ def test_evening_refresh_adds_new_stories_without_touching_the_briefing(_site_tm
                            "must_read": after["must_read"] + after["since"]["items"]}, after)  # a redeploy re-ranks the day
     assert rebuilt["must_read"] == before["must_read"] and rebuilt["since"] == after["since"]
     assert all(c.title != added[0] for c in load_candidates(conn, cat, NOW + timedelta(hours=14), 36))  # not offered tomorrow
+
+
+def test_csp_allows_exactly_the_pages_own_scripts(tmp_path):
+    import base64
+    import hashlib
+    import re
+    from pathlib import Path
+
+    from curated_news.csp import harden
+
+    page = tmp_path / "index.html"
+    page.write_text((Path(__file__).parents[1] / "site" / "index.html").read_text())
+    csp = harden(page)
+    harden(page)  # running it twice changes nothing
+    html = page.read_text()
+    assert html.count("Content-Security-Policy") == 1 and html.index("Content-Security-Policy") < html.index("<script>")
+    bodies = re.findall(r"<script>(.*?)</script>", html, re.S)
+    assert len(bodies) == 2
+    for body in bodies:
+        assert "'sha256-" + base64.b64encode(hashlib.sha256(body.encode()).digest()).decode() + "'" in csp
+    assert "default-src 'none'" in csp and "unsafe-eval" not in csp and "script-src 'unsafe-inline'" not in csp

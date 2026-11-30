@@ -1,15 +1,15 @@
 name: daily-briefing
 
-# 07:15 IST (01:45 UTC): the briefing. 20:30 IST (15:00 UTC): the evening refresh, which adds the best stories since the
-# morning to the page and sends nothing. GitHub may start scheduled runs 5-30 min late; the send is idempotent per IST day.
+# 07:15 IST (01:45 UTC): the briefing. Then every 4 hours, 11:15/15:15/19:15/23:15 IST (05:45/09:45/13:45/17:45 UTC): a refresh,
+# which adds the best stories since the morning to the page and sends nothing. GitHub may start scheduled runs 5-30 min late; the send is idempotent per IST day.
 on:
   schedule:
     - cron: "45 1 * * *"
-    - cron: "0 15 * * *"
+    - cron: "45 5,9,13,17 * * *"
   workflow_dispatch:
     inputs:
       refresh:
-        description: "Evening refresh: fetch feeds and add the best stories since this morning to today's page (no Telegram)"
+        description: "Refresh: fetch feeds and add the best stories since this morning to today's page (no Telegram)"
         type: boolean
         default: false
       send:
@@ -43,7 +43,7 @@ jobs:
       contents: write   # push the `state` branch
     env:
       WEBAPP_URL: ${{ vars.WEBAPP_URL }}
-      REFRESH: ${{ github.event.schedule == '0 15 * * *' || github.event.inputs.refresh == 'true' }}
+      REFRESH: ${{ github.event.schedule == '45 5,9,13,17 * * *' || github.event.inputs.refresh == 'true' }}
     outputs:
       prepared: ${{ steps.prepare.outputs.prepared }}
     steps:

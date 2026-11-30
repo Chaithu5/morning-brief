@@ -1,4 +1,4 @@
-"""Evening refresh: add the most important stories published since the morning briefing, without changing what was sent.
+"""Refresh (every 4 hours after the briefing): add the most important stories published since the morning briefing, without changing what was sent.
 
 The day's page keeps the morning briefing exactly as it was and gains a "Since this morning" block on top. Added stories are
 recorded against the day's digest, so tomorrow's briefing does not offer them again, and the day's archive stays the one
@@ -21,11 +21,11 @@ from curated_news.ranking.select import (
 )
 
 IST = ZoneInfo("Asia/Kolkata")
-PER_REFRESH = 8       # new stories added by one refresh at most
-KEEP = 12             # the block never grows past this; the oldest additions drop off the page (they stay in the ledger)
+PER_REFRESH = 6       # new stories added by one refresh at most
+KEEP = 20             # the block never grows past this; the oldest additions drop off the page (they stay in the ledger)
 PER_CATEGORY = 2
-EVENING_BAR = 1.25    # an evening addition clears its category's bar by a quarter and scores at least
-EVENING_FLOOR = 6.5   # this much, unless it carries an urgent or important signal
+REFRESH_BAR = 1.25    # a refresh addition clears its category's bar by a quarter and scores at least
+REFRESH_FLOOR = 6.5   # this much, unless it carries an urgent or important signal
 SINCE_ID = "since"
 
 
@@ -83,7 +83,7 @@ def refresh_site(conn: sqlite3.Connection, catalog: Catalog, now: datetime, wind
                 or any(_same_event(words[i], w, df, idf) for w in shown_words))
 
     def worth_adding(s) -> bool:
-        return s.tier <= 2 or s.score >= max(EVENING_BAR * catalog.categories[s.lead.category].min_score, EVENING_FLOOR)
+        return s.tier <= 2 or s.score >= max(REFRESH_BAR * catalog.categories[s.lead.category].min_score, REFRESH_FLOOR)
 
     fresh = [eligible[i] for i in range(len(eligible))
              if eligible[i].lead.published_at >= morning and worth_adding(eligible[i]) and not already_covered(i)]

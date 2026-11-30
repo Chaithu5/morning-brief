@@ -1209,8 +1209,8 @@ window.__tgReady.then(() => {
     requestAnimationFrame(() => { pager.scrollLeft = 0; pager.style.scrollSnapType = ""; pager.style.scrollBehavior = ""; });
   }
 
-  // ---- "Updated 20:34 IST": tap to fetch the newest page. The briefing lands at 07:15 and the evening refresh adds to it
-  // at about 20:30; when the app comes back to the foreground it checks quietly and offers newer stories.
+  // ---- "Updated 20:34 IST": tap to fetch the newest page. The briefing lands at 07:15 and a refresh adds to it every
+  // 4 hours (11:15, 15:15, 19:15, 23:15); when the app comes back to the foreground it checks quietly and offers newer stories.
   const REFRESH_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 11-2.34-5.66M20 4v5h-5"/></svg>';
   const stampOf = (d) => d.updated || d.generated;
   let latestStamp = "", checking = false;
@@ -1223,7 +1223,8 @@ window.__tgReady.then(() => {
     });
   }
   const istNow = () => { const p = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date()).split(":"); return Number(p[0]) * 60 + Number(p[1]); };
-  const nextUpdate = () => istNow() < 20 * 60 + 30 && !(data.since && data.since.items && data.since.items.length) ? "More stories around 20:30 IST." : "The next briefing lands at 07:15 IST.";
+  const REFRESHES = [11 * 60 + 15, 15 * 60 + 15, 19 * 60 + 15, 23 * 60 + 15];
+  const nextUpdate = () => { const t = istNow(), n = REFRESHES.find((m) => m > t); return n ? "More stories around " + String(Math.floor(n / 60)).padStart(2, "0") + ":15 IST." : "The next briefing lands at 07:15 IST."; };
   function checkLatest(manual) {
     if (checking || !data) return;
     checking = true; ["stamp", "stamp2"].forEach((id) => $(id) && $(id).classList.add("busy"));

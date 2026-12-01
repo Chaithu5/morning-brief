@@ -146,7 +146,7 @@ def _compose(payload: dict, address: str, level: tuple) -> list[tuple[str, str, 
         n = len(must)
         add("label", f"Let's start with the {_NUMW[n] if n < len(_NUMW) else n} must reads." if n > 1 else "Let's start with the must read.")
         for k, it in enumerate(must, 1):
-            add("label", f"Number {_NUMW[k] if k < len(_NUMW) else k}." + (" Heads up, this one's urgent." if it.get("tier") == 1 else ""), it.get("url"))
+            add("label", f"Number {_NUMW[k] if k < len(_NUMW) else k}." + (" Heads up, this one's imperative." if it.get("tier") == 1 else ""), it.get("url"))
             add("head", _sentence(it["title"]), it.get("url"))
             add("body", _brief(it.get("summary", ""), must_words), it.get("url"))
     add("label", "That's the must reads. Now, the rest of the day, section by section.")

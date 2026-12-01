@@ -11,6 +11,7 @@ import html
 import json
 import logging
 import re
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 log = logging.getLogger(__name__)
@@ -116,11 +117,8 @@ _CONNECT = ["Now, ", "Next up, ", "Moving on, ", "Over to ", "Turning to ", "And
 _ENTRY = ("Also, ", "Next, ", "And, ")
 
 
-def _period(payload: dict) -> str:
-    try:
-        hour = int(str(payload.get("generated", "07:00"))[:2])
-    except ValueError:
-        hour = 7
+def _period(payload: dict) -> str:  # noqa: ARG001
+    hour = datetime.now(timezone(timedelta(hours=5, minutes=30))).hour
     return "morning" if hour < 12 else "afternoon" if hour < 17 else "evening" if hour < 22 else "night"
 
 

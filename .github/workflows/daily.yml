@@ -9,7 +9,8 @@ on:
     - cron: "45 1 * * *"          # 07:15 IST — primary briefing
     - cron: "15 2 * * *"          # 07:45 IST — backup if 07:15 never started
     - cron: "45 2 * * *"          # 08:15 IST — last morning chance
-    - cron: "45 5,9,13,17 * * *"  # 11:15 / 15:15 / 19:15 / 23:15 IST — refresh only
+    - cron: "45 5,9,13,17 * * *"  # 11:15 / 15:15 / 19:15 / 23:15 IST — refresh only (primary)
+    - cron: "15 6,10,14,18 * * *" # 11:45 / 15:45 / 19:45 / 23:45 IST — backup if primary tick dropped
   workflow_dispatch:
     inputs:
       refresh:
@@ -47,7 +48,7 @@ jobs:
       contents: write   # push the `state` branch
     env:
       WEBAPP_URL: ${{ vars.WEBAPP_URL }}
-      REFRESH: ${{ github.event.schedule == '45 5,9,13,17 * * *' || github.event.inputs.refresh == 'true' }}
+      REFRESH: ${{ github.event.schedule == '45 5,9,13,17 * * *' || github.event.schedule == '15 6,10,14,18 * * *' || github.event.inputs.refresh == 'true' }}
     outputs:
       prepared: ${{ steps.prepare.outputs.prepared }}
     steps:

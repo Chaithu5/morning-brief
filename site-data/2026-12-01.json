@@ -3,12 +3,12 @@
  "owner": "Chaithu",
  "date": "2026-12-01",
  "label": "Tuesday, 01 December 2026",
- "generated": "10:27 IST",
+ "generated": "11:41 IST",
  "stats": {
-  "scanned": 1500,
+  "scanned": 1484,
   "sources": 80,
   "must_read": 5,
-  "stories": 48,
+  "stories": 47,
   "minutes": 24
  },
  "threat": {
@@ -26,7 +26,7 @@
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
    "source": "CISA Alerts (KEV)",
    "also": [],
-   "age": "16h",
+   "age": "18h",
    "tier": 1,
    "chips": [
     "Exploited"
@@ -42,7 +42,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
    "source": "CISA KEV catalog",
    "also": [],
-   "age": "28h",
+   "age": "30h",
    "tier": 1,
    "chips": [
     "Exploited",
@@ -59,7 +59,7 @@
    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
    "source": "BleepingComputer",
    "also": [],
-   "age": "12h",
+   "age": "13h",
    "tier": 1,
    "chips": [
     "Critical",
@@ -78,7 +78,7 @@
    "also": [
     "The Hindu Tech"
    ],
-   "age": "2h",
+   "age": "4h",
    "tier": 3,
    "chips": [
     "India"
@@ -87,23 +87,20 @@
    "why": "Directly affects Indian organisations, and often the agencies that oversee them."
   },
   {
-   "group": "stocks",
-   "sub": "Markets",
-   "n_sources": 2,
-   "title": "Indian shares to open muted after November rally; strong GDP growth supports sentiment",
-   "url": "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html",
-   "source": "Mint Markets",
-   "also": [
-    "Reuters"
-   ],
-   "age": "2h",
-   "tier": 3,
+   "group": "india",
+   "sub": "",
+   "n_sources": 1,
+   "title": "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries",
+   "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/136285999",
+   "source": "ETCISO",
+   "also": [],
+   "age": "3h",
+   "tier": 2,
    "chips": [
-    "Markets",
-    "Stock move"
+    "Breach"
    ],
-   "summary": "GIFT Nifty futures were at 26,094 points as of 7:51 a.m. IST, indicating a muted start for the benchmark Nifty 50 index, which closed at 26,150.55 on Monday.",
-   "why": "Sets the tone for Dalal Street today."
+   "summary": "Buda, a cryptocurrency exchange, has fallen victim to a significant cyberattack that compromised the personal information of approximately 190,000 users through unauthorized access to a third-party accounting platform. While no customer funds were breached, Buda is proactively enhancing its security protocols and…",
+   "why": "Stolen data fuels the next round of phishing and password stuffing. Check whether your people or vendors are in it."
   }
  ],
  "sections": [
@@ -128,7 +125,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach",
      "source": "BleepingComputer",
      "also": [],
-     "age": "7h",
+     "age": "8h",
      "tier": 2,
      "chips": [
       "Breach"
@@ -143,7 +140,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach",
      "source": "BleepingComputer",
      "also": [],
-     "age": "8h",
+     "age": "9h",
      "tier": 2,
      "chips": [
       "Breach"
@@ -160,7 +157,7 @@
      "also": [
       "The Verge AI"
      ],
-     "age": "10h",
+     "age": "11h",
      "tier": 2,
      "chips": [
       "Breach"
@@ -175,7 +172,7 @@
      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
      "source": "The Hacker News",
      "also": [],
-     "age": "13h",
+     "age": "14h",
      "tier": 0,
      "chips": [],
      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into…"
@@ -188,7 +185,7 @@
      "url": "https://www.ransomware.live/id/RHVubiBTb2x1dGlvbnNAQW9xaW4",
      "source": "Ransomware.live (India)",
      "also": [],
-     "age": "11h",
+     "age": "12h",
      "tier": 2,
      "chips": [
       "Ransomware"
@@ -203,7 +200,7 @@
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQmlTeE1KVlRmaWVJa1ZxTzh4aWE5MmpuYUtOMkJXNko0TFVvR3pnTF9kTE52SEt3WmVxY2x0eVNVSzhTMlhxTm40bGtWTWlMOVNIYkxja2s2VndRZTFFb0tRUTNMczh4S3FkdXRyd1VnSEtzVHVRVWdGeUdLTDVDbTFERFVSVjRuNmNORmQ5Q292NUhqVnhoc1I2VjNzclRnSTgwTldxek1sUEFiTWZiZ1BCUV9qTXE4SzBrc0Jid1ZZYi1lclpj?oc=5",
      "source": "Ransomware watch",
      "also": [],
-     "age": "16h",
+     "age": "17h",
      "tier": 2,
      "chips": [
       "Ransomware",
@@ -219,7 +216,7 @@
      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
      "source": "CISA Alerts (KEV)",
      "also": [],
-     "age": "16h",
+     "age": "18h",
      "tier": 0,
      "chips": [],
      "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber…"
@@ -232,7 +229,7 @@
      "url": "https://isc.sans.edu/diary/rss/33556",
      "source": "SANS ISC",
      "also": [],
-     "age": "31h",
+     "age": "33h",
      "tier": 2,
      "chips": [
       "Supply chain"
@@ -247,7 +244,7 @@
      "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
      "source": "PortSwigger Research",
      "also": [],
-     "age": "13h",
+     "age": "14h",
      "tier": 0,
      "chips": [],
      "summary": "They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried to hack me back! While reviewing discover"
@@ -273,7 +270,7 @@
      "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks",
      "source": "Unit 42",
      "also": [],
-     "age": "6h",
+     "age": "8h",
      "tier": 3,
      "chips": [
       "Threat actor"
@@ -288,7 +285,7 @@
      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
      "source": "GitHub Security Blog",
      "also": [],
-     "age": "12h",
+     "age": "14h",
      "tier": 0,
      "chips": [],
      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead."
@@ -301,7 +298,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQenlad3lkYzhQMW1CUWh5WXNJVVJSSzgtUldLQ0E4UF9SMHJKUXNXbU9IN0hNVy1xY3FfTjhvQk9ydTR5VnRucnlFUzEwVTJhNVFZR1VzRGg5WWtiZkZHemxkSGpEeWdpQkxQc2FCajFXckVMbGlBYm9MV0wtOWktLXJsOWVDSGdhRkMwajQ2N2lMRzdyMUxOQlVkNmRYM3NxZ2RXS0FyZFFaVUdSOU55WXFfN29kcDh1QUt0R3U4OE1RTDdXRjd5SUlOZHFmX3pGcGs40gHYAUFVX3lxTE9rR3BEajg5aGJNaWJvLUpfMlltOUN4Nk5xLVJPOFVNOG1aSnpnSHk3ZW9iVEd6WU1VVmhCV1RhRG9hNUJqM0dGQlVEcXlzcW1ZU1NvRnJSSTZlQlBoT3Riai1qa19Bckd4NDBFREVSdkptcFljV0ZackFVeDFZeHhRS3lrdm4wbDlhT3A3MlZ6TlM5MmYyMndBTDVZNTdXWm43QWd2OXkwNmVfeUJoX0RmSGNyeWZ0TEVjRzF6Wm5sblJoT2tnVFpCX2E1ZGZJeVRNaktkdU5hdw?oc=5",
      "source": "DPDP & data protection",
      "also": [],
-     "age": "36h",
+     "age": "37h",
      "tier": 3,
      "chips": [
       "India"
@@ -316,7 +313,7 @@
      "url": "https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what",
      "source": "EFF",
      "also": [],
-     "age": "10h",
+     "age": "11h",
      "tier": 0,
      "chips": [],
      "summary": "Automated license plate readers (ALPRs) are quietly turning public roads into surveillance checkpoints. Every passing car gets photographed, logged, and stored in order to build a record of where the driving public goes and when. You've…"
@@ -333,7 +330,7 @@
      "also": [
       "BleepingComputer"
      ],
-     "age": "12h",
+     "age": "14h",
      "tier": 2,
      "chips": [
       "Breach"
@@ -348,7 +345,7 @@
      "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
      "source": "Dark Reading",
      "also": [],
-     "age": "13h",
+     "age": "14h",
      "tier": 2,
      "chips": [
       "Supply chain",
@@ -364,7 +361,7 @@
      "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks",
      "source": "SecurityWeek",
      "also": [],
-     "age": "10h",
+     "age": "11h",
      "tier": 1,
      "chips": [
       "Critical"
@@ -379,7 +376,7 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkJJN1NMMWlpQ0tlaUZuNEtoenJYV24wcjl0cWpmQVc3RmtTeFpSV0F4YVBHRm00empObFhBLTBZcy1aZmtjNlNiVUF2aWNwaWRVWTEtLWVCQ3JwSENjbFlxUzJ6TEtxXy1DdVAtdG5oNENFNUdGUXZ2X2xDQ215djV3OEZlMkI0Mmc?oc=5",
      "source": "Ransomware watch",
      "also": [],
-     "age": "21h",
+     "age": "23h",
      "tier": 2,
      "chips": [
       "Ransomware",
@@ -395,7 +392,7 @@
      "url": "https://www.ransomware.live/id/UmVhbCBUaW1lIERhdGEgU2VydmljZXNAdGhlZ2VudGxlbWVu",
      "source": "Ransomware.live (India)",
      "also": [],
-     "age": "20h",
+     "age": "21h",
      "tier": 2,
      "chips": [
       "Ransomware"
@@ -410,7 +407,7 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUNDeHpySUJHVkNzM3huaFJVSk96R1k5NGtCQWlzRjJRSlJzdWRxeENUTlJNdDFuNXg0U2RRbF9lVWRRamJBMUdDbGlkajlpVThMbVV3RnpkVlpuQ1k5ZXJtS1NmSzVGdVF5RHFyeUM0aFBnVldMM2RCTUhQcmMybWctQ1MwbDRjdTBTbW9Gc3JGaFQxcU04d2pGbjg0eTBHaVVUVWg4Z0o0U1NaVnc40gG8AUFVX3lxTFAtdXAyZmduZlZWSE9jWU1fMTZtM3Q0ZzRRWnRPQmtqWkFnZ3FlN0RfSGgtWlBCWmdMUzlKUXVWc0p3OU5NM1VaZkNwcTd2QWlKaDdaQno1YzY3em43cnkzOENzZ19NWldaNEd5a2c2TXhZd0RmR3dpaDh4R1UycXBWWTFGY3BpcjZkZWhGeFRBbGVPcHNaMnNBRTk4M3VWVWowUV9YS1pGMElmOUVaeFZYTkFocV9PZ0NiVW5y?oc=5",
      "source": "Ransomware watch",
      "also": [],
-     "age": "19h",
+     "age": "20h",
      "tier": 2,
      "chips": [
       "Ransomware"
@@ -425,7 +422,7 @@
      "url": "https://isc.sans.edu/diary/rss/33544",
      "source": "SANS ISC",
      "also": [],
-     "age": "43h",
+     "age": "44h",
      "tier": 0,
      "chips": [],
      "summary": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here."
@@ -438,7 +435,7 @@
      "url": "https://isc.sans.edu/diary/rss/33542",
      "source": "SANS ISC",
      "also": [],
-     "age": "43h",
+     "age": "44h",
      "tier": 0,
      "chips": [],
      "summary": "YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes."
@@ -451,7 +448,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQVg2QS00ZmNXbmtpRHFiTmllTkVFQjc5d1lHU1Vmc2FXdktXTkcxM2ZJeC1Bd2p1R1FBalFTTVdnOE1oYi1mUzZOZnBCWWd0WEYtY1NQQ1NnNkxSQUtSQ0RlcGZ1bVFwcjduQldJZWVYWUZudjZkaUlYaTRVY1oxRTFYcVhBSnVERFRXZkZNVmlra1JRTGFzZ2FsUkxzbWpEMjlCcDVFeTVSSmtZSDhsZTcwZEUwODdNVm9nY1BFRHQ3emV3bGlaUE9MbXZPNThTTVHSAdcBQVVfeXFMUFBlSHZJYU9RRDZsN043TXJUWjN5NXBuQmVhVW9mLWFSSEEyT0dyOWw5M1BCWktFa2syRzJ3d25BcFA1blpKLVFGeVJENE5EeTE4OTAxTTZCS3dkUkk1b1pwYmhtQnlDZHZIM0VCYXFvVmFzSW03Z1c3eWNFZFVhcmNoWkRabTR0RXhkSG90ZFpRUUVjalJNMVhnRG1uamJNLUxYYnJCN3M3VmRYU1J3ZDFsWkROYzk4UmljX0lfZ3Y0LVhzR1g0aWNURHJfWHZQQmlXWGM2RDg?oc=5",
      "source": "DPDP & data protection",
      "also": [],
-     "age": "15h",
+     "age": "16h",
      "tier": 0,
      "chips": [],
      "summary": "Lending to medium enterprises rose 30.1 per cent, while credit to micro and small enterprises grew 21.3 per cent; overall non-food bank credit expanded 19.3…"
@@ -464,7 +461,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWw3dUxOcUs0OEJYdVJKQm1VZ2xvRFQwWmdSVTJLR1c0RzZmNGU1QWdFU3ltMnd1QjlVLUNOeWd2eHh0VWxOeVpQYjVwbnJSNXhHXzc2YWY5SE9iRS03a3dwWHJoNXhZdGRJbnRKX1lZNXBDUzJ6aWh4NGxqSFhGMWZ1cDRON3JWNWxJM2tlNGNoSUtNZENnajhCUUQwNWhiMjNzVjZTSlAwRjNXSE9SMUh6ZzhITnNQaWNJdEhJUVpIUzlHUlZDYXc1dVJXdmEzR0ZJ0gHYAUFVX3lxTE8ycE5VbXRsN2UxYXd6SWxDa3k2b2VLQnd5WFRZa19TeWNNcGNTaXJ1SGlod09GZVd1VjFqWEljMzlSOTYwTER5WkRMUE1ocU0za1p2MDgwdzJvQTlYdFlLYk9XNjZjRzJGRXl2OFhMZmZFNl90Sm9MZkRBbWVsZ1hLTFp5SlhNeTM1OXF0U2paTGdFaGJzNFI0azN3TXZ2dTk5YnFidkN4NjZETWc0cFMzRHBKZ2ZfQlN5Ukg1WGZSX3FDb3Y5bmk3dlM2NEdsQm95eVhCbGF2eQ?oc=5",
      "source": "DPDP & data protection",
      "also": [],
-     "age": "15h",
+     "age": "16h",
      "tier": 0,
      "chips": [],
      "summary": "The Supreme Court also asked the RBI to consider additional safeguards, including the identification of suspicious transactions and velocity checks, in its…"
@@ -501,7 +498,7 @@
      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
      "source": "Ars Technica AI",
      "also": [],
-     "age": "6h",
+     "age": "8h",
      "tier": 2,
      "chips": [
       "Supply chain"
@@ -516,10 +513,10 @@
      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
      "source": "The Verge AI",
      "also": [
-      "TechCrunch AI",
-      "ET Startups"
+      "ET Startups",
+      "TechCrunch AI"
      ],
-     "age": "13h",
+     "age": "14h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -536,7 +533,7 @@
      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
      "source": "The Verge AI",
      "also": [],
-     "age": "5h",
+     "age": "7h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -551,7 +548,7 @@
      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
      "source": "TechCrunch AI",
      "also": [],
-     "age": "7h",
+     "age": "8h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -566,7 +563,7 @@
      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
      "source": "TechCrunch AI",
      "also": [],
-     "age": "8h",
+     "age": "10h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -581,7 +578,7 @@
      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
      "source": "The Verge AI",
      "also": [],
-     "age": "9h",
+     "age": "10h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -596,7 +593,7 @@
      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
      "source": "Ars Technica AI",
      "also": [],
-     "age": "11h",
+     "age": "12h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -611,7 +608,7 @@
      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
      "source": "TechCrunch AI",
      "also": [],
-     "age": "12h",
+     "age": "14h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -630,26 +627,11 @@
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries",
-     "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/136285999",
-     "source": "ETCISO",
-     "also": [],
-     "age": "2h",
-     "tier": 2,
-     "chips": [
-      "Breach"
-     ],
-     "summary": "Buda, a cryptocurrency exchange, has fallen victim to a significant cyberattack that compromised the personal information of approximately 190,000 users through unauthorized access to a third-party accounting platform. While no customer…"
-    },
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 1,
      "title": "Know the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
      "source": "CERT-In watch",
      "also": [],
-     "age": "18h",
+     "age": "19h",
      "tier": 2,
      "chips": [
       "Ransomware",
@@ -668,7 +650,7 @@
       "Reuters",
       "CNBC"
      ],
-     "age": "6h",
+     "age": "7h",
      "tier": 3,
      "chips": [
       "National"
@@ -685,15 +667,13 @@
      "also": [
       "WSJ Markets"
      ],
-     "age": "2h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "National"
      ],
      "summary": "Anthropic's shares fell about 2 per cent in extended trading on Monday."
-    }
-   ],
-   "more": [
+    },
     {
      "group": "india",
      "sub": "",
@@ -702,11 +682,13 @@
      "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/krx-disclosure-platform-infected-with-malicious-code-personal-info-leaked/136286005",
      "source": "ETCISO",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 0,
      "chips": [],
-     "summary": "The Korea Exchange has reported a serious breach involving malicious code on its disclosure platform, resulting in the exposure of personal details for 138…"
-    },
+     "summary": "The Korea Exchange has reported a serious breach involving malicious code on its disclosure platform, resulting in the exposure of personal details for 138 individuals, including names and company phone numbers. Identified around November…"
+    }
+   ],
+   "more": [
     {
      "group": "india",
      "sub": "",
@@ -715,7 +697,7 @@
      "url": "https://ciso.economictimes.indiatimes.com/news/identity-access-management/how-businesses-can-secure-digital-commerce-during-peak-shopping-seasons/136311344",
      "source": "ETCISO",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 0,
      "chips": [],
      "summary": "During bustling shopping periods, the growth of online transactions poses escalating security threats for e-commerce companies. With heightened activity…"
@@ -728,7 +710,7 @@
      "url": "https://www.medianama.com/2026/11/223-delhi-hc-bajaj-finance-aadhaar-facial-recognition-kyc",
      "source": "MediaNama",
      "also": [],
-     "age": "15h",
+     "age": "16h",
      "tier": 3,
      "chips": [
       "India"
@@ -745,7 +727,7 @@
      "also": [
       "Mint Technology"
      ],
-     "age": "5h",
+     "age": "6h",
      "tier": 3,
      "chips": [
       "National"
@@ -760,7 +742,7 @@
      "url": "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece",
      "source": "The Hindu",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "National"
@@ -775,12 +757,29 @@
      "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
      "source": "The Hindu",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "National"
      ],
      "summary": "Lok Sabha is expected to vote on the 132nd Constitution Amendment Bill at 4 p.m. on Tuesday (December 1, 2026), after 14 hours were allotted for a discussion…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Rajnath Singh asks DRDO to accelerate R&D in AI, quantum computing, and hypersonic technologies",
+     "url": "https://www.thehindu.com/news/national/rajnath-singh-asks-drdo-to-accelerate-rd-in-ai-quantum-computing-and-hypersonic-technologies/article71761549.ece",
+     "source": "The Hindu",
+     "also": [
+      "India defence watch"
+     ],
+     "age": "12h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Referring to the Russia-Ukraine conflict, Defence Minister highlights the transformative role of drones in modern warfare, particularly in offensive and…"
     }
    ]
   },
@@ -801,7 +800,7 @@
      "url": "https://www.livemint.com/technology/anthropic-says-it-found-a-theoretical-way-to-crack-encryption-that-protects-the-internet-11796084729295.html",
      "source": "Mint Technology",
      "also": [],
-     "age": "4h",
+     "age": "5h",
      "tier": 3,
      "chips": [
       "Frontier AI"
@@ -816,7 +815,7 @@
      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
      "source": "TechCrunch",
      "also": [],
-     "age": "11h",
+     "age": "12h",
      "tier": 2,
      "chips": [
       "Breach"
@@ -831,7 +830,7 @@
      "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
      "source": "The Register",
      "also": [],
-     "age": "14h",
+     "age": "15h",
      "tier": 2,
      "chips": [
       "Supply chain"
@@ -846,7 +845,7 @@
      "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix",
      "source": "Semiconductor Engineering",
      "also": [],
-     "age": "7h",
+     "age": "8h",
      "tier": 0,
      "chips": [],
      "summary": "Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mismatch between GPU compute throughput and…"
@@ -859,7 +858,7 @@
      "url": "https://www.tomshardware.com/laptops/save-usd400-on-apple-macbook-air-13-with-m5-chip-high-end-config-offers-24-gb-of-unified-memory-and-1-tb-of-storage-for-usd1-399-99",
      "source": "Tom's Hardware",
      "also": [],
-     "age": "9h",
+     "age": "10h",
      "tier": 0,
      "chips": [],
      "summary": "Grab a high-end MacBook Air 13 config with the M5 chip, 24 GB of unified memory, and 1 TB of storage for $400 off."
@@ -874,7 +873,7 @@
      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online",
      "source": "TechCrunch",
      "also": [],
-     "age": "5h",
+     "age": "6h",
      "tier": 0,
      "chips": [],
      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage."
@@ -887,7 +886,7 @@
      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season",
      "source": "TechCrunch",
      "also": [],
-     "age": "6h",
+     "age": "7h",
      "tier": 0,
      "chips": [],
      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your…"
@@ -902,7 +901,7 @@
      "also": [
       "The Guardian"
      ],
-     "age": "13h",
+     "age": "14h",
      "tier": 0,
      "chips": [],
      "summary": ""
@@ -915,7 +914,7 @@
      "url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography",
      "source": "Semiconductor Engineering",
      "also": [],
-     "age": "7h",
+     "age": "8h",
      "tier": 0,
      "chips": [],
      "summary": "Researchers at the University of Hyogo‘s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV…"
@@ -928,7 +927,7 @@
      "url": "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control",
      "source": "Semiconductor Engineering",
      "also": [],
-     "age": "10h",
+     "age": "12h",
      "tier": 0,
      "chips": [],
      "summary": "Researchers at Korea Institute of Machinery and Materials (KIMM), Hanyang University, Sungkyunkwan University et al. published “Thickness-Programmable…"
@@ -941,7 +940,7 @@
      "url": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm",
      "source": "Semiconductor Engineering",
      "also": [],
-     "age": "11h",
+     "age": "12h",
      "tier": 0,
      "chips": [],
      "summary": "Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract…"
@@ -960,34 +959,36 @@
     {
      "group": "stocks",
      "sub": "Markets",
+     "n_sources": 2,
+     "title": "Indian shares to open muted after November rally; strong GDP growth supports sentiment",
+     "url": "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html",
+     "source": "Mint Markets",
+     "also": [
+      "Reuters"
+     ],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "GIFT Nifty futures were at 26,094 points as of 7:51 a.m. IST, indicating a muted start for the benchmark Nifty 50 index, which closed at 26,150.55 on Monday."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
      "n_sources": 1,
      "title": "Top stocks to watch today: HDFC Bank, Tata Group Cos, Tech Mahindra, Power Grid, NCC, Dr Reddy’s in focus on 1 December",
      "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-tata-group-cos-tech-mahindra-power-grid-ncc-dr-reddy-s-in-focus-on-1-december-11796090198753.html",
      "source": "Mint Markets",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets",
       "Stock move"
      ],
      "summary": "Indian markets may open subdued on Tuesday despite Monday’s strong rally, which lifted the Nifty 50 and Sensex to their biggest monthly gains in more than six years. Key company updates include Tata Sons exploring a listing, Power Grid…"
-    },
-    {
-     "group": "stocks",
-     "sub": "Markets",
-     "n_sources": 1,
-     "title": "NSE index option volumes hit 8-month high in November",
-     "url": "https://www.livemint.com/market/stock-market-news/nse-index-options-nifty-bank-nifty-options-volumes-fpi-foreign-portfolio-investors-short-covering-derivatives-11796062527007.html",
-     "source": "Mint Markets",
-     "also": [],
-     "age": "2h",
-     "tier": 3,
-     "chips": [
-      "Markets",
-      "Stock move"
-     ],
-     "summary": "Unprecedented FPI buying on cooling tech trade and falling oil prices fuel rally in Nifty options, lifting turnover to an eight-month high. Last week of CAS -based derivatives settlement underway."
     },
     {
      "group": "stocks",
@@ -999,7 +1000,7 @@
      "also": [
       "Reuters"
      ],
-     "age": "1h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1016,7 +1017,7 @@
      "also": [
       "Energy & Fed"
      ],
-     "age": "2h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1033,27 +1034,12 @@
      "also": [
       "IPO watch"
      ],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets"
      ],
      "summary": "The anchor book will open on December 3, ahead of the public issue, which will remain open until December 8. The IPO will comprise entirely a fresh issue of shares, without any offer-for-sale (OFS) component."
-    },
-    {
-     "group": "stocks",
-     "sub": "IPOs",
-     "n_sources": 1,
-     "title": "Tata Sons’ IPO push faces legal minefield, shareholder wall",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQWRBcVl1MkttZ3dZVnk0WGJHVm1HLUhLRHFiWXJ3WEN2dUU1d090VkdxNlJSZmNlcHh5S3ZuNmpudG1VZzA1U2d5RE5QYTZnb1M3aGJkd0J2UnhlZzdJNU1sR3RvNWdsbXZ3Mzc3MlhheTBsYzZXS2tJVG5aXzF4Ti1ab2JtbFlKOEhFUkJ5NmEycHNreTdxcUdzWWh0djYzQUk5WjZabk16bTZUcEw40gG2AUFVX3lxTE82aE1rTXdTVUFFRUROdzAzcWhQRDdJN2dLUUs2R3dIUXRkMWZUcTNqeExxOW1hRUZTQkdOWkN1cXNjdTM3SW1VZi13OHY0WXQxU3RRZ1pDZnVUNW93WEtIdWpFNDZfRUZhLTE0WDIyUk80MTJ6WXlOSzRBUjZuaUl5VmJuV1BaZ0hNbjdyb2pmclgtVXNRbm1Qb0U1QjRoa3NHUkFXQkVJT3pHZm9SYUh5cEFkWGVR?oc=5",
-     "source": "IPO watch",
-     "also": [],
-     "age": "1h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": ""
     }
    ],
    "more": [
@@ -1061,17 +1047,17 @@
      "group": "stocks",
      "sub": "Markets",
      "n_sources": 1,
-     "title": "Divis Lab, ICICI Bk, Oberoi Realty shares: Top 3 stocks to buy on 1 Dec; check expected returns, stop loss, target price",
-     "url": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html",
+     "title": "NSE index option volumes hit 8-month high in November",
+     "url": "https://www.livemint.com/market/stock-market-news/nse-index-options-nifty-bank-nifty-options-volumes-fpi-foreign-portfolio-investors-short-covering-derivatives-11796062527007.html",
      "source": "Mint Markets",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Markets",
       "Stock move"
      ],
-     "summary": "Sensex and Nifty may open flat to lower Tuesday amid mixed global cues, after posting their strongest monthly gains in over six years. Analysts recommend…"
+     "summary": "Unprecedented FPI buying on cooling tech trade and falling oil prices fuel rally in Nifty options, lifting turnover to an eight-month high. Last week of CAS…"
     },
     {
      "group": "stocks",
@@ -1083,7 +1069,7 @@
      "also": [
       "Business Standard Markets"
      ],
-     "age": "2h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Markets",
@@ -1094,19 +1080,18 @@
     {
      "group": "stocks",
      "sub": "Markets",
-     "n_sources": 2,
-     "title": "India Rebound Sets IPO Market on Course for Record December Rush",
-     "url": "https://www.livemint.com/market/india-rebound-sets-ipo-market-on-course-for-record-december-rush-11796088175875.html",
+     "n_sources": 1,
+     "title": "Divis Lab, ICICI Bk, Oberoi Realty shares: Top 3 stocks to buy on 1 Dec; check expected returns, stop loss, target price",
+     "url": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html",
      "source": "Mint Markets",
-     "also": [
-      "IPO watch"
-     ],
-     "age": "3h",
+     "also": [],
+     "age": "4h",
      "tier": 3,
      "chips": [
-      "Markets"
+      "Markets",
+      "Stock move"
      ],
-     "summary": "A rebound in Indian stocks is prompting companies and their bankers to accelerate initial public offerings, with a fresh wave of deals heading to the market in…"
+     "summary": "Sensex and Nifty may open flat to lower Tuesday amid mixed global cues, after posting their strongest monthly gains in over six years. Analysts recommend…"
     },
     {
      "group": "stocks",
@@ -1118,7 +1103,7 @@
      "also": [
       "IPO watch"
      ],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1133,27 +1118,12 @@
      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubber-ipo-opens-today-from-price-band-and-lot-size-to-key-dates-heres-all-you-need-to-know/articleshow/136311488.cms",
      "source": "ET IPOs",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets"
      ],
      "summary": "The IPO comprises a fresh issue of 57.62 lakh equity shares aggregating to Rs 99.10 crore and an offer for sale of 15.15 lakh shares worth Rs 26.06 crore. The…"
-    },
-    {
-     "group": "stocks",
-     "sub": "IPOs",
-     "n_sources": 1,
-     "title": "Separate trading exchange mechanism for pre-IPO stocks on the anvil: Sebi",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3YtNDBtRkxydWtoUlhaU0s3NHYtNGJlamdaZFRDSjZzVXNNb2Y1VWZmWENHOUhGNWNjZTRMUG96UkRITFJEMHpobS1scFpqdmpOOUh6ZnhVYzVrLWhKSGFiYWVNTzQ1TTlzYW9CcXFieDU1d3diRnVwQTNuNTRGcGJsLVluNVJ0UWdTX21iY254NzJzb0NRaHNFRk1PQTlrM1c0LWs3MXBEQ0pkSExFVlo3TnpkWm51SktyZnpYbzVUQXM20gHSAUFVX3lxTE1RX1o2REM1ZFNhb3lzRkx1bTRDX3pWdGhEYkd5N2RzSHdlMmdnXzFaU3F5UEtSQXk2MmJtMmFvZG51cUZIeTFMUkxEZHZMOHlyemtzV3U4RUI4azctQzJOT0VtdEIxX1RuNUt3SFdDeWNoSGJObW01dWhJbV9WYXNTLW5iWU5XRUxLcG9LQnZmUFBZdTBMN2pKN2p4REdpSWdvakxKZFJobDE2Y01NWnlVb0NTdkp2VTRQLWozcUxzM2R2UGdIMHZGQTBSd254Ri05dw?oc=5",
-     "source": "IPO watch",
-     "also": [],
-     "age": "2h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": ""
     }
    ]
   },
@@ -1171,7 +1141,7 @@
      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
      "source": "CNBC",
      "also": [],
-     "age": "2h",
+     "age": "3h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1186,7 +1156,7 @@
      "url": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
      "source": "WSJ Markets",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1201,7 +1171,7 @@
      "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
      "source": "OilPrice.com",
      "also": [],
-     "age": "3h",
+     "age": "5h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1216,7 +1186,7 @@
      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "also": [],
-     "age": "4h",
+     "age": "6h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1233,7 +1203,7 @@
      "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-call-for-ai-development-slowdown-cools-tech-rally-ae693806?mod=rss_markets_main",
      "source": "WSJ Markets",
      "also": [],
-     "age": "2h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Stock move"
@@ -1243,15 +1213,16 @@
     {
      "group": "economy",
      "sub": "",
-     "n_sources": 3,
+     "n_sources": 4,
      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
      "source": "CNBC",
      "also": [
       "ET Startups",
-      "The Verge AI"
+      "The Verge AI",
+      "Ars Technica"
      ],
-     "age": "12h",
+     "age": "14h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1266,7 +1237,7 @@
      "url": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
      "source": "CNBC",
      "also": [],
-     "age": "5h",
+     "age": "7h",
      "tier": 0,
      "chips": [],
      "summary": "China's artificial intelligence companies now have greater urgency to adhere to Beijing's self-sufficiency push."
@@ -1279,7 +1250,7 @@
      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
      "source": "CNBC",
      "also": [],
-     "age": "6h",
+     "age": "7h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1294,7 +1265,7 @@
      "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
      "source": "MarketWatch",
      "also": [],
-     "age": "6h",
+     "age": "7h",
      "tier": 3,
      "chips": [
       "Markets"
@@ -1309,7 +1280,7 @@
      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories",
      "source": "MarketWatch",
      "also": [],
-     "age": "10h",
+     "age": "12h",
      "tier": 3,
      "chips": [
       "Markets",
@@ -1335,7 +1306,7 @@
      "also": [
       "SpaceX watch"
      ],
-     "age": "9h",
+     "age": "10h",
      "tier": 3,
      "chips": [
       "Launch",
@@ -1346,16 +1317,15 @@
     {
      "group": "space",
      "sub": "",
-     "n_sources": 4,
+     "n_sources": 3,
      "title": "Indian Startup Astrobase Raises Rs 700 Crore To Build SpaceX-Style Reusable Rockets",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVBRQkNnc0hYemh2RF9Kb09xVk5pYzA4Z21HRWtyZnRTMVdDcXg2bXpxanVQN002Zl9TckVBUzJRX0t2NHE4d3IzVnBOeFhuWWtfSUxoYy03bVhRZlZ4cDhIRHRGbUNFdGFjZE5MU0dDUlF4eDhkbl9uV2ZtQThObW1CNHJTbjRvMmZhYWZFazVWWExIV2pIdU56WTVhZFpBYmxGQ3JmQzYyQnZP?oc=5",
      "source": "ISRO watch",
      "also": [
       "SpaceX watch",
-      "TechCrunch",
-      "Inc42"
+      "TechCrunch"
      ],
-     "age": "15h",
+     "age": "16h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1370,7 +1340,7 @@
      "url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
      "source": "Space.com",
      "also": [],
-     "age": "5h",
+     "age": "7h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1387,7 +1357,7 @@
      "also": [
       "NASA & Artemis watch"
      ],
-     "age": "12h",
+     "age": "13h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1406,7 +1376,7 @@
      "also": [
       "NASA & Artemis watch"
      ],
-     "age": "15h",
+     "age": "17h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1421,7 +1391,7 @@
      "url": "https://www.space.com/space-exploration/search-for-life/could-there-be-life-on-icy-moons-in-our-solar-system-like-europa",
      "source": "Space.com",
      "also": [],
-     "age": "8h",
+     "age": "10h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1436,7 +1406,7 @@
      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader-video",
      "source": "Space.com",
      "also": [],
-     "age": "12h",
+     "age": "14h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1451,7 +1421,7 @@
      "url": "https://www.space.com/astronomy/moon/iss-astronauts-watch-the-moon-melt-into-earth-space-photo-of-the-day-for-nov-30-2026",
      "source": "Space.com",
      "also": [],
-     "age": "13h",
+     "age": "15h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1466,7 +1436,7 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFFUZ0Z1MTNkMUxlNG03ck1iZkFlMFVYUGpNQjRJVEdldmxROHpSOTFFTEtvRjVIb29HU1JFSEdVS2tTT09ta3lFWWtMQTBubUxpcVdNMDJ6REtaTW1DSEhmNldHczREaV9aMUc2dGFTcHdEUlNzX2F3NmFzOGxaYWVWdXV3S2p2djNkMWRzdjNmTGFjN2hNY3F1NXpZZW1VVkdoMzQyeG9ieWJVcTZmZTkzUWpNUWgxWWFxNXZSOURaWG90V3V2akdB?oc=5",
      "source": "NASA & Artemis watch",
      "also": [],
-     "age": "8h",
+     "age": "9h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1483,7 +1453,7 @@
      "also": [
       "Al Jazeera"
      ],
-     "age": "30h",
+     "age": "31h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -1511,7 +1481,7 @@
      "also": [
       "Reuters"
      ],
-     "age": "2h",
+     "age": "3h",
      "tier": 0,
      "chips": [],
      "summary": "Estonia has closed all five border crossings with Russia, cutting off one of the few remaining land routes for Russians"
@@ -1526,7 +1496,7 @@
      "also": [
       "Reuters"
      ],
-     "age": "2h",
+     "age": "4h",
      "tier": 0,
      "chips": [],
      "summary": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler."
@@ -1539,7 +1509,7 @@
      "url": "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay",
      "source": "The War Zone",
      "also": [],
-     "age": "3h",
+     "age": "4h",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1554,7 +1524,7 @@
      "url": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines",
      "source": "Defense News",
      "also": [],
-     "age": "7h",
+     "age": "8h",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1571,7 +1541,7 @@
      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
      "source": "Al Jazeera",
      "also": [],
-     "age": "9h",
+     "age": "10h",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1590,7 +1560,7 @@
       "Al Jazeera",
       "Reuters"
      ],
-     "age": "4h",
+     "age": "5h",
      "tier": 0,
      "chips": [],
      "summary": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others."
@@ -1603,7 +1573,7 @@
      "url": "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks",
      "source": "Breaking Defense",
      "also": [],
-     "age": "12h",
+     "age": "14h",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1618,7 +1588,7 @@
      "url": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes",
      "source": "Defense News",
      "also": [],
-     "age": "12h",
+     "age": "13h",
      "tier": 2,
      "chips": [
       "Escalation"
@@ -1635,7 +1605,7 @@
      "also": [
       "Reuters"
      ],
-     "age": "11h",
+     "age": "12h",
      "tier": 0,
      "chips": [],
      "summary": "Nine nations met in Luxembourg on Monday and signed the founding charter for the world's first global defense bank."
@@ -1650,7 +1620,7 @@
   ],
   [
    "head",
-   "It's Tuesday, 01 December. I went through 1500 articles from 80 trusted sources, and kept what matters."
+   "It's Tuesday, 01 December. I went through 1484 articles from 80 trusted sources, and kept what matters."
   ],
   [
    "label",
@@ -1702,11 +1672,11 @@
   ],
   [
    "head",
-   "Indian shares to open muted after November rally; strong GDP growth supports sentiment."
+   "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries."
   ],
   [
    "body",
-   "GIFT Nifty futures were at 26,094 points as of 7:51 a.m. IST, indicating a muted start for the benchmark Nifty 50 index, which closed at 26,150.55 on Monday."
+   "Buda, a cryptocurrency exchange, has fallen victim to a significant cyberattack that compromised the personal information of approximately 190,000 users through unauthorized access to a third-party accounting platform."
   ],
   [
    "label",
@@ -1762,11 +1732,7 @@
   ],
   [
    "head",
-   "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries."
-  ],
-  [
-   "head",
-   "Also, Know the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe."
+   "Know the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe."
   ],
   [
    "body",
@@ -1774,11 +1740,19 @@
   ],
   [
    "head",
-   "And finally, North Korea's Kim Jong Un Leaves For China By Private Train To Meet Xi."
+   "Also, North Korea's Kim Jong Un Leaves For China By Private Train To Meet Xi."
   ],
   [
    "body",
    "North Korean leader Kim Jong Un was en route for Beijing on Tuesday."
+  ],
+  [
+   "head",
+   "And finally, Anthropic's AI Finds Flaws In Future-Proof Encryption. What It Means."
+  ],
+  [
+   "body",
+   "Anthropic's shares fell about 2 per cent in extended trading on Monday."
   ],
   [
    "label",
@@ -1806,11 +1780,15 @@
   ],
   [
    "head",
-   "Top stocks to watch today: HDFC Bank, Tata Group Cos, Tech Mahindra, Power Grid, NCC, Dr Reddy’s in focus on 1 December."
+   "Indian shares to open muted after November rally; strong GDP growth supports sentiment."
+  ],
+  [
+   "body",
+   "GIFT Nifty futures were at 26,094 points as of 7:51 a.m."
   ],
   [
    "head",
-   "Also, NSE index option volumes hit 8-month high in November."
+   "Also, Top stocks to watch today: HDFC Bank, Tata Group Cos, Tech Mahindra, Power Grid, NCC, Dr Reddy’s in focus on 1 December."
   ],
   [
    "head",
@@ -1903,9 +1881,9 @@
   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmJBcTRCalRJSmE5WG9iZVY2aGJsUjlYM2szdHc4Ny1TTnBZaWQwRkRkOUJVZFdwQVg4NGZkSGNpR2NlRTVQVE40d0s2SzF2Yi1EQU41bGJidkFKSk1MdEZPOXBrZ1Q0VnVpSUkyZ0xfQkZJWXVkYzV3VmwxbFQwb3pMU0RZbC1EWVVYWTR5dUZSVDMzZkhuTTRwVmlfdzhVZ1VFdVprbGRHWS0xV2Q5eThOZVlGN05xd2RLcGNHY25xNWcwY1hsUVJvRdIB0gFBVV95cUxObkxpOFVxeFRTZzlxeUNZTEI4Z2V5SVVDcjRmZWM2bkYxRnctMGFkcjRwMS1GU0VZWl9iUHJGM0xIVEt4Z0hJXy1aTzJZNEtCNDNWWHdHM1ZUVmNELUNCRWtHYXVQUVpRYnFzNTJxdVowOU85aWpaSFNRVDYtZm9EMFlzMjVHRVJSUTF5QzFJVGtNOW15OFVGbk5XUEtuLTJaR3VJdUVTTmhSVDlLb2pIRURDeHFMcGRVTDJaVTlvbURVdlF3YkVjMS1NLUV0UmRKTWc?oc=5",
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmJBcTRCalRJSmE5WG9iZVY2aGJsUjlYM2szdHc4Ny1TTnBZaWQwRkRkOUJVZFdwQVg4NGZkSGNpR2NlRTVQVE40d0s2SzF2Yi1EQU41bGJidkFKSk1MdEZPOXBrZ1Q0VnVpSUkyZ0xfQkZJWXVkYzV3VmwxbFQwb3pMU0RZbC1EWVVYWTR5dUZSVDMzZkhuTTRwVmlfdzhVZ1VFdVprbGRHWS0xV2Q5eThOZVlGN05xd2RLcGNHY25xNWcwY1hsUVJvRdIB0gFBVV95cUxObkxpOFVxeFRTZzlxeUNZTEI4Z2V5SVVDcjRmZWM2bkYxRnctMGFkcjRwMS1GU0VZWl9iUHJGM0xIVEt4Z0hJXy1aTzJZNEtCNDNWWHdHM1ZUVmNELUNCRWtHYXVQUVpRYnFzNTJxdVowOU85aWpaSFNRVDYtZm9EMFlzMjVHRVJSUTF5QzFJVGtNOW15OFVGbk5XUEtuLTJaR3VJdUVTTmhSVDlLb2pIRURDeHFMcGRVTDJaVTlvbURVdlF3YkVjMS1NLUV0UmRKTWc?oc=5",
-  "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html",
-  "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html",
-  "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html",
+  "https://ciso.economictimes.indiatimes.com/news/data-breaches/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/136285999",
+  "https://ciso.economictimes.indiatimes.com/news/data-breaches/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/136285999",
+  "https://ciso.economictimes.indiatimes.com/news/data-breaches/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/136285999",
   null,
   null,
   "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach",
@@ -1919,19 +1897,21 @@
   "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware",
   "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
   null,
-  "https://ciso.economictimes.indiatimes.com/news/data-breaches/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/136285999",
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
   "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5",
   "https://www.ndtv.com/world-news/north-korean-state-media-say-leader-kim-has-left-by-train-for-china-12398974",
   "https://www.ndtv.com/world-news/north-korean-state-media-say-leader-kim-has-left-by-train-for-china-12398974",
+  "https://www.ndtv.com/artificial-intelligence/anthropic-ai-finds-flaws-in-future-proof-encryption-what-it-means-12399330",
+  "https://www.ndtv.com/artificial-intelligence/anthropic-ai-finds-flaws-in-future-proof-encryption-what-it-means-12399330",
   null,
   "https://www.livemint.com/technology/anthropic-says-it-found-a-theoretical-way-to-crack-encryption-that-protects-the-internet-11796084729295.html",
   "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
   "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
   "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
   null,
+  "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html",
+  "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html",
   "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-tata-group-cos-tech-mahindra-power-grid-ncc-dr-reddy-s-in-focus-on-1-december-11796090198753.html",
-  "https://www.livemint.com/market/stock-market-news/nse-index-options-nifty-bank-nifty-options-volumes-fpi-foreign-portfolio-investors-short-covering-derivatives-11796062527007.html",
   "https://www.business-standard.com/markets/news/asian-stocks-pause-dollar-supported-as-ai-and-us-fed-risks-in-focus-126120100098_1.html",
   "https://www.business-standard.com/markets/news/asian-stocks-pause-dollar-supported-as-ai-and-us-fed-risks-in-focus-126120100098_1.html",
   null,
@@ -1952,7 +1932,7 @@
   "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay",
   null
  ],
- "script": "Hey boss, rise and shine. Here's your news for the day.\nIt's Tuesday, 01 December. I went through 1500 articles from 80 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nCISA Adds Two Known Exploited Vulnerabilities to Catalog.\nCISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.\nNumber two. Heads up, this one's imperative.\nActively exploited: TYPO3 CMS (CVE-2026-125160).\nNumber three. Heads up, this one's imperative.\nHackers exploit critical WordPress WP Rocket flaw to breach sites.\nHackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.\nNumber four.\nCan India turn Frontier AI into a national cybersecurity advantage?\nNumber five.\nIndian shares to open muted after November rally; strong GDP growth supports sentiment.\nGIFT Nifty futures were at 26,094 points as of 7:51 a.m. IST, indicating a muted start for the benchmark Nifty 50 index, which closed at 26,150.55 on Monday.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nTurnitin confirms student data exposed in education platform breach.\nAlso, German drugstore dm discloses Bazaarvoice customer data breach.\nNext, SAT Administrator College Board Breached in AI-Assisted Attack.\nThe attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases.\nAnd, Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle.\nAnd finally, Aoqin ransomware gang claims Dunn Solutions.\nNow, AI and AI security.\nChina’s new export rules may block US access to robotics hardware.\nUS companies like Tesla still depend heavily on China’s robotics supply chain.\nAlso, Apple’s improving Siri AI responses through licensing deals with several news publishers.\nNext up, India.\nCyberattack exposes personal data of 190,000 crypto exchange users in 3 countries.\nAlso, Know the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe.\nCERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files.\nAnd finally, North Korea's Kim Jong Un Leaves For China By Private Train To Meet Xi.\nNorth Korean leader Kim Jong Un was en route for Beijing on Tuesday.\nMoving on, tech and chips.\nAnthropic says it found a theoretical way to crack encryption that protects the internet.\nAlso, UK says cyberattack on welfare department was ‘AI-enabled’.\nAnd finally, Microsoft keeps Agent Framework offline after malware mess.\nCredential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access\nOver to Indian stocks, IPOs and startups.\nTop stocks to watch today: HDFC Bank, Tata Group Cos, Tech Mahindra, Power Grid, NCC, Dr Reddy’s in focus on 1 December.\nAlso, NSE index option volumes hit 8-month high in November.\nAnd finally, Asian stocks pause, dollar supported as AI and US Fed risks in focus.\nMSCI's broadest index of Asia-Pacific shares outside Japan added 0.4%. US S&P 500 futures ticked 0.1% higher\nTurning to global and US markets.\nNvidia names new compliance chief role reporting to Jensen Huang.\nAlso, Gold Slips on Stronger Dollar, Hawkish Fed Expectations.\nGold declined in Asian trade.\nAnd finally, Global Central Banks Hike Interest Rates Amid High Energy Prices.\nAnd now, space.\nSpaceX says it has 'no evidence' Iran used Starlink to attack US military bases.\nA new report claims that Iran has been using SpaceX's Starlink satellites to support attacks against U.S. troops.\nAlso, Indian Startup Astrobase Raises 700 Crore rupees To Build SpaceX-Style Reusable Rockets.\nAnd finally, Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live.\nNorthrop Grumman's robotic Cygnus XL freighter will arrive at the International Space Station early Tuesday morning (Dec.\nNow, world and defence.\nEstonia shuts its border with Russia.\nAlso, First Palestinian to face death penalty under new law.\nIsrael is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.\nAnd finally, YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay.\nAnd that's your news for the day, boss. The full stories are in the app. Go get 'em.",
+ "script": "Hey boss, rise and shine. Here's your news for the day.\nIt's Tuesday, 01 December. I went through 1484 articles from 80 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nCISA Adds Two Known Exploited Vulnerabilities to Catalog.\nCISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.\nNumber two. Heads up, this one's imperative.\nActively exploited: TYPO3 CMS (CVE-2026-125160).\nNumber three. Heads up, this one's imperative.\nHackers exploit critical WordPress WP Rocket flaw to breach sites.\nHackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.\nNumber four.\nCan India turn Frontier AI into a national cybersecurity advantage?\nNumber five.\nCyberattack exposes personal data of 190,000 crypto exchange users in 3 countries.\nBuda, a cryptocurrency exchange, has fallen victim to a significant cyberattack that compromised the personal information of approximately 190,000 users through unauthorized access to a third-party accounting platform.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nTurnitin confirms student data exposed in education platform breach.\nAlso, German drugstore dm discloses Bazaarvoice customer data breach.\nNext, SAT Administrator College Board Breached in AI-Assisted Attack.\nThe attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases.\nAnd, Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle.\nAnd finally, Aoqin ransomware gang claims Dunn Solutions.\nNow, AI and AI security.\nChina’s new export rules may block US access to robotics hardware.\nUS companies like Tesla still depend heavily on China’s robotics supply chain.\nAlso, Apple’s improving Siri AI responses through licensing deals with several news publishers.\nNext up, India.\nKnow the Gentlemen ransomware that steals data and demands ransom: How it works and how to stay safe.\nCERT-In has issued an advisory on The Gentlemen, a ransomware-as-a-service group that steals data before locking files.\nAlso, North Korea's Kim Jong Un Leaves For China By Private Train To Meet Xi.\nNorth Korean leader Kim Jong Un was en route for Beijing on Tuesday.\nAnd finally, Anthropic's AI Finds Flaws In Future-Proof Encryption. What It Means.\nAnthropic's shares fell about 2 per cent in extended trading on Monday.\nMoving on, tech and chips.\nAnthropic says it found a theoretical way to crack encryption that protects the internet.\nAlso, UK says cyberattack on welfare department was ‘AI-enabled’.\nAnd finally, Microsoft keeps Agent Framework offline after malware mess.\nCredential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access\nOver to Indian stocks, IPOs and startups.\nIndian shares to open muted after November rally; strong GDP growth supports sentiment.\nGIFT Nifty futures were at 26,094 points as of 7:51 a.m.\nAlso, Top stocks to watch today: HDFC Bank, Tata Group Cos, Tech Mahindra, Power Grid, NCC, Dr Reddy’s in focus on 1 December.\nAnd finally, Asian stocks pause, dollar supported as AI and US Fed risks in focus.\nMSCI's broadest index of Asia-Pacific shares outside Japan added 0.4%. US S&P 500 futures ticked 0.1% higher\nTurning to global and US markets.\nNvidia names new compliance chief role reporting to Jensen Huang.\nAlso, Gold Slips on Stronger Dollar, Hawkish Fed Expectations.\nGold declined in Asian trade.\nAnd finally, Global Central Banks Hike Interest Rates Amid High Energy Prices.\nAnd now, space.\nSpaceX says it has 'no evidence' Iran used Starlink to attack US military bases.\nA new report claims that Iran has been using SpaceX's Starlink satellites to support attacks against U.S. troops.\nAlso, Indian Startup Astrobase Raises 700 Crore rupees To Build SpaceX-Style Reusable Rockets.\nAnd finally, Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live.\nNorthrop Grumman's robotic Cygnus XL freighter will arrive at the International Space Station early Tuesday morning (Dec.\nNow, world and defence.\nEstonia shuts its border with Russia.\nAlso, First Palestinian to face death penalty under new law.\nIsrael is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.\nAnd finally, YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay.\nAnd that's your news for the day, boss. The full stories are in the app. Go get 'em.",
  "section_voice": {
   "cyber": [
    [
@@ -2242,21 +2222,6 @@
    [
     "label",
     "Number one.",
-    "https://ciso.economictimes.indiatimes.com/news/data-breaches/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/136285999"
-   ],
-   [
-    "head",
-    "Cyberattack exposes personal data of 190,000 crypto exchange users in 3 countries.",
-    "https://ciso.economictimes.indiatimes.com/news/data-breaches/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/136285999"
-   ],
-   [
-    "body",
-    "Buda, a cryptocurrency exchange, has fallen victim to a significant cyberattack that compromised the personal information of approximately 190,000 users through unauthorized access to a third-party accounting platform.",
-    "https://ciso.economictimes.indiatimes.com/news/data-breaches/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/136285999"
-   ],
-   [
-    "label",
-    "Number two.",
     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5"
    ],
    [
@@ -2271,7 +2236,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number two.",
     "https://www.ndtv.com/world-news/north-korean-state-media-say-leader-kim-has-left-by-train-for-china-12398974"
    ],
    [
@@ -2286,7 +2251,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number three.",
     "https://www.ndtv.com/artificial-intelligence/anthropic-ai-finds-flaws-in-future-proof-encryption-what-it-means-12399330"
    ],
    [
@@ -2298,6 +2263,16 @@
     "body",
     "Anthropic's shares fell about 2 per cent in extended trading on Monday.",
     "https://www.ndtv.com/artificial-intelligence/anthropic-ai-finds-flaws-in-future-proof-encryption-what-it-means-12399330"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/krx-disclosure-platform-infected-with-malicious-code-personal-info-leaked/136286005"
+   ],
+   [
+    "head",
+    "KRX disclosure platform infected with malicious code, personal info leaked.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/krx-disclosure-platform-infected-with-malicious-code-personal-info-leaked/136286005"
    ],
    [
     "close",
@@ -2395,17 +2370,32 @@
   "stocks": [
    [
     "warm",
-    "Here's Indian stocks, IPOs and startups, boss. Six stories, in brief.",
+    "Here's Indian stocks, IPOs and startups, boss. Five stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with markets.",
-    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-tata-group-cos-tech-mahindra-power-grid-ncc-dr-reddy-s-in-focus-on-1-december-11796090198753.html"
+    "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html"
    ],
    [
     "label",
     "Number one.",
+    "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html"
+   ],
+   [
+    "head",
+    "Indian shares to open muted after November rally; strong GDP growth supports sentiment.",
+    "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html"
+   ],
+   [
+    "body",
+    "GIFT Nifty futures were at 26,094 points as of 7:51 a.m. IST, indicating a muted start for the benchmark Nifty 50 index, which closed at 26,150.55 on Monday.",
+    "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html"
+   ],
+   [
+    "label",
+    "Number two.",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-tata-group-cos-tech-mahindra-power-grid-ncc-dr-reddy-s-in-focus-on-1-december-11796090198753.html"
    ],
    [
@@ -2417,21 +2407,6 @@
     "body",
     "Indian markets may open subdued on Tuesday despite Monday’s strong rally, which lifted the Nifty 50 and Sensex to their biggest monthly gains in more than six years.",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-tata-group-cos-tech-mahindra-power-grid-ncc-dr-reddy-s-in-focus-on-1-december-11796090198753.html"
-   ],
-   [
-    "label",
-    "Number two.",
-    "https://www.livemint.com/market/stock-market-news/nse-index-options-nifty-bank-nifty-options-volumes-fpi-foreign-portfolio-investors-short-covering-derivatives-11796062527007.html"
-   ],
-   [
-    "head",
-    "NSE index option volumes hit 8-month high in November.",
-    "https://www.livemint.com/market/stock-market-news/nse-index-options-nifty-bank-nifty-options-volumes-fpi-foreign-portfolio-investors-short-covering-derivatives-11796062527007.html"
-   ],
-   [
-    "body",
-    "Unprecedented FPI buying on cooling tech trade and falling oil prices fuel rally in Nifty options, lifting turnover to an eight-month high. Last week of CAS -based derivatives settlement underway.",
-    "https://www.livemint.com/market/stock-market-news/nse-index-options-nifty-bank-nifty-options-volumes-fpi-foreign-portfolio-investors-short-covering-derivatives-11796062527007.html"
    ],
    [
     "label",
@@ -2482,16 +2457,6 @@
     "body",
     "The anchor book will open on December 3, ahead of the public issue, which will remain open until December 8.",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-price-band-announced-check-important-dates-other-details/articleshow/136311586.cms"
-   ],
-   [
-    "label",
-    "Number six.",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQWRBcVl1MkttZ3dZVnk0WGJHVm1HLUhLRHFiWXJ3WEN2dUU1d090VkdxNlJSZmNlcHh5S3ZuNmpudG1VZzA1U2d5RE5QYTZnb1M3aGJkd0J2UnhlZzdJNU1sR3RvNWdsbXZ3Mzc3MlhheTBsYzZXS2tJVG5aXzF4Ti1ab2JtbFlKOEhFUkJ5NmEycHNreTdxcUdzWWh0djYzQUk5WjZabk16bTZUcEw40gG2AUFVX3lxTE82aE1rTXdTVUFFRUROdzAzcWhQRDdJN2dLUUs2R3dIUXRkMWZUcTNqeExxOW1hRUZTQkdOWkN1cXNjdTM3SW1VZi13OHY0WXQxU3RRZ1pDZnVUNW93WEtIdWpFNDZfRUZhLTE0WDIyUk80MTJ6WXlOSzRBUjZuaUl5VmJuV1BaZ0hNbjdyb2pmclgtVXNRbm1Qb0U1QjRoa3NHUkFXQkVJT3pHZm9SYUh5cEFkWGVR?oc=5"
-   ],
-   [
-    "head",
-    "Tata Sons’ IPO push faces legal minefield, shareholder wall.",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQWRBcVl1MkttZ3dZVnk0WGJHVm1HLUhLRHFiWXJ3WEN2dUU1d090VkdxNlJSZmNlcHh5S3ZuNmpudG1VZzA1U2d5RE5QYTZnb1M3aGJkd0J2UnhlZzdJNU1sR3RvNWdsbXZ3Mzc3MlhheTBsYzZXS2tJVG5aXzF4Ti1ab2JtbFlKOEhFUkJ5NmEycHNreTdxcUdzWWh0djYzQUk5WjZabk16bTZUcEw40gG2AUFVX3lxTE82aE1rTXdTVUFFRUROdzAzcWhQRDdJN2dLUUs2R3dIUXRkMWZUcTNqeExxOW1hRUZTQkdOWkN1cXNjdTM3SW1VZi13OHY0WXQxU3RRZ1pDZnVUNW93WEtIdWpFNDZfRUZhLTE0WDIyUk80MTJ6WXlOSzRBUjZuaUl5VmJuV1BaZ0hNbjdyb2pmclgtVXNRbm1Qb0U1QjRoa3NHUkFXQkVJT3pHZm9SYUh5cEFkWGVR?oc=5"
    ],
    [
     "close",
@@ -2713,168 +2678,168 @@
  },
  "audio": {
   "file": "audio/2026-12-01.mp3",
-  "seconds": 318,
+  "seconds": 329,
   "voice": "en-US-AvaMultilingualNeural",
-  "hash": "7ac8491812e8",
+  "hash": "372fc5a879b3",
   "marks": [
    [
     0.0,
     null
    ],
    [
-    13.13,
+    13.15,
     "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
    ],
    [
-    28.73,
+    28.75,
     "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
    ],
    [
-    39.79,
+    39.82,
     "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites"
    ],
    [
-    61.82,
+    61.85,
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmJBcTRCalRJSmE5WG9iZVY2aGJsUjlYM2szdHc4Ny1TTnBZaWQwRkRkOUJVZFdwQVg4NGZkSGNpR2NlRTVQVE40d0s2SzF2Yi1EQU41bGJidkFKSk1MdEZPOXBrZ1Q0VnVpSUkyZ0xfQkZJWXVkYzV3VmwxbFQwb3pMU0RZbC1EWVVYWTR5dUZSVDMzZkhuTTRwVmlfdzhVZ1VFdVprbGRHWS0xV2Q5eThOZVlGN05xd2RLcGNHY25xNWcwY1hsUVJvRdIB0gFBVV95cUxObkxpOFVxeFRTZzlxeUNZTEI4Z2V5SVVDcjRmZWM2bkYxRnctMGFkcjRwMS1GU0VZWl9iUHJGM0xIVEt4Z0hJXy1aTzJZNEtCNDNWWHdHM1ZUVmNELUNCRWtHYXVQUVpRYnFzNTJxdVowOU85aWpaSFNRVDYtZm9EMFlzMjVHRVJSUTF5QzFJVGtNOW15OFVGbk5XUEtuLTJaR3VJdUVTTmhSVDlLb2pIRURDeHFMcGRVTDJaVTlvbURVdlF3YkVjMS1NLUV0UmRKTWc?oc=5"
    ],
    [
-    67.8,
-    "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html"
-   ],
-   [
-    89.98,
-    null
-   ],
-   [
-    97.15,
-    "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach"
-   ],
-   [
-    101.28,
-    "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach"
-   ],
-   [
-    105.86,
-    "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack"
-   ],
-   [
-    118.51,
-    "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
-   ],
-   [
-    125.23,
-    "https://www.ransomware.live/id/RHVubiBTb2x1dGlvbnNAQW9xaW4"
-   ],
-   [
-    129.1,
-    null
-   ],
-   [
-    131.66,
-    "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware"
-   ],
-   [
-    140.76,
-    "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
-   ],
-   [
-    146.62,
-    null
-   ],
-   [
-    148.49,
+    67.82,
     "https://ciso.economictimes.indiatimes.com/news/data-breaches/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/136285999"
    ],
    [
-    154.66,
+    89.71,
+    null
+   ],
+   [
+    96.89,
+    "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach"
+   ],
+   [
+    101.02,
+    "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach"
+   ],
+   [
+    105.6,
+    "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack"
+   ],
+   [
+    118.25,
+    "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+   ],
+   [
+    124.97,
+    "https://www.ransomware.live/id/RHVubiBTb2x1dGlvbnNAQW9xaW4"
+   ],
+   [
+    128.83,
+    null
+   ],
+   [
+    131.4,
+    "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware"
+   ],
+   [
+    140.5,
+    "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+   ],
+   [
+    146.35,
+    null
+   ],
+   [
+    148.22,
     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5"
    ],
    [
-    168.6,
+    161.64,
     "https://www.ndtv.com/world-news/north-korean-state-media-say-leader-kim-has-left-by-train-for-china-12398974"
    ],
    [
-    178.37,
+    171.41,
+    "https://www.ndtv.com/artificial-intelligence/anthropic-ai-finds-flaws-in-future-proof-encryption-what-it-means-12399330"
+   ],
+   [
+    181.27,
     null
    ],
    [
-    180.34,
+    183.24,
     "https://www.livemint.com/technology/anthropic-says-it-found-a-theoretical-way-to-crack-encryption-that-protects-the-internet-11796084729295.html"
    ],
    [
-    185.42,
+    188.33,
     "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled"
    ],
    [
-    190.25,
+    193.15,
     "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365"
    ],
    [
-    202.18,
+    205.08,
     null
    ],
    [
-    205.15,
+    208.06,
+    "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html"
+   ],
+   [
+    219.72,
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-tata-group-cos-tech-mahindra-power-grid-ncc-dr-reddy-s-in-focus-on-1-december-11796090198753.html"
    ],
    [
-    214.34,
-    "https://www.livemint.com/market/stock-market-news/nse-index-options-nifty-bank-nifty-options-volumes-fpi-foreign-portfolio-investors-short-covering-derivatives-11796062527007.html"
-   ],
-   [
-    218.52,
+    229.61,
     "https://www.business-standard.com/markets/news/asian-stocks-pause-dollar-supported-as-ai-and-us-fed-risks-in-focus-126120100098_1.html"
    ],
    [
-    235.34,
+    246.43,
     null
    ],
    [
-    237.79,
+    248.88,
     "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
    ],
    [
-    241.7,
+    252.79,
     "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main"
    ],
    [
-    248.98,
+    260.06,
     "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html"
    ],
    [
-    253.75,
+    264.84,
     null
    ],
    [
-    255.62,
+    266.71,
     "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases"
    ],
    [
-    267.31,
+    278.4,
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVBRQkNnc0hYemh2RF9Kb09xVk5pYzA4Z21HRWtyZnRTMVdDcXg2bXpxanVQN002Zl9TckVBUzJRX0t2NHE4d3IzVnBOeFhuWWtfSUxoYy03bVhRZlZ4cDhIRHRGbUNFdGFjZE5MU0dDUlF4eDhkbl9uV2ZtQThObW1CNHJTbjRvMmZhYWZFazVWWExIV2pIdU56WTVhZFpBYmxGQ3JmQzYyQnZP?oc=5"
    ],
    [
-    274.54,
+    285.62,
     "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss"
    ],
    [
-    290.47,
+    301.56,
     null
    ],
    [
-    292.34,
+    303.43,
     "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss"
    ],
    [
-    294.62,
+    305.71,
     "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss"
    ],
    [
-    305.28,
+    316.37,
     "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay"
    ],
    [
-    311.81,
+    322.9,
     null
    ]
   ]
@@ -2978,9 +2943,9 @@
   },
   "india": {
    "file": "audio/2026-12-01-india.mp3",
-   "seconds": 71,
+   "seconds": 56,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "3ee745be7b35",
+   "hash": "a76f6f0dbee4",
    "marks": [
     [
      0.0,
@@ -2988,22 +2953,22 @@
     ],
     [
      3.74,
-     "https://ciso.economictimes.indiatimes.com/news/data-breaches/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/136285999"
-    ],
-    [
-     25.63,
      "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUjZ2YVpVa0pRYVZESGRCTDBHM0NIeTE0S3hOXzFBS1BEZ2FhRmhqbF9IeVRQTnptZGtCeWg3ZDVaUG5xVkdzR3c4N2xNSlVnaTFiZlFsajV5NnR1V2pONzNINUlSWGpzMlE0RzlTTVlKSGhJSnpIbWRIQzkyUEZvOExmTkViUWJCa0VYaU05YnlEQnh2Rjl3dkxjQVpJaTM3SkJYSHJuN2Z0eUNkVHZCMmo5UFNqRnZvbXZXdVBEZ3JEc2ZQMmg1YkpQZUhfc1JscWFLZDV1UWtDczAwOXF6ZnVwdExGVDgxOENjQkJzcU81cE0?oc=5"
     ],
     [
-     45.55,
+     23.66,
      "https://www.ndtv.com/world-news/north-korean-state-media-say-leader-kim-has-left-by-train-for-china-12398974"
     ],
     [
-     56.45,
+     34.56,
      "https://www.ndtv.com/artificial-intelligence/anthropic-ai-finds-flaws-in-future-proof-encryption-what-it-means-12399330"
     ],
     [
-     67.56,
+     45.67,
+     "https://ciso.economictimes.indiatimes.com/news/data-breaches/krx-disclosure-platform-infected-with-malicious-code-personal-info-leaked/136286005"
+    ],
+    [
+     52.22,
      null
     ]
    ]
@@ -3046,40 +3011,36 @@
   },
   "stocks": {
    "file": "audio/2026-12-01-stocks.mp3",
-   "seconds": 107,
+   "seconds": 105,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "b6d6a3495f5b",
+   "hash": "fc339d5e3951",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.3,
+     5.66,
+     "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html"
+    ],
+    [
+     29.71,
      "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-tata-group-cos-tech-mahindra-power-grid-ncc-dr-reddy-s-in-focus-on-1-december-11796090198753.html"
     ],
     [
-     28.49,
-     "https://www.livemint.com/market/stock-market-news/nse-index-options-nifty-bank-nifty-options-volumes-fpi-foreign-portfolio-investors-short-covering-derivatives-11796062527007.html"
-    ],
-    [
-     46.78,
+     51.02,
      "https://www.business-standard.com/markets/news/asian-stocks-pause-dollar-supported-as-ai-and-us-fed-risks-in-focus-126120100098_1.html"
     ],
     [
-     64.44,
+     68.69,
      "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms"
     ],
     [
-     78.05,
+     82.3,
      "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-price-band-announced-check-important-dates-other-details/articleshow/136311586.cms"
     ],
     [
-     95.62,
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQWRBcVl1MkttZ3dZVnk0WGJHVm1HLUhLRHFiWXJ3WEN2dUU1d090VkdxNlJSZmNlcHh5S3ZuNmpudG1VZzA1U2d5RE5QYTZnb1M3aGJkd0J2UnhlZzdJNU1sR3RvNWdsbXZ3Mzc3MlhheTBsYzZXS2tJVG5aXzF4Ti1ab2JtbFlKOEhFUkJ5NmEycHNreTdxcUdzWWh0djYzQUk5WjZabk16bTZUcEw40gG2AUFVX3lxTE82aE1rTXdTVUFFRUROdzAzcWhQRDdJN2dLUUs2R3dIUXRkMWZUcTNqeExxOW1hRUZTQkdOWkN1cXNjdTM3SW1VZi13OHY0WXQxU3RRZ1pDZnVUNW93WEtIdWpFNDZfRUZhLTE0WDIyUk80MTJ6WXlOSzRBUjZuaUl5VmJuV1BaZ0hNbjdyb2pmclgtVXNRbm1Qb0U1QjRoa3NHUkFXQkVJT3pHZm9SYUh5cEFkWGVR?oc=5"
-    ],
-    [
-     101.71,
+     99.86,
      null
     ]
    ]

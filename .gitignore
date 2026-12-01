@@ -9,3 +9,4 @@ dist/
 site/data/
 site/audio/
 data/
+.claude/settings.local.json

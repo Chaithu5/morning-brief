@@ -205,8 +205,13 @@ def write_site(payload: dict, site_dir: Path | None = None) -> Path:
     site_dir = site_dir or SITE_DIR  # looked up at call time so tests can redirect it
     data = site_dir / "data"
     data.mkdir(parents=True, exist_ok=True)
+
+    date_str = payload['date']
+    if not re.match(r'^\d{4}-\d{2}-\d{2}$', date_str):
+        raise ValueError(f"Invalid date format: {date_str} (expected YYYY-MM-DD)")
+
     body = json.dumps(payload, ensure_ascii=False, indent=1)
-    (data / f"{payload['date']}.json").write_text(body)
+    (data / f"{date_str}.json").write_text(body)
     (data / "latest.json").write_text(body)
     # The files on disk are the truth: keep the newest KEEP_DAYS, drop the rest (and their voiceovers), rebuild the indexes.
     days = sorted((f.stem for f in data.glob("????-??-??.json")), reverse=True)

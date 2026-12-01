@@ -28,17 +28,7 @@ One GitHub Actions workflow (`.github/workflows/daily.yml`), every day of the ye
 - Sending is idempotent per day, so a re-run never sends twice.
 - State (the SQLite database and the published archive) lives on a separate `state` branch, never mixed with the code.
 
-## Security
-
-- Secrets (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`) exist only as GitHub Actions secrets or in a local `.env`, which is gitignored. Neither the repository nor the web app ever contains them.
-- Workflow permissions default to none and each job asks only for what it needs.
-- Every Action is pinned to a full commit SHA, and Dependabot keeps those pins up to date.
-- Only the send and alert jobs can see the Telegram secrets.
-- The web app is a single static file. Its only outside script is Telegram's official Mini App script, which loads only inside Telegram.
-- The app is published with a Content-Security-Policy that allows only its own scripts (by hash), its own files and that Telegram script. Story links are checked before they open.
-- Dependabot security alerts, secret scanning and push protection are on. See [SECURITY.md](SECURITY.md) to report an issue.
-
-Licensed under the [MIT License](LICENSE).
+Licensed under the [MIT License](LICENSE). To report a security issue, see [SECURITY.md](SECURITY.md).
 
 ## Run it locally
 

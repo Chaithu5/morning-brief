@@ -62,7 +62,13 @@
                 radial-gradient(50% 60% at 80% 10%, color-mix(in srgb, var(--glow) 14%, transparent), transparent 70%);
     animation: drift 14s ease-in-out infinite alternate;
   }
+  body.playing-glow::before { animation: drift 14s ease-in-out infinite alternate, glowpulse .9s ease-in-out infinite; }
   @keyframes drift { to { transform: translate3d(4%, 6%, 0) scale(1.08); } }
+  @keyframes glowpulse { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
+  .hero-l h1 { perspective: 400px; }
+  .hero-l h1 span { display: inline-block; opacity: 0; animation: charin .5s cubic-bezier(.16,1,.3,1) both; animation-delay: calc(min(var(--ci, 0), 24) * 18ms); transform-origin: 50% 100%; }
+  @keyframes charin { from { opacity: 0; transform: translateY(.4em) rotateX(-60deg); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .hero-l h1 span { animation: none; opacity: 1; } }
 
   #app { position: relative; z-index: 1; height: 100dvh; max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; }
   .top { padding: calc(10px + env(safe-area-inset-top)) 16px 0; display: flex; align-items: center; justify-content: space-between; }
@@ -72,7 +78,9 @@
   .stamp svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; flex: none; }
   .stamp.busy svg { animation: spin .9s linear infinite; }
   .stamp.newer { color: var(--new); font-weight: 700; }
+  .stamp.newer.pulse { animation: stamppulse .5s ease 3; }
   @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes stamppulse { 50% { transform: scale(1.08); } }
   .top .lhs { display: flex; align-items: center; gap: 9px; min-width: 0; } .top .rhs { display: flex; align-items: center; gap: 10px; }
   .logo { width: 24px; height: 24px; flex: none; } .tagline { display: none; font-size: 12px; color: var(--hint); margin-top: 1px; }
   .theme { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: none; color: var(--hint); cursor: pointer; display: grid; place-items: center; padding: 0; }
@@ -230,8 +238,12 @@
   /* progress + completion */
   .prog { height: 2px; } .prog b { display: block; height: 100%; width: 0; background: var(--glow); box-shadow: 0 0 10px var(--glow); transition: width .5s ease, background .6s; }
   .tabs button.done small { color: #34d399; opacity: 1; }
-  .caught { margin: 4px 4px 14px; padding: 10px 14px; border-radius: 12px; font-size: 13.5px; font-weight: 650; color: #34d399;
+  .caught { position: relative; margin: 4px 4px 14px; padding: 10px 14px; border-radius: 12px; font-size: 13.5px; font-weight: 650; color: #34d399;
     background: color-mix(in srgb, #34d399 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #34d399 40%, transparent); }
+  .caught.pop { animation: pop .38s cubic-bezier(.3,1.6,.5,1); }
+  .caught .confetti { position: absolute; left: 20px; top: 50%; width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px; border-radius: 50%;
+    background: var(--c); pointer-events: none; animation: confetti .6s ease-out forwards; }
+  @keyframes confetti { to { transform: rotate(var(--a)) translateX(28px) rotate(calc(-1 * var(--a))); opacity: 0; } }
   /* the day's mix: one segment per section, tap to jump */
   /* voice briefing player */
   .player { margin: 16px 4px 18px; padding: 14px; border-radius: 18px; border: 1px solid var(--line); background: var(--card);
@@ -241,7 +253,7 @@
   .player .play:active { transform: scale(.94); }
   .player .play svg { width: 24px; height: 24px; fill: currentColor; }
   .player .pinfo { min-width: 0; }
-  .player .pinfo b { display: block; font-size: 16px; line-height: 1.2; }
+  .player .pinfo b { display: block; font-size: 16px; line-height: 1.2; transition: opacity .18s; }
   .player .pinfo > span { display: block; margin-top: 3px; font-size: 12.5px; color: var(--hint); }
   .eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; margin-right: 7px; vertical-align: -1px; }
   .eq i { width: 3px; height: 30%; border-radius: 2px; background: #38bdf8; }
@@ -258,7 +270,7 @@
   .player .ctl { grid-column: 1 / -1; display: flex; justify-content: center; gap: 10px; }
   .player .ctl button { border: 1px solid var(--line); background: none; color: var(--fg); font: inherit; font-size: 13px; font-weight: 650; min-width: 64px; min-height: 40px; padding: 7px 14px; border-radius: 999px; cursor: pointer; }
   .player .ctl button:active { background: var(--line); }
-  @media (prefers-reduced-motion: reduce) { .player.on .eq i { animation: none; height: 70%; } }
+  @media (prefers-reduced-motion: reduce) { .player.on .eq i { animation: none; height: 70%; } .stamp.newer.pulse { animation: none; } body.playing-glow::before { animation: none; } }
   .mono { display: inline-grid; place-items: center; min-width: 18px; height: 16px; padding: 0 3px; margin-right: 7px; border-radius: 4px; vertical-align: 0;
     font-size: 8.5px; font-weight: 800; letter-spacing: .02em; line-height: 1; color: var(--rail, var(--hint)); background: color-mix(in srgb, var(--rail, var(--hint)) 18%, transparent); }
   .star { position: absolute; top: 3px; right: 3px; z-index: 3; width: 44px; height: 44px; border: 0; background: none; cursor: pointer; padding: 0;
@@ -829,6 +841,7 @@ window.__tgReady.then(() => {
       },
       stop() { playing = live = false; url = node = null; paint(); },
       tab() { paint(); },
+      titleFor(u) { const n = u ? nodeFor(u) : null; const t = n && n.querySelector(".title"); return t ? t.textContent : null; },
     };
   })();
 
@@ -841,7 +854,16 @@ window.__tgReady.then(() => {
 
     const box = el("div", "player");
     const play = el("button", "play"); play.type = "button"; play.setAttribute("aria-label", "Play today\u2019s briefing"); play.innerHTML = PLAY;
-    const head = el("div", "pinfo"); head.appendChild(el("b", null, viewingPast ? "Listen to this briefing" : "Listen to today\u2019s briefing"));
+    const head = el("div", "pinfo"); const heroTitle = el("b", null, viewingPast ? "Listen to this briefing" : "Listen to today\u2019s briefing"); head.appendChild(heroTitle);
+    const defaultTitle = heroTitle.textContent;
+    let heroUrl = null;
+    const setHeroTitle = (u) => {
+      if (u === heroUrl) return; heroUrl = u;
+      const next = (u && follow.titleFor(u)) || defaultTitle;
+      if (reduceMotion) { heroTitle.textContent = next; return; }
+      heroTitle.style.opacity = 0;
+      setTimeout(() => { heroTitle.textContent = next; heroTitle.style.opacity = 1; }, 180);
+    };
     const sub = el("span"); const eq = el("span", "eq"); for (let k = 0; k < 4; k++) eq.appendChild(el("i"));
     const subText = document.createTextNode(""); sub.appendChild(eq); sub.appendChild(subText); head.appendChild(sub);
     const scrub = el("div", "scrub"); const cur = el("span", null, "0:00"), tot = el("span", null, info ? mmss(info.seconds) : "");
@@ -853,7 +875,7 @@ window.__tgReady.then(() => {
     box.append(play, head, scrub, ctl); hero.appendChild(box);
 
     const setBar = (v, max) => { bar.value = v; bar.style.setProperty("--p", (max ? Math.min(100, (v / max) * 100) : 0) + "%"); };
-    const ui = (on) => { box.classList.toggle("on", on); play.innerHTML = on ? PAUSE : PLAY; play.setAttribute("aria-label", on ? "Pause briefing" : "Play today\u2019s briefing"); };
+    const ui = (on) => { box.classList.toggle("on", on); play.innerHTML = on ? PAUSE : PLAY; play.setAttribute("aria-label", on ? "Pause briefing" : "Play today\u2019s briefing"); document.body.classList.toggle("playing-glow", on); };
     const idle = () => { subText.nodeValue = (info ? Math.max(1, Math.round(info.seconds / 60)) + " min" : "A few minutes") + " \u00b7 AI voice \u00b7 top stories"; };
     idle();
 
@@ -880,8 +902,8 @@ window.__tgReady.then(() => {
         ? data.script_segments.map((s, k) => [s[1], data.script_urls[k]]) : [[script, null]]);
     };
     const say = () => {
-      if (!speaking || ci >= chunks.length) { if (ci >= chunks.length) { speaking = false; ci = 0; ui(false); setBar(0, 1); idle(); if (mine()) follow.stop(); } return; }
-      follow.set(chunks[ci].url);
+      if (!speaking || ci >= chunks.length) { if (ci >= chunks.length) { speaking = false; ci = 0; ui(false); setBar(0, 1); idle(); if (mine()) follow.stop(); setHeroTitle(null); } return; }
+      follow.set(chunks[ci].url); setHeroTitle(chunks[ci].url);
       const u = new SpeechSynthesisUtterance(chunks[ci].text); const v = deviceVoice(); if (v) { u.voice = v; u.lang = v.lang; }
       u.rate = speeds[si]; u.onend = () => { ci++; setBar(ci, chunks.length); say(); }; u.onerror = () => { if (speaking) { speaking = false; ui(false); } };
       speechSynthesis.speak(u);
@@ -896,10 +918,10 @@ window.__tgReady.then(() => {
       if (audio) return audio;
       audio = new Audio(); audio.preload = "metadata"; audio.src = info.file + "?v=" + (data.date || "");
       audio.addEventListener("loadedmetadata", () => { if (isFinite(audio.duration)) { bar.max = Math.round(audio.duration); tot.textContent = mmss(audio.duration); drawTicks(audio.duration); } });
-      audio.addEventListener("timeupdate", () => { cur.textContent = mmss(audio.currentTime); setBar(Math.round(audio.currentTime), Number(bar.max)); if (mine()) follow.set(urlAt(audio.currentTime)); });
+      audio.addEventListener("timeupdate", () => { cur.textContent = mmss(audio.currentTime); setBar(Math.round(audio.currentTime), Number(bar.max)); const u = urlAt(audio.currentTime); if (mine()) follow.set(u); setHeroTitle(u); });
       audio.addEventListener("play", () => { ui(true); subText.nodeValue = marks.length ? "Playing \u00b7 the page follows along" : "Playing\u2026"; lockScreen(audio, viewingPast ? "Briefing \u00b7 " + dayLabel(data.date) : "Today\u2019s briefing"); follow.state(true); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
       audio.addEventListener("pause", () => { ui(false); idle(); if (mine() && !audio.ended) { follow.state(false); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; } });
-      audio.addEventListener("ended", () => { if (mine()) follow.stop(); audio.currentTime = 0; ui(false); subText.nodeValue = "That\u2019s the briefing. The full stories are below."; });
+      audio.addEventListener("ended", () => { if (mine()) follow.stop(); audio.currentTime = 0; ui(false); subText.nodeValue = "That\u2019s the briefing. The full stories are below."; setHeroTitle(null); });
       audio.addEventListener("error", () => { ui(false); if (canSpeak) { toDevice(); } else { box.remove(); } });
       audio.playbackRate = speeds[si];
       return audio;
@@ -932,7 +954,7 @@ window.__tgReady.then(() => {
     let mode = info ? "audio" : "device", audio = null, chunks = null, ci = 0, speaking = false;
     const me = { pause() { if (audio && !audio.paused) audio.pause(); if (speaking) { speaking = false; speechSynthesis.cancel(); ui(false); } } };
     const mine = () => voiceOwner === me;
-    const ui = (on) => { btn.classList.toggle("on", on); btn.innerHTML = on ? PAUSE : PLAY; btn.setAttribute("aria-label", on ? "Pause " + title : "Listen to all " + n + " " + title + " stories in brief" + (info ? ", " + Math.max(1, Math.round(info.seconds / 60)) + " min" : "")); };
+    const ui = (on) => { btn.classList.toggle("on", on); btn.innerHTML = on ? PAUSE : PLAY; btn.setAttribute("aria-label", on ? "Pause " + title : "Listen to all " + n + " " + title + " stories in brief" + (info ? ", " + Math.max(1, Math.round(info.seconds / 60)) + " min" : "")); document.body.classList.toggle("playing-glow", on); };
     const say = () => {
       if (!speaking) return;
       if (ci >= chunks.length) { speaking = false; ci = 0; ui(false); if (mine()) follow.stop(); return; }
@@ -1090,7 +1112,14 @@ window.__tgReady.then(() => {
     ed.appendChild(el("b", null, viewingPast ? "Archive edition" : hr < 4 || hr >= 21 ? "Night edition" : hr < 12 ? "Morning edition" : hr < 17 ? "Afternoon edition" : "Evening edition"));
     edition.append(ed, el("span", null, parseDay(data.date).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "long" })));
     left.appendChild(edition);
-    left.appendChild(el("h1", null, viewingPast ? String(data.label).replace(/\s\d{4}$/, "") : greeting() + (data.owner ? ", " + data.owner : "")));
+    const h1text = viewingPast ? String(data.label).replace(/\s\d{4}$/, "") : greeting() + (data.owner ? ", " + data.owner : "");
+    const h1 = el("h1"); h1.setAttribute("aria-label", h1text);
+    Array.from(h1text).forEach((ch, ci) => {
+      const cs = el("span", null, ch === " " ? " " : ch);
+      cs.setAttribute("aria-hidden", "true"); cs.style.setProperty("--ci", ci);
+      h1.appendChild(cs);
+    });
+    left.appendChild(h1);
     const num = (n) => Number(n).toLocaleString("en-IN");
     left.appendChild(el("p", null, (viewingPast ? "What was sent on " + data.label + ". " : "") + num(data.stats.stories) + " stories \u00b7 " + (data.stats.minutes || Math.round(data.stats.stories / 2)) + " min read, filtered from " + num(data.stats.scanned) + " articles across " + data.stats.sources + " trusted sources."));
     const urgent = urgentItems().length;
@@ -1165,7 +1194,10 @@ window.__tgReady.then(() => {
       list = el("div", "more");
       sec.more.forEach((it, k) => list.appendChild(brief(it, sec.color, k)));
       btn = el("button", "morebtn reveal", ""); btn.type = "button"; btn.style.setProperty("--i", i++);
-      btn.addEventListener("click", () => { list.classList.toggle("open"); haptic(); label(); });
+      btn.addEventListener("click", () => {
+        const opening = list.classList.toggle("open"); haptic(); label();
+        if (opening) list.querySelectorAll(".reveal").forEach((n) => { n.classList.remove("reveal"); void n.offsetWidth; n.classList.add("reveal"); });
+      });
       p.appendChild(btn); p.appendChild(list);
     }
     const label = () => {
@@ -1197,6 +1229,17 @@ window.__tgReady.then(() => {
   const labelOf = (sec) => SHORT[sec.id] || sec.label;
 
   // ---- progress bar, section ticks, "caught up"
+  const CONFETTI_COLORS = ["#fbbf24", "#34d399", "#60a5fa", "#fb7185", "#818cf8"];
+  function celebrate(box) {
+    haptic();
+    if (reduceMotion) return;
+    box.classList.remove("pop"); void box.offsetWidth; box.classList.add("pop");
+    for (let k = 0; k < 8; k++) {
+      const p = el("i", "confetti"); p.style.setProperty("--a", (k / 8) * 360 + Math.random() * 20 + "deg");
+      p.style.setProperty("--c", CONFETTI_COLORS[k % CONFETTI_COLORS.length]);
+      box.appendChild(p); p.addEventListener("animationend", () => p.remove());
+    }
+  }
   function updateProgress() {
     const all = new Set(); let done = 0;
     secs.forEach((s, k) => {
@@ -1212,7 +1255,13 @@ window.__tgReady.then(() => {
     });
     all.forEach((u) => { if (readSet.has(u)) done++; });
     $("prog").style.width = (all.size ? Math.round((done / all.size) * 100) : 0) + "%";
-    const c = $("caught"); if (c && secs[0]) { const must = secs[0].items; c.hidden = !(must.length && must.every((x) => readSet.has(x.url))); c.textContent = all.size && done === all.size ? "\u2713 All caught up. See you tomorrow." : "\u2713 Must-reads done. The rest is optional."; }
+    const c = $("caught");
+    if (c && secs[0]) {
+      const must = secs[0].items, nowDone = !!(must.length && must.every((x) => readSet.has(x.url)));
+      if (nowDone && c.hidden) celebrate(c);
+      c.hidden = !nowDone;
+      c.textContent = all.size && done === all.size ? "\u2713 All caught up. See you tomorrow." : "\u2713 Must-reads done. The rest is optional.";
+    }
   }
   function refreshSaved() {
     const k = secs.findIndex((s) => s.id === "saved"); if (k < 0) return;
@@ -1274,14 +1323,16 @@ window.__tgReady.then(() => {
   // 4 hours (11:15, 15:15, 19:15, 23:15); when the app comes back to the foreground it checks quietly and offers newer stories.
   const REFRESH_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 11-2.34-5.66M20 4v5h-5"/></svg>';
   const stampOf = (d) => d.updated || d.generated;
-  let latestStamp = "", checking = false;
+  let latestStamp = "", checking = false, wasNewer = false;
   function paintStamps(newer) {
     [["stamp", viewingPast ? dayLabel(data.date) : "Updated " + stampOf(data)], ["stamp2", viewingPast ? "Briefing of " + dayLabel(data.date) : "Updated " + stampOf(data)]].forEach(([id, text]) => {
       const b = $(id); if (!b) return;
       b.innerHTML = REFRESH_ICON; b.appendChild(document.createTextNode(newer ? "New stories \u00b7 tap to load" : text));
       b.classList.toggle("newer", !!newer);
+      b.classList.toggle("pulse", !!newer && !wasNewer);
       b.setAttribute("aria-label", newer ? "Newer stories are ready. Load them" : viewingPast ? "Back to today\u2019s briefing" : text + ". Check for newer stories");
     });
+    wasNewer = !!newer;
   }
   const istNow = () => { const p = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date()).split(":"); return Number(p[0]) * 60 + Number(p[1]); };
   const REFRESHES = [11 * 60 + 15, 15 * 60 + 15, 19 * 60 + 15, 23 * 60 + 15];
@@ -1327,6 +1378,7 @@ window.__tgReady.then(() => {
       const p = buildPanel(s, i); pager.appendChild(p); panels.push(p);
     });
     active = -1; resetPager(); setActive(0, false); placeIndicator(0); reveal(0); updateProgress(); freshTabs(); watchSeen();
+    if (data.threat) document.documentElement.style.setProperty("--glow", { Severe: "#fb7185", Elevated: "#fbbf24" }[data.threat.level] || "#38bdf8");
     requestAnimationFrame(() => { resetPager(); placeIndicator(0); });
   }
 

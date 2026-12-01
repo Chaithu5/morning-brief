@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T14:26:48.926Z",
+        "reason": "timeline dot uses inset 0 0 0 2px as a border ring (semantic, not decorative glow); reviewed and confirmed as intentional design"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T14:32:03.846Z",
+        "reason": "Inter is the supporting UI face; Newsreader carries the editorial personality in headlines"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T14:32:04.287Z",
+        "reason": "Semantic section-color signal on body::before; kept and reduced in unslop pass (18/10% opacity, static, no drift)"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-01T14:32:04.715Z",
+        "reason": "card::before and row::before are section-color indicators clipped by overflow:hidden; sharp-corner issue doesn't apply"
+      }
+    ]
+  }
+}

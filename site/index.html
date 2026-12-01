@@ -67,9 +67,10 @@
   @keyframes drift { to { transform: translate3d(4%, 6%, 0) scale(1.08); } }
   @keyframes glowpulse { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
   .hero-l h1 { perspective: 400px; }
-  .hero-l h1 span { display: inline-block; opacity: 0; animation: charin .5s cubic-bezier(.16,1,.3,1) both; animation-delay: calc(min(var(--ci, 0), 24) * 18ms); transform-origin: 50% 100%; }
+  .hero-l h1 .word { display: inline-block; white-space: nowrap; }
+  .hero-l h1 .word span { display: inline-block; opacity: 0; animation: charin .5s cubic-bezier(.16,1,.3,1) both; animation-delay: calc(min(var(--ci, 0), 24) * 18ms); transform-origin: 50% 100%; }
   @keyframes charin { from { opacity: 0; transform: translateY(.4em) rotateX(-60deg); } to { opacity: 1; transform: none; } }
-  @media (prefers-reduced-motion: reduce) { .hero-l h1 span { animation: none; opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .hero-l h1 .word span { animation: none; opacity: 1; } }
 
   #app { position: relative; z-index: 1; height: 100dvh; max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; }
   .top { padding: calc(10px + env(safe-area-inset-top)) 16px 0; display: flex; align-items: center; justify-content: space-between; }
@@ -1136,10 +1137,12 @@ window.__tgReady.then(() => {
     left.appendChild(edition);
     const h1text = viewingPast ? String(data.label).replace(/\s\d{4}$/, "") : greeting() + (data.owner ? ", " + data.owner : "");
     const h1 = el("h1"); h1.setAttribute("aria-label", h1text);
-    Array.from(h1text).forEach((ch, ci) => {
-      const cs = el("span", null, ch === " " ? " " : ch);
-      cs.setAttribute("aria-hidden", "true"); cs.style.setProperty("--ci", ci);
-      h1.appendChild(cs);
+    let ci = 0;
+    h1text.split(" ").forEach((word, wi) => {
+      if (wi) h1.appendChild(document.createTextNode(" "));
+      const wrap = el("span", "word"); wrap.setAttribute("aria-hidden", "true");
+      Array.from(word).forEach((ch) => { const cs = el("span", null, ch); cs.style.setProperty("--ci", ci++); wrap.appendChild(cs); });
+      h1.appendChild(wrap);
     });
     left.appendChild(h1);
     const num = (n) => Number(n).toLocaleString("en-IN");

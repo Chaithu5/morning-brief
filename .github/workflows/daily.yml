@@ -1,11 +1,15 @@
 name: daily-briefing
 
-# 07:15 IST (01:45 UTC): the briefing. Then every 4 hours, 11:15/15:15/19:15/23:15 IST (05:45/09:45/13:45/17:45 UTC): a refresh,
-# which adds the best stories since the morning to the page and sends nothing. GitHub may start scheduled runs 5-30 min late; the send is idempotent per IST day.
+# Morning briefing: 07:15 IST (01:45 UTC), with backups at 07:45 and 08:15. GitHub sometimes drops a scheduled
+# tick entirely; staggered morning crons catch that. Send is once per IST day, so a later tick is a no-op if
+# an earlier one already delivered. Then every 4 hours (11:15/15:15/19:15/23:15 IST): a refresh that adds the
+# best stories since the morning to the page and sends nothing. Scheduled runs can also start 5-30 min late.
 on:
   schedule:
-    - cron: "45 1 * * *"
-    - cron: "45 5,9,13,17 * * *"
+    - cron: "45 1 * * *"          # 07:15 IST — primary briefing
+    - cron: "15 2 * * *"          # 07:45 IST — backup if 07:15 never started
+    - cron: "45 2 * * *"          # 08:15 IST — last morning chance
+    - cron: "45 5,9,13,17 * * *"  # 11:15 / 15:15 / 19:15 / 23:15 IST — refresh only
   workflow_dispatch:
     inputs:
       refresh:

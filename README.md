@@ -20,6 +20,7 @@ One GitHub Actions workflow (`.github/workflows/daily.yml`), every day of the ye
 | When (IST) | Cron (UTC)   | What happens                                                                |
 |------------|--------------|-----------------------------------------------------------------------------|
 | 07:15      | `45 1 * * *` | Fetch the feeds, build the briefing, publish the site, then send to Telegram |
+| 07:45, 08:15 | `15 2` / `45 2` | Same briefing path, as a backup if GitHub skipped the earlier tick. Send is once per day, so this is a no-op when 07:15 already delivered |
 | 11:15, 15:15, 19:15, 23:15 | `45 5,9,13,17 * * *` | Fetch the feeds, add the top new stories to today's page (no message) |
 
 - The workflow has four jobs: **build**, then **deploy** to GitHub Pages, then **send**, plus an **alert** if anything fails.

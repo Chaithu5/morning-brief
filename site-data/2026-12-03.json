@@ -1,0 +1,2993 @@
+{
+ "version": 1,
+ "owner": "Chaithu",
+ "date": "2026-12-03",
+ "label": "Thursday, 03 December 2026",
+ "generated": "04:54 IST",
+ "stats": {
+  "scanned": 2002,
+  "sources": 88,
+  "must_read": 5,
+  "stories": 45,
+  "minutes": 22
+ },
+ "threat": {
+  "level": "Elevated",
+  "text": "1 actively exploited flaw and 2 critical bugs",
+  "exploited": 1,
+  "critical": 2
+ },
+ "must_read": [
+  {
+   "group": "cyber",
+   "sub": "Threats",
+   "n_sources": 1,
+   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "7h",
+   "tier": 1,
+   "chips": [
+    "Critical",
+    "Patch day"
+   ],
+   "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs…",
+   "why": "Not known to be exploited yet, but flaws this severe usually are within days. Check your exposure before then."
+  },
+  {
+   "group": "cyber",
+   "sub": "Threats",
+   "n_sources": 1,
+   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "9h",
+   "tier": 1,
+   "chips": [
+    "Critical"
+   ],
+   "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K…",
+   "why": "Severe enough that exploits tend to follow quickly. Worth confirming whether it touches anything you run."
+  },
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "Actively exploited: Rejetto HTTP File Server (HFS) (CVE-2026-61500)",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+   "source": "CISA KEV catalog",
+   "also": [],
+   "age": "2d",
+   "tier": 1,
+   "chips": [
+    "Exploited",
+    "Critical"
+   ],
+   "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via…",
+   "why": "Attackers are using this right now. If you run Rejetto HTTP File Server (HFS), it is a patch-first item, ahead of anything merely critical."
+  },
+  {
+   "group": "tech",
+   "sub": "Tech",
+   "n_sources": 1,
+   "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+   "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients",
+   "source": "TechCrunch",
+   "also": [],
+   "age": "4h",
+   "tier": 2,
+   "chips": [
+    "Ransomware",
+    "Breach"
+   ],
+   "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+   "why": "Shows who the active gangs are hitting this week. Check whether a vendor or partner of yours is on the list."
+  },
+  {
+   "group": "india",
+   "sub": "",
+   "n_sources": 4,
+   "title": "Amazon to shut Kindle e-book store in India: What changes for readers and authors?",
+   "url": "https://www.medianama.com/2026/12/223-amazon-shut-kindle-e-book-store-india",
+   "source": "MediaNama",
+   "also": [
+    "The Hindu Tech",
+    "Inc42",
+    "TechCrunch"
+   ],
+   "age": "15h",
+   "tier": 3,
+   "chips": [
+    "India"
+   ],
+   "summary": "Amazon will also end Kindle Unlimited and Prime Reading, and discontinue UPI payments for e-books in India.",
+   "why": "Directly affects Indian organisations, and often the agencies that oversee them."
+  }
+ ],
+ "sections": [
+  {
+   "id": "cyber",
+   "label": "CYBERSECURITY",
+   "color": "#fb7185",
+   "subs": [
+    "Threats",
+    "Ransomware",
+    "Vulnerabilities",
+    "Bug bounty & research",
+    "Supply chain & cloud",
+    "Privacy & law"
+   ],
+   "items": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 2,
+     "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+     "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people",
+     "source": "BleepingComputer",
+     "also": [
+      "SecurityWeek"
+     ],
+     "age": "51m",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information."
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 2,
+     "title": "New TZRat Android malware silently livestreams victims’ screens",
+     "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens",
+     "source": "BleepingComputer",
+     "also": [
+      "The Hacker News"
+     ],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Threat actor"
+     ],
+     "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar."
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+     "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+     "source": "Dark Reading",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Threat actor"
+     ],
+     "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games."
+    },
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 2,
+     "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+     "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+     "source": "The Record",
+     "also": [
+      "Ransomware watch"
+     ],
+     "age": "4h",
+     "tier": 2,
+     "chips": [
+      "Ransomware"
+     ],
+     "summary": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data."
+    },
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 1,
+     "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+     "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat",
+     "source": "Unit 42",
+     "also": [],
+     "age": "8h",
+     "tier": 2,
+     "chips": [
+      "Ransomware"
+     ],
+     "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands."
+    },
+    {
+     "group": "cyber",
+     "sub": "Vulnerabilities",
+     "n_sources": 1,
+     "title": "Defense Critical Infrastructure Community Coordination Guide",
+     "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+     "source": "CISA Advisories",
+     "also": [],
+     "age": "11h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "HyperText Mischief Language",
+     "url": "https://portswigger.net/research/hypertext-mischief-language",
+     "source": "PortSwigger Research",
+     "also": [],
+     "age": "8h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Hacking HTML sanitizers In this post, I'll show you how I attacked fifteen popular HTML sanitizers. We'll start by clobbering native DOM functions, then overflow HTML entities until a sanitizer falls"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "What ARTEX tells us about AI-driven attacks",
+     "url": "https://www.intigriti.com/blog/business-insights/what-artex-tells-us-about-ai-driven-attacks",
+     "source": "Intigriti Bug Bytes",
+     "also": [],
+     "age": "23h",
+     "tier": 0,
+     "chips": [],
+     "summary": "AI harnesses have moved from research demos into real intrusions. In recent campaigns, operators chose targets and set an objective, then let agents work through discovery without choosing each next step. Not every operation succeeded, but…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+     "url": "https://isc.sans.edu/diary/rss/33570",
+     "source": "SANS ISC",
+     "also": [],
+     "age": "3h",
+     "tier": 0,
+     "chips": [],
+     "summary": "People who've set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two of those usernames, claude and…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Supply chain & cloud",
+     "n_sources": 1,
+     "title": "How do you build securely when AI is writing more of the code?",
+     "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+     "source": "GitHub Security Blog",
+     "also": [],
+     "age": "4h",
+     "tier": 0,
+     "chips": [],
+     "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work."
+    },
+    {
+     "group": "cyber",
+     "sub": "Privacy & law",
+     "n_sources": 1,
+     "title": "Cert-In wants rogue agents reported in 6 hours, but most companies aren't ready",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDd6ZU40VFpuWUdOU19jbmVma295cEN5RGNWVDhveVRadjRfZlo0c0x6a01PaVJlMEN6Zm5zcXJiMTctVVZoSVVCZWZUaTF4bmhKYVU5aXJ2UnFMa3MxbHBmZ2RVUHBneEQxNnIyRHRQUDJwZ3F3RnU1UHBJUXU3eHp6RHJSaDNqNW11Q2x0a1dSb0I0blVnUWRyTW80cFltT2pOQWJuQU1ZTmo2OTJrMEpBTm9jVW9xYnRYQm1Oa05OenpoRTVmME1RUdIB0AFBVV95cUxOV1Rqclc2MWJNaFAtb1dGSm5BQVg5WWQxajVWdUNQMTFnSlo1bkl6WGNQamFnUTZzTGs2NUM5QVBoMU5CRFFKZDFHaWxhUDZpX01lX1E5cWdnNmhyNk9LaW5KRHNNel9SVVhaa3NQUXh3eDA1VjBNRXZoTWZVaDJLVFlGWHJib010RzF2WU1leGZHUUJXZWpRczJrYnpCbExlY25pMUc3QklMY0UxYXZwQXlZQ1hDTjE1bkpRYjQzVktEekpfZHRtOWJCS0lkdDZG?oc=5",
+     "source": "DPDP & data protection",
+     "also": [],
+     "age": "40h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "This is the final instalment of a three-part series examining how Indian companies are adopting agentic AI and whether their security is keeping up. Here, we look at the gap between the rulebook and the reality."
+    }
+   ],
+   "more": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data",
+     "source": "BleepingComputer",
+     "also": [],
+     "age": "3h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Foxconn confirms security breach after hackers demand $15 million",
+     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million",
+     "source": "BleepingComputer",
+     "also": [],
+     "age": "3h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "The US Government Waged a ‘Campaign of Terror’ in Minnesota",
+     "url": "https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota",
+     "source": "WIRED Security",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Threat actor"
+     ],
+     "summary": "Federal agents targeted residents by race, tear-gassed children, built face-recognition dossiers on protesters, and violated nearly 100 court orders in a…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+     "url": "https://isc.sans.edu/diary/rss/33564",
+     "source": "SANS ISC",
+     "also": [],
+     "age": "34h",
+     "tier": 0,
+     "chips": [],
+     "summary": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year. Due to this…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+     "url": "https://isc.sans.edu/diary/rss/33562",
+     "source": "SANS ISC",
+     "also": [],
+     "age": "38h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Over the past couple of months, we've seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers –…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "Answering your questions about Anthropic's lattice cryptography results",
+     "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results",
+     "source": "Trail of Bits",
+     "also": [],
+     "age": "28h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Supply chain & cloud",
+     "n_sources": 1,
+     "title": "Perspectives on the Cryptographic Threat Horizon",
+     "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon",
+     "source": "Unit 42",
+     "also": [],
+     "age": "23m",
+     "tier": 0,
+     "chips": [],
+     "summary": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential."
+    },
+    {
+     "group": "cyber",
+     "sub": "Supply chain & cloud",
+     "n_sources": 1,
+     "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+     "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost",
+     "source": "Unit 42",
+     "also": [],
+     "age": "24h",
+     "tier": 3,
+     "chips": [
+      "Threat actor"
+     ],
+     "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise."
+    },
+    {
+     "group": "cyber",
+     "sub": "Privacy & law",
+     "n_sources": 2,
+     "title": "SC orders banks to release frozen funds in cyber fraud cases in 48 hours",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWw3dUxOcUs0OEJYdVJKQm1VZ2xvRFQwWmdSVTJLR1c0RzZmNGU1QWdFU3ltMnd1QjlVLUNOeWd2eHh0VWxOeVpQYjVwbnJSNXhHXzc2YWY5SE9iRS03a3dwWHJoNXhZdGRJbnRKX1lZNXBDUzJ6aWh4NGxqSFhGMWZ1cDRON3JWNWxJM2tlNGNoSUtNZENnajhCUUQwNWhiMjNzVjZTSlAwRjNXSE9SMUh6ZzhITnNQaWNJdEhJUVpIUzlHUlZDYXc1dVJXdmEzR0ZJ0gHYAUFVX3lxTE8ycE5VbXRsN2UxYXd6SWxDa3k2b2VLQnd5WFRZa19TeWNNcGNTaXJ1SGlod09GZVd1VjFqWEljMzlSOTYwTER5WkRMUE1ocU0za1p2MDgwdzJvQTlYdFlLYk9XNjZjRzJGRXl2OFhMZmZFNl90Sm9MZkRBbWVsZ1hLTFp5SlhNeTM1OXF0U2paTGdFaGJzNFI0azN3TXZ2dTk5YnFidkN4NjZETWc0cFMzRHBKZ2ZfQlN5Ukg1WGZSX3FDb3Y5bmk3dlM2NEdsQm95eVhCbGF2eQ?oc=5",
+     "source": "DPDP & data protection",
+     "also": [
+      "Inc42"
+     ],
+     "age": "2d",
+     "tier": 0,
+     "chips": [],
+     "summary": "The Supreme Court also asked the RBI to consider additional safeguards, including the identification of suspicious transactions and velocity checks, in its…"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI & AI SECURITY",
+   "color": "#22d3ee",
+   "subs": [],
+   "items": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "The demand for frontier intelligence",
+     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+     "source": "OpenAI",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+     "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+     "source": "Ars Technica AI",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "Google's voice models are finally getting the Gemini 4 treatment."
+    }
+   ],
+   "more": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+     "source": "The Verge AI",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation…"
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+     "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+     "source": "TechCrunch AI",
+     "also": [
+      "Al Jazeera"
+     ],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots"
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "AWS is making Anthropic Claude available on-premises for the first time",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "9h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+     "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "10h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "OpenAI just dropped the cost of Dots by $80 a month",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+     "source": "The Verge AI",
+     "also": [],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in…"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "label": "INDIA",
+   "color": "#fbbf24",
+   "subs": [],
+   "items": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Faces matched to Aadhaar data “raises a serious question of privacy”: Delhi HC restrains 3 finance companies",
+     "url": "https://www.medianama.com/2026/12/223-faces-aadhaar-data-privacy-delhi-high-court",
+     "source": "MediaNama",
+     "also": [],
+     "age": "11h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "The Delhi High Court has barred Bajaj Finance and two group companies from using facial recognition data beyond KYC or sharing it with other entities, raising privacy concerns over Aadhaar-linked data."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Adhikari",
+     "url": "https://www.thehindu.com/news/national/west-bengal/five-lakh-jobs-in-five-years-bengal-govt-will-run-at-bullet-trains-speed-cm-adhikari/article71769397.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "47m",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The BJP-led government said it has signed six MoUs with Adani Group, Tata Steel, Laghu Udhyog Bharati, among others for providing technical training to unemployed, educated youth from the low-income households"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Delimitation Bills: Women BJP leaders celebrate in Kolkata",
+     "url": "https://www.thehindu.com/news/national/west-bengal/delimitation-bills-women-bjp-leaders-celebrate-in-kolkata/article71769483.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "State BJP leaders welcome the Bill, thanking Prime Minister Narendra Modi and questioning the Opposition"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "230 Warships, 500 Aircraft: Indian Navy's Big Expansion Plan Amid China Challenge",
+     "url": "https://www.ndtv.com/india-news/230-warships-500-aircraft-indian-navys-big-expansion-plan-amid-china-challenge-12407544",
+     "source": "NDTV",
+     "also": [
+      "India defence watch"
+     ],
+     "age": "10h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The Indian Navy currently has 154 ships and some 269 aircraft (File)"
+    }
+   ],
+   "more": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Nari Shakti Harathi: 1.2 lakh women to welcome PM Modi",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/nari-shakti-harathi-12-lakh-women-to-welcome-pm-modi/article71769340.ece",
+     "source": "The Hindu",
+     "also": [
+      "NDTV"
+     ],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "1.2 lakh women to join Nari Shakti Harathi in Tirupati as PM Modi attends a landmark women’s reservation bill event."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills",
+     "url": "https://www.thehindu.com/news/national/delimitation-bills-special-session-parliament-rajya-sabha-proceedings-december-2-2026/article71768079.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The Opposition’s attack against the Bills was spearheaded by members of the Congress, the Samajwadi Party and Left parties"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "President Murmu relieves L. Murugan of MoS duties after resignation",
+     "url": "https://www.thehindu.com/news/national/president-murmu-relieves-l-murugan-of-mos-duties-after-resignation/article71770777.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "He resigned on October 13 from the Modi government and said he wanted to return to Tamil Nadu to strengthen the BJP in the State"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Pakistan asks Netflix to block Indian content in response to India’s restrictions on Pakistani shows",
+     "url": "https://www.medianama.com/2026/12/223-pakistan-netflix-block-indian-content",
+     "source": "MediaNama",
+     "also": [
+      "Inc42"
+     ],
+     "age": "16h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The Pakistan Telecommunication Authority (PTA) has asked Netflix to immediately block Indian-origin entertainment content in Pakistan, following reports that…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Exclusive: Shivam Medisoft confirms extortion demand amid alleged breach of 13.6M patient records; what we don’t know",
+     "url": "https://www.medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach",
+     "source": "MediaNama",
+     "also": [],
+     "age": "38h",
+     "tier": 2,
+     "chips": [
+      "Ransomware",
+      "Breach"
+     ],
+     "summary": "Shivam Medisoft's response confirms an extortion demand but leaves unanswered questions about the potential loss of patient data."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Police bust call centre racket targeting US loan applicants, 29 held",
+     "url": "https://www.thehindu.com/news/national/telangana/police-bust-call-centre-targeting-us-loan-applicants-29-held/article71769857.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The Special Operations Teams (SOT) of Narsingi, along with Cyber Crime police, seized 30 computers, 30 mobile phones, three laptops, 15 identity cards and 30…"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "TECH & CHIPS",
+   "color": "#60a5fa",
+   "subs": [
+    "Tech",
+    "Chips & hardware"
+   ],
+   "items": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+     "source": "The Register",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "Kibitizing with Claude doesn't mean you have to surrender your crown jewels"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+     "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores",
+     "source": "TechCrunch",
+     "also": [],
+     "age": "39m",
+     "tier": 0,
+     "chips": [],
+     "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Our 24 favorite Michael Caine performances",
+     "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances",
+     "source": "Ars Technica",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The beloved actor and two-time Oscar winner died at the age of 93."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Prepared For The Quantum Age",
+     "url": "https://semiengineering.com/prepared-for-the-quantum-age",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "15h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The role of semiconductors in scaling and commercializing quantum computing, quantum sensing, and post-quantum cryptography, including market opportunities, industrial applications, and policy considerations."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits",
+     "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits",
+     "source": "Tom's Hardware",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control."
+    }
+   ],
+   "more": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+     "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed",
+     "source": "TechCrunch",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+     "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation",
+     "source": "Ars Technica",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The EPA said all of its data also shows no evidence of lead deposition."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+     "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin",
+     "source": "TechCrunch",
+     "also": [],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Confidence-Aware Radar Vital Sign Monitoring In Dynamic Scenarios",
+     "url": "https://semiengineering.com/confidence-aware-radar-vital-sign-monitoring-in-dynamic-scenarios",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "15h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Reliable radar-based vital sign monitoring in dynamic automotive environments requires a fundamental shift from detection-centric to coherence-preserving…"
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "What It Will Take To Trust AI In Chip Design",
+     "url": "https://semiengineering.com/what-it-will-take-to-trust-ai-in-chip-design",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "15h",
+     "tier": 0,
+     "chips": [],
+     "summary": "EDA companies are becoming watchdogs of trust as AI agents take on more aspects of design."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Engineering The Software-Defined Vehicle (SDV) From Silicon to Systems",
+     "url": "https://semiengineering.com/engineering-the-software-defined-vehicle-sdv-from-silicon-to-systems",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "15h",
+     "tier": 0,
+     "chips": [],
+     "summary": "How to support silicon-to-systems engineering across the full vehicle lifecycle."
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "label": "INDIAN STOCKS, IPOs & STARTUPS",
+   "color": "#34d399",
+   "subs": [
+    "Markets",
+    "IPOs",
+    "Startups & funding"
+   ],
+   "items": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 3,
+     "title": "MSEDCL IPO: Maharashtra state electricity distributor files papers for ₹10,000 crore public issue",
+     "url": "https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html",
+     "source": "Mint Markets",
+     "also": [
+      "IPO watch",
+      "ET IPOs"
+     ],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Maharashtra’s state-owned electricity distributor MSEDCL has filed for an IPO of up to ₹10,000 crore. The fresh issue will fund loan repayments, with no existing shareholders selling stakes. The utility reported ₹9.31 billion in profit…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 2,
+     "title": "Upcoming IPO: TMC Transformers’ ₹550 cr public issue; opening date, price band, other key financials for investors",
+     "url": "https://www.livemint.com/market/ipo/upcoming-ipo-tmc-transformers-rs-550-cr-public-issue-opening-date-price-band-other-key-financials-for-investors-11796230085649.html",
+     "source": "Mint Markets",
+     "also": [
+      "IPO watch"
+     ],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "TMC Transformers’ ₹550-crore public issue entirely comprises fresh equity shares; company valued at nearly ₹5,100 crore"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 2,
+     "title": "Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts",
+     "url": "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html",
+     "source": "Business Standard Markets",
+     "also": [
+      "Energy & Fed"
+     ],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Sensex falls 1.01% and Nifty 50 drops 0.86% as IT, banking and heavyweight stocks lead broad-based selling ahead of the RBI policy decision."
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "Encube Ethicals mops up Rs 847 crore from anchor investors; IPO opens on December 3",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-mops-up-rs-847-crore-from-anchor-investors-ipo-opens-on-december-3/articleshow/136386241.cms",
+     "source": "ET IPOs",
+     "also": [],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Encube Ethicals has raised Rs 846.60 crore from 86 anchor investors before its IPO. The company allocated 12,885,843 equity shares at Rs 657 each on December 2. The initial public offering is set to open on December 3 and close by December…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "Anthropic’s CFO Krishna Rao Nets $75.2 Mn In Post-IPO Share Sale",
+     "url": "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale",
+     "source": "Inc42",
+     "also": [
+      "IPO watch"
+     ],
+     "age": "13h",
+     "tier": 3,
+     "chips": [
+      "Funding",
+      "Markets"
+     ],
+     "summary": "Anthropic’s Indian-origin CFO Krishna Rao, who joined the AI major in April 2024, has offloaded the recently listed company’s shares…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "Nvidia VP Kimberly Powell who allegedly had affair with Huang is on leave: Bloomberg",
+     "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-vp-kimberly-powell-who-allegedly-had-affair-with-huang-is-on-leave-bloomberg/articleshow/136382574.cms",
+     "source": "ET Startups",
+     "also": [
+      "Tom's Hardware"
+     ],
+     "age": "7h",
+     "tier": 0,
+     "chips": [],
+     "summary": "NVIDIA's VP, Kimberly Powell, who has been rumored to have had a romantic involvement with CEO Jensen Huang, is currently on leave. This information was reported by Bloomberg News."
+    }
+   ],
+   "more": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Goldman Sees a Higher Bar for Risk-Taking Across Markets in 2027",
+     "url": "https://www.livemint.com/market/goldman-sees-a-higher-bar-for-risk-taking-across-markets-in-2027-11796245694334.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Goldman Sachs Asset Management sees a higher threshold for taking risk across Wall Street in 2027, with the returns available on cash and government bonds…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 2,
+     "title": "Paytm stake sale: Vijay Shekhar Sharma's Resilient to offload 1.98% in block deal as Antfin continues to pare exposure",
+     "url": "https://www.livemint.com/market/paytm-stake-sale-vijay-shekhar-sharma-resilient-to-offload-1-98-per-cent-in-block-deal-antfin-continues-to-pare-exposure-11796217367047.html",
+     "source": "Mint Markets",
+     "also": [
+      "ET Startups"
+     ],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "Stock move"
+     ],
+     "summary": "Resilient Asset Management plans to offload a 1.98% stake in Paytm, with proceeds going to Antfin. Sharma's direct holding will remain unchanged."
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Spinny Lays Off 50 Employees Amid Automation Push",
+     "url": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push",
+     "source": "Inc42",
+     "also": [],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "IPO-bound used car marketplace Spinny has laid off 50 employees as part of a broader retrenchment exercise that impacted the…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Student Accommodation Startup EzStays Nets $2 Mn Ahead Of SME IPO",
+     "url": "https://inc42.com/buzz/student-accommodation-startup-ezstays-nets-2-mn-ahead-of-sme-ipo",
+     "source": "Inc42",
+     "also": [],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "Student accommodation startup EzStays has raised $2 Mn (₹18.6 Cr) in a funding round from Singapore-based investor Wavemaker Pacific ahead…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+     "url": "https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution",
+     "source": "Inc42",
+     "also": [],
+     "age": "14h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "D2C perfume brand Secret Alchemist has raised $6 Mn (about ₹55.8 Cr) in a funding round led by existing investors…"
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "GLOBAL & US MARKETS",
+   "color": "#2dd4bf",
+   "subs": [],
+   "items": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
+     "url": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+     "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+     "source": "CNBC",
+     "also": [],
+     "age": "8m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+     "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+     "source": "CNBC",
+     "also": [],
+     "age": "14m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "New 3D Platform Could Make China's Fast Nuclear Pipeline Even Faster",
+     "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html",
+     "source": "OilPrice.com",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "The world needs more clean energy, and it needs it fast. As the artificial intelligence boom causes energy demand curves to skyrocket around the world and decarbonization deadlines draw ever closer, a rapid scale-up of low- and…"
+    }
+   ],
+   "more": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 4,
+     "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+     "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+     "source": "CNBC",
+     "also": [
+      "NDTV",
+      "Tom's Hardware",
+      "The Guardian"
+     ],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "National"
+     ],
+     "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Nvidia Testimony Continues",
+     "url": "https://www.wsj.com/finance/stocks/nvidia-testimony-continues-113ca8d3?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Plus, tech stocks fall and Warren Buffett’s death draws tributes"
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+     "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+     "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Gulf Oil Exports Plunge as Glut Talk Grows",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html",
+     "source": "OilPrice.com",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Earlier this week, Rystad Energy predicted a glut of 5 million barrels of crude daily, saying OPEC may need to start cutting production. OPEC, meanwhile, is…"
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 2,
+     "title": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.",
+     "url": "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "also": [
+      "Al Jazeera"
+     ],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Stock move"
+     ],
+     "summary": "Berkshire’s biggest post-Buffett shift could be paying a dividend."
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "label": "SPACE",
+   "color": "#818cf8",
+   "subs": [],
+   "items": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+     "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth",
+     "source": "NASA",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Approach Above Africa",
+     "url": "https://www.nasa.gov/image-article/approach-above-africa",
+     "source": "NASA",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
+     "url": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video",
+     "source": "Space.com",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "China just tested a mysterious satellite-smashing weapon in Earth orbit: report",
+     "url": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
+     "source": "Space.com",
+     "also": [
+      "The Hindu Science"
+     ],
+     "age": "12h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "China tried out a new space weapon high above Earth in in October, according to Reuters. Details about the weapon and the test are scarce at the moment."
+    }
+   ],
+   "more": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+     "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline",
+     "source": "NASA",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Could satellites be made of wood? 'ArboSat' experiment arrives at ISS for an in-space test",
+     "url": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
+     "source": "Space.com",
+     "also": [],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Compressed wood could one day replace aluminum in satellites, reducing the amount of toxic reentry pollution."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
+     "url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
+     "source": "Space.com",
+     "also": [],
+     "age": "7h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "The latest data release from the now-retired spacecraft Gaia contains billions of stars, thousands of exoplanets, a \"desert\" of failed stars, and a multitude…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+     "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting",
+     "source": "NASA",
+     "also": [],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+     "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit",
+     "source": "SpaceNews",
+     "also": [],
+     "age": "19h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
+     "url": "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission",
+     "source": "Space.com",
+     "also": [],
+     "age": "10h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "WORLD & DEFENCE",
+   "color": "#94a3b8",
+   "subs": [
+    "World & conflict",
+    "Defence"
+   ],
+   "items": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+     "url": "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "US senators are days away from voting on a resolution to block a civilian nuclear agreement with Saudi Arabia."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+     "source": "The Guardian",
+     "also": [
+      "BBC World"
+     ],
+     "age": "8h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ Oh – interesting. US secretary of state Marco Rubio is now speaking again in Brussels, and he offers some…"
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested",
+     "url": "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested",
+     "source": "The War Zone",
+     "also": [],
+     "age": "5h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "A far more advanced terminal intercept capability will come with Arrow 4, replacing Arrow 2, which has served for nearly three decades."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "What will missile defense look like in 2046?",
+     "url": "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046",
+     "source": "Breaking Defense",
+     "also": [],
+     "age": "14h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "The Breaking Defense roundtable ends with a simple but extremely difficult question to answer."
+    }
+   ],
+   "more": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 3,
+     "title": "Ex-first lady of Paraguay charged over alleged money laundering scheme",
+     "url": "https://www.aljazeera.com/news/2026/12/2/ex-first-lady-of-paraguay-charged-over-alleged-money-laundering-scheme?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "BBC World",
+      "Reuters"
+     ],
+     "age": "4h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Prosecutors have accused Leticia Ocampos and her husband, Santiago Pena, of directing $350,000 towards summer home."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+     "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+     "source": "The Guardian",
+     "also": [],
+     "age": "6h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn…"
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+     "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "Reuters"
+     ],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Lebanon extradited Bassam al-Hassan over alleged complicity in sarin attacks that killed 1,400 people in August 2013."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 2,
+     "title": "Boeing’s MQ-28 Ghost Bat drops its first bomb in strike test",
+     "url": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test",
+     "source": "Defense News",
+     "also": [
+      "The War Zone"
+     ],
+     "age": "29h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Boeing’s MQ-28 Ghost Bat drone dropped a bomb at a ground target for the first time, less than a year after the aircraft fired its first air-to-air missile…"
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems",
+     "url": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems",
+     "source": "Breaking Defense",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "In the meantime, the NSA and federal partners attempted to reassure the public that AI does not present an “immediate threat” to encryption currently in use."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "Trading dragons for tanks: Skyral, once aspiring videogame firm, aids British Army virtual training",
+     "url": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training",
+     "source": "Breaking Defense",
+     "also": [],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Skyral co-founder Naomi Hulme told Breaking Defense the company’s realistic simulations should be ready to go by spring."
+    }
+   ]
+  }
+ ],
+ "script_segments": [
+  [
+   "warm",
+   "Morning, boss. Let's see what the world got up to overnight."
+  ],
+  [
+   "head",
+   "It's Thursday, 03 December. I went through 2002 articles from 88 trusted sources, and kept what matters."
+  ],
+  [
+   "label",
+   "Let's start with the five must reads."
+  ],
+  [
+   "label",
+   "Number one. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction."
+  ],
+  [
+   "label",
+   "Number two. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation."
+  ],
+  [
+   "body",
+   "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution."
+  ],
+  [
+   "label",
+   "Number three. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Actively exploited: Rejetto HTTP File Server (HFS) (CVE-2026-61500)."
+  ],
+  [
+   "label",
+   "Number four."
+  ],
+  [
+   "head",
+   "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients."
+  ],
+  [
+   "body",
+   "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform."
+  ],
+  [
+   "label",
+   "Number five."
+  ],
+  [
+   "head",
+   "Amazon to shut Kindle e-book store in India: What changes for readers and authors?"
+  ],
+  [
+   "body",
+   "Amazon will also end Kindle Unlimited and Prime Reading, and discontinue UPI payments for e-books in India."
+  ],
+  [
+   "label",
+   "That's the must reads. Now, the rest of the day, section by section."
+  ],
+  [
+   "label",
+   "First up, cybersecurity."
+  ],
+  [
+   "head",
+   "Osaic Wealth data breach impacts personal info of 3.3 million people."
+  ],
+  [
+   "body",
+   "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information."
+  ],
+  [
+   "head",
+   "Also, New TZRat Android malware silently livestreams victims’ screens."
+  ],
+  [
+   "head",
+   "Next, Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats."
+  ],
+  [
+   "head",
+   "And finally, Accenture, Foxconn confirm breaches after ransomware groups claim attacks."
+  ],
+  [
+   "label",
+   "Moving on, AI and AI security."
+  ],
+  [
+   "head",
+   "The demand for frontier intelligence."
+  ],
+  [
+   "head",
+   "Also, Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost."
+  ],
+  [
+   "body",
+   "Google's voice models are finally getting the Gemini 4 treatment."
+  ],
+  [
+   "label",
+   "Over to India."
+  ],
+  [
+   "head",
+   "Faces matched to Aadhaar data “raises a serious question of privacy”: Delhi HC restrains 3 finance companies."
+  ],
+  [
+   "head",
+   "Also, Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Adhikari."
+  ],
+  [
+   "label",
+   "Turning to tech and chips."
+  ],
+  [
+   "head",
+   "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data."
+  ],
+  [
+   "body",
+   "Kibitizing with Claude doesn't mean you have to surrender your crown jewels"
+  ],
+  [
+   "head",
+   "Also, Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores."
+  ],
+  [
+   "label",
+   "And now, Indian stocks, IPOs and startups."
+  ],
+  [
+   "head",
+   "MSEDCL IPO: Maharashtra state electricity distributor files papers for 10,000 crore public issue."
+  ],
+  [
+   "head",
+   "Also, Upcoming IPO: TMC Transformers’ 550 cr public issue; opening date, price band, other key financials for investors."
+  ],
+  [
+   "label",
+   "Now, global and US markets."
+  ],
+  [
+   "head",
+   "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally."
+  ],
+  [
+   "body",
+   "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings."
+  ],
+  [
+   "head",
+   "Also, Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’."
+  ],
+  [
+   "body",
+   "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec."
+  ],
+  [
+   "label",
+   "Next up, space."
+  ],
+  [
+   "head",
+   "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth."
+  ],
+  [
+   "body",
+   "On Nov."
+  ],
+  [
+   "head",
+   "Also, Approach Above Africa."
+  ],
+  [
+   "body",
+   "In this Nov."
+  ],
+  [
+   "label",
+   "Moving on, world and defence."
+  ],
+  [
+   "head",
+   "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?"
+  ],
+  [
+   "head",
+   "Also, Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live."
+  ],
+  [
+   "close",
+   "And that's a wrap, boss. Everything else is waiting in the app. Have a great one."
+  ]
+ ],
+ "script_urls": [
+  null,
+  null,
+  null,
+  "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+  "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+  "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+  "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+  "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+  "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients",
+  "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients",
+  "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients",
+  "https://www.medianama.com/2026/12/223-amazon-shut-kindle-e-book-store-india",
+  "https://www.medianama.com/2026/12/223-amazon-shut-kindle-e-book-store-india",
+  "https://www.medianama.com/2026/12/223-amazon-shut-kindle-e-book-store-india",
+  null,
+  null,
+  "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people",
+  "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people",
+  "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens",
+  "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+  "https://therecord.media/accenture-foxconn-ransomware-cyber",
+  null,
+  "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+  "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+  null,
+  "https://www.medianama.com/2026/12/223-faces-aadhaar-data-privacy-delhi-high-court",
+  "https://www.thehindu.com/news/national/west-bengal/five-lakh-jobs-in-five-years-bengal-govt-will-run-at-bullet-trains-speed-cm-adhikari/article71769397.ece",
+  null,
+  "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+  "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+  "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores",
+  null,
+  "https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html",
+  "https://www.livemint.com/market/ipo/upcoming-ipo-tmc-transformers-rs-550-cr-public-issue-opening-date-price-band-other-key-financials-for-investors-11796230085649.html",
+  null,
+  "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+  "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+  "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+  "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+  null,
+  "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth",
+  "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth",
+  "https://www.nasa.gov/image-article/approach-above-africa",
+  "https://www.nasa.gov/image-article/approach-above-africa",
+  null,
+  "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss",
+  "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+  null
+ ],
+ "script": "Morning, boss. Let's see what the world got up to overnight.\nIt's Thursday, 03 December. I went through 2002 articles from 88 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nGoogle Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction.\nNumber two. Heads up, this one's imperative.\nNew Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation.\nThe maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.\nNumber three. Heads up, this one's imperative.\nActively exploited: Rejetto HTTP File Server (HFS) (CVE-2026-61500).\nNumber four.\nHacking group claims data breach at therapy platform LifeStance by mass-emailing patients.\nAn extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.\nNumber five.\nAmazon to shut Kindle e-book store in India: What changes for readers and authors?\nAmazon will also end Kindle Unlimited and Prime Reading, and discontinue UPI payments for e-books in India.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nOsaic Wealth data breach impacts personal info of 3.3 million people.\nIndependent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information.\nAlso, New TZRat Android malware silently livestreams victims’ screens.\nNext, Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats.\nAnd finally, Accenture, Foxconn confirm breaches after ransomware groups claim attacks.\nMoving on, AI and AI security.\nThe demand for frontier intelligence.\nAlso, Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost.\nGoogle's voice models are finally getting the Gemini 4 treatment.\nOver to India.\nFaces matched to Aadhaar data “raises a serious question of privacy”: Delhi HC restrains 3 finance companies.\nAlso, Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Adhikari.\nTurning to tech and chips.\nAWS will let you run Claude on-prem so you don't have to trust Anthropic with your data.\nKibitizing with Claude doesn't mean you have to surrender your crown jewels\nAlso, Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores.\nAnd now, Indian stocks, IPOs and startups.\nMSEDCL IPO: Maharashtra state electricity distributor files papers for 10,000 crore public issue.\nAlso, Upcoming IPO: TMC Transformers’ 550 cr public issue; opening date, price band, other key financials for investors.\nNow, global and US markets.\nSandisk’s stock may be ‘underestimated’ even after this year’s big rally.\nA Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.\nAlso, Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’.\nCommerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec.\nNext up, space.\nExpedition 74 Crew Reflects on Mission, Honors Teams on Earth.\nOn Nov.\nAlso, Approach Above Africa.\nIn this Nov.\nMoving on, world and defence.\nWhy are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?\nAlso, Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live.\nAnd that's a wrap, boss. Everything else is waiting in the app. Have a great one.",
+ "section_voice": {
+  "cyber": [
+   [
+    "warm",
+    "Here's cybersecurity, boss. 11 stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people"
+   ],
+   [
+    "head",
+    "Osaic Wealth data breach impacts personal info of 3.3 million people.",
+    "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people"
+   ],
+   [
+    "body",
+    "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information.",
+    "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens"
+   ],
+   [
+    "head",
+    "New TZRat Android malware silently livestreams victims’ screens.",
+    "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens"
+   ],
+   [
+    "body",
+    "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar.",
+    "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
+   ],
+   [
+    "head",
+    "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats.",
+    "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
+   ],
+   [
+    "body",
+    "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+    "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://therecord.media/accenture-foxconn-ransomware-cyber"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://therecord.media/accenture-foxconn-ransomware-cyber"
+   ],
+   [
+    "head",
+    "Accenture, Foxconn confirm breaches after ransomware groups claim attacks.",
+    "https://therecord.media/accenture-foxconn-ransomware-cyber"
+   ],
+   [
+    "body",
+    "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
+    "https://therecord.media/accenture-foxconn-ransomware-cyber"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat"
+   ],
+   [
+    "head",
+    "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems.",
+    "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat"
+   ],
+   [
+    "body",
+    "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands.",
+    "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat"
+   ],
+   [
+    "label",
+    "Now, vulnerabilities.",
+    "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+   ],
+   [
+    "head",
+    "Defense Critical Infrastructure Community Coordination Guide.",
+    "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+   ],
+   [
+    "label",
+    "Now, bug bounty and research.",
+    "https://portswigger.net/research/hypertext-mischief-language"
+   ],
+   [
+    "label",
+    "Number seven.",
+    "https://portswigger.net/research/hypertext-mischief-language"
+   ],
+   [
+    "head",
+    "HyperText Mischief Language.",
+    "https://portswigger.net/research/hypertext-mischief-language"
+   ],
+   [
+    "body",
+    "Hacking HTML sanitizers In this post, I'll show you how I attacked fifteen popular HTML sanitizers.",
+    "https://portswigger.net/research/hypertext-mischief-language"
+   ],
+   [
+    "label",
+    "Number eight.",
+    "https://www.intigriti.com/blog/business-insights/what-artex-tells-us-about-ai-driven-attacks"
+   ],
+   [
+    "head",
+    "What ARTEX tells us about AI-driven attacks.",
+    "https://www.intigriti.com/blog/business-insights/what-artex-tells-us-about-ai-driven-attacks"
+   ],
+   [
+    "body",
+    "AI harnesses have moved from research demos into real intrusions.",
+    "https://www.intigriti.com/blog/business-insights/what-artex-tells-us-about-ai-driven-attacks"
+   ],
+   [
+    "label",
+    "Number nine.",
+    "https://isc.sans.edu/diary/rss/33570"
+   ],
+   [
+    "head",
+    "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd).",
+    "https://isc.sans.edu/diary/rss/33570"
+   ],
+   [
+    "body",
+    "People who've set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide.",
+    "https://isc.sans.edu/diary/rss/33570"
+   ],
+   [
+    "label",
+    "Now, supply chain and cloud.",
+    "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
+   ],
+   [
+    "label",
+    "Number ten.",
+    "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
+   ],
+   [
+    "head",
+    "How do you build securely when AI is writing more of the code?",
+    "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
+   ],
+   [
+    "body",
+    "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.",
+    "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
+   ],
+   [
+    "label",
+    "Now, privacy and law.",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDd6ZU40VFpuWUdOU19jbmVma295cEN5RGNWVDhveVRadjRfZlo0c0x6a01PaVJlMEN6Zm5zcXJiMTctVVZoSVVCZWZUaTF4bmhKYVU5aXJ2UnFMa3MxbHBmZ2RVUHBneEQxNnIyRHRQUDJwZ3F3RnU1UHBJUXU3eHp6RHJSaDNqNW11Q2x0a1dSb0I0blVnUWRyTW80cFltT2pOQWJuQU1ZTmo2OTJrMEpBTm9jVW9xYnRYQm1Oa05OenpoRTVmME1RUdIB0AFBVV95cUxOV1Rqclc2MWJNaFAtb1dGSm5BQVg5WWQxajVWdUNQMTFnSlo1bkl6WGNQamFnUTZzTGs2NUM5QVBoMU5CRFFKZDFHaWxhUDZpX01lX1E5cWdnNmhyNk9LaW5KRHNNel9SVVhaa3NQUXh3eDA1VjBNRXZoTWZVaDJLVFlGWHJib010RzF2WU1leGZHUUJXZWpRczJrYnpCbExlY25pMUc3QklMY0UxYXZwQXlZQ1hDTjE1bkpRYjQzVktEekpfZHRtOWJCS0lkdDZG?oc=5"
+   ],
+   [
+    "label",
+    "Number 11.",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDd6ZU40VFpuWUdOU19jbmVma295cEN5RGNWVDhveVRadjRfZlo0c0x6a01PaVJlMEN6Zm5zcXJiMTctVVZoSVVCZWZUaTF4bmhKYVU5aXJ2UnFMa3MxbHBmZ2RVUHBneEQxNnIyRHRQUDJwZ3F3RnU1UHBJUXU3eHp6RHJSaDNqNW11Q2x0a1dSb0I0blVnUWRyTW80cFltT2pOQWJuQU1ZTmo2OTJrMEpBTm9jVW9xYnRYQm1Oa05OenpoRTVmME1RUdIB0AFBVV95cUxOV1Rqclc2MWJNaFAtb1dGSm5BQVg5WWQxajVWdUNQMTFnSlo1bkl6WGNQamFnUTZzTGs2NUM5QVBoMU5CRFFKZDFHaWxhUDZpX01lX1E5cWdnNmhyNk9LaW5KRHNNel9SVVhaa3NQUXh3eDA1VjBNRXZoTWZVaDJLVFlGWHJib010RzF2WU1leGZHUUJXZWpRczJrYnpCbExlY25pMUc3QklMY0UxYXZwQXlZQ1hDTjE1bkpRYjQzVktEekpfZHRtOWJCS0lkdDZG?oc=5"
+   ],
+   [
+    "head",
+    "Cert-In wants rogue agents reported in 6 hours, but most companies aren't ready.",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDd6ZU40VFpuWUdOU19jbmVma295cEN5RGNWVDhveVRadjRfZlo0c0x6a01PaVJlMEN6Zm5zcXJiMTctVVZoSVVCZWZUaTF4bmhKYVU5aXJ2UnFMa3MxbHBmZ2RVUHBneEQxNnIyRHRQUDJwZ3F3RnU1UHBJUXU3eHp6RHJSaDNqNW11Q2x0a1dSb0I0blVnUWRyTW80cFltT2pOQWJuQU1ZTmo2OTJrMEpBTm9jVW9xYnRYQm1Oa05OenpoRTVmME1RUdIB0AFBVV95cUxOV1Rqclc2MWJNaFAtb1dGSm5BQVg5WWQxajVWdUNQMTFnSlo1bkl6WGNQamFnUTZzTGs2NUM5QVBoMU5CRFFKZDFHaWxhUDZpX01lX1E5cWdnNmhyNk9LaW5KRHNNel9SVVhaa3NQUXh3eDA1VjBNRXZoTWZVaDJLVFlGWHJib010RzF2WU1leGZHUUJXZWpRczJrYnpCbExlY25pMUc3QklMY0UxYXZwQXlZQ1hDTjE1bkpRYjQzVktEekpfZHRtOWJCS0lkdDZG?oc=5"
+   ],
+   [
+    "body",
+    "This is the final instalment of a three-part series examining how Indian companies are adopting agentic AI and whether their security is keeping up.",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDd6ZU40VFpuWUdOU19jbmVma295cEN5RGNWVDhveVRadjRfZlo0c0x6a01PaVJlMEN6Zm5zcXJiMTctVVZoSVVCZWZUaTF4bmhKYVU5aXJ2UnFMa3MxbHBmZ2RVUHBneEQxNnIyRHRQUDJwZ3F3RnU1UHBJUXU3eHp6RHJSaDNqNW11Q2x0a1dSb0I0blVnUWRyTW80cFltT2pOQWJuQU1ZTmo2OTJrMEpBTm9jVW9xYnRYQm1Oa05OenpoRTVmME1RUdIB0AFBVV95cUxOV1Rqclc2MWJNaFAtb1dGSm5BQVg5WWQxajVWdUNQMTFnSlo1bkl6WGNQamFnUTZzTGs2NUM5QVBoMU5CRFFKZDFHaWxhUDZpX01lX1E5cWdnNmhyNk9LaW5KRHNNel9SVVhaa3NQUXh3eDA1VjBNRXZoTWZVaDJLVFlGWHJib010RzF2WU1leGZHUUJXZWpRczJrYnpCbExlY25pMUc3QklMY0UxYXZwQXlZQ1hDTjE1bkpRYjQzVktEekpfZHRtOWJCS0lkdDZG?oc=5"
+   ],
+   [
+    "close",
+    "That's all for cybersecurity. The full stories are in the app.",
+    null
+   ]
+  ],
+  "ai": [
+   [
+    "warm",
+    "Here's AI and AI security, boss. Two stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://openai.com/index/the-demand-for-frontier-intelligence"
+   ],
+   [
+    "head",
+    "The demand for frontier intelligence.",
+    "https://openai.com/index/the-demand-for-frontier-intelligence"
+   ],
+   [
+    "body",
+    "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "https://openai.com/index/the-demand-for-frontier-intelligence"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+   ],
+   [
+    "head",
+    "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost.",
+    "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+   ],
+   [
+    "body",
+    "Google's voice models are finally getting the Gemini 4 treatment.",
+    "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+   ],
+   [
+    "close",
+    "That's all for AI and AI security. The full stories are in the app.",
+    null
+   ]
+  ],
+  "india": [
+   [
+    "warm",
+    "Here's India, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.medianama.com/2026/12/223-faces-aadhaar-data-privacy-delhi-high-court"
+   ],
+   [
+    "head",
+    "Faces matched to Aadhaar data “raises a serious question of privacy”: Delhi HC restrains 3 finance companies.",
+    "https://www.medianama.com/2026/12/223-faces-aadhaar-data-privacy-delhi-high-court"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.thehindu.com/news/national/west-bengal/five-lakh-jobs-in-five-years-bengal-govt-will-run-at-bullet-trains-speed-cm-adhikari/article71769397.ece"
+   ],
+   [
+    "head",
+    "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Adhikari.",
+    "https://www.thehindu.com/news/national/west-bengal/five-lakh-jobs-in-five-years-bengal-govt-will-run-at-bullet-trains-speed-cm-adhikari/article71769397.ece"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/news/national/west-bengal/delimitation-bills-women-bjp-leaders-celebrate-in-kolkata/article71769483.ece"
+   ],
+   [
+    "head",
+    "Delimitation Bills: Women BJP leaders celebrate in Kolkata.",
+    "https://www.thehindu.com/news/national/west-bengal/delimitation-bills-women-bjp-leaders-celebrate-in-kolkata/article71769483.ece"
+   ],
+   [
+    "body",
+    "State BJP leaders welcome the Bill, thanking Prime Minister Narendra Modi and questioning the Opposition",
+    "https://www.thehindu.com/news/national/west-bengal/delimitation-bills-women-bjp-leaders-celebrate-in-kolkata/article71769483.ece"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.ndtv.com/india-news/230-warships-500-aircraft-indian-navys-big-expansion-plan-amid-china-challenge-12407544"
+   ],
+   [
+    "head",
+    "230 Warships, 500 Aircraft: Indian Navy's Big Expansion Plan Amid China Challenge.",
+    "https://www.ndtv.com/india-news/230-warships-500-aircraft-indian-navys-big-expansion-plan-amid-china-challenge-12407544"
+   ],
+   [
+    "body",
+    "The Indian Navy currently has 154 ships and some 269 aircraft (File)",
+    "https://www.ndtv.com/india-news/230-warships-500-aircraft-indian-navys-big-expansion-plan-amid-china-challenge-12407544"
+   ],
+   [
+    "close",
+    "That's all for India. The full stories are in the app.",
+    null
+   ]
+  ],
+  "tech": [
+   [
+    "warm",
+    "Here's tech and chips, boss. Five stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with tech.",
+    "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+   ],
+   [
+    "head",
+    "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data.",
+    "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+   ],
+   [
+    "body",
+    "Kibitizing with Claude doesn't mean you have to surrender your crown jewels",
+    "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores"
+   ],
+   [
+    "head",
+    "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores.",
+    "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores"
+   ],
+   [
+    "body",
+    "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup.",
+    "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances"
+   ],
+   [
+    "head",
+    "Our 24 favorite Michael Caine performances.",
+    "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances"
+   ],
+   [
+    "body",
+    "The beloved actor and two-time Oscar winner died at the age of 93.",
+    "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances"
+   ],
+   [
+    "label",
+    "Now, chips and hardware.",
+    "https://semiengineering.com/prepared-for-the-quantum-age"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://semiengineering.com/prepared-for-the-quantum-age"
+   ],
+   [
+    "head",
+    "Prepared For The Quantum Age.",
+    "https://semiengineering.com/prepared-for-the-quantum-age"
+   ],
+   [
+    "body",
+    "The role of semiconductors in scaling and commercializing quantum computing, quantum sensing, and post-quantum cryptography, including market opportunities, industrial applications, and policy considerations.",
+    "https://semiengineering.com/prepared-for-the-quantum-age"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits"
+   ],
+   [
+    "head",
+    "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits.",
+    "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits"
+   ],
+   [
+    "body",
+    "A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control.",
+    "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits"
+   ],
+   [
+    "close",
+    "That's all for tech and chips. The full stories are in the app.",
+    null
+   ]
+  ],
+  "stocks": [
+   [
+    "warm",
+    "Here's Indian stocks, IPOs and startups, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html"
+   ],
+   [
+    "head",
+    "MSEDCL IPO: Maharashtra state electricity distributor files papers for 10,000 crore public issue.",
+    "https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html"
+   ],
+   [
+    "body",
+    "Maharashtra’s state-owned electricity distributor MSEDCL has filed for an IPO of up to 10,000 crore. The fresh issue will fund loan repayments, with no existing shareholders selling stakes.",
+    "https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/market/ipo/upcoming-ipo-tmc-transformers-rs-550-cr-public-issue-opening-date-price-band-other-key-financials-for-investors-11796230085649.html"
+   ],
+   [
+    "head",
+    "Upcoming IPO: TMC Transformers’ 550 cr public issue; opening date, price band, other key financials for investors.",
+    "https://www.livemint.com/market/ipo/upcoming-ipo-tmc-transformers-rs-550-cr-public-issue-opening-date-price-band-other-key-financials-for-investors-11796230085649.html"
+   ],
+   [
+    "body",
+    "TMC Transformers’ 550-crore public issue entirely comprises fresh equity shares; company valued at nearly 5,100 crore",
+    "https://www.livemint.com/market/ipo/upcoming-ipo-tmc-transformers-rs-550-cr-public-issue-opening-date-price-band-other-key-financials-for-investors-11796230085649.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html"
+   ],
+   [
+    "head",
+    "Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts.",
+    "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html"
+   ],
+   [
+    "body",
+    "Sensex falls 1.01% and Nifty 50 drops 0.86% as IT, banking and heavyweight stocks lead broad-based selling ahead of the RBI policy decision.",
+    "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html"
+   ],
+   [
+    "label",
+    "Now, ipos.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-mops-up-rs-847-crore-from-anchor-investors-ipo-opens-on-december-3/articleshow/136386241.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-mops-up-rs-847-crore-from-anchor-investors-ipo-opens-on-december-3/articleshow/136386241.cms"
+   ],
+   [
+    "head",
+    "Encube Ethicals mops up 847 crore rupees from anchor investors; IPO opens on December 3.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-mops-up-rs-847-crore-from-anchor-investors-ipo-opens-on-december-3/articleshow/136386241.cms"
+   ],
+   [
+    "body",
+    "Encube Ethicals has raised 846.60 crore rupees from 86 anchor investors before its IPO. The company allocated 12,885,843 equity shares at 657 rupees each on December 2.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-mops-up-rs-847-crore-from-anchor-investors-ipo-opens-on-december-3/articleshow/136386241.cms"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale"
+   ],
+   [
+    "head",
+    "Anthropic’s CFO Krishna Rao Nets $75.2 million In Post-IPO Share Sale.",
+    "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://economictimes.indiatimes.com/tech/technology/nvidia-vp-kimberly-powell-who-allegedly-had-affair-with-huang-is-on-leave-bloomberg/articleshow/136382574.cms"
+   ],
+   [
+    "head",
+    "Nvidia VP Kimberly Powell who allegedly had affair with Huang is on leave: Bloomberg.",
+    "https://economictimes.indiatimes.com/tech/technology/nvidia-vp-kimberly-powell-who-allegedly-had-affair-with-huang-is-on-leave-bloomberg/articleshow/136382574.cms"
+   ],
+   [
+    "body",
+    "NVIDIA's VP, Kimberly Powell, who has been rumored to have had a romantic involvement with CEO Jensen Huang, is currently on leave. This information was reported by Bloomberg News.",
+    "https://economictimes.indiatimes.com/tech/technology/nvidia-vp-kimberly-powell-who-allegedly-had-affair-with-huang-is-on-leave-bloomberg/articleshow/136382574.cms"
+   ],
+   [
+    "close",
+    "That's all for Indian stocks, IPOs and startups. The full stories are in the app.",
+    null
+   ]
+  ],
+  "economy": [
+   [
+    "warm",
+    "Here's global and US markets, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally.",
+    "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.",
+    "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+   ],
+   [
+    "head",
+    "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’.",
+    "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+   ],
+   [
+    "body",
+    "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+    "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+   ],
+   [
+    "head",
+    "Salesforce stock sinks 10% on weak earnings and revenue forecast.",
+    "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+   ],
+   [
+    "body",
+    "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+    "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html"
+   ],
+   [
+    "head",
+    "New 3D Platform Could Make China's Fast Nuclear Pipeline Even Faster.",
+    "https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html"
+   ],
+   [
+    "body",
+    "The world needs more clean energy, and it needs it fast.",
+    "https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html"
+   ],
+   [
+    "close",
+    "That's all for global and US markets. The full stories are in the app.",
+    null
+   ]
+  ],
+  "space": [
+   [
+    "warm",
+    "Here's space, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth"
+   ],
+   [
+    "head",
+    "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth.",
+    "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth"
+   ],
+   [
+    "body",
+    "On Nov.",
+    "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.nasa.gov/image-article/approach-above-africa"
+   ],
+   [
+    "head",
+    "Approach Above Africa.",
+    "https://www.nasa.gov/image-article/approach-above-africa"
+   ],
+   [
+    "body",
+    "In this Nov.",
+    "https://www.nasa.gov/image-article/approach-above-africa"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video"
+   ],
+   [
+    "head",
+    "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video).",
+    "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video"
+   ],
+   [
+    "body",
+    "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
+    "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report"
+   ],
+   [
+    "head",
+    "China just tested a mysterious satellite-smashing weapon in Earth orbit: report.",
+    "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report"
+   ],
+   [
+    "body",
+    "China tried out a new space weapon high above Earth in in October, according to Reuters. Details about the weapon and the test are scarce at the moment.",
+    "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report"
+   ],
+   [
+    "close",
+    "That's all for space. The full stories are in the app.",
+    null
+   ]
+  ],
+  "world": [
+   [
+    "warm",
+    "Here's world and defence, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with world and conflict.",
+    "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+    "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss"
+   ],
+   [
+    "body",
+    "US senators are days away from voting on a resolution to block a civilian nuclear agreement with Saudi Arabia.",
+    "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+   ],
+   [
+    "head",
+    "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live.",
+    "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+   ],
+   [
+    "body",
+    "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ Oh – interesting.",
+    "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+   ],
+   [
+    "label",
+    "Now, defence.",
+    "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested"
+   ],
+   [
+    "head",
+    "Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested.",
+    "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested"
+   ],
+   [
+    "body",
+    "A far more advanced terminal intercept capability will come with Arrow 4, replacing Arrow 2, which has served for nearly three decades.",
+    "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046"
+   ],
+   [
+    "head",
+    "What will missile defense look like in 2046?",
+    "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046"
+   ],
+   [
+    "body",
+    "The Breaking Defense roundtable ends with a simple but extremely difficult question to answer.",
+    "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046"
+   ],
+   [
+    "close",
+    "That's all for world and defence. The full stories are in the app.",
+    null
+   ]
+  ]
+ },
+ "audio": {
+  "file": "audio/2026-12-03.mp3",
+  "seconds": 244,
+  "voice": "en-US-AvaMultilingualNeural",
+  "hash": "18db09d6b9e1",
+  "marks": [
+   [
+    0.0,
+    null
+   ],
+   [
+    12.72,
+    "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+   ],
+   [
+    21.62,
+    "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+   ],
+   [
+    45.67,
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+   ],
+   [
+    57.34,
+    "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients"
+   ],
+   [
+    71.38,
+    "https://www.medianama.com/2026/12/223-amazon-shut-kindle-e-book-store-india"
+   ],
+   [
+    84.79,
+    null
+   ],
+   [
+    91.97,
+    "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people"
+   ],
+   [
+    105.74,
+    "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens"
+   ],
+   [
+    110.47,
+    "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
+   ],
+   [
+    115.3,
+    "https://therecord.media/accenture-foxconn-ransomware-cyber"
+   ],
+   [
+    120.82,
+    null
+   ],
+   [
+    123.24,
+    "https://openai.com/index/the-demand-for-frontier-intelligence"
+   ],
+   [
+    125.59,
+    "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+   ],
+   [
+    136.3,
+    null
+   ],
+   [
+    138.17,
+    "https://www.medianama.com/2026/12/223-faces-aadhaar-data-privacy-delhi-high-court"
+   ],
+   [
+    145.42,
+    "https://www.thehindu.com/news/national/west-bengal/five-lakh-jobs-in-five-years-bengal-govt-will-run-at-bullet-trains-speed-cm-adhikari/article71769397.ece"
+   ],
+   [
+    152.02,
+    null
+   ],
+   [
+    154.01,
+    "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+   ],
+   [
+    162.58,
+    "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores"
+   ],
+   [
+    167.78,
+    null
+   ],
+   [
+    171.0,
+    "https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html"
+   ],
+   [
+    177.41,
+    "https://www.livemint.com/market/ipo/upcoming-ipo-tmc-transformers-rs-550-cr-public-issue-opening-date-price-band-other-key-financials-for-investors-11796230085649.html"
+   ],
+   [
+    186.55,
+    null
+   ],
+   [
+    188.88,
+    "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories"
+   ],
+   [
+    199.8,
+    "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+   ],
+   [
+    211.82,
+    null
+   ],
+   [
+    213.7,
+    "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth"
+   ],
+   [
+    220.32,
+    "https://www.nasa.gov/image-article/approach-above-africa"
+   ],
+   [
+    224.47,
+    null
+   ],
+   [
+    227.21,
+    "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss"
+   ],
+   [
+    231.0,
+    "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+   ],
+   [
+    238.1,
+    null
+   ]
+  ]
+ },
+ "section_audio": {
+  "cyber": {
+   "file": "audio/2026-12-03-cyber.mp3",
+   "seconds": 174,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "8155aa806f2f",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.34,
+     "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people"
+    ],
+    [
+     21.86,
+     "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens"
+    ],
+    [
+     39.14,
+     "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
+    ],
+    [
+     52.44,
+     "https://therecord.media/accenture-foxconn-ransomware-cyber"
+    ],
+    [
+     70.15,
+     "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat"
+    ],
+    [
+     89.35,
+     "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+    ],
+    [
+     96.36,
+     "https://portswigger.net/research/hypertext-mischief-language"
+    ],
+    [
+     109.82,
+     "https://www.intigriti.com/blog/business-insights/what-artex-tells-us-about-ai-driven-attacks"
+    ],
+    [
+     118.82,
+     "https://isc.sans.edu/diary/rss/33570"
+    ],
+    [
+     134.45,
+     "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
+    ],
+    [
+     152.16,
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDd6ZU40VFpuWUdOU19jbmVma295cEN5RGNWVDhveVRadjRfZlo0c0x6a01PaVJlMEN6Zm5zcXJiMTctVVZoSVVCZWZUaTF4bmhKYVU5aXJ2UnFMa3MxbHBmZ2RVUHBneEQxNnIyRHRQUDJwZ3F3RnU1UHBJUXU3eHp6RHJSaDNqNW11Q2x0a1dSb0I0blVnUWRyTW80cFltT2pOQWJuQU1ZTmo2OTJrMEpBTm9jVW9xYnRYQm1Oa05OenpoRTVmME1RUdIB0AFBVV95cUxOV1Rqclc2MWJNaFAtb1dGSm5BQVg5WWQxajVWdUNQMTFnSlo1bkl6WGNQamFnUTZzTGs2NUM5QVBoMU5CRFFKZDFHaWxhUDZpX01lX1E5cWdnNmhyNk9LaW5KRHNNel9SVVhaa3NQUXh3eDA1VjBNRXZoTWZVaDJLVFlGWHJib010RzF2WU1leGZHUUJXZWpRczJrYnpCbExlY25pMUc3QklMY0UxYXZwQXlZQ1hDTjE1bkpRYjQzVktEekpfZHRtOWJCS0lkdDZG?oc=5"
+    ],
+    [
+     169.82,
+     null
+    ]
+   ]
+  },
+  "ai": {
+   "file": "audio/2026-12-03-ai.mp3",
+   "seconds": 35,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "d737baf83b99",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.75,
+     "https://openai.com/index/the-demand-for-frontier-intelligence"
+    ],
+    [
+     18.07,
+     "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost"
+    ],
+    [
+     29.74,
+     null
+    ]
+   ]
+  },
+  "india": {
+   "file": "audio/2026-12-03-india.mp3",
+   "seconds": 52,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "eb1adfd8a11f",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.74,
+     "https://www.medianama.com/2026/12/223-faces-aadhaar-data-privacy-delhi-high-court"
+    ],
+    [
+     12.86,
+     "https://www.thehindu.com/news/national/west-bengal/five-lakh-jobs-in-five-years-bengal-govt-will-run-at-bullet-trains-speed-cm-adhikari/article71769397.ece"
+    ],
+    [
+     20.66,
+     "https://www.thehindu.com/news/national/west-bengal/delimitation-bills-women-bjp-leaders-celebrate-in-kolkata/article71769483.ece"
+    ],
+    [
+     33.0,
+     "https://www.ndtv.com/india-news/230-warships-500-aircraft-indian-navys-big-expansion-plan-amid-china-challenge-12407544"
+    ],
+    [
+     47.81,
+     null
+    ]
+   ]
+  },
+  "tech": {
+   "file": "audio/2026-12-03-tech.mp3",
+   "seconds": 85,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "00f53d23b11a",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.3,
+     "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063"
+    ],
+    [
+     16.61,
+     "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores"
+    ],
+    [
+     31.54,
+     "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances"
+    ],
+    [
+     41.11,
+     "https://semiengineering.com/prepared-for-the-quantum-age"
+    ],
+    [
+     59.62,
+     "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits"
+    ],
+    [
+     81.14,
+     null
+    ]
+   ]
+  },
+  "stocks": {
+   "file": "audio/2026-12-03-stocks.mp3",
+   "seconds": 133,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "06875ab3a1e0",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     5.3,
+     "https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html"
+    ],
+    [
+     28.68,
+     "https://www.livemint.com/market/ipo/upcoming-ipo-tmc-transformers-rs-550-cr-public-issue-opening-date-price-band-other-key-financials-for-investors-11796230085649.html"
+    ],
+    [
+     49.3,
+     "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html"
+    ],
+    [
+     69.89,
+     "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-mops-up-rs-847-crore-from-anchor-investors-ipo-opens-on-december-3/articleshow/136386241.cms"
+    ],
+    [
+     99.1,
+     "https://inc42.com/buzz/anthropics-cfo-krishna-rao-nets-75-2-mn-in-post-ipo-share-sale"
+    ],
+    [
+     109.2,
+     "https://economictimes.indiatimes.com/tech/technology/nvidia-vp-kimberly-powell-who-allegedly-had-affair-with-huang-is-on-leave-bloomberg/articleshow/136382574.cms"
+    ],
+    [
+     127.61,
+     null
+    ]
+   ]
+  },
+  "economy": {
+   "file": "audio/2026-12-03-economy.mp3",
+   "seconds": 62,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "aad6fe12349a",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.9,
+     "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories"
+    ],
+    [
+     17.69,
+     "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+    ],
+    [
+     34.92,
+     "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+    ],
+    [
+     47.04,
+     "https://oilprice.com/Alternative-Energy/Nuclear-Power/New-3D-Platform-Could-Make-Chinas-Fast-Nuclear-Pipeline-Even-Faster.html"
+    ],
+    [
+     57.17,
+     null
+    ]
+   ]
+  },
+  "space": {
+   "file": "audio/2026-12-03-space.mp3",
+   "seconds": 52,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "0a41c5836d77",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.58,
+     "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth"
+    ],
+    [
+     12.07,
+     "https://www.nasa.gov/image-article/approach-above-africa"
+    ],
+    [
+     17.69,
+     "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video"
+    ],
+    [
+     32.04,
+     "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report"
+    ],
+    [
+     47.83,
+     null
+    ]
+   ]
+  },
+  "world": {
+   "file": "audio/2026-12-03-world.mp3",
+   "seconds": 68,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "be2302b7e300",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.32,
+     "https://www.aljazeera.com/features/2026/12/2/why-are-democrats-seeking-to-block-trumps-nuclear-deal-with-saudi-arabia?traffic_source=rss"
+    ],
+    [
+     18.65,
+     "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+    ],
+    [
+     36.43,
+     "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested"
+    ],
+    [
+     53.23,
+     "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046"
+    ],
+    [
+     63.62,
+     null
+    ]
+   ]
+  }
+ }
+}

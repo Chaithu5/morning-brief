@@ -2558,6 +2558,118 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with ransomware.",
+    "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report"
+   ],
+   [
+    "head",
+    "Enterprise ransom demands nearly double with median hitting $2 million.",
+    "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report"
+   ],
+   [
+    "body",
+    "Enterprises recovered from ransomware faster for the second year in a row, and more used backups to restore encrypted data.",
+    "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/cert-ins-new-ai-security-auditing-guidelines-revolutionize-compliance-for-organizations/136397742"
+   ],
+   [
+    "head",
+    "CERT-In's new AI Security Auditing Guidelines revolutionize compliance for organizations.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/cert-ins-new-ai-security-auditing-guidelines-revolutionize-compliance-for-organizations/136397742"
+   ],
+   [
+    "body",
+    "On November 4, 2026, CERT-In issued guidelines for auditing AI systems within organizations for security compliance.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/cert-ins-new-ai-security-auditing-guidelines-revolutionize-compliance-for-organizations/136397742"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+   ],
+   [
+    "head",
+    "Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high.",
+    "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+   ],
+   [
+    "body",
+    "Sensex Today Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.4 and 0.55 per cent, respectively",
+    "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/stock-market-news/vodafone-idea-shares-jump-4-despite-sensex-nifty-crash-whats-behind-the-rally-check-target-price-stoploss-11796273114821.html"
+   ],
+   [
+    "head",
+    "Vodafone Idea shares jump 4% despite Sensex, Nifty crash What's behind the rally? Check target price, stop-loss.",
+    "https://www.livemint.com/market/stock-market-news/vodafone-idea-shares-jump-4-despite-sensex-nifty-crash-whats-behind-the-rally-check-target-price-stoploss-11796273114821.html"
+   ],
+   [
+    "body",
+    "The telecom stock opened at 11.73 apiece today on NSE, as compared to previous close of 11.64 on Wednesday and touched an intraday high of 12.25.",
+    "https://www.livemint.com/market/stock-market-news/vodafone-idea-shares-jump-4-despite-sensex-nifty-crash-whats-behind-the-rally-check-target-price-stoploss-11796273114821.html"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ2xDVnZOQ1kzLTRkWmlhNFhRUHRxYzkyZmtGUjF3NkY3eFJLdjNra0hmN09aMTBSeUl4Tk96SXhtZE5SRjFNR3UzSlp6bHliUnNSWHJZWW1lTWZoTVJSUG9USTVyQk9wdWxuTnh3bVFLSWRMZVZUNU9jR0liekxJQVRFMjFlb3VlQkYwN0Ftem9yRktEZFFvR3lSaTdzcHFzZUtzVDRUeWxVVWRUNGpSSnFOYmNxSGdWbnhPcnVwaTUwY3k0Q1ZsVzcwbFgtSEJVNXNwUnFFNUFHSTJXaXR2dnE1RdIB6AFBVV95cUxPV3FJTGtOTjVQbHcxMGh4RWQ2OVp0c1ZYYXVwMkMxOE12blZrOTNVNXdLR2FzdDNiQVZpUXRtTDNpOGNCSTk1SHJNWGpISER4S1hkeXp3V3lWZlk3ZDdrTUFlWDd5SWp4V2NGcGNFX3NjVEtJVnI1Nk1vcHlReE5zd2V6X3Z1Q25SRTJaUlR6ejQyU1B5RXBZMUxzSGpvVW01VHFwNWlLQVFoXzZRelpKX0h2X2lBQTVENTlqSmJ1bXpoLTdUVjlwdEhLRF9VZWZrSzlDUFNpdkVad2l5bVI5WWM2eXN3YUls?oc=5"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ2xDVnZOQ1kzLTRkWmlhNFhRUHRxYzkyZmtGUjF3NkY3eFJLdjNra0hmN09aMTBSeUl4Tk96SXhtZE5SRjFNR3UzSlp6bHliUnNSWHJZWW1lTWZoTVJSUG9USTVyQk9wdWxuTnh3bVFLSWRMZVZUNU9jR0liekxJQVRFMjFlb3VlQkYwN0Ftem9yRktEZFFvR3lSaTdzcHFzZUtzVDRUeWxVVWRUNGpSSnFOYmNxSGdWbnhPcnVwaTUwY3k0Q1ZsVzcwbFgtSEJVNXNwUnFFNUFHSTJXaXR2dnE1RdIB6AFBVV95cUxPV3FJTGtOTjVQbHcxMGh4RWQ2OVp0c1ZYYXVwMkMxOE12blZrOTNVNXdLR2FzdDNiQVZpUXRtTDNpOGNCSTk1SHJNWGpISER4S1hkeXp3V3lWZlk3ZDdrTUFlWDd5SWp4V2NGcGNFX3NjVEtJVnI1Nk1vcHlReE5zd2V6X3Z1Q25SRTJaUlR6ejQyU1B5RXBZMUxzSGpvVW01VHFwNWlLQVFoXzZRelpKX0h2X2lBQTVENTlqSmJ1bXpoLTdUVjlwdEhLRF9VZWZrSzlDUFNpdkVad2l5bVI5WWM2eXN3YUls?oc=5"
+   ],
+   [
+    "head",
+    "Foxconn hit by ransomware attack, hackers claim theft of 8TB data linked to Apple, Nvidia.",
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ2xDVnZOQ1kzLTRkWmlhNFhRUHRxYzkyZmtGUjF3NkY3eFJLdjNra0hmN09aMTBSeUl4Tk96SXhtZE5SRjFNR3UzSlp6bHliUnNSWHJZWW1lTWZoTVJSUG9USTVyQk9wdWxuTnh3bVFLSWRMZVZUNU9jR0liekxJQVRFMjFlb3VlQkYwN0Ftem9yRktEZFFvR3lSaTdzcHFzZUtzVDRUeWxVVWRUNGpSSnFOYmNxSGdWbnhPcnVwaTUwY3k0Q1ZsVzcwbFgtSEJVNXNwUnFFNUFHSTJXaXR2dnE1RdIB6AFBVV95cUxPV3FJTGtOTjVQbHcxMGh4RWQ2OVp0c1ZYYXVwMkMxOE12blZrOTNVNXdLR2FzdDNiQVZpUXRtTDNpOGNCSTk1SHJNWGpISER4S1hkeXp3V3lWZlk3ZDdrTUFlWDd5SWp4V2NGcGNFX3NjVEtJVnI1Nk1vcHlReE5zd2V6X3Z1Q25SRTJaUlR6ejQyU1B5RXBZMUxzSGpvVW01VHFwNWlLQVFoXzZRelpKX0h2X2lBQTVENTlqSmJ1bXpoLTdUVjlwdEhLRF9VZWZrSzlDUFNpdkVad2l5bVI5WWM2eXN3YUls?oc=5"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex"
+   ],
+   [
+    "head",
+    "OpenAI reverses Cursor cutoff after new deal with SpaceX.",
+    "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex"
+   ],
+   [
+    "body",
+    "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2988,6 +3100,157 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-03-since.mp3",
+   "seconds": 109,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "1afe44cc7bb3",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.92,
+     "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report"
+    ],
+    [
+     20.54,
+     "https://ciso.economictimes.indiatimes.com/news/corporate/cert-ins-new-ai-security-auditing-guidelines-revolutionize-compliance-for-organizations/136397742"
+    ],
+    [
+     35.9,
+     "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
+    ],
+    [
+     60.02,
+     "https://www.livemint.com/market/stock-market-news/vodafone-idea-shares-jump-4-despite-sensex-nifty-crash-whats-behind-the-rally-check-target-price-stoploss-11796273114821.html"
+    ],
+    [
+     81.19,
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ2xDVnZOQ1kzLTRkWmlhNFhRUHRxYzkyZmtGUjF3NkY3eFJLdjNra0hmN09aMTBSeUl4Tk96SXhtZE5SRjFNR3UzSlp6bHliUnNSWHJZWW1lTWZoTVJSUG9USTVyQk9wdWxuTnh3bVFLSWRMZVZUNU9jR0liekxJQVRFMjFlb3VlQkYwN0Ftem9yRktEZFFvR3lSaTdzcHFzZUtzVDRUeWxVVWRUNGpSSnFOYmNxSGdWbnhPcnVwaTUwY3k0Q1ZsVzcwbFgtSEJVNXNwUnFFNUFHSTJXaXR2dnE1RdIB6AFBVV95cUxPV3FJTGtOTjVQbHcxMGh4RWQ2OVp0c1ZYYXVwMkMxOE12blZrOTNVNXdLR2FzdDNiQVZpUXRtTDNpOGNCSTk1SHJNWGpISER4S1hkeXp3V3lWZlk3ZDdrTUFlWDd5SWp4V2NGcGNFX3NjVEtJVnI1Nk1vcHlReE5zd2V6X3Z1Q25SRTJaUlR6ejQyU1B5RXBZMUxzSGpvVW01VHFwNWlLQVFoXzZRelpKX0h2X2lBQTVENTlqSmJ1bXpoLTdUVjlwdEhLRF9VZWZrSzlDUFNpdkVad2l5bVI5WWM2eXN3YUls?oc=5"
+    ],
+    [
+     91.22,
+     "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex"
+    ],
+    [
+     104.45,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 2,
+    "title": "Enterprise ransom demands nearly double with median hitting $2 million",
+    "url": "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report",
+    "source": "Help Net Security",
+    "also": [
+     "Ransomware watch"
+    ],
+    "age": "34m",
+    "tier": 2,
+    "chips": [
+     "Ransomware",
+     "Threat actor"
+    ],
+    "summary": "Enterprises recovered from ransomware faster for the second year in a row, and more used backups to restore encrypted data. Attackers encrypted data in more than half of enterprise incidents, according to Sophos’s The State of Ransomware…",
+    "added": "11:04"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "CERT-In's new AI Security Auditing Guidelines revolutionize compliance for organizations",
+    "url": "https://ciso.economictimes.indiatimes.com/news/corporate/cert-ins-new-ai-security-auditing-guidelines-revolutionize-compliance-for-organizations/136397742",
+    "source": "ETCISO",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "On November 4, 2026, CERT-In issued guidelines for auditing AI systems within organizations for security compliance. The guidelines establish a risk-based framework that classifies AI systems into four risk categories, requiring different…",
+    "added": "11:04"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Stock Market LIVE: Sensex down 300 pts, Nifty below 25,600; Cyient hits 52-week high",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html",
+    "source": "Business Standard Markets",
+    "also": [
+     "ET Stocks"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Sensex Today | Stock Market LIVE Updates Thursday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 rose 0.4 and 0.55 per cent, respectively",
+    "added": "11:04"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Vodafone Idea shares jump 4% despite Sensex, Nifty crash | What's behind the rally? Check target price, stop-loss",
+    "url": "https://www.livemint.com/market/stock-market-news/vodafone-idea-shares-jump-4-despite-sensex-nifty-crash-whats-behind-the-rally-check-target-price-stoploss-11796273114821.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "22m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "The telecom stock opened at ₹11.73 apiece today on NSE, as compared to previous close of ₹11.64 on Wednesday and touched an intraday high of ₹12.25.",
+    "added": "11:04"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "Foxconn hit by ransomware attack, hackers claim theft of 8TB data linked to Apple, Nvidia",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ2xDVnZOQ1kzLTRkWmlhNFhRUHRxYzkyZmtGUjF3NkY3eFJLdjNra0hmN09aMTBSeUl4Tk96SXhtZE5SRjFNR3UzSlp6bHliUnNSWHJZWW1lTWZoTVJSUG9USTVyQk9wdWxuTnh3bVFLSWRMZVZUNU9jR0liekxJQVRFMjFlb3VlQkYwN0Ftem9yRktEZFFvR3lSaTdzcHFzZUtzVDRUeWxVVWRUNGpSSnFOYmNxSGdWbnhPcnVwaTUwY3k0Q1ZsVzcwbFgtSEJVNXNwUnFFNUFHSTJXaXR2dnE1RdIB6AFBVV95cUxPV3FJTGtOTjVQbHcxMGh4RWQ2OVp0c1ZYYXVwMkMxOE12blZrOTNVNXdLR2FzdDNiQVZpUXRtTDNpOGNCSTk1SHJNWGpISER4S1hkeXp3V3lWZlk3ZDdrTUFlWDd5SWp4V2NGcGNFX3NjVEtJVnI1Nk1vcHlReE5zd2V6X3Z1Q25SRTJaUlR6ejQyU1B5RXBZMUxzSGpvVW01VHFwNWlLQVFoXzZRelpKX0h2X2lBQTVENTlqSmJ1bXpoLTdUVjlwdEhLRF9VZWZrSzlDUFNpdkVad2l5bVI5WWM2eXN3YUls?oc=5",
+    "source": "Ransomware watch",
+    "also": [],
+    "age": "14m",
+    "tier": 2,
+    "chips": [
+     "Ransomware"
+    ],
+    "summary": "",
+    "added": "11:04"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 2,
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+    "source": "TechCrunch AI",
+    "also": [
+     "SpaceX watch"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Frontier AI",
+     "Launch"
+    ],
+    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "added": "11:04"
+   }
+  ]
+ },
+ "updated": "11:04 IST"
 }

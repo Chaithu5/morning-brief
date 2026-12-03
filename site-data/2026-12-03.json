@@ -2562,17 +2562,102 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with ransomware.",
-    "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report"
+    "Starting with threats.",
+    "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce"
    ],
    [
     "label",
     "Number one.",
+    "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce"
+   ],
+   [
+    "head",
+    "Django Patches ‘Django4Shell’ Flaw Leading to RCE.",
+    "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce"
+   ],
+   [
+    "body",
+    "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available.",
+    "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+   ],
+   [
+    "head",
+    "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution.",
+    "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+   ],
+   [
+    "body",
+    "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.",
+    "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "TD Bank Dividend Lifted as Quarterly Earnings Climb.",
+    "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo"
+   ],
+   [
+    "head",
+    "Razorpay Discloses Security Breach, Technical Incident Involving 76.9 Cr Ahead Of IPO.",
+    "https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong.",
+    "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.medianama.com/2026/12/223-sebi-warns-investors-overseas-trading-losses"
+   ],
+   [
+    "head",
+    "SEBI says no grievance redressal for overseas trading losses after suspected data breach.",
+    "https://www.medianama.com/2026/12/223-sebi-warns-investors-overseas-trading-losses"
+   ],
+   [
+    "body",
+    "SEBI says investors facing losses from foreign securities transactions cannot use its SCORES mechanism or the exchanges' ODR portal.",
+    "https://www.medianama.com/2026/12/223-sebi-warns-investors-overseas-trading-losses"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report"
    ],
    [
@@ -2587,7 +2672,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://ciso.economictimes.indiatimes.com/news/corporate/cert-ins-new-ai-security-auditing-guidelines-revolutionize-compliance-for-organizations/136397742"
    ],
    [
@@ -2607,7 +2692,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
    ],
    [
@@ -2622,7 +2707,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.livemint.com/market/stock-market-news/vodafone-idea-shares-jump-4-despite-sensex-nifty-crash-whats-behind-the-rally-check-target-price-stoploss-11796273114821.html"
    ],
    [
@@ -2642,7 +2727,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ2xDVnZOQ1kzLTRkWmlhNFhRUHRxYzkyZmtGUjF3NkY3eFJLdjNra0hmN09aMTBSeUl4Tk96SXhtZE5SRjFNR3UzSlp6bHliUnNSWHJZWW1lTWZoTVJSUG9USTVyQk9wdWxuTnh3bVFLSWRMZVZUNU9jR0liekxJQVRFMjFlb3VlQkYwN0Ftem9yRktEZFFvR3lSaTdzcHFzZUtzVDRUeWxVVWRUNGpSSnFOYmNxSGdWbnhPcnVwaTUwY3k0Q1ZsVzcwbFgtSEJVNXNwUnFFNUFHSTJXaXR2dnE1RdIB6AFBVV95cUxPV3FJTGtOTjVQbHcxMGh4RWQ2OVp0c1ZYYXVwMkMxOE12blZrOTNVNXdLR2FzdDNiQVZpUXRtTDNpOGNCSTk1SHJNWGpISER4S1hkeXp3V3lWZlk3ZDdrTUFlWDd5SWp4V2NGcGNFX3NjVEtJVnI1Nk1vcHlReE5zd2V6X3Z1Q25SRTJaUlR6ejQyU1B5RXBZMUxzSGpvVW01VHFwNWlLQVFoXzZRelpKX0h2X2lBQTVENTlqSmJ1bXpoLTdUVjlwdEhLRF9VZWZrSzlDUFNpdkVad2l5bVI5WWM2eXN3YUls?oc=5"
    ],
    [
@@ -2652,7 +2737,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex"
    ],
    [
@@ -3103,40 +3188,64 @@
   },
   "since": {
    "file": "audio/2026-12-03-since.mp3",
-   "seconds": 109,
+   "seconds": 178,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "1afe44cc7bb3",
+   "hash": "f5b84387b7c5",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.92,
+     4.7,
+     "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce"
+    ],
+    [
+     19.34,
+     "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+    ],
+    [
+     36.22,
+     "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main"
+    ],
+    [
+     41.4,
+     "https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo"
+    ],
+    [
+     51.91,
+     "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main"
+    ],
+    [
+     58.66,
+     "https://www.medianama.com/2026/12/223-sebi-warns-investors-overseas-trading-losses"
+    ],
+    [
+     73.85,
      "https://www.helpnetsecurity.com/2026/12/03/sophos-enterprise-ransomware-recovery-report"
     ],
     [
-     20.54,
+     89.47,
      "https://ciso.economictimes.indiatimes.com/news/corporate/cert-ins-new-ai-security-auditing-guidelines-revolutionize-compliance-for-organizations/136397742"
     ],
     [
-     35.9,
+     104.83,
      "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"
     ],
     [
-     60.02,
+     128.95,
      "https://www.livemint.com/market/stock-market-news/vodafone-idea-shares-jump-4-despite-sensex-nifty-crash-whats-behind-the-rally-check-target-price-stoploss-11796273114821.html"
     ],
     [
-     81.19,
+     150.12,
      "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ2xDVnZOQ1kzLTRkWmlhNFhRUHRxYzkyZmtGUjF3NkY3eFJLdjNra0hmN09aMTBSeUl4Tk96SXhtZE5SRjFNR3UzSlp6bHliUnNSWHJZWW1lTWZoTVJSUG9USTVyQk9wdWxuTnh3bVFLSWRMZVZUNU9jR0liekxJQVRFMjFlb3VlQkYwN0Ftem9yRktEZFFvR3lSaTdzcHFzZUtzVDRUeWxVVWRUNGpSSnFOYmNxSGdWbnhPcnVwaTUwY3k0Q1ZsVzcwbFgtSEJVNXNwUnFFNUFHSTJXaXR2dnE1RdIB6AFBVV95cUxPV3FJTGtOTjVQbHcxMGh4RWQ2OVp0c1ZYYXVwMkMxOE12blZrOTNVNXdLR2FzdDNiQVZpUXRtTDNpOGNCSTk1SHJNWGpISER4S1hkeXp3V3lWZlk3ZDdrTUFlWDd5SWp4V2NGcGNFX3NjVEtJVnI1Nk1vcHlReE5zd2V6X3Z1Q25SRTJaUlR6ejQyU1B5RXBZMUxzSGpvVW01VHFwNWlLQVFoXzZRelpKX0h2X2lBQTVENTlqSmJ1bXpoLTdUVjlwdEhLRF9VZWZrSzlDUFNpdkVad2l5bVI5WWM2eXN3YUls?oc=5"
     ],
     [
-     91.22,
+     160.15,
      "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex"
     ],
     [
-     104.45,
+     173.38,
      null
     ]
    ]
@@ -3144,6 +3253,108 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+    "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce",
+    "source": "SecurityWeek",
+    "also": [],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available.",
+    "added": "19:39"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "4h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell…",
+    "added": "19:39"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
+    "url": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "22m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Toronto-Dominion Bank joined several of Canada’s other big lenders in lifting its dividend a second time this year after a rise in earnings in the latest quarter despite it setting aside more money for soured loans.",
+    "added": "19:39"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 3,
+    "title": "Razorpay Discloses Security Breach, Technical Incident Involving ₹76.9 Cr Ahead Of IPO",
+    "url": "https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo",
+    "source": "Inc42",
+    "also": [
+     "ET Startups",
+     "IPO watch"
+    ],
+    "age": "3h",
+    "tier": 2,
+    "chips": [
+     "Breach",
+     "Funding"
+    ],
+    "summary": "IPO-bound fintech major Razorpay reported a security incident at its Malaysian subsidiary and a separate technical incident in its India…",
+    "added": "19:39"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong",
+    "url": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Royal Bank of Canada joined several of the country’s other big banks in lifting its dividend payout as capital levels remained strong and earnings continued to climb in the latest quarter.",
+    "added": "19:39"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "SEBI says no grievance redressal for overseas trading losses after suspected data breach",
+    "url": "https://www.medianama.com/2026/12/223-sebi-warns-investors-overseas-trading-losses",
+    "source": "MediaNama",
+    "also": [],
+    "age": "3h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "SEBI says investors facing losses from foreign securities transactions cannot use its SCORES mechanism or the exchanges' ODR portal.",
+    "added": "19:39"
+   },
    {
     "group": "cyber",
     "sub": "Ransomware",
@@ -3252,5 +3463,5 @@
    }
   ]
  },
- "updated": "11:04 IST"
+ "updated": "19:39 IST"
 }

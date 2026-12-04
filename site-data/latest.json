@@ -2735,17 +2735,112 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 12 stories, in brief.",
+    "Here's what's new since this morning, boss. 18 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with exploits and zero-days.",
-    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
    ],
    [
     "label",
     "Number one.",
+    "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
+   ],
+   [
+    "head",
+    "December 2026 Patch Tuesday forecast: Patch without unexpected downtime.",
+    "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
+   ],
+   [
+    "body",
+    "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way.",
+    "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
+   ],
+   [
+    "head",
+    "Hackers exploit new Acronis Backup vulnerability in the wild.",
+    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
+   ],
+   [
+    "body",
+    "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.",
+    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
+   ],
+   [
+    "head",
+    "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted.",
+    "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
+   ],
+   [
+    "head",
+    "AI-assisted cyber attack exposes DoorDash users’ personal data across four countries.",
+    "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
+   ],
+   [
+    "body",
+    "The attack also exposed operational and financial incentive information for some of DoorDash’s delivery workers.",
+    "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
+   ],
+   [
+    "head",
+    "India bonds slip as market braces for pivotal RBI verdict.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
+   ],
+   [
+    "body",
+    "Indian government bonds dropped in anticipation of the Reserve Bank of India's upcoming interest rate decision, with investors split on whether an increase will be 25 or 50 basis points.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
+   ],
+   [
+    "head",
+    "Anthropic's post-IPO comeback: 7 things to know about the stock rally.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
+   ],
+   [
+    "body",
+    "Anthropic shares surged to a record high after recovering sharply from their post-IPO selloff.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
    ],
    [
@@ -2755,7 +2850,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
    ],
    [
@@ -2770,7 +2865,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
    ],
    [
@@ -2785,7 +2880,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html"
    ],
    [
@@ -2800,7 +2895,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
    ],
    [
@@ -2815,7 +2910,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation"
    ],
    [
@@ -2830,7 +2925,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
    ],
    [
@@ -2845,7 +2940,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
    ],
    [
@@ -2860,7 +2955,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html"
    ],
    [
@@ -2870,7 +2965,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
    ],
    [
@@ -2885,7 +2980,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
    ],
    [
@@ -2905,7 +3000,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
    ],
    [
@@ -3388,64 +3483,88 @@
   },
   "since": {
    "file": "audio/2026-12-04-since.mp3",
-   "seconds": 171,
+   "seconds": 256,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "e51d61d372ca",
+   "hash": "4b1ec8444e9d",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.7,
+     4.97,
+     "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
+    ],
+    [
+     20.93,
+     "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
+    ],
+    [
+     35.71,
+     "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
+    ],
+    [
+     44.88,
+     "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
+    ],
+    [
+     58.42,
+     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
+    ],
+    [
+     76.85,
+     "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
+    ],
+    [
+     89.5,
      "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
     ],
     [
-     14.76,
+     99.43,
      "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
     ],
     [
-     20.95,
+     105.62,
      "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
     ],
     [
-     40.78,
+     125.45,
      "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html"
     ],
     [
-     53.04,
+     137.71,
      "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
     ],
     [
-     68.71,
+     153.38,
      "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation"
     ],
     [
-     76.82,
+     161.5,
      "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
     ],
     [
-     98.74,
+     183.41,
      "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
     ],
     [
-     112.66,
+     197.33,
      "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html"
     ],
     [
-     118.56,
+     203.23,
      "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
     ],
     [
-     133.56,
+     218.23,
      "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
     ],
     [
-     147.1,
+     231.77,
      "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
     ],
     [
-     166.15,
+     250.82,
      null
     ]
    ]
@@ -3453,6 +3572,107 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+    "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast",
+    "source": "Help Net Security",
+    "also": [],
+    "age": "24m",
+    "tier": 1,
+    "chips": [
+     "Exploited",
+     "Patch day"
+    ],
+    "summary": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The…",
+    "added": "13:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "24m",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.",
+    "added": "13:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
+    "url": "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
+    "source": "The Hindu Science",
+    "also": [
+     "ISRO watch"
+    ],
+    "age": "20m",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of atomic clocks and ISRO’s inability to place NVS-02 in its intended orbit",
+    "added": "13:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "AI-assisted cyber attack exposes DoorDash users’ personal data across four countries",
+    "url": "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries",
+    "source": "MediaNama",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "The attack also exposed operational and financial incentive information for some of DoorDash’s delivery workers.",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "India bonds slip as market braces for pivotal RBI verdict",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms",
+    "source": "ET Markets",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Markets"
+    ],
+    "summary": "Indian government bonds dropped in anticipation of the Reserve Bank of India's upcoming interest rate decision, with investors split on whether an increase will be 25 or 50 basis points. The revelation that retail inflation has exceeded…",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
+    "source": "ET Markets",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Anthropic shares surged to a record high after recovering sharply from their post-IPO selloff. Expectations of Nasdaq 100 inclusion, potential $12.7 billion in passive fund buying, cybersecurity opportunities and expanding partnerships…",
+    "added": "13:31"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3654,5 +3874,5 @@
    }
   ]
  },
- "updated": "11:50 IST"
+ "updated": "13:31 IST"
 }

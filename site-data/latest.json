@@ -2741,11 +2741,96 @@
    [
     "label",
     "Starting with threats.",
-    "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings"
+   ],
+   [
+    "head",
+    "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings.",
+    "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings"
+   ],
+   [
+    "body",
+    "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography.",
+    "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+   ],
+   [
+    "head",
+    "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin.",
+    "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+   ],
+   [
+    "body",
+    "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.",
+    "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html"
+   ],
+   [
+    "head",
+    "Nvidia, AMD, Broadcom, Intel shares tumble up to 14%: Why are AI chip stocks sinking again?",
+    "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ0s4cTd2OUNsaVpaRGFsbnZiZlc3RjVpbUJPN2Zkb29MZmRlR1Q5ZmotdExjeHZpRHl5UTJuS1FJX0FsbXA2Sk92NjNLR1Z6VkxxV1lOTnNQMTlCNjRwWDZoOV9iWmRrQXFSZGxGM2dLLXlUSDFnTDNLYWlDRWMzeTBwLVlyMk54Sm8wdWFaVzZ2bW51cEhWNXpOZjNQSzM2cXJ4V0tRcFlnOHA3RVptTUNyYzkwVDIxUm1naFJpVWoyZzhhVkJqY280YUNaZENmSklacDJ3WnRodVV3bDJ4VHV0eWs5ZldFUjc40gHwAUFVX3lxTE1iX2dJNm1FQmJHQ2o4ZjhoU0JZT053UlAydlVYVU9RY1F2MUhZRGxZcjRDcmExa3Z4a1gydUN3a3E4X2RxalEwREhDaXF0OHVzNEtIYVprR19obWM1a3hpTXVNT2l1NDFoS2x2SzZDZjBldTU1YjZSSXNoNFd0RnFUSGFRU2FaVmJySjdybUdKY0RMVFFOenRfYTI3T1ZkMG9HWFNzSDFGSHVQYUJ2cVFjZTMzdnBmYk5lOGt3MDZ3RjhzQm96QVdLM2tJTmlxc0wyenEzWFZkWUd5QkN3anN4dUVOa0xCNkdiS3VFVWdnVA?oc=5"
+   ],
+   [
+    "head",
+    "CERT-In asks organisations to map cryptographic assets, fast-track shift to quantum-safe encryption.",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ0s4cTd2OUNsaVpaRGFsbnZiZlc3RjVpbUJPN2Zkb29MZmRlR1Q5ZmotdExjeHZpRHl5UTJuS1FJX0FsbXA2Sk92NjNLR1Z6VkxxV1lOTnNQMTlCNjRwWDZoOV9iWmRrQXFSZGxGM2dLLXlUSDFnTDNLYWlDRWMzeTBwLVlyMk54Sm8wdWFaVzZ2bW51cEhWNXpOZjNQSzM2cXJ4V0tRcFlnOHA3RVptTUNyYzkwVDIxUm1naFJpVWoyZzhhVkJqY280YUNaZENmSklacDJ3WnRodVV3bDJ4VHV0eWs5ZldFUjc40gHwAUFVX3lxTE1iX2dJNm1FQmJHQ2o4ZjhoU0JZT053UlAydlVYVU9RY1F2MUhZRGxZcjRDcmExa3Z4a1gydUN3a3E4X2RxalEwREhDaXF0OHVzNEtIYVprR19obWM1a3hpTXVNT2l1NDFoS2x2SzZDZjBldTU1YjZSSXNoNFd0RnFUSGFRU2FaVmJySjdybUdKY0RMVFFOenRfYTI3T1ZkMG9HWFNzSDFGSHVQYUJ2cVFjZTMzdnBmYk5lOGt3MDZ3RjhzQm96QVdLM2tJTmlxc0wyenEzWFZkWUd5QkN3anN4dUVOa0xCNkdiS3VFVWdnVA?oc=5"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://economictimes.indiatimes.com/tech/technology/walmart-backed-flipkart-seeks-rbi-nod-to-transfer-lending-unit-to-phonepe-sources-say/articleshow/136457517.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://economictimes.indiatimes.com/tech/technology/walmart-backed-flipkart-seeks-rbi-nod-to-transfer-lending-unit-to-phonepe-sources-say/articleshow/136457517.cms"
+   ],
+   [
+    "head",
+    "Walmart-backed Flipkart seeks RBI nod to transfer lending unit to PhonePe, sources say.",
+    "https://economictimes.indiatimes.com/tech/technology/walmart-backed-flipkart-seeks-rbi-nod-to-transfer-lending-unit-to-phonepe-sources-say/articleshow/136457517.cms"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap"
+   ],
+   [
+    "head",
+    "Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap.",
+    "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
    ],
    [
@@ -2755,7 +2840,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://therecord.media/texas-cyberattack-environmental-outage"
    ],
    [
@@ -2775,7 +2860,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"
    ],
    [
@@ -2790,7 +2875,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories"
    ],
    [
@@ -2805,7 +2890,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html"
    ],
    [
@@ -2820,7 +2905,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html"
    ],
    [
@@ -2835,7 +2920,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
    ],
    [
@@ -2855,7 +2940,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware"
    ],
    [
@@ -2870,7 +2955,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece"
    ],
    [
@@ -2885,7 +2970,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory"
    ],
    [
@@ -2900,7 +2985,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece"
    ],
    [
@@ -2915,7 +3000,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
    ],
    [
@@ -2935,7 +3020,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
    ],
    [
@@ -2955,7 +3040,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
    ],
    [
@@ -2967,91 +3052,6 @@
     "body",
     "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns.",
     "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia"
-   ],
-   [
-    "head",
-    "Razorpay takes 77 rupees cr hit from cyber breach in India, Malaysia.",
-    "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
-   ],
-   [
-    "head",
-    "From UPI MDR uncertainty to cyber heists and an SFIO case against founders: Key risks in Razorpay’s IPO.",
-    "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
-   ],
-   [
-    "body",
-    "Razorpay's updated IPO prospectus flags financial losses, cybersecurity breaches, an SFIO case against its founders and uncertainty over UPI MDR sharing.",
-    "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-   ],
-   [
-    "head",
-    "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness.",
-    "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-   ],
-   [
-    "body",
-    "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
-    "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
-   ],
-   [
-    "head",
-    "OYO Parent PRISM To Launch IPO Next Week.",
-    "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
-   ],
-   [
-    "label",
-    "Now, exploits and zero-days.",
-    "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
-   ],
-   [
-    "head",
-    "December 2026 Patch Tuesday forecast: Patch without unexpected downtime.",
-    "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
-   ],
-   [
-    "head",
-    "Hackers exploit new Acronis Backup vulnerability in the wild.",
-    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
-   ],
-   [
-    "body",
-    "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.",
-    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
    ],
    [
     "close",
@@ -3525,7 +3525,7 @@
    "file": "audio/2026-12-04-since.mp3",
    "seconds": 312,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "936a8f5cf77e",
+   "hash": "4ad71b4cd70b",
    "marks": [
     [
      0.0,
@@ -3533,86 +3533,86 @@
     ],
     [
      4.78,
+     "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings"
+    ],
+    [
+     28.73,
+     "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    ],
+    [
+     48.62,
+     "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html"
+    ],
+    [
+     59.71,
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ0s4cTd2OUNsaVpaRGFsbnZiZlc3RjVpbUJPN2Zkb29MZmRlR1Q5ZmotdExjeHZpRHl5UTJuS1FJX0FsbXA2Sk92NjNLR1Z6VkxxV1lOTnNQMTlCNjRwWDZoOV9iWmRrQXFSZGxGM2dLLXlUSDFnTDNLYWlDRWMzeTBwLVlyMk54Sm8wdWFaVzZ2bW51cEhWNXpOZjNQSzM2cXJ4V0tRcFlnOHA3RVptTUNyYzkwVDIxUm1naFJpVWoyZzhhVkJqY280YUNaZENmSklacDJ3WnRodVV3bDJ4VHV0eWs5ZldFUjc40gHwAUFVX3lxTE1iX2dJNm1FQmJHQ2o4ZjhoU0JZT053UlAydlVYVU9RY1F2MUhZRGxZcjRDcmExa3Z4a1gydUN3a3E4X2RxalEwREhDaXF0OHVzNEtIYVprR19obWM1a3hpTXVNT2l1NDFoS2x2SzZDZjBldTU1YjZSSXNoNFd0RnFUSGFRU2FaVmJySjdybUdKY0RMVFFOenRfYTI3T1ZkMG9HWFNzSDFGSHVQYUJ2cVFjZTMzdnBmYk5lOGt3MDZ3RjhzQm96QVdLM2tJTmlxc0wyenEzWFZkWUd5QkN3anN4dUVOa0xCNkdiS3VFVWdnVA?oc=5"
+    ],
+    [
+     67.44,
+     "https://economictimes.indiatimes.com/tech/technology/walmart-backed-flipkart-seeks-rbi-nod-to-transfer-lending-unit-to-phonepe-sources-say/articleshow/136457517.cms"
+    ],
+    [
+     76.73,
+     "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap"
+    ],
+    [
+     82.85,
      "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
     ],
     [
-     14.71,
+     92.78,
      "https://therecord.media/texas-cyberattack-environmental-outage"
     ],
     [
-     29.64,
+     107.71,
      "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"
     ],
     [
-     54.29,
+     132.36,
      "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories"
     ],
     [
-     67.42,
+     145.49,
      "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html"
     ],
     [
-     87.34,
+     165.41,
      "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html"
     ],
     [
-     93.36,
+     171.43,
      "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
     ],
     [
-     107.5,
+     185.57,
      "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware"
     ],
     [
-     126.5,
+     204.58,
      "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece"
     ],
     [
-     144.98,
+     223.06,
      "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory"
     ],
     [
-     160.82,
+     238.9,
      "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece"
     ],
     [
-     173.62,
+     251.69,
      "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
     ],
     [
-     187.01,
+     265.08,
      "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
     ],
     [
-     204.12,
+     282.19,
      "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
     ],
     [
-     229.49,
-     "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia"
-    ],
-    [
-     236.45,
-     "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
-    ],
-    [
-     256.25,
-     "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-    ],
-    [
-     275.18,
-     "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
-    ],
-    [
-     282.48,
-     "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
-    ],
-    [
-     292.46,
-     "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
-    ],
-    [
-     307.25,
+     307.56,
      null
     ]
    ]
@@ -3620,6 +3620,109 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings",
+    "source": "BleepingComputer",
+    "also": [
+     "The Hacker News"
+    ],
+    "age": "11m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography.",
+    "added": "23:51"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind…",
+    "added": "23:51"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Nvidia, AMD, Broadcom, Intel shares tumble up to 14%: Why are AI chip stocks sinking again?",
+    "url": "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "3m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Chip stocks fell sharply on Friday, with Nvidia, Broadcom and AMD each losing about 14%, after reports that OpenAI was missing revenue targets heightened concerns about AI companies’ returns on heavy spending.",
+    "added": "23:51"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "CERT-In asks organisations to map cryptographic assets, fast-track shift to quantum-safe encryption",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ0s4cTd2OUNsaVpaRGFsbnZiZlc3RjVpbUJPN2Zkb29MZmRlR1Q5ZmotdExjeHZpRHl5UTJuS1FJX0FsbXA2Sk92NjNLR1Z6VkxxV1lOTnNQMTlCNjRwWDZoOV9iWmRrQXFSZGxGM2dLLXlUSDFnTDNLYWlDRWMzeTBwLVlyMk54Sm8wdWFaVzZ2bW51cEhWNXpOZjNQSzM2cXJ4V0tRcFlnOHA3RVptTUNyYzkwVDIxUm1naFJpVWoyZzhhVkJqY280YUNaZENmSklacDJ3WnRodVV3bDJ4VHV0eWs5ZldFUjc40gHwAUFVX3lxTE1iX2dJNm1FQmJHQ2o4ZjhoU0JZT053UlAydlVYVU9RY1F2MUhZRGxZcjRDcmExa3Z4a1gydUN3a3E4X2RxalEwREhDaXF0OHVzNEtIYVprR19obWM1a3hpTXVNT2l1NDFoS2x2SzZDZjBldTU1YjZSSXNoNFd0RnFUSGFRU2FaVmJySjdybUdKY0RMVFFOenRfYTI3T1ZkMG9HWFNzSDFGSHVQYUJ2cVFjZTMzdnBmYk5lOGt3MDZ3RjhzQm96QVdLM2tJTmlxc0wyenEzWFZkWUd5QkN3anN4dUVOa0xCNkdiS3VFVWdnVA?oc=5",
+    "source": "CERT-In watch",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "",
+    "added": "23:51"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 3,
+    "title": "Walmart-backed Flipkart seeks RBI nod to transfer lending unit to PhonePe, sources say",
+    "url": "https://economictimes.indiatimes.com/tech/technology/walmart-backed-flipkart-seeks-rbi-nod-to-transfer-lending-unit-to-phonepe-sources-say/articleshow/136457517.cms",
+    "source": "ET Startups",
+    "also": [
+     "IPO watch",
+     "Inc42"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Funding",
+     "Markets"
+    ],
+    "summary": "If the RBI approves, PhonePe, one of India's largest digital payments firms, will be able to lend directly to its customers instead of relying on lending partners, a more lucrative model for the IPO-bound fintech firm.",
+    "added": "23:51"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 2,
+    "title": "Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap",
+    "url": "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap",
+    "source": "Inc42",
+    "also": [
+     "Mint Markets"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Building materials unicorn Infra.Market moved a step closer to entering the public markets via a reverse merger with listed Shalimar…",
+    "added": "23:51"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3858,109 +3961,8 @@
     ],
     "summary": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild…",
     "added": "17:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Razorpay takes Rs 77 cr hit from cyber breach in India, Malaysia",
-    "url": "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia",
-    "source": "MediaNama",
-    "also": [],
-    "age": "28m",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "While the two breaches in India and Malaysia led to a loss of Rs 76.9 cr, in India where Rs 26 cr loss was reported the attackers exploited security vulnerabilities in a test environment linked to the fintech's live payments.",
-    "added": "17:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "From UPI MDR uncertainty to cyber heists and an SFIO case against founders: Key risks in Razorpay’s IPO",
-    "url": "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors",
-    "source": "MediaNama",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "Razorpay's updated IPO prospectus flags financial losses, cybersecurity breaches, an SFIO case against its founders and uncertainty over UPI MDR sharing.",
-    "added": "17:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-    "source": "CNBC",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 2,
-    "title": "OYO Parent PRISM To Launch IPO Next Week",
-    "url": "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week",
-    "source": "Inc42",
-    "also": [
-     "ET IPOs"
-    ],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "Funding",
-     "Markets"
-    ],
-    "summary": "PRISM, the parent company of hospitality unicorn OYO, plans on launching its much awaited initial public offering (IPO) within next…",
-    "added": "17:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Exploits & zero-days",
-    "n_sources": 1,
-    "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
-    "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast",
-    "source": "Help Net Security",
-    "also": [],
-    "age": "24m",
-    "tier": 1,
-    "chips": [
-     "Exploited",
-     "Patch day"
-    ],
-    "summary": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The…",
-    "added": "13:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Exploits & zero-days",
-    "n_sources": 1,
-    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks",
-    "source": "BleepingComputer",
-    "also": [],
-    "age": "24m",
-    "tier": 1,
-    "chips": [
-     "Exploited"
-    ],
-    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.",
-    "added": "13:31"
    }
   ]
  },
- "updated": "21:31 IST"
+ "updated": "23:51 IST"
 }

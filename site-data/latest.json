@@ -2731,6 +2731,113 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
+   ],
+   [
+    "head",
+    "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December.",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
+   ],
+   [
+    "body",
+    "The Indian market outlook was cautious ahead of the RBI announcement, with GIFT Nifty indicating a lower opening after domestic shares fell for a third session.",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
+   ],
+   [
+    "head",
+    "Why the race is on to protect encryption from AI and quantum computers.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
+   ],
+   [
+    "body",
+    "Cybersecurity agencies and tech companies have raised concerns about the vulnerability of current encryption methods to quantum computers.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html"
+   ],
+   [
+    "head",
+    "Indian shares set to open higher ahead of the expected RBI rate hike.",
+    "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Asian Stocks Fall as Investors Weigh Nvidia Testimony.",
+    "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Investors weighed Nvidia Chief Executive Jensen Huang’s Senate testimony, while major cryptocurrencies continued to slide on security concerns.",
+    "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut.",
+    "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+    "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Now, tech.",
+    "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
+   ],
+   [
+    "head",
+    "Want to create your own video game? Google’s new AI app Pillowfort makes it easier.",
+    "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
+   ],
+   [
+    "body",
+    "Google has launched Pillowfort, a Gemini 4-powered AI platform that lets users create, edit and share 2D and 3D games using text prompts and visual references.",
+    "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -3193,6 +3300,150 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-04-since.mp3",
+   "seconds": 99,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "e96fdc9417fa",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.92,
+     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
+    ],
+    [
+     26.83,
+     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
+    ],
+    [
+     40.75,
+     "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html"
+    ],
+    [
+     46.66,
+     "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
+    ],
+    [
+     61.66,
+     "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
+    ],
+    [
+     75.19,
+     "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
+    ],
+    [
+     94.25,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
+    "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "44m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "The Indian market outlook was cautious ahead of the RBI announcement, with GIFT Nifty indicating a lower opening after domestic shares fell for a third session. Business highlights included IEX’s higher November volumes, INOX India’s…",
+    "added": "09:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Why the race is on to protect encryption from AI and quantum computers",
+    "url": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173",
+    "source": "ETCISO",
+    "also": [
+     "The Hindu Tech"
+    ],
+    "age": "1h",
+    "tier": 0,
+    "chips": [],
+    "summary": "Cybersecurity agencies and tech companies have raised concerns about the vulnerability of current encryption methods to quantum computers. They urge organizations to accelerate the transition to new post-quantum cryptographic standards…",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Indian shares set to open higher ahead of the expected RBI rate hike",
+    "url": "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html",
+    "source": "Mint Markets",
+    "also": [
+     "Reuters"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The Reserve Bank of India's policy decision, due at 10 am, will be significant for markets and the economy as rising inflation has prompted some analysts to call for an outsized 50-basis-point rate hike.",
+    "added": "09:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Asian Stocks Fall as Investors Weigh Nvidia Testimony",
+    "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "33m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Investors weighed Nvidia Chief Executive Jensen Huang’s Senate testimony, while major cryptocurrencies continued to slide on security concerns.",
+    "added": "09:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+    "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+    "added": "09:31"
+   },
+   {
+    "group": "tech",
+    "sub": "Tech",
+    "n_sources": 1,
+    "title": "Want to create your own video game? Google’s new AI app Pillowfort makes it easier",
+    "url": "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html",
+    "source": "Mint Technology",
+    "also": [],
+    "age": "30m",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "Google has launched Pillowfort, a Gemini 4-powered AI platform that lets users create, edit and share 2D and 3D games using text prompts and visual references. Available in India and six other countries, the tool also supports…",
+    "added": "09:31"
+   }
+  ]
+ },
+ "updated": "09:31 IST"
 }

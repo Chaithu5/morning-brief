@@ -2741,11 +2741,111 @@
    [
     "label",
     "Starting with exploits and zero-days.",
-    "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
+    "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
    ],
    [
     "label",
     "Number one.",
+    "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
+   ],
+   [
+    "head",
+    "Another Acronis Backup Plugin Zero-Day Exploited in Attacks.",
+    "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
+   ],
+   [
+    "body",
+    "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.",
+    "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware"
+   ],
+   [
+    "head",
+    "Hackers use 820 YouTube videos to spread Roblox-themed malware.",
+    "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware"
+   ],
+   [
+    "body",
+    "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware.",
+    "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece"
+   ],
+   [
+    "head",
+    "Henkel opens new warehouse in Bengaluru to strengthen supply chain for aerospace, defence sectors.",
+    "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece"
+   ],
+   [
+    "body",
+    "German firm that supplies specialised adhesives, composites, sealants, coatings, and surface treatments to the aerospace and defence sector sees huge market opportunity in Karnataka",
+    "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory"
+   ],
+   [
+    "head",
+    "US National Security Agency urges ‘immediate transition’ to post-quantum cryptography, tech giants back push.",
+    "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory"
+   ],
+   [
+    "body",
+    "The NSA has outlined steps for organisations to identify vulnerable systems and adopt quantum-resistant encryption.",
+    "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece"
+   ],
+   [
+    "head",
+    "10-day Winter Session of Parliament to begin on December 21.",
+    "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece"
+   ],
+   [
+    "body",
+    "Announcement comes a day after the extended Monsoon Session concluded after the passage of the Delimitation Bills.",
+    "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+   ],
+   [
+    "head",
+    "DoorDash systems were hacked using ‘automated AI tools’.",
+    "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+   ],
+   [
+    "body",
+    "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
+    "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
    ],
    [
@@ -2765,7 +2865,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
    ],
    [
@@ -2780,7 +2880,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia"
    ],
    [
@@ -2790,7 +2890,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
    ],
    [
@@ -2805,7 +2905,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
    ],
    [
@@ -2825,7 +2925,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
    ],
    [
@@ -2840,7 +2940,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
    ],
    [
@@ -2855,7 +2955,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
    ],
    [
@@ -2870,7 +2970,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
    ],
    [
@@ -2880,7 +2980,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
    ],
    [
@@ -2900,7 +3000,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
    ],
    [
@@ -2915,7 +3015,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
    ],
    [
@@ -2935,7 +3035,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
    ],
    [
@@ -2945,108 +3045,13 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
    ],
    [
     "head",
     "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure.",
     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
-   ],
-   [
-    "head",
-    "RBI's first outsized rate hike in 4 years drags Indian bonds lower.",
-    "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
-   ],
-   [
-    "body",
-    "Indian government bonds fell after the RBI delivered a larger-than-expected 50-basis-point repo rate hike to 6%, triggering a sharp rise in bond yields and overnight index swap rates.",
-    "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html"
-   ],
-   [
-    "head",
-    "Mutibagger stock KSH International shares zoom 15%, near record high after 1,850 cr order win; up 256% from year-low.",
-    "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
-   ],
-   [
-    "head",
-    "SUK-M Bags Funding To Develop Nuclear Power For Industrial Users.",
-    "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
-   ],
-   [
-    "body",
-    "India’s ambition to generate electricity from its thorium resources dates back to Homi J Bhabha’s three-stage nuclear programme.",
-    "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation"
-   ],
-   [
-    "head",
-    "InCred Sets 123- 130 IPO Price Band, Eyes $1 billion Valuation.",
-    "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
-   ],
-   [
-    "head",
-    "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December.",
-    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
-   ],
-   [
-    "body",
-    "The Indian market outlook was cautious ahead of the RBI announcement, with GIFT Nifty indicating a lower opening after domestic shares fell for a third session.",
-    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
-   ],
-   [
-    "head",
-    "Why the race is on to protect encryption from AI and quantum computers.",
-    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
-   ],
-   [
-    "body",
-    "Cybersecurity agencies and tech companies have raised concerns about the vulnerability of current encryption methods to quantum computers.",
-    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
    ],
    [
     "close",
@@ -3518,9 +3523,9 @@
   },
   "since": {
    "file": "audio/2026-12-04-since.mp3",
-   "seconds": 297,
+   "seconds": 299,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "6ed770416364",
+   "hash": "eec4ae7b66a3",
    "marks": [
     [
      0.0,
@@ -3528,86 +3533,86 @@
     ],
     [
      4.78,
+     "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
+    ],
+    [
+     19.03,
+     "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware"
+    ],
+    [
+     38.04,
+     "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece"
+    ],
+    [
+     56.52,
+     "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory"
+    ],
+    [
+     72.36,
+     "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece"
+    ],
+    [
+     85.15,
+     "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    ],
+    [
+     98.54,
      "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
     ],
     [
-     22.01,
+     115.66,
      "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
     ],
     [
-     47.38,
+     141.02,
      "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia"
     ],
     [
-     54.34,
+     147.98,
      "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
     ],
     [
-     74.14,
+     167.78,
      "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
     ],
     [
-     93.07,
+     186.72,
      "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
     ],
     [
-     100.37,
+     194.02,
      "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
     ],
     [
-     116.21,
+     209.86,
      "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
     ],
     [
-     130.99,
+     224.64,
      "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
     ],
     [
-     140.16,
+     233.81,
      "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
     ],
     [
-     153.7,
+     247.34,
      "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
     ],
     [
-     172.13,
+     265.78,
      "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
     ],
     [
-     184.78,
+     278.42,
      "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
     ],
     [
-     194.71,
+     288.36,
      "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
     ],
     [
-     200.9,
-     "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
-    ],
-    [
-     220.73,
-     "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html"
-    ],
-    [
-     232.99,
-     "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
-    ],
-    [
-     248.66,
-     "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation"
-    ],
-    [
-     256.78,
-     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
-    ],
-    [
-     278.69,
-     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
-    ],
-    [
-     292.61,
+     294.55,
      null
     ]
    ]
@@ -3615,6 +3620,106 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+    "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks",
+    "source": "SecurityWeek",
+    "also": [],
+    "age": "6h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.",
+    "added": "20:17"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "32m",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware.",
+    "added": "20:17"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Henkel opens new warehouse in Bengaluru to strengthen supply chain for aerospace, defence sectors",
+    "url": "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "23m",
+    "tier": 2,
+    "chips": [
+     "Supply chain",
+     "National"
+    ],
+    "summary": "German firm that supplies specialised adhesives, composites, sealants, coatings, and surface treatments to the aerospace and defence sector sees huge market opportunity in Karnataka",
+    "added": "20:17"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 3,
+    "title": "US National Security Agency urges ‘immediate transition’ to post-quantum cryptography, tech giants back push",
+    "url": "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory",
+    "source": "MediaNama",
+    "also": [
+     "SecurityWeek",
+     "Breaking Defense"
+    ],
+    "age": "4h",
+    "tier": 0,
+    "chips": [],
+    "summary": "The NSA has outlined steps for organisations to identify vulnerable systems and adopt quantum-resistant encryption.",
+    "added": "20:17"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "10-day Winter Session of Parliament to begin on December 21",
+    "url": "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece",
+    "source": "The Hindu",
+    "also": [
+     "NDTV"
+    ],
+    "age": "30m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "Announcement comes a day after the extended Monsoon Session concluded after the passage of the Delimitation Bills.",
+    "added": "20:17"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "source": "The Verge AI",
+    "also": [],
+    "age": "50m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI…",
+    "added": "20:17"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3850,107 +3955,8 @@
     ],
     "summary": "Crude oil prices continued to fall in early Asian trade on Friday following a rebound earlier in the week, amid increasingly frequent reports about tankers hitting mines in the Strait of Hormuz and the Yemeni Houthis attacking Saudi energy…",
     "added": "11:50"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "RBI's first outsized rate hike in 4 years drags Indian bonds lower",
-    "url": "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms",
-    "source": "ET Markets",
-    "also": [],
-    "age": "29m",
-    "tier": 3,
-    "chips": [
-     "India",
-     "Markets"
-    ],
-    "summary": "Indian government bonds fell after the RBI delivered a larger-than-expected 50-basis-point repo rate hike to 6%, triggering a sharp rise in bond yields and overnight index swap rates. The central bank also signalled that further increases…",
-    "added": "11:50"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Mutibagger stock KSH International shares zoom 15%, near record high after ₹1,850 cr order win; up 256% from year-low",
-    "url": "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "7m",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "KSH International shares rose more than 15% after the company announced a three-year, approximately ₹1,850 crore contract to supply specialised magnet winding wires to Virginia Transformer Corporation in the United States and Mexico.",
-    "added": "11:50"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 1,
-    "title": "SUK-M Bags Funding To Develop Nuclear Power For Industrial Users",
-    "url": "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users",
-    "source": "Inc42",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Funding"
-    ],
-    "summary": "India’s ambition to generate electricity from its thorium resources dates back to Homi J Bhabha’s three-stage nuclear programme. But turning…",
-    "added": "11:50"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 1,
-    "title": "InCred Sets ₹123-₹130 IPO Price Band, Eyes $1 Bn Valuation",
-    "url": "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation",
-    "source": "Inc42",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Funding"
-    ],
-    "summary": "InCred Holdings, the parent of lending unicorn InCred Finance, has fixed the price band for its IPO at ₹123-₹130 per…",
-    "added": "11:50"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
-    "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "44m",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "The Indian market outlook was cautious ahead of the RBI announcement, with GIFT Nifty indicating a lower opening after domestic shares fell for a third session. Business highlights included IEX’s higher November volumes, INOX India’s…",
-    "added": "09:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Why the race is on to protect encryption from AI and quantum computers",
-    "url": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173",
-    "source": "ETCISO",
-    "also": [
-     "The Hindu Tech"
-    ],
-    "age": "1h",
-    "tier": 0,
-    "chips": [],
-    "summary": "Cybersecurity agencies and tech companies have raised concerns about the vulnerability of current encryption methods to quantum computers. They urge organizations to accelerate the transition to new post-quantum cryptographic standards…",
-    "added": "09:31"
    }
   ]
  },
- "updated": "17:31 IST"
+ "updated": "20:17 IST"
 }

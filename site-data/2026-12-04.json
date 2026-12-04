@@ -2735,17 +2735,112 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 18 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with exploits and zero-days.",
-    "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
+   ],
+   [
+    "head",
+    "Hackers now exploiting critical Veeam flaws patched in August.",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
+   ],
+   [
+    "body",
+    "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
+   ],
+   [
+    "head",
+    "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887).",
+    "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
+   ],
+   [
+    "body",
+    "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns.",
+    "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia"
+   ],
+   [
+    "head",
+    "Razorpay takes 77 rupees cr hit from cyber breach in India, Malaysia.",
+    "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
+   ],
+   [
+    "head",
+    "From UPI MDR uncertainty to cyber heists and an SFIO case against founders: Key risks in Razorpay’s IPO.",
+    "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
+   ],
+   [
+    "body",
+    "Razorpay's updated IPO prospectus flags financial losses, cybersecurity breaches, an SFIO case against its founders and uncertainty over UPI MDR sharing.",
+    "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+   ],
+   [
+    "head",
+    "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness.",
+    "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+   ],
+   [
+    "body",
+    "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+    "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
+   ],
+   [
+    "head",
+    "OYO Parent PRISM To Launch IPO Next Week.",
+    "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
    ],
    [
@@ -2760,7 +2855,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
    ],
    [
@@ -2775,7 +2870,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
    ],
    [
@@ -2785,7 +2880,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
    ],
    [
@@ -2805,7 +2900,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
    ],
    [
@@ -2820,7 +2915,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
    ],
    [
@@ -2840,7 +2935,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
    ],
    [
@@ -2850,7 +2945,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
    ],
    [
@@ -2865,7 +2960,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
    ],
    [
@@ -2880,7 +2975,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html"
    ],
    [
@@ -2895,7 +2990,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
    ],
    [
@@ -2910,7 +3005,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation"
    ],
    [
@@ -2925,7 +3020,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
    ],
    [
@@ -2940,7 +3035,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
    ],
    [
@@ -2952,66 +3047,6 @@
     "body",
     "Cybersecurity agencies and tech companies have raised concerns about the vulnerability of current encryption methods to quantum computers.",
     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html"
-   ],
-   [
-    "head",
-    "Indian shares set to open higher ahead of the expected RBI rate hike.",
-    "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
-   ],
-   [
-    "head",
-    "Asian Stocks Fall as Investors Weigh Nvidia Testimony.",
-    "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
-   ],
-   [
-    "body",
-    "Investors weighed Nvidia Chief Executive Jensen Huang’s Senate testimony, while major cryptocurrencies continued to slide on security concerns.",
-    "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
-   ],
-   [
-    "head",
-    "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut.",
-    "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
-   ],
-   [
-    "body",
-    "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
-    "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
-   ],
-   [
-    "label",
-    "Now, tech.",
-    "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
-   ],
-   [
-    "head",
-    "Want to create your own video game? Google’s new AI app Pillowfort makes it easier.",
-    "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
-   ],
-   [
-    "body",
-    "Google has launched Pillowfort, a Gemini 4-powered AI platform that lets users create, edit and share 2D and 3D games using text prompts and visual references.",
-    "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
    ],
    [
     "close",
@@ -3324,23 +3359,23 @@
      "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups"
     ],
     [
-     24.31,
+     24.46,
      "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will"
     ],
     [
-     37.15,
+     37.3,
      "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
     ],
     [
-     44.81,
+     44.95,
      "https://news.google.com/rss/articles/CBMixAJBVV95cUxQLVVmUGY1b1R2S1ltUVZhMlR0cC0zc1pYSi1wME52SWt1SndOOFJScDM5TTF3dGdPanh5c0NiQlVhd2RQdmlITU1TWE5vYTgxY3JQcHQ2YXF2SnlHem9zTWVkMmJpQ3F1cFZvdWwtdnhvclBHeDR1UmJoOUo3X0xZS1dGNVdqY0VXR2RWUHZ4ajRkZWZpQ0lKRlc5bFZWTjBpMXl5UXpNd3I0Qm9HRUNwWnZyVkZRZWU3QzIwT2JCMG15dXVIMmEwaHA2dkQ4MEY3OWltdV91ZVpScWxNUWZYbXEwRWlBVHIwVnkxcmo4UUhCX29icmlCRzQtV0VGZnRVV0NzWUpTc0FfSGV4SzB2Sm14RUVxRTdNbkVGRDBwb3RiM3BoSU5xcXJUeWJyaDFUdTRzVkdub29hVGhhLUNhRTFKRnHSAcoCQVVfeXFMTkcxeDhEUXJCTFFVcEYtaGZXVUZSS1ZsaDhYbC1IYzViSV9FY2JVMGk5UU1FU3BhS1d2QzNqV1FDbGdEVVQzSWtwT1ItOEdKZEJDQlRYRnl6ZWtUblFFYVNnYWxUc3ZxWGREZ1l4czh4bUR3UGRTVXFUeGdYZWpkZXhzWkVTS1ltRDI3U0dmUk5obmFJdnpnSGczRHRjbkEzOWQ0S0R4RlVES3lhWFNwNFJheXJlZjR0Qk83YmRFczF0TnNvTFRMODBnLXpfQnY2WVB5VEIzNTlsLTFVa0dxZnhwNTM5WUk2Ml9GMU1PSFVMRGVYSFZJN1hWMEVSNWl6WVM5YjEwS0hRbDI2ZmFYRkppcDRKUEthc28tUkVJbmJfMlJqTkdraF9hWllvMEEyQVhiM3dpMGVYUkM3Ung0dHFSNU5LREtRdGVR?oc=5"
     ],
     [
-     66.43,
+     66.58,
      "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle"
     ],
     [
-     78.91,
+     79.06,
      null
     ]
    ]
@@ -3483,88 +3518,96 @@
   },
   "since": {
    "file": "audio/2026-12-04-since.mp3",
-   "seconds": 256,
+   "seconds": 297,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "4b1ec8444e9d",
+   "hash": "6ed770416364",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.97,
+     4.78,
+     "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
+    ],
+    [
+     22.01,
+     "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
+    ],
+    [
+     47.38,
+     "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia"
+    ],
+    [
+     54.34,
+     "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
+    ],
+    [
+     74.14,
+     "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    ],
+    [
+     93.07,
+     "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
+    ],
+    [
+     100.37,
      "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
     ],
     [
-     20.93,
+     116.21,
      "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
     ],
     [
-     35.71,
+     130.99,
      "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
     ],
     [
-     44.88,
+     140.16,
      "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
     ],
     [
-     58.42,
+     153.7,
      "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
     ],
     [
-     76.85,
+     172.13,
      "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
     ],
     [
-     89.5,
+     184.78,
      "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
     ],
     [
-     99.43,
+     194.71,
      "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
     ],
     [
-     105.62,
+     200.9,
      "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
     ],
     [
-     125.45,
+     220.73,
      "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html"
     ],
     [
-     137.71,
+     232.99,
      "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
     ],
     [
-     153.38,
+     248.66,
      "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation"
     ],
     [
-     161.5,
+     256.78,
      "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
     ],
     [
-     183.41,
+     278.69,
      "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
     ],
     [
-     197.33,
-     "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html"
-    ],
-    [
-     203.23,
-     "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
-    ],
-    [
-     218.23,
-     "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
-    ],
-    [
-     231.77,
-     "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
-    ],
-    [
-     250.82,
+     292.61,
      null
     ]
    ]
@@ -3572,6 +3615,107 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+    "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887",
+    "source": "Help Net Security",
+    "also": [],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Critical",
+     "Patch day"
+    ],
+    "summary": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild…",
+    "added": "17:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Razorpay takes Rs 77 cr hit from cyber breach in India, Malaysia",
+    "url": "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia",
+    "source": "MediaNama",
+    "also": [],
+    "age": "28m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "While the two breaches in India and Malaysia led to a loss of Rs 76.9 cr, in India where Rs 26 cr loss was reported the attackers exploited security vulnerabilities in a test environment linked to the fintech's live payments.",
+    "added": "17:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "From UPI MDR uncertainty to cyber heists and an SFIO case against founders: Key risks in Razorpay’s IPO",
+    "url": "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors",
+    "source": "MediaNama",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "Razorpay's updated IPO prospectus flags financial losses, cybersecurity breaches, an SFIO case against its founders and uncertainty over UPI MDR sharing.",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+    "source": "CNBC",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 2,
+    "title": "OYO Parent PRISM To Launch IPO Next Week",
+    "url": "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week",
+    "source": "Inc42",
+    "also": [
+     "ET IPOs"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Funding",
+     "Markets"
+    ],
+    "summary": "PRISM, the parent company of hospitality unicorn OYO, plans on launching its much awaited initial public offering (IPO) within next…",
+    "added": "17:31"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3805,74 +3949,8 @@
     "chips": [],
     "summary": "Cybersecurity agencies and tech companies have raised concerns about the vulnerability of current encryption methods to quantum computers. They urge organizations to accelerate the transition to new post-quantum cryptographic standards…",
     "added": "09:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 2,
-    "title": "Indian shares set to open higher ahead of the expected RBI rate hike",
-    "url": "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html",
-    "source": "Mint Markets",
-    "also": [
-     "Reuters"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "The Reserve Bank of India's policy decision, due at 10 am, will be significant for markets and the economy as rising inflation has prompted some analysts to call for an outsized 50-basis-point rate hike.",
-    "added": "09:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Asian Stocks Fall as Investors Weigh Nvidia Testimony",
-    "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main",
-    "source": "WSJ Markets",
-    "also": [],
-    "age": "33m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Investors weighed Nvidia Chief Executive Jensen Huang’s Senate testimony, while major cryptocurrencies continued to slide on security concerns.",
-    "added": "09:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-    "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
-    "added": "09:31"
-   },
-   {
-    "group": "tech",
-    "sub": "Tech",
-    "n_sources": 1,
-    "title": "Want to create your own video game? Google’s new AI app Pillowfort makes it easier",
-    "url": "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html",
-    "source": "Mint Technology",
-    "also": [],
-    "age": "30m",
-    "tier": 3,
-    "chips": [
-     "Frontier AI"
-    ],
-    "summary": "Google has launched Pillowfort, a Gemini 4-powered AI platform that lets users create, edit and share 2D and 3D games using text prompts and visual references. Available in India and six other countries, the tool also supports…",
-    "added": "09:31"
    }
   ]
  },
- "updated": "13:31 IST"
+ "updated": "17:31 IST"
 }

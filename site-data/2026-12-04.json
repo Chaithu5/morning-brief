@@ -2740,12 +2740,102 @@
    ],
    [
     "label",
-    "Starting with exploits and zero-days.",
-    "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
+    "Starting with threats.",
+    "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
    ],
    [
     "label",
     "Number one.",
+    "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+   ],
+   [
+    "head",
+    "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers.",
+    "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://therecord.media/texas-cyberattack-environmental-outage"
+   ],
+   [
+    "head",
+    "Texas investigating cyberattack on state environmental agency.",
+    "https://therecord.media/texas-cyberattack-environmental-outage"
+   ],
+   [
+    "body",
+    "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+    "https://therecord.media/texas-cyberattack-environmental-outage"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"
+   ],
+   [
+    "head",
+    "Pulse of the Street: Stocks shrug off RBI’s sharp 50-bps hike, post weekly gains.",
+    "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"
+   ],
+   [
+    "body",
+    "The Nifty50 rose 0.2% to close at 25,698.90, while the 30-share Sensex gained 0.5% to 83,796.94, led by banking stocks.",
+    "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem.",
+    "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Some recommendations to take advantage of the “buy” signals for the S&P 500 and other stocks using options.",
+    "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html"
+   ],
+   [
+    "head",
+    "MCX gold recovers 3,300 from day's low, silver pares losses; what changed after US jobs data ahead of US Fed meet?",
+    "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html"
+   ],
+   [
+    "body",
+    "MCX gold rebounded by 3,300 per 10 grams from its intraday low after US employment data missed expectations, pressuring the dollar.",
+    "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html"
+   ],
+   [
+    "head",
+    "Brian Sullivan: Why oil could fall to $60 a barrel next year.",
+    "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
    ],
    [
@@ -2765,7 +2855,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware"
    ],
    [
@@ -2780,7 +2870,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece"
    ],
    [
@@ -2795,7 +2885,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory"
    ],
    [
@@ -2810,7 +2900,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece"
    ],
    [
@@ -2825,7 +2915,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
    ],
    [
@@ -2845,7 +2935,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
    ],
    [
@@ -2865,7 +2955,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
    ],
    [
@@ -2880,7 +2970,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia"
    ],
    [
@@ -2890,7 +2980,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
    ],
    [
@@ -2905,7 +2995,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
    ],
    [
@@ -2925,7 +3015,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
    ],
    [
@@ -2940,7 +3030,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
    ],
    [
@@ -2949,13 +3039,8 @@
     "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
    ],
    [
-    "body",
-    "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way.",
-    "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
-   ],
-   [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
    ],
    [
@@ -2967,91 +3052,6 @@
     "body",
     "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.",
     "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
-   ],
-   [
-    "head",
-    "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted.",
-    "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
-   ],
-   [
-    "head",
-    "AI-assisted cyber attack exposes DoorDash users’ personal data across four countries.",
-    "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
-   ],
-   [
-    "body",
-    "The attack also exposed operational and financial incentive information for some of DoorDash’s delivery workers.",
-    "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
-   ],
-   [
-    "head",
-    "India bonds slip as market braces for pivotal RBI verdict.",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
-   ],
-   [
-    "body",
-    "Indian government bonds dropped in anticipation of the Reserve Bank of India's upcoming interest rate decision, with investors split on whether an increase will be 25 or 50 basis points.",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
-   ],
-   [
-    "head",
-    "Anthropic's post-IPO comeback: 7 things to know about the stock rally.",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
-   ],
-   [
-    "body",
-    "Anthropic shares surged to a record high after recovering sharply from their post-IPO selloff.",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
-   ],
-   [
-    "label",
-    "Now, exploits and zero-days.",
-    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-   ],
-   [
-    "head",
-    "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign.",
-    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
-   ],
-   [
-    "head",
-    "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure.",
-    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
    ],
    [
     "close",
@@ -3079,151 +3079,151 @@
     "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
    ],
    [
-    54.07,
+    54.05,
     "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
    ],
    [
-    61.51,
+    61.49,
     "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
    ],
    [
-    76.37,
+    76.34,
     "https://www.ransomware.live/id/c3Vud2F5cy5jb21AbTNyeA"
    ],
    [
-    94.2,
+    94.18,
     null
    ],
    [
-    101.38,
+    101.35,
     "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
    ],
    [
-    106.66,
+    106.63,
     "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in"
    ],
    [
-    111.36,
+    111.34,
     "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack"
    ],
    [
-    115.49,
+    115.46,
     "https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283"
    ],
    [
-    120.86,
+    120.84,
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaEN0UU01RzY0WXVFSGV3QUl3Y1U4SjNDTWw0M1Fqc25ZdDl3LVk0MnctNE95azREb0FYLVVFM2tpLU5EVFI3VzJ0cmdEaEEzY29lSDNuYWJfUC1lRWFUVWRBNkdYRnUwT2NsM05CaWp1a2RuWkxMSGgxTHN0bDRlR2kyT1NvNkFWeXJpeUgzdDhoMkVoV1Mw?oc=5"
    ],
    [
-    125.95,
+    125.93,
     null
    ],
    [
-    128.28,
+    128.26,
     "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling"
    ],
    [
-    132.77,
+    132.74,
     "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
    ],
    [
-    135.1,
+    135.07,
     null
    ],
    [
-    136.97,
+    136.94,
     "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece"
    ],
    [
-    140.93,
+    140.9,
     "https://www.thehindu.com/news/national/karnataka/beml-bags-76754-crore-defence-ministry-order/article71772898.ece"
    ],
    [
-    154.08,
+    154.06,
     "https://www.ndtv.com/india-news/anthropic-plans-to-launch-applied-frontier-ai-lab-in-india-by-2027-12413809"
    ],
    [
-    164.5,
+    164.47,
     null
    ],
    [
-    166.37,
+    166.34,
     "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups"
    ],
    [
-    171.89,
+    171.86,
     "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will"
    ],
    [
-    183.38,
+    183.36,
     "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
    ],
    [
-    189.96,
+    189.94,
     null
    ],
    [
-    192.94,
+    192.91,
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-4-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796346634573.html"
    ],
    [
-    202.39,
+    202.37,
     "https://economictimes.indiatimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms"
    ],
    [
-    215.35,
+    215.33,
     "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html"
    ],
    [
-    224.88,
+    224.86,
     null
    ],
    [
-    227.69,
+    227.66,
     "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main"
    ],
    [
-    231.58,
+    231.55,
     "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
    ],
    [
-    237.02,
+    237.0,
     "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html"
    ],
    [
-    250.58,
+    250.56,
     null
    ],
    [
-    252.46,
+    252.43,
     "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral"
    ],
    [
-    257.71,
+    257.69,
     "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
    ],
    [
-    264.24,
+    264.22,
     "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years"
    ],
    [
-    269.64,
+    269.62,
     null
    ],
    [
-    271.82,
+    271.8,
     "https://www.aljazeera.com/video/newsfeed/2026/12/4/salvadorans-join-haitian-forces-to-retake-strategic-sites-from-gangs?traffic_source=rss"
    ],
    [
-    282.67,
+    282.65,
     "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss"
    ],
    [
-    287.95,
+    287.93,
     "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled"
    ],
    [
-    293.28,
+    293.26,
     null
    ]
   ]
@@ -3523,9 +3523,9 @@
   },
   "since": {
    "file": "audio/2026-12-04-since.mp3",
-   "seconds": 299,
+   "seconds": 312,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "eec4ae7b66a3",
+   "hash": "936a8f5cf77e",
    "marks": [
     [
      0.0,
@@ -3533,86 +3533,86 @@
     ],
     [
      4.78,
+     "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    ],
+    [
+     14.71,
+     "https://therecord.media/texas-cyberattack-environmental-outage"
+    ],
+    [
+     29.64,
+     "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"
+    ],
+    [
+     54.29,
+     "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories"
+    ],
+    [
+     67.42,
+     "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html"
+    ],
+    [
+     87.34,
+     "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html"
+    ],
+    [
+     93.36,
      "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks"
     ],
     [
-     19.03,
+     107.5,
      "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware"
     ],
     [
-     38.04,
+     126.5,
      "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece"
     ],
     [
-     56.52,
+     144.98,
      "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory"
     ],
     [
-     72.36,
+     160.82,
      "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece"
     ],
     [
-     85.15,
+     173.62,
      "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
     ],
     [
-     98.54,
+     187.01,
      "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august"
     ],
     [
-     115.66,
+     204.12,
      "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887"
     ],
     [
-     141.02,
+     229.49,
      "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia"
     ],
     [
-     147.98,
+     236.45,
      "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors"
     ],
     [
-     167.78,
+     256.25,
      "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
     ],
     [
-     186.72,
+     275.18,
      "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week"
     ],
     [
-     194.02,
+     282.48,
      "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast"
     ],
     [
-     209.86,
+     292.46,
      "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks"
     ],
     [
-     224.64,
-     "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
-    ],
-    [
-     233.81,
-     "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries"
-    ],
-    [
-     247.34,
-     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
-    ],
-    [
-     265.78,
-     "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
-    ],
-    [
-     278.42,
-     "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-    ],
-    [
-     288.36,
-     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
-    ],
-    [
-     294.55,
+     307.25,
      null
     ]
    ]
@@ -3620,6 +3620,112 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "source": "The Hacker News",
+    "also": [
+     "SecurityWeek"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history…",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Texas investigating cyberattack on state environmental agency",
+    "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+    "source": "The Record",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Pulse of the Street: Stocks shrug off RBI’s sharp 50-bps hike, post weekly gains",
+    "url": "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html",
+    "source": "Mint Markets",
+    "also": [
+     "ET Markets"
+    ],
+    "age": "13m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "The Nifty50 rose 0.2% to close at 25,698.90, while the 30-share Sensex gained 0.5% to 83,796.94, led by banking stocks. For the week, the Sensex rose 0.55% and the Nifty 0.36%, recovering some of the losses from the previous week, when a…",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem",
+    "url": "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Some recommendations to take advantage of the “buy” signals for the S&P 500 and other stocks using options.",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "MCX gold recovers ₹3,300 from day's low, silver pares losses; what changed after US jobs data ahead of US Fed meet?",
+    "url": "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html",
+    "source": "Mint Markets",
+    "also": [
+     "ET Markets"
+    ],
+    "age": "32m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "MCX gold rebounded by ₹3,300 per 10 grams from its intraday low after US employment data missed expectations, pressuring the dollar. Gold and silver pared losses and were poised to post weekly gains, while markets slightly reduced…",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
+    "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
+    "source": "CNBC",
+    "also": [
+     "Energy & Fed"
+    ],
+    "age": "46m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Between record U.S. production, a South American energy renewal, OPEC boosting output, and now non-OPEC member UAE raising volumes, 2027 is a year that could bring a lot of oil to market.",
+    "added": "21:31"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3853,110 +3959,8 @@
     ],
     "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.",
     "added": "13:31"
-   },
-   {
-    "group": "space",
-    "sub": "",
-    "n_sources": 2,
-    "title": "India’s NVS-03 satellite operationalised; Position, Navigation and Timing services resorted",
-    "url": "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece",
-    "source": "The Hindu Science",
-    "also": [
-     "ISRO watch"
-    ],
-    "age": "20m",
-    "tier": 3,
-    "chips": [
-     "Launch"
-    ],
-    "summary": "The operationalisation of the NVS-03 will restore functioning of the NavIC constellation, which has been weakened due to repeated failures of atomic clocks and ISRO’s inability to place NVS-02 in its intended orbit",
-    "added": "13:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "AI-assisted cyber attack exposes DoorDash users’ personal data across four countries",
-    "url": "https://www.medianama.com/2026/12/223-ai-cyber-attack-doordash-personal-data-four-countries",
-    "source": "MediaNama",
-    "also": [],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "The attack also exposed operational and financial incentive information for some of DoorDash’s delivery workers.",
-    "added": "13:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "India bonds slip as market braces for pivotal RBI verdict",
-    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms",
-    "source": "ET Markets",
-    "also": [],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "India",
-     "Markets"
-    ],
-    "summary": "Indian government bonds dropped in anticipation of the Reserve Bank of India's upcoming interest rate decision, with investors split on whether an increase will be 25 or 50 basis points. The revelation that retail inflation has exceeded…",
-    "added": "13:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
-    "source": "ET Markets",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Anthropic shares surged to a record high after recovering sharply from their post-IPO selloff. Expectations of Nasdaq 100 inclusion, potential $12.7 billion in passive fund buying, cybersecurity opportunities and expanding partnerships…",
-    "added": "13:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Exploits & zero-days",
-    "n_sources": 1,
-    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-    "source": "The Hacker News",
-    "also": [],
-    "age": "2h",
-    "tier": 1,
-    "chips": [
-     "Exploited",
-     "Threat actor"
-    ],
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux…",
-    "added": "11:50"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html",
-    "source": "OilPrice.com",
-    "also": [],
-    "age": "35m",
-    "tier": 2,
-    "chips": [
-     "Markets",
-     "Escalation"
-    ],
-    "summary": "Crude oil prices continued to fall in early Asian trade on Friday following a rebound earlier in the week, amid increasingly frequent reports about tankers hitting mines in the Strait of Hormuz and the Yemeni Houthis attacking Saudi energy…",
-    "added": "11:50"
    }
   ]
  },
- "updated": "20:17 IST"
+ "updated": "21:31 IST"
 }

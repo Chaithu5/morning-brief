@@ -2735,17 +2735,102 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with markets.",
-    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
+    "Starting with exploits and zero-days.",
+    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
    ],
    [
     "label",
     "Number one.",
+    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+   ],
+   [
+    "head",
+    "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign.",
+    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
+   ],
+   [
+    "head",
+    "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
+   ],
+   [
+    "head",
+    "RBI's first outsized rate hike in 4 years drags Indian bonds lower.",
+    "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
+   ],
+   [
+    "body",
+    "Indian government bonds fell after the RBI delivered a larger-than-expected 50-basis-point repo rate hike to 6%, triggering a sharp rise in bond yields and overnight index swap rates.",
+    "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html"
+   ],
+   [
+    "head",
+    "Mutibagger stock KSH International shares zoom 15%, near record high after 1,850 cr order win; up 256% from year-low.",
+    "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
+   ],
+   [
+    "head",
+    "SUK-M Bags Funding To Develop Nuclear Power For Industrial Users.",
+    "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
+   ],
+   [
+    "body",
+    "India’s ambition to generate electricity from its thorium resources dates back to Homi J Bhabha’s three-stage nuclear programme.",
+    "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation"
+   ],
+   [
+    "head",
+    "InCred Sets 123- 130 IPO Price Band, Eyes $1 billion Valuation.",
+    "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
    ],
    [
@@ -2760,7 +2845,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
    ],
    [
@@ -2775,7 +2860,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html"
    ],
    [
@@ -2785,7 +2870,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
    ],
    [
@@ -2800,7 +2885,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
    ],
    [
@@ -2820,7 +2905,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
    ],
    [
@@ -3303,40 +3388,64 @@
   },
   "since": {
    "file": "audio/2026-12-04-since.mp3",
-   "seconds": 99,
+   "seconds": 171,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "e96fdc9417fa",
+   "hash": "e51d61d372ca",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.92,
+     4.7,
+     "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    ],
+    [
+     14.76,
+     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html"
+    ],
+    [
+     20.95,
+     "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
+    ],
+    [
+     40.78,
+     "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html"
+    ],
+    [
+     53.04,
+     "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users"
+    ],
+    [
+     68.71,
+     "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation"
+    ],
+    [
+     76.82,
      "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
     ],
     [
-     26.83,
+     98.74,
      "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/why-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers/136438173"
     ],
     [
-     40.75,
+     112.66,
      "https://www.livemint.com/market/indian-shares-set-to-open-higher-ahead-of-the-expected-rbi-rate-hike-11796352549817.html"
     ],
     [
-     46.66,
+     118.56,
      "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main"
     ],
     [
-     61.66,
+     133.56,
      "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
     ],
     [
-     75.19,
+     147.1,
      "https://www.livemint.com/technology/apps/want-to-create-your-own-video-game-google-s-new-ai-app-pillowfort-makes-it-easier-11796354758312.html"
     ],
     [
-     94.25,
+     166.15,
      null
     ]
    ]
@@ -3344,6 +3453,106 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "2h",
+    "tier": 1,
+    "chips": [
+     "Exploited",
+     "Threat actor"
+    ],
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux…",
+    "added": "11:50"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "35m",
+    "tier": 2,
+    "chips": [
+     "Markets",
+     "Escalation"
+    ],
+    "summary": "Crude oil prices continued to fall in early Asian trade on Friday following a rebound earlier in the week, amid increasingly frequent reports about tankers hitting mines in the Strait of Hormuz and the Yemeni Houthis attacking Saudi energy…",
+    "added": "11:50"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "RBI's first outsized rate hike in 4 years drags Indian bonds lower",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms",
+    "source": "ET Markets",
+    "also": [],
+    "age": "29m",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Markets"
+    ],
+    "summary": "Indian government bonds fell after the RBI delivered a larger-than-expected 50-basis-point repo rate hike to 6%, triggering a sharp rise in bond yields and overnight index swap rates. The central bank also signalled that further increases…",
+    "added": "11:50"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Mutibagger stock KSH International shares zoom 15%, near record high after ₹1,850 cr order win; up 256% from year-low",
+    "url": "https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "7m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "KSH International shares rose more than 15% after the company announced a three-year, approximately ₹1,850 crore contract to supply specialised magnet winding wires to Virginia Transformer Corporation in the United States and Mexico.",
+    "added": "11:50"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "SUK-M Bags Funding To Develop Nuclear Power For Industrial Users",
+    "url": "https://inc42.com/startups/suk-m-bags-funding-to-develop-nuclear-power-for-industrial-users",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "India’s ambition to generate electricity from its thorium resources dates back to Homi J Bhabha’s three-stage nuclear programme. But turning…",
+    "added": "11:50"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "InCred Sets ₹123-₹130 IPO Price Band, Eyes $1 Bn Valuation",
+    "url": "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "InCred Holdings, the parent of lending unicorn InCred Finance, has fixed the price band for its IPO at ₹123-₹130 per…",
+    "added": "11:50"
+   },
    {
     "group": "stocks",
     "sub": "Markets",
@@ -3445,5 +3654,5 @@
    }
   ]
  },
- "updated": "09:31 IST"
+ "updated": "11:50 IST"
 }

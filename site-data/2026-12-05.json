@@ -2245,17 +2245,112 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with startups and funding.",
-    "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
+   ],
+   [
+    "head",
+    "CTM360: Fake Google Play and App Store pages push casino scams.",
+    "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html"
+   ],
+   [
+    "head",
+    "Gold price prediction 2027: Can MCX gold rate in India reclaim 1.50 lakh or fall towards 1 lakh? Experts' views.",
+    "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html"
+   ],
+   [
+    "body",
+    "MCX gold rate today in India is above 1,30,000 per 10 gm, over 50,500 below the record high of 1,80,779 per 10 gm",
+    "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html"
+   ],
+   [
+    "head",
+    "Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover.",
+    "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html"
+   ],
+   [
+    "body",
+    "Five years ago, Bitcoin enthusiasts were putting laser eyes on their social-media profiles and brushing up on monetary history. These days, they’re getting a crash course in cryptography.",
+    "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.thehindu.com/news/national/no-fresh-inquiry-can-be-initiated-in-matters-covered-by-earlier-orders-concerning-vantara-supreme-court/article71781173.ece"
+   ],
+   [
+    "head",
+    "No fresh inquiry can be initiated in matters covered by earlier orders concerning Vantara: Supreme Court.",
+    "https://www.thehindu.com/news/national/no-fresh-inquiry-can-be-initiated-in-matters-covered-by-earlier-orders-concerning-vantara-supreme-court/article71781173.ece"
+   ],
+   [
+    "body",
+    "The order was passed by the Bench while hearing an application that has flagged issues concerning the import of animals into the country",
+    "https://www.thehindu.com/news/national/no-fresh-inquiry-can-be-initiated-in-matters-covered-by-earlier-orders-concerning-vantara-supreme-court/article71781173.ece"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-hails-andhra-pradeshs-leadership-in-various-sectors/article71780658.ece"
+   ],
+   [
+    "head",
+    "Chandrababu Naidu hails Andhra Pradesh’s leadership in various sectors.",
+    "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-hails-andhra-pradeshs-leadership-in-various-sectors/article71780658.ece"
+   ],
+   [
+    "body",
+    "Referring to RBI report, the Chief Minister asserts that the State tops in the agriculture, horticulture and fisheries sectors, and access to credit",
+    "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-hails-andhra-pradeshs-leadership-in-various-sectors/article71780658.ece"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+   ],
+   [
+    "head",
+    "Jensen Huang’s drubbing in Washington has open-source AI developers on edge.",
+    "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+   ],
+   [
+    "body",
+    "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+    "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
    ],
    [
@@ -2270,7 +2365,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
    ],
    [
@@ -2285,7 +2380,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
    ],
    [
@@ -2305,7 +2400,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms"
    ],
    [
@@ -2325,7 +2420,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
    ],
    [
@@ -2345,7 +2440,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
    ],
    [
@@ -2799,40 +2894,64 @@
   },
   "since": {
    "file": "audio/2026-12-05-since.mp3",
-   "seconds": 100,
+   "seconds": 197,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "b04f7c43443d",
+   "hash": "bffee8b6efde",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.92,
+     4.7,
+     "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
+    ],
+    [
+     13.7,
+     "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html"
+    ],
+    [
+     39.91,
+     "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html"
+    ],
+    [
+     57.14,
+     "https://www.thehindu.com/news/national/no-fresh-inquiry-can-be-initiated-in-matters-covered-by-earlier-orders-concerning-vantara-supreme-court/article71781173.ece"
+    ],
+    [
+     72.5,
+     "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-hails-andhra-pradeshs-leadership-in-various-sectors/article71780658.ece"
+    ],
+    [
+     87.74,
+     "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+    ],
+    [
+     102.22,
      "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
     ],
     [
-     17.3,
+     114.29,
      "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
     ],
     [
-     31.85,
+     128.83,
      "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
     ],
     [
-     48.53,
+     145.51,
      "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms"
     ],
     [
-     65.33,
+     162.31,
      "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
     ],
     [
-     85.7,
+     182.69,
      "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
     ],
     [
-     95.33,
+     192.31,
      null
     ]
    ]
@@ -2840,6 +2959,100 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "31m",
+    "tier": 0,
+    "chips": [],
+    "summary": "",
+    "added": "20:11"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Gold price prediction 2027: Can MCX gold rate in India reclaim ₹1.50 lakh or fall towards ₹1 lakh? Experts' views",
+    "url": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "MCX gold rate today in India is above ₹1,30,000 per 10 gm, over ₹50,500 below the record high of ₹1,80,779 per 10 gm",
+    "added": "20:11"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover",
+    "url": "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Five years ago, Bitcoin enthusiasts were putting laser eyes on their social-media profiles and brushing up on monetary history. These days, they’re getting a crash course in cryptography. The very tech that was supposed to make the coin a…",
+    "added": "20:11"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "No fresh inquiry can be initiated in matters covered by earlier orders concerning Vantara: Supreme Court",
+    "url": "https://www.thehindu.com/news/national/no-fresh-inquiry-can-be-initiated-in-matters-covered-by-earlier-orders-concerning-vantara-supreme-court/article71781173.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "15m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "The order was passed by the Bench while hearing an application that has flagged issues concerning the import of animals into the country",
+    "added": "20:11"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Chandrababu Naidu hails Andhra Pradesh’s leadership in various sectors",
+    "url": "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-hails-andhra-pradeshs-leadership-in-various-sectors/article71780658.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "21m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "Referring to RBI report, the Chief Minister asserts that the State tops in the agriculture, horticulture and fisheries sectors, and access to credit",
+    "added": "20:11"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+    "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+    "source": "CNBC",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+    "added": "20:11"
+   },
    {
     "group": "stocks",
     "sub": "Startups & funding",
@@ -2934,5 +3147,5 @@
    }
   ]
  },
- "updated": "17:31 IST"
+ "updated": "20:11 IST"
 }

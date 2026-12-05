@@ -2245,8 +2245,38 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 15 stories, in brief.",
+    "Here's what's new since this morning, boss. 17 stories, in brief.",
     null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html"
+   ],
+   [
+    "head",
+    "Trump’s Solar Crackdown Sparks Growing Republican Opposition.",
+    "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html"
+   ],
+   [
+    "body",
+    "President Trump has favoured fossil fuels and nuclear power since coming into power last year, while criticising renewable energy development.",
+    "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.thehindu.com/news/national/bjp-trying-to-establish-dictatorship-in-india-congress-chief-mallikarjun-kharge/article71780671.ece"
+   ],
+   [
+    "head",
+    "BJP wants to draw new map of India through delimitation: Kharge.",
+    "https://www.thehindu.com/news/national/bjp-trying-to-establish-dictatorship-in-india-congress-chief-mallikarjun-kharge/article71780671.ece"
+   ],
+   [
+    "body",
+    "Congress president says the BJP had spent thousands of crores of rupees to create divisions in the Opposition parties and secure a majority to pass the delimitation Bill in Parliament",
+    "https://www.thehindu.com/news/national/bjp-trying-to-establish-dictatorship-in-india-congress-chief-mallikarjun-kharge/article71780671.ece"
    ],
    [
     "label",
@@ -2255,7 +2285,7 @@
    ],
    [
     "label",
-    "Number one.",
+    "Number three.",
     "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response"
    ],
    [
@@ -2275,7 +2305,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number four.",
     "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
    ],
    [
@@ -2290,7 +2320,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number five.",
     "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
    ],
    [
@@ -2310,7 +2340,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number six.",
     "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
    ],
    [
@@ -2325,7 +2355,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number seven.",
     "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html"
    ],
    [
@@ -2340,7 +2370,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number eight.",
     "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html"
    ],
    [
@@ -2355,7 +2385,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number nine.",
     "https://www.thehindu.com/news/national/no-fresh-inquiry-can-be-initiated-in-matters-covered-by-earlier-orders-concerning-vantara-supreme-court/article71781173.ece"
    ],
    [
@@ -2370,7 +2400,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number ten.",
     "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-hails-andhra-pradeshs-leadership-in-various-sectors/article71780658.ece"
    ],
    [
@@ -2385,7 +2415,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 11.",
     "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
    ],
    [
@@ -2405,7 +2435,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 12.",
     "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
    ],
    [
@@ -2420,7 +2450,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 13.",
     "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
    ],
    [
@@ -2435,7 +2465,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 14.",
     "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
    ],
    [
@@ -2455,7 +2485,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 15.",
     "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms"
    ],
    [
@@ -2475,7 +2505,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 16.",
     "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
    ],
    [
@@ -2495,7 +2525,7 @@
    ],
    [
     "label",
-    "Number 15.",
+    "Number 17.",
     "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
    ],
    [
@@ -2949,76 +2979,84 @@
   },
   "since": {
    "file": "audio/2026-12-05-since.mp3",
-   "seconds": 252,
+   "seconds": 282,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "526145fad252",
+   "hash": "f457713e187a",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.11,
+     4.97,
+     "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html"
+    ],
+    [
+     18.26,
+     "https://www.thehindu.com/news/national/bjp-trying-to-establish-dictatorship-in-india-congress-chief-mallikarjun-kharge/article71780671.ece"
+    ],
+    [
+     35.4,
      "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response"
     ],
     [
-     25.94,
+     56.23,
      "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
     ],
     [
-     43.51,
+     73.8,
      "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
     ],
     [
-     59.57,
+     89.86,
      "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
     ],
     [
-     68.57,
+     98.86,
      "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html"
     ],
     [
-     94.78,
+     125.06,
      "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html"
     ],
     [
-     112.01,
+     142.3,
      "https://www.thehindu.com/news/national/no-fresh-inquiry-can-be-initiated-in-matters-covered-by-earlier-orders-concerning-vantara-supreme-court/article71781173.ece"
     ],
     [
-     127.37,
+     157.66,
      "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-hails-andhra-pradeshs-leadership-in-various-sectors/article71780658.ece"
     ],
     [
-     142.61,
+     172.9,
      "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
     ],
     [
-     157.08,
+     187.37,
      "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
     ],
     [
-     169.15,
+     199.44,
      "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
     ],
     [
-     183.7,
+     213.98,
      "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
     ],
     [
-     200.38,
+     230.66,
      "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms"
     ],
     [
-     217.18,
+     247.46,
      "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
     ],
     [
-     237.55,
+     267.84,
      "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
     ],
     [
-     247.18,
+     277.46,
      null
     ]
    ]
@@ -3026,6 +3064,38 @@
  },
  "since": {
   "items": [
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
+    "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Trumps-Solar-Crackdown-Sparks-Growing-Republican-Opposition.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "1m",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "President Trump has favoured fossil fuels and nuclear power since coming into power last year, while criticising renewable energy development. Over the last two years, Trump has tried to restrict the deployment of green energy through…",
+    "added": "21:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "BJP wants to draw new map of India through delimitation: Kharge",
+    "url": "https://www.thehindu.com/news/national/bjp-trying-to-establish-dictatorship-in-india-congress-chief-mallikarjun-kharge/article71780671.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "7m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "Congress president says the BJP had spent thousands of crores of rupees to create divisions in the Opposition parties and secure a majority to pass the delimitation Bill in Parliament",
+    "added": "21:31"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3263,5 +3333,5 @@
    }
   ]
  },
- "updated": "21:04 IST"
+ "updated": "21:31 IST"
 }

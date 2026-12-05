@@ -2245,17 +2245,72 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 12 stories, in brief.",
+    "Here's what's new since this morning, boss. 15 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with threats.",
-    "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
+    "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response"
+   ],
+   [
+    "head",
+    "GL.iNet admits using reverse shells on routers during breach response.",
+    "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response"
+   ],
+   [
+    "body",
+    "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.",
+    "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
+   ],
+   [
+    "head",
+    "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial.",
+    "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
+   ],
+   [
+    "body",
+    "Gold and silver extended their recovery from 15-month lows, supported by safe-haven demand and weak US jobs data.",
+    "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
+   ],
+   [
+    "head",
+    "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached.",
+    "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
+   ],
+   [
+    "body",
+    "The central bank has asked lenders to deal with borrowers sensitively and to sell pledged gold at auction only when every other option has failed.",
+    "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
+   ],
+   [
+    "label",
+    "Number four.",
     "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
    ],
    [
@@ -2270,7 +2325,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number five.",
     "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html"
    ],
    [
@@ -2285,7 +2340,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number six.",
     "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html"
    ],
    [
@@ -2300,7 +2355,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number seven.",
     "https://www.thehindu.com/news/national/no-fresh-inquiry-can-be-initiated-in-matters-covered-by-earlier-orders-concerning-vantara-supreme-court/article71781173.ece"
    ],
    [
@@ -2315,7 +2370,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number eight.",
     "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-hails-andhra-pradeshs-leadership-in-various-sectors/article71780658.ece"
    ],
    [
@@ -2330,7 +2385,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number nine.",
     "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
    ],
    [
@@ -2350,7 +2405,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number ten.",
     "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
    ],
    [
@@ -2365,7 +2420,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 11.",
     "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
    ],
    [
@@ -2380,7 +2435,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 12.",
     "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
    ],
    [
@@ -2400,7 +2455,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 13.",
     "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms"
    ],
    [
@@ -2420,7 +2475,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 14.",
     "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
    ],
    [
@@ -2440,7 +2495,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 15.",
     "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
    ],
    [
@@ -2894,64 +2949,76 @@
   },
   "since": {
    "file": "audio/2026-12-05-since.mp3",
-   "seconds": 197,
+   "seconds": 252,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "bffee8b6efde",
+   "hash": "526145fad252",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.7,
+     5.11,
+     "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response"
+    ],
+    [
+     25.94,
+     "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
+    ],
+    [
+     43.51,
+     "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
+    ],
+    [
+     59.57,
      "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams"
     ],
     [
-     13.7,
+     68.57,
      "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html"
     ],
     [
-     39.91,
+     94.78,
      "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html"
     ],
     [
-     57.14,
+     112.01,
      "https://www.thehindu.com/news/national/no-fresh-inquiry-can-be-initiated-in-matters-covered-by-earlier-orders-concerning-vantara-supreme-court/article71781173.ece"
     ],
     [
-     72.5,
+     127.37,
      "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-hails-andhra-pradeshs-leadership-in-various-sectors/article71780658.ece"
     ],
     [
-     87.74,
+     142.61,
      "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
     ],
     [
-     102.22,
+     157.08,
      "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
     ],
     [
-     114.29,
+     169.15,
      "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
     ],
     [
-     128.83,
+     183.7,
      "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
     ],
     [
-     145.51,
+     200.38,
      "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms"
     ],
     [
-     162.31,
+     217.18,
      "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
     ],
     [
-     182.69,
+     237.55,
      "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
     ],
     [
-     192.31,
+     247.18,
      null
     ]
    ]
@@ -2959,6 +3026,55 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "29m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.",
+    "added": "21:04"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial",
+    "url": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "6m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Gold and silver extended their recovery from 15-month lows, supported by safe-haven demand and weak US jobs data. With gold near $3,793 an ounce and silver at $46.24, investors await the Fed's December 8-9 policy decision and US inflation…",
+    "added": "21:04"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
+    "url": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "36m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "The central bank has asked lenders to deal with borrowers sensitively and to sell pledged gold at auction only when every other option has failed.",
+    "added": "21:04"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3147,5 +3263,5 @@
    }
   ]
  },
- "updated": "20:11 IST"
+ "updated": "21:04 IST"
 }

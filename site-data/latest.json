@@ -2241,6 +2241,123 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with startups and funding.",
+    "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
+   ],
+   [
+    "head",
+    "InCred’s H1 FY27 Profit Jumps 65% YoY To 320 Cr, Eyes Secured Lending Expansion.",
+    "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+   ],
+   [
+    "head",
+    "The State of Cybersecurity in the Age of AI.",
+    "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+   ],
+   [
+    "body",
+    "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change.",
+    "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+   ],
+   [
+    "head",
+    "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks.",
+    "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+   ],
+   [
+    "body",
+    "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.",
+    "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms"
+   ],
+   [
+    "head",
+    "Elon Musk, Bill Gates spar over USAID cuts: Here’s the lowdown.",
+    "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms"
+   ],
+   [
+    "body",
+    "The recent clash between Elon Musk and Bill Gates over the ramifications of USAID cuts from the Trump era has sparked significant debate.",
+    "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
+   ],
+   [
+    "head",
+    "Jio Platforms share price target: Jefferies, Morgan Stanley: Mukesh Ambani stock gets buy calls, up 25% from IPO price.",
+    "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
+   ],
+   [
+    "body",
+    "Jio Platforms shares are about 25% above their IPO price, with Morgan Stanley and Jefferies initiating positive coverage.",
+    "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
+   ],
+   [
+    "label",
+    "Now, world and conflict.",
+    "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+   ],
+   [
+    "head",
+    "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general.",
+    "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2679,6 +2796,143 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-05-since.mp3",
+   "seconds": 100,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "b04f7c43443d",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.92,
+     "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion"
+    ],
+    [
+     17.3,
+     "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+    ],
+    [
+     31.85,
+     "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    ],
+    [
+     48.53,
+     "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms"
+    ],
+    [
+     65.33,
+     "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
+    ],
+    [
+     85.7,
+     "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+    ],
+    [
+     95.33,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
+    "url": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "IPO-bound InCred Holdings, the parent of lending tech unicorn InCred Finance, reported a 65.4% increase in consolidated net profit to…",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "The State of Cybersecurity in the Age of AI",
+    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "44m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack…",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "56m",
+    "tier": 0,
+    "chips": [],
+    "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026…",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Elon Musk, Bill Gates spar over USAID cuts: Here’s the lowdown",
+    "url": "https://economictimes.indiatimes.com/tech/technology/elon-musk-bill-gates-spar-over-usaid-cuts-heres-the-lowdown/articleshow/136476948.cms",
+    "source": "ET Startups",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "The recent clash between Elon Musk and Bill Gates over the ramifications of USAID cuts from the Trump era has sparked significant debate. Gates challenged Musk's assertion that no lives were impacted, labeling it a terrible falsehood and…",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Jio Platforms share price target: Jefferies, Morgan Stanley: Mukesh Ambani stock gets buy calls, up 25% from IPO price",
+    "url": "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Jio Platforms shares are about 25% above their IPO price, with Morgan Stanley and Jefferies initiating positive coverage. They cite growth, cash-flow improvement and capital efficiency, while flagging risks including delayed tariff hikes…",
+    "added": "17:31"
+   },
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 1,
+    "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+    "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+    "source": "The Guardian",
+    "also": [],
+    "age": "22m",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich…",
+    "added": "17:31"
+   }
+  ]
+ },
+ "updated": "17:31 IST"
 }

@@ -2847,7 +2847,7 @@
   },
   "stocks": {
    "file": "audio/2026-12-05-stocks.mp3",
-   "seconds": 125,
+   "seconds": 124,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "4f4b40fea998",
    "marks": [
@@ -2864,23 +2864,23 @@
      "https://www.livemint.com/market/stock-market-news/nasdaq-nyse-arca-and-more-5-us-stock-exchanges-to-trade-23-hours-a-day-from-dec-6-how-23-5-trading-will-work-11796453831848.html"
     ],
     [
-     50.3,
+     50.09,
      "https://www.livemint.com/market/commodities/gold-price-forecast-fxempire-sees-potential-rally-towards-rs-1-45-lakh-10-grams-as-bullion-reclaims-key-average-11796460865014.html"
     ],
     [
-     72.0,
+     71.78,
      "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms"
     ],
     [
-     85.08,
+     84.86,
      "https://economictimes.indiatimes.com/tech/technology/trump-says-nvidia-could-collapse-without-jensen-huang-backs-ceo-after-hearing/articleshow/136472121.cms"
     ],
     [
-     103.49,
+     103.27,
      "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week"
     ],
     [
-     119.02,
+     118.8,
      null
     ]
    ]

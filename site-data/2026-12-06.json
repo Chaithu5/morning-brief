@@ -1501,6 +1501,63 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
+   ],
+   [
+    "head",
+    "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here.",
+    "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive.",
+    "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Earnings over the next year are perhaps less relevant to stock prices, at least in tech, than they’ve been since 2000.",
+    "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia.",
+    "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Investors are looking for assurances that the chip maker’s historical numbers are still solid, and that its auditor stands behind them.",
+    "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -1851,6 +1908,87 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-06-since.mp3",
+   "seconds": 47,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "040430879ccc",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.82,
+     "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
+    ],
+    [
+     15.22,
+     "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
+    ],
+    [
+     28.63,
+     "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main"
+    ],
+    [
+     42.26,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
+    "url": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "21m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Gold price prediction for December 2026: Investors are now turning their attention to the US Federal Reserve's December 8-9 policy meeting, which could determine the next major direction for bullion prices.",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
+    "url": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Earnings over the next year are perhaps less relevant to stock prices, at least in tech, than they’ve been since 2000.",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
+    "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Investors are looking for assurances that the chip maker’s historical numbers are still solid, and that its auditor stands behind them.",
+    "added": "17:31"
+   }
+  ]
+ },
+ "updated": "17:31 IST"
 }

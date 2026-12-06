@@ -1505,17 +1505,112 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Three stories, in brief.",
+    "Here's what's new since this morning, boss. Nine stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with markets.",
+    "Number one.",
+    "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "U.S. dollar rally faces a major test as the Fed and a key inflation report loom.",
+    "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+    "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Starting with startups and funding.",
+    "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10"
+   ],
+   [
+    "head",
+    "Fibe Joins Year-End IPO Rush, Issue To Open On December 10.",
+    "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+   ],
+   [
+    "head",
+    "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market.",
+    "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+   ],
+   [
+    "body",
+    "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+    "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.ndtv.com/world-news/2-000-kg-car-bomb-was-used-in-pakistan-mine-attack-that-killed-8-12425698"
+   ],
+   [
+    "head",
+    "2,000-kg Car Bomb Was Used In Pakistan Mine Attack That Killed 8.",
+    "https://www.ndtv.com/world-news/2-000-kg-car-bomb-was-used-in-pakistan-mine-attack-that-killed-8-12425698"
+   ],
+   [
+    "body",
+    "The separatist Baloch Liberation Front has claimed responsibility for the attack",
+    "https://www.ndtv.com/world-news/2-000-kg-car-bomb-was-used-in-pakistan-mine-attack-that-killed-8-12425698"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.thehindu.com/news/national/andhra-pradesh/ap-legislature-sessions-from-dec-7-delimitation-womens-quota-bills-to-be-main-agenda/article71783699.ece"
+   ],
+   [
+    "head",
+    "A.P. Legislature sessions from Dec. 7; delimitation, women’s quota Bills to be main agenda.",
+    "https://www.thehindu.com/news/national/andhra-pradesh/ap-legislature-sessions-from-dec-7-delimitation-womens-quota-bills-to-be-main-agenda/article71783699.ece"
+   ],
+   [
+    "body",
+    "Approval of the Bills is going to be a cakewalk for the government as all the major political parties voted in favour of them in Parliament last week",
+    "https://www.thehindu.com/news/national/andhra-pradesh/ap-legislature-sessions-from-dec-7-delimitation-womens-quota-bills-to-be-main-agenda/article71783699.ece"
+   ],
+   [
+    "label",
+    "Now, world and conflict.",
+    "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’.",
+    "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
+   ],
+   [
+    "body",
+    "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+    "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Now, markets.",
     "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
    ],
    [
     "label",
-    "Number one.",
+    "Number seven.",
     "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
    ],
    [
@@ -1525,7 +1620,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
    ],
    [
@@ -1540,7 +1635,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main"
    ],
    [
@@ -1911,28 +2006,52 @@
   },
   "since": {
    "file": "audio/2026-12-06-since.mp3",
-   "seconds": 47,
+   "seconds": 129,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "040430879ccc",
+   "hash": "1f3eccfad342",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.82,
+     4.8,
+     "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
+    ],
+    [
+     18.0,
+     "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10"
+    ],
+    [
+     26.62,
+     "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+    ],
+    [
+     44.52,
+     "https://www.ndtv.com/world-news/2-000-kg-car-bomb-was-used-in-pakistan-mine-attack-that-killed-8-12425698"
+    ],
+    [
+     55.58,
+     "https://www.thehindu.com/news/national/andhra-pradesh/ap-legislature-sessions-from-dec-7-delimitation-womens-quota-bills-to-be-main-agenda/article71783699.ece"
+    ],
+    [
+     71.09,
+     "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
+    ],
+    [
+     87.26,
      "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
     ],
     [
-     15.22,
+     97.66,
      "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
     ],
     [
-     28.63,
+     111.07,
      "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main"
     ],
     [
-     42.26,
+     124.7,
      null
     ]
    ]
@@ -1940,6 +2059,105 @@
  },
  "since": {
   "items": [
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+    "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+    "added": "20:11"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Fibe Joins Year-End IPO Rush, Issue To Open On December 10",
+    "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10",
+    "source": "Inc42",
+    "also": [],
+    "age": "42m",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Lending tech startup Fibe, formerly known as EarlySalary, will open its IPO on Thursday (December 10), adding to a busy…",
+    "added": "20:11"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+    "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+    "source": "CNBC",
+    "also": [],
+    "age": "21m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Nasdaq and NYSE Arca start 23/5 trading Sunday at 9 p.m. ET, adding overnight exchange sessions as competition for liquidity grows.",
+    "added": "20:11"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "2,000-kg Car Bomb Was Used In Pakistan Mine Attack That Killed 8",
+    "url": "https://www.ndtv.com/world-news/2-000-kg-car-bomb-was-used-in-pakistan-mine-attack-that-killed-8-12425698",
+    "source": "NDTV",
+    "also": [
+     "Reuters"
+    ],
+    "age": "50m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "The separatist Baloch Liberation Front has claimed responsibility for the attack",
+    "added": "20:11"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "A.P. Legislature sessions from Dec. 7; delimitation, women’s quota Bills to be main agenda",
+    "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-legislature-sessions-from-dec-7-delimitation-womens-quota-bills-to-be-main-agenda/article71783699.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "8m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "Approval of the Bills is going to be a cakewalk for the government as all the major political parties voted in favour of them in Parliament last week",
+    "added": "20:11"
+   },
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 1,
+    "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+    "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+    "source": "Al Jazeera",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+    "added": "20:11"
+   },
    {
     "group": "stocks",
     "sub": "Markets",
@@ -1990,5 +2208,5 @@
    }
   ]
  },
- "updated": "17:31 IST"
+ "updated": "20:11 IST"
 }

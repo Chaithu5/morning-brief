@@ -1505,8 +1505,38 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 14 stories, in brief.",
+    "Here's what's new since this morning, boss. 16 stories, in brief.",
     null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html"
+   ],
+   [
+    "head",
+    "How the Iran War Is Permanently Reshaping Global Energy Markets.",
+    "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html"
+   ],
+   [
+    "body",
+    "Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges.",
+    "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.thehindu.com/news/national/ahead-of-modis-four-nation-mega-tour-foreign-secretary-to-brief-house-panel/article71784114.ece"
+   ],
+   [
+    "head",
+    "Ahead of Modi’s four-nation mega tour, Foreign Secretary to brief House panel.",
+    "https://www.thehindu.com/news/national/ahead-of-modis-four-nation-mega-tour-foreign-secretary-to-brief-house-panel/article71784114.ece"
+   ],
+   [
+    "body",
+    "Briefing on Iran war, U.S. ties and neighbourhood relations expected to discuss achievements and challenges in Indian foreign policy",
+    "https://www.thehindu.com/news/national/ahead-of-modis-four-nation-mega-tour-foreign-secretary-to-brief-house-panel/article71784114.ece"
    ],
    [
     "label",
@@ -1515,7 +1545,7 @@
    ],
    [
     "label",
-    "Number one.",
+    "Number three.",
     "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
    ],
    [
@@ -1535,7 +1565,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number four.",
     "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html"
    ],
    [
@@ -1550,7 +1580,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number five.",
     "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew"
    ],
    [
@@ -1565,7 +1595,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number six.",
     "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
    ],
    [
@@ -1580,7 +1610,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number seven.",
     "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-calls-upon-states-to-prepare-10-year-road-map-for-modern-policing/article71784186.ece"
    ],
    [
@@ -1590,7 +1620,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number eight.",
     "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
    ],
    [
@@ -1610,7 +1640,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number nine.",
     "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10"
    ],
    [
@@ -1620,7 +1650,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number ten.",
     "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
    ],
    [
@@ -1635,7 +1665,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 11.",
     "https://www.ndtv.com/world-news/2-000-kg-car-bomb-was-used-in-pakistan-mine-attack-that-killed-8-12425698"
    ],
    [
@@ -1650,7 +1680,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 12.",
     "https://www.thehindu.com/news/national/andhra-pradesh/ap-legislature-sessions-from-dec-7-delimitation-womens-quota-bills-to-be-main-agenda/article71783699.ece"
    ],
    [
@@ -1670,7 +1700,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 13.",
     "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
    ],
    [
@@ -1690,7 +1720,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 14.",
     "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
    ],
    [
@@ -1700,7 +1730,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 15.",
     "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
    ],
    [
@@ -1715,7 +1745,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 16.",
     "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main"
    ],
    [
@@ -2031,23 +2061,23 @@
      null
     ],
     [
-     3.58,
+     3.43,
      "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro"
     ],
     [
-     22.37,
+     22.22,
      "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos"
     ],
     [
-     42.22,
+     42.07,
      "https://news.google.com/rss/articles/CBMilgJBVV95cUxQb0dpZFZwdXZhbHZ0ZmNHZm8zVjhwZ1huOGF4VkVEYllPcmhmLXlNX0RRLVowc3RUd0pPTTMtS0tGeEpJRmJVMzk3NE5yTmVmVTgwQjJmTVRyN05SaTMySDdCMFN6SVd1Q3pzNVozUmxHTHdhcTB4clR2N0h0a0Z2bjUwcmtBUXM3RGFFT0dJUmRjWmxPYnE3SE5JLU9sMDdpOVBCa1Y0U3JYbzRTaDE4eEUtUmlZclFwQWQ4UTBzMUVnVFduS01iREg0UmZpZjJHUzc5WlhYd0V4YllxM1lveS00WUZoV21lUjFDV0pDand3ajQ5UHhvQmd2ZU9wQ3dTODd1YWpKYnhIZVI0SmtsM3BKaUgwZw?oc=5"
     ],
     [
-     63.53,
+     63.38,
      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmZVbnhGWlBHajc4YTNPT1F5RVB4RThMdWtjQVFFMXBrWFhCOUpMNDh4eFpMVEpFVHZTeXVzTHEyVnUzN3Y5Qm9vWkxxX3hDMWoyRXhDNEhKQWxSVzg4eDlHOG83T3NVMXJDdW9wTWhtZXJKZ0VvWXVUdHZUaEpBNERtTUpseDJPY0t4YnVRNDNDUWJ0X3lCS1Rn?oc=5"
     ],
     [
-     69.31,
+     69.17,
      null
     ]
    ]
@@ -2086,72 +2116,80 @@
   },
   "since": {
    "file": "audio/2026-12-06-since.mp3",
-   "seconds": 199,
+   "seconds": 231,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "882648ef8ace",
+   "hash": "262f7de41f64",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.09,
+     5.14,
+     "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html"
+    ],
+    [
+     23.33,
+     "https://www.thehindu.com/news/national/ahead-of-modis-four-nation-mega-tour-foreign-secretary-to-brief-house-panel/article71784114.ece"
+    ],
+    [
+     37.73,
      "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
     ],
     [
-     21.79,
+     54.43,
      "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html"
     ],
     [
-     38.64,
+     71.28,
      "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew"
     ],
     [
-     53.38,
+     86.02,
      "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
     ],
     [
-     67.9,
+     100.54,
      "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-calls-upon-states-to-prepare-10-year-road-map-for-modern-policing/article71784186.ece"
     ],
     [
-     74.52,
+     107.16,
      "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
     ],
     [
-     87.72,
+     120.36,
      "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10"
     ],
     [
-     96.02,
+     128.66,
      "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
     ],
     [
-     113.93,
+     146.57,
      "https://www.ndtv.com/world-news/2-000-kg-car-bomb-was-used-in-pakistan-mine-attack-that-killed-8-12425698"
     ],
     [
-     124.99,
+     157.63,
      "https://www.thehindu.com/news/national/andhra-pradesh/ap-legislature-sessions-from-dec-7-delimitation-womens-quota-bills-to-be-main-agenda/article71783699.ece"
     ],
     [
-     140.5,
+     173.14,
      "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
     ],
     [
-     156.67,
+     189.31,
      "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
     ],
     [
-     167.06,
+     199.7,
      "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
     ],
     [
-     180.46,
+     213.1,
      "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main"
     ],
     [
-     194.09,
+     226.73,
      null
     ]
    ]
@@ -2159,6 +2197,38 @@
  },
  "since": {
   "items": [
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+    "url": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "1m",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges. While limitations on trade through…",
+    "added": "21:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Ahead of Modi’s four-nation mega tour, Foreign Secretary to brief House panel",
+    "url": "https://www.thehindu.com/news/national/ahead-of-modis-four-nation-mega-tour-foreign-secretary-to-brief-house-panel/article71784114.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "20m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "Briefing on Iran war, U.S. ties and neighbourhood relations expected to discuss achievements and challenges in Indian foreign policy",
+    "added": "21:31"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -2388,5 +2458,5 @@
    }
   ]
  },
- "updated": "21:07 IST"
+ "updated": "21:31 IST"
 }

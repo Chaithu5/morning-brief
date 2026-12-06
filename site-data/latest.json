@@ -1505,12 +1505,92 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Nine stories, in brief.",
+    "Here's what's new since this morning, boss. 14 stories, in brief.",
     null
    ],
    [
     "label",
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
+   ],
+   [
+    "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
+   ],
+   [
+    "head",
+    "Monash IVF data breach exposes fertility, patient data.",
+    "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
+   ],
+   [
+    "body",
+    "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.",
+    "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html"
+   ],
+   [
+    "head",
+    "Emerging-Market Investors Are Getting Less Afraid of the Dollar.",
+    "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html"
+   ],
+   [
+    "body",
+    "A rising dollar and expectations of further interest-rate hikes by the Federal Reserve would typically send investors fleeing emerging markets. This time, they are staying put.",
+    "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew"
+   ],
+   [
+    "head",
+    "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew.",
+    "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew"
+   ],
+   [
+    "body",
+    "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
+    "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates.",
+    "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+    "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-calls-upon-states-to-prepare-10-year-road-map-for-modern-policing/article71784186.ece"
+   ],
+   [
+    "head",
+    "PM Modi calls upon States to prepare 10-year road map for modern policing.",
+    "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-calls-upon-states-to-prepare-10-year-road-map-for-modern-policing/article71784186.ece"
+   ],
+   [
+    "label",
+    "Number six.",
     "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
    ],
    [
@@ -1525,12 +1605,12 @@
    ],
    [
     "label",
-    "Starting with startups and funding.",
+    "Now, startups and funding.",
     "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10"
    ],
    [
     "label",
-    "Number two.",
+    "Number seven.",
     "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10"
    ],
    [
@@ -1540,7 +1620,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number eight.",
     "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
    ],
    [
@@ -1555,7 +1635,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number nine.",
     "https://www.ndtv.com/world-news/2-000-kg-car-bomb-was-used-in-pakistan-mine-attack-that-killed-8-12425698"
    ],
    [
@@ -1570,7 +1650,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number ten.",
     "https://www.thehindu.com/news/national/andhra-pradesh/ap-legislature-sessions-from-dec-7-delimitation-womens-quota-bills-to-be-main-agenda/article71783699.ece"
    ],
    [
@@ -1590,7 +1670,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 11.",
     "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
    ],
    [
@@ -1610,7 +1690,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 12.",
     "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
    ],
    [
@@ -1620,7 +1700,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 13.",
     "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
    ],
    [
@@ -1635,7 +1715,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 14.",
     "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main"
    ],
    [
@@ -1951,23 +2031,23 @@
      null
     ],
     [
-     3.43,
+     3.58,
      "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro"
     ],
     [
-     22.22,
+     22.37,
      "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos"
     ],
     [
-     42.07,
+     42.22,
      "https://news.google.com/rss/articles/CBMilgJBVV95cUxQb0dpZFZwdXZhbHZ0ZmNHZm8zVjhwZ1huOGF4VkVEYllPcmhmLXlNX0RRLVowc3RUd0pPTTMtS0tGeEpJRmJVMzk3NE5yTmVmVTgwQjJmTVRyN05SaTMySDdCMFN6SVd1Q3pzNVozUmxHTHdhcTB4clR2N0h0a0Z2bjUwcmtBUXM3RGFFT0dJUmRjWmxPYnE3SE5JLU9sMDdpOVBCa1Y0U3JYbzRTaDE4eEUtUmlZclFwQWQ4UTBzMUVnVFduS01iREg0UmZpZjJHUzc5WlhYd0V4YllxM1lveS00WUZoV21lUjFDV0pDand3ajQ5UHhvQmd2ZU9wQ3dTODd1YWpKYnhIZVI0SmtsM3BKaUgwZw?oc=5"
     ],
     [
-     63.38,
+     63.53,
      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmZVbnhGWlBHajc4YTNPT1F5RVB4RThMdWtjQVFFMXBrWFhCOUpMNDh4eFpMVEpFVHZTeXVzTHEyVnUzN3Y5Qm9vWkxxX3hDMWoyRXhDNEhKQWxSVzg4eDlHOG83T3NVMXJDdW9wTWhtZXJKZ0VvWXVUdHZUaEpBNERtTUpseDJPY0t4YnVRNDNDUWJ0X3lCS1Rn?oc=5"
     ],
     [
-     69.17,
+     69.31,
      null
     ]
    ]
@@ -2006,52 +2086,72 @@
   },
   "since": {
    "file": "audio/2026-12-06-since.mp3",
-   "seconds": 129,
+   "seconds": 199,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "1f3eccfad342",
+   "hash": "882648ef8ace",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.8,
+     5.09,
+     "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
+    ],
+    [
+     21.79,
+     "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html"
+    ],
+    [
+     38.64,
+     "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew"
+    ],
+    [
+     53.38,
+     "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
+    ],
+    [
+     67.9,
+     "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-calls-upon-states-to-prepare-10-year-road-map-for-modern-policing/article71784186.ece"
+    ],
+    [
+     74.52,
      "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
     ],
     [
-     18.0,
+     87.72,
      "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10"
     ],
     [
-     26.62,
+     96.02,
      "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
     ],
     [
-     44.52,
+     113.93,
      "https://www.ndtv.com/world-news/2-000-kg-car-bomb-was-used-in-pakistan-mine-attack-that-killed-8-12425698"
     ],
     [
-     55.58,
+     124.99,
      "https://www.thehindu.com/news/national/andhra-pradesh/ap-legislature-sessions-from-dec-7-delimitation-womens-quota-bills-to-be-main-agenda/article71783699.ece"
     ],
     [
-     71.09,
+     140.5,
      "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
     ],
     [
-     87.26,
+     156.67,
      "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
     ],
     [
-     97.66,
+     167.06,
      "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main"
     ],
     [
-     111.07,
+     180.46,
      "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main"
     ],
     [
-     124.7,
+     194.09,
      null
     ]
    ]
@@ -2059,6 +2159,86 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "24m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.",
+    "added": "21:07"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+    "url": "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "51m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "A rising dollar and expectations of further interest-rate hikes by the Federal Reserve would typically send investors fleeing emerging markets. This time, they are staying put.",
+    "added": "21:07"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 1,
+    "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+    "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
+    "source": "Space.com",
+    "also": [],
+    "age": "37m",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
+    "added": "21:07"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+    "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+    "added": "21:07"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "PM Modi calls upon States to prepare 10-year road map for modern policing",
+    "url": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-calls-upon-states-to-prepare-10-year-road-map-for-modern-policing/article71784186.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "22m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "The rapid growth in various sectors like infrastructure, tourism, digital economy needs an interconnected police system with stronger coordination across States, and a police force with specialised skills that could anticipate and address…",
+    "added": "21:07"
+   },
    {
     "group": "economy",
     "sub": "",
@@ -2208,5 +2388,5 @@
    }
   ]
  },
- "updated": "20:11 IST"
+ "updated": "21:07 IST"
 }

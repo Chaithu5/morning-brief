@@ -2014,6 +2014,113 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information"
+   ],
+   [
+    "head",
+    "NRG Energy discloses data breach exposing customer information.",
+    "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information"
+   ],
+   [
+    "body",
+    "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.",
+    "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
+   ],
+   [
+    "head",
+    "OpenAI’s chief scientist: “We must establish a stopping point”.",
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
+   ],
+   [
+    "body",
+    "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before.",
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
+   ],
+   [
+    "label",
+    "Now, tech.",
+    "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html"
+   ],
+   [
+    "head",
+    "Anthropic CEO Dario Amodei says AI development should pause only if China also agrees.",
+    "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Glencore Lifts Earnings View for Trading Unit on Boost from Volatile Energy Market.",
+    "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "The miner said it now expects full-year adjusted earnings from its marketing and trading division to exceed $5.5 billion, previously expecting $5 billion.",
+    "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Tech, Media & Telecom Roundup: Market Talk.",
+    "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Find insight on Nvidia, Malaysian Pacific Industries and more in the latest Market Talks covering Technology, Media and Telecom.",
+    "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify"
+   ],
+   [
+    "head",
+    "Lenskart Backs AI Customer Engagement Startup Comify.",
+    "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2412,6 +2519,147 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-07-since.mp3",
+   "seconds": 87,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "8e1ae18f15c9",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.92,
+     "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information"
+    ],
+    [
+     21.58,
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
+    ],
+    [
+     35.38,
+     "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html"
+    ],
+    [
+     44.9,
+     "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main"
+    ],
+    [
+     61.34,
+     "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main"
+    ],
+    [
+     75.0,
+     "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify"
+    ],
+    [
+     82.32,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "NRG Energy discloses data breach exposing customer information",
+    "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "43m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.",
+    "added": "17:31"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+    "source": "MIT Technology Review AI",
+    "also": [],
+    "age": "40m",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday…",
+    "added": "17:31"
+   },
+   {
+    "group": "tech",
+    "sub": "Tech",
+    "n_sources": 2,
+    "title": "Anthropic CEO Dario Amodei says AI development should pause only if China also agrees",
+    "url": "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html",
+    "source": "Mint Technology",
+    "also": [
+     "Reuters"
+    ],
+    "age": "57m",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "Anthropic CEO Dario Amodei has said that artificial intelligence (AI) development should not be stopped unilaterally by the United States or individual companies, arguing that any complete pause must be global, verifiable and include China.",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Glencore Lifts Earnings View for Trading Unit on Boost from Volatile Energy Market",
+    "url": "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "10m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The miner said it now expects full-year adjusted earnings from its marketing and trading division to exceed $5.5 billion, previously expecting $5 billion.",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Tech, Media & Telecom Roundup: Market Talk",
+    "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "32m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Find insight on Nvidia, Malaysian Pacific Industries and more in the latest Market Talks covering Technology, Media and Telecom.",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Lenskart Backs AI Customer Engagement Startup Comify",
+    "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Eyewear retailer Lenskart has backed AI-based customer engagement startup Comify in its maiden funding round as it looks to expand…",
+    "added": "17:31"
+   }
+  ]
+ },
+ "updated": "17:31 IST"
 }

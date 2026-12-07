@@ -2018,17 +2018,122 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 12 stories, in brief.",
+    "Here's what's new since this morning, boss. 18 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with threats.",
-    "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain"
+    "Starting with exploits and zero-days.",
+    "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
    ],
    [
     "label",
     "Number one.",
+    "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+   ],
+   [
+    "head",
+    "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw.",
+    "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+   ],
+   [
+    "body",
+    "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+    "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+   ],
+   [
+    "head",
+    "Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More.",
+    "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+   ],
+   [
+    "body",
+    "How much can go wrong while you're doing everything you're supposed to?",
+    "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"
+   ],
+   [
+    "head",
+    "Tata Sons said to seek stake sale by group firms in IPO plan.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"
+   ],
+   [
+    "body",
+    "Tata Sons is exploring a mix of fresh shares and stake sales by group companies for its proposed IPO, potentially one of India's biggest ever.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html"
+   ],
+   [
+    "head",
+    "Tesla, SpaceX shares tumble after merger talks collapse: What does it mean for Musk's business empire and investors?",
+    "https://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html"
+   ],
+   [
+    "body",
+    "Tesla shares fell 13% and SpaceX shares dropped 4% after the companies ended merger talks.",
+    "https://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize"
+   ],
+   [
+    "head",
+    "NASA Heliophysics Prize.",
+    "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize"
+   ],
+   [
+    "body",
+    "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks.",
+    "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation"
+   ],
+   [
+    "head",
+    "Tesla, SpaceX call off merger over disagreements on valuation.",
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation"
+   ],
+   [
+    "body",
+    "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain"
    ],
    [
@@ -2043,7 +2148,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
    ],
    [
@@ -2058,7 +2163,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat"
    ],
    [
@@ -2078,7 +2183,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://economictimes.indiatimes.com/tech/technology/tesla-spacex-call-off-merger-talks-after-valuation-deadlock/articleshow/136529088.cms"
    ],
    [
@@ -2093,7 +2198,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://economictimes.indiatimes.com/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/articleshow/136531643.cms"
    ],
    [
@@ -2108,7 +2213,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
    ],
    [
@@ -2128,7 +2233,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information"
    ],
    [
@@ -2143,7 +2248,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
    ],
    [
@@ -2163,7 +2268,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html"
    ],
    [
@@ -2173,7 +2278,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main"
    ],
    [
@@ -2188,7 +2293,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main"
    ],
    [
@@ -2208,7 +2313,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify"
    ],
    [
@@ -2278,103 +2383,103 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOOVBrRHl1M1drbEFDclpmYksxdWd0SC1DelJOOHZpaWVUcVByU0tuaHcxNS1wTGxTaDZYNHp3dnBHWE44OUVtUVJFVTdZX0tRRGk1ODJTRVNsQQ?oc=5"
    ],
    [
-    120.91,
+    121.08,
     null
    ],
    [
-    122.78,
+    122.95,
     "https://ciso.economictimes.indiatimes.com/news/corporate/dpdp-readiness-demands-more-than-consent-management-enterprises-must-demonstrate-control-effectiveness-industry-leaders/136519208"
    ],
    [
-    130.25,
+    130.42,
     "https://www.medianama.com/2026/12/223-section-793b-it-act-disclosure-takedown-notices-it-ministry-delhi-hc"
    ],
    [
-    139.2,
+    139.37,
     "https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece"
    ],
    [
-    146.71,
+    146.88,
     null
    ],
    [
-    148.73,
+    148.9,
     "https://www.livemint.com/technology/indian-enterprises-strong-in-ai-architecture-but-lag-in-scaling-business-impact-report-11796631963657.html"
    ],
    [
-    154.15,
+    154.32,
     "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563"
    ],
    [
-    167.02,
+    167.18,
     "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
    ],
    [
-    171.29,
+    171.46,
     null
    ],
    [
-    174.65,
+    174.82,
     "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms"
    ],
    [
-    180.02,
+    180.19,
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms"
    ],
    [
-    184.99,
+    185.16,
     "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html"
    ],
    [
-    192.22,
+    192.38,
     null
    ],
    [
-    194.59,
+    194.76,
     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html"
    ],
    [
-    198.46,
+    198.62,
     "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main"
    ],
    [
-    210.89,
+    211.06,
     "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main"
    ],
    [
-    215.54,
+    215.71,
     null
    ],
    [
-    217.42,
+    217.58,
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2xlY090ZWZTWlYzNXNnZU50X1ZYUUVHbWN6R3pjN2FqeUoxVGxfNDJmdUpneDZUN3BaU05qcHZfbUpFYTEtSzJlR2tRTXJVNlBCOG9PVG5Oc0xuRFJUbnBZRnIwdG01ZzZ5cGtxR0w0NjYwY1h1SEJ5QnlCcmx1QWY2aHFKQ0F1VWpxblZrM1lEVWFtcUROMWViMnc?oc=5"
    ],
    [
-    228.1,
+    228.26,
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbkFRa2lEMnJSOWpwTVZDWUhaak9QVjE1LWZNSXRDM0tsYWM1VVROY2JHTlNGMmVnUkxRVUFxdTV4bGxLc19rRWw3MkpKeGNtUGFmeVo0N2dfVkMwZmhlYlA0SThuSHJqWFAxUF9pZ1hjTi05SFRtTTRCV212aHdEUzlweEoyZUFwRE1uUWxLRlB0cWstODVZVF9PT2dZV1Rqb2xMdlB6Vnh6Q1NpZDg4VmxfUndHSXNRME5VT1JOdlBTa0d0SzU3aWloNHZnQVEzcDVaVGRWYlFpaUJRVFRTeg?oc=5"
    ],
    [
-    234.12,
+    234.29,
     "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
    ],
    [
-    238.37,
+    238.54,
     null
    ],
    [
-    240.31,
+    240.48,
     "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
    ],
    [
-    251.69,
+    251.86,
     "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss"
    ],
    [
-    262.32,
+    262.49,
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWhaWENaMzRUQnBQTm9WOTNtaGFwck9uVUFpRFB2V3BzQkhDR2JEYUNEOG5qclV2a2JwRnZGSHJBX250ZzJiSmhaS1ZOb3hUbHVFY0hpdEZDUm9DWURPazllQ24yNVJXSFlOZXQzeVlmaUI1RmwxWTBqWndzd0F6cmMzQlFFZEQ2S1lZallVa05NZTdYdnR3c1Nwb2YwRGJ6UlVualZqZkRMTGduWTFqbXdRR25zVlRwV0N6QVdUTQ?oc=5"
    ],
    [
-    268.25,
+    268.42,
     null
    ]
   ]
@@ -2622,64 +2727,88 @@
   },
   "since": {
    "file": "audio/2026-12-07-since.mp3",
-   "seconds": 189,
+   "seconds": 284,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "157d1ca475b1",
+   "hash": "00eff63ed69f",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.7,
+     4.97,
+     "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+    ],
+    [
+     22.87,
+     "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+    ],
+    [
+     36.91,
+     "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"
+    ],
+    [
+     53.64,
+     "https://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html"
+    ],
+    [
+     69.53,
+     "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize"
+    ],
+    [
+     87.38,
+     "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation"
+    ],
+    [
+     99.02,
      "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain"
     ],
     [
-     22.94,
+     117.26,
      "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
     ],
     [
-     41.33,
+     135.65,
      "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat"
     ],
     [
-     56.78,
+     151.1,
      "https://economictimes.indiatimes.com/tech/technology/tesla-spacex-call-off-merger-talks-after-valuation-deadlock/articleshow/136529088.cms"
     ],
     [
-     69.67,
+     163.99,
      "https://economictimes.indiatimes.com/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/articleshow/136531643.cms"
     ],
     [
-     87.7,
+     182.02,
      "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
     ],
     [
-     107.35,
+     201.67,
      "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information"
     ],
     [
-     124.01,
+     218.33,
      "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
     ],
     [
-     137.81,
+     232.13,
      "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html"
     ],
     [
-     147.34,
+     241.66,
      "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main"
     ],
     [
-     163.78,
+     258.1,
      "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main"
     ],
     [
-     177.43,
+     271.75,
      "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify"
     ],
     [
-     184.75,
+     279.07,
      null
     ]
    ]
@@ -2687,6 +2816,116 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 2,
+    "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+    "source": "Dark Reading",
+    "also": [
+     "The Register"
+    ],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Exploited",
+     "Critical"
+    ],
+    "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+    "added": "23:01"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "1h",
+    "tier": 0,
+    "chips": [],
+    "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All…",
+    "added": "23:01"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 3,
+    "title": "Tata Sons said to seek stake sale by group firms in IPO plan",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms",
+    "source": "ET Markets",
+    "also": [
+     "IPO watch",
+     "Reuters"
+    ],
+    "age": "5h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Tata Sons is exploring a mix of fresh shares and stake sales by group companies for its proposed IPO, potentially one of India's biggest ever. Tata Steel, Tata Motors Passenger Vehicles, Tata Power and Indian Hotels are among the firms…",
+    "added": "23:01"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 3,
+    "title": "Tesla, SpaceX shares tumble after merger talks collapse: What does it mean for Musk's business empire and investors?",
+    "url": "https://www.livemint.com/market/stock-market-news/tesla-shares-crash-spacex-jump-after-merger-talks-collapse-what-does-it-mean-for-musks-business-empire-and-investors-11796650746429.html",
+    "source": "Mint Markets",
+    "also": [
+     "The Guardian",
+     "SpaceX watch"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Stock move",
+     "Launch"
+    ],
+    "summary": "Tesla shares fell 13% and SpaceX shares dropped 4% after the companies ended merger talks. Their special committees could not agree on key terms, including valuation, ending months of speculation about a deal.",
+    "added": "23:01"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "NASA Heliophysics Prize",
+    "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize",
+    "source": "NASA",
+    "also": [
+     "NASA & Artemis watch"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award…",
+    "added": "23:01"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 4,
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+    "source": "TechCrunch AI",
+    "also": [
+     "BBC Business",
+     "Al Jazeera",
+     "SpaceX watch"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "added": "23:01"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -2893,5 +3132,5 @@
    }
   ]
  },
- "updated": "21:31 IST"
+ "updated": "23:01 IST"
 }

@@ -1,0 +1,2417 @@
+{
+ "version": 1,
+ "owner": "Chaithu",
+ "date": "2026-12-07",
+ "label": "Monday, 07 December 2026",
+ "generated": "16:03 IST",
+ "stats": {
+  "scanned": 1364,
+  "sources": 57,
+  "must_read": 5,
+  "stories": 37,
+  "minutes": 18
+ },
+ "threat": {
+  "level": "Elevated",
+  "text": "1 actively exploited flaw",
+  "exploited": 1,
+  "critical": 0
+ },
+ "must_read": [
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 3,
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
+   "source": "SecurityWeek",
+   "also": [
+    "BleepingComputer",
+    "The Hacker News"
+   ],
+   "age": "2h",
+   "tier": 1,
+   "chips": [
+    "Exploited",
+    "Critical"
+   ],
+   "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.",
+   "why": "Attackers are using this right now. If you run the affected product, it is a patch-first item, ahead of anything merely critical."
+  },
+  {
+   "group": "india",
+   "sub": "",
+   "n_sources": 1,
+   "title": "DPDP compliance is a continuous journey, not a one-time milestone: NPCI’s Pravin Kumar",
+   "url": "https://ciso.economictimes.indiatimes.com/news/corporate/dpdp-compliance-is-a-continuous-journey-not-a-one-time-milestone-npcis-pravin-kumar/136519352",
+   "source": "ETCISO",
+   "also": [],
+   "age": "1h",
+   "tier": 3,
+   "chips": [
+    "India"
+   ],
+   "summary": "Speaking at the 5th edition of the ETCISO Data Protection and Privacy Summit 2026, Pravin Kumar, Chief Market Information Security Officer (CMISO) and Data Protection Officer (DPO), National Payments Corporation of India (NPCI), emphasised the need for auditable evidence, stronger governance, personal data visibility…",
+   "why": "Directly affects Indian organisations, and often the agencies that oversee them."
+  },
+  {
+   "group": "india",
+   "sub": "",
+   "n_sources": 1,
+   "title": "CERT-In flags multiple security flaws in Android 17, asks users to install December patch",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVmJlaGRiMGFSaGRack9iYjBXVmE0alZWUXVXSHg3X3RQMnM1OGRMbmp4TktlMVhaQ2d4dmUxbExuU1h0QUl0dDhLbE1DWnJTVTNPRTNfanFZRlFYRVp6OWZ0VXdHTWtnaTdkMmc0WjVUdG9qNzJrMzU4ZmQ4RGF5UV9HX1FUSm03QlB3SkJiNXg3MmdiWFFyMVhqNVFTMUZ3al84Y2cxZ1FYNm9fcElmb0xzSEpVVlN4eERxQ1phWlVIVTdYRlpoRExpMHVVdWsxX3Joc3QtdmxxM3BGcC1MQjN1OG7SAeoBQVVfeXFMUHdhb2xoQ0FnMHI0emxhOEpHR1NmbjA0S0RxbHRNdWVNUEFDMnZrQVEybjlWVzNVV3YyZFc0S2l1c29ubEZacGJaRlgxZE5xUk1SeExXTDQwYkIwQWp5d3dzRm5CeFdrTFdnX1FoTERDMklzNGdsa3VkS1hZb0NidU0xMU9KZnRNZng3V1JxRXNvMUc4bUtPd1RNdE5aWTBpdUJiT1ZGUVYyampBZlZtRXlaTXNocWppMm84WTFQTWYzQ2VpRjdwRFhBSkh2b0NJRnZ0bkhKNHdRZGl3N202WGFYamJLSzllamlR?oc=5",
+   "source": "CERT-In watch",
+   "also": [],
+   "age": "1h",
+   "tier": 3,
+   "chips": [
+    "India"
+   ],
+   "summary": "CERT-In has issued a critical warning for Android 17 QPR2 devices. Google",
+   "why": ""
+  },
+  {
+   "group": "cyber",
+   "sub": "Threats",
+   "n_sources": 1,
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "2h",
+   "tier": 3,
+   "chips": [
+    "Threat actor"
+   ],
+   "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the…",
+   "why": ""
+  },
+  {
+   "group": "stocks",
+   "sub": "Markets",
+   "n_sources": 1,
+   "title": "India bonds steady as traders await Fed decision",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms",
+   "source": "ET Markets",
+   "also": [],
+   "age": "3h",
+   "tier": 3,
+   "chips": [
+    "India",
+    "Markets"
+   ],
+   "summary": "Indian government bonds maintained stability as traders anticipated the Federal Reserve's policy decisions. Weaker economic indicators decreased expectations for significant rate shifts, influencing US yields. A substantial bond supply of approximately 320 billion rupees is expected in the domestic market. The Reserve…",
+   "why": "Sets the tone for Dalal Street today."
+  }
+ ],
+ "sections": [
+  {
+   "id": "cyber",
+   "label": "CYBERSECURITY",
+   "color": "#fb7185",
+   "subs": [
+    "Threats",
+    "Ransomware",
+    "Bug bounty & research"
+   ],
+   "items": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Android 18 beta adds safeguards against contactless payment fraud",
+     "url": "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released",
+     "source": "Help Net Security",
+     "also": [],
+     "age": "20m",
+     "tier": 3,
+     "chips": [
+      "Threat actor"
+     ],
+     "summary": "Google released Android 18 Beta 1, previewing security and privacy changes for contactless payments, photo location sharing and file access between apps. The beta also brings a Rust-based PNG codec to Android’s graphics stack. Privacy and…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "3 ways to rearchitect identity for the agentic era",
+     "url": "https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213",
+     "source": "Cybersecurity Dive",
+     "also": [],
+     "age": "33m",
+     "tier": 0,
+     "chips": [],
+     "summary": "AI agents broke traditional identity. Time to shift to continuous visibility and control."
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Rearchitecting the security data layer: “Feeding the AI machine”",
+     "url": "https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044",
+     "source": "Cybersecurity Dive",
+     "also": [],
+     "age": "33m",
+     "tier": 0,
+     "chips": [],
+     "summary": "Agentic AI is outpacing legacy SIEMs, pushing security teams to rebuild their data layer from the ground up. Here's what that migration actually takes."
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Police dismantle crypto laundering service used by Conti and Rhysida, freeze over €270 million",
+     "url": "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down",
+     "source": "Help Net Security",
+     "also": [],
+     "age": "54m",
+     "tier": 0,
+     "chips": [],
+     "summary": "A cryptocurrency laundering service whose customers included well-known cybercrime groups has been shut down and four people were arrested in an international police operation. The service, called SEVA (also known as SEVA Club), had been…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 3,
+     "title": "(4th LD) LG Energy Solution resumes production at 7 global plants after cyberattack",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOOVBrRHl1M1drbEFDclpmYksxdWd0SC1DelJOOHZpaWVUcVByU0tuaHcxNS1wTGxTaDZYNHp3dnBHWE44OUVtUVJFVTdZX0tRRGk1ODJTRVNsQQ?oc=5",
+     "source": "Ransomware watch",
+     "also": [
+      "Reuters",
+      "OilPrice.com"
+     ],
+     "age": "2h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "Conference hacking events with Intigriti: a light-touch option for businesses",
+     "url": "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses",
+     "source": "Intigriti Bug Bytes",
+     "also": [],
+     "age": "10h",
+     "tier": 0,
+     "chips": [],
+     "summary": "In our previous article, we explored ‘The pinnacle of crowdsourced security. What a live hacking event with Intigriti can do for businesses.’ In that article, we took a deep dive into Intigriti’s targeted, fully hosted engagements that…"
+    }
+   ],
+   "more": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+     "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256",
+     "source": "SecurityWeek",
+     "also": [],
+     "age": "58m",
+     "tier": 0,
+     "chips": [],
+     "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256."
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+     "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+     "source": "The Hacker News",
+     "also": [],
+     "age": "4h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "How workflow changes increase agent security exposure",
+     "url": "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security",
+     "source": "Help Net Security",
+     "also": [],
+     "age": "3h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Imagine a support team enabling an agent inside a ticketing platform that security approved before the AI feature became available. It summarizes cases and…"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "label": "INDIA",
+   "color": "#fbbf24",
+   "subs": [],
+   "items": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "DPDP readiness demands more than consent management; enterprises must demonstrate control effectiveness: Industry leaders",
+     "url": "https://ciso.economictimes.indiatimes.com/news/corporate/dpdp-readiness-demands-more-than-consent-management-enterprises-must-demonstrate-control-effectiveness-industry-leaders/136519208",
+     "source": "ETCISO",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "At the 5th edition of the ETCISO Data Protection and Privacy Summit 2026, privacy, cybersecurity, risk and insurance leaders discussed the operational challenges of DPDP Act implementation, highlighting consent traceability, third-party…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Section 79(3)(b) of IT Act doesn’t mandate disclosure of legal notice, IT Ministry tells Delhi HC",
+     "url": "https://www.medianama.com/2026/12/223-section-793b-it-act-disclosure-takedown-notices-it-ministry-delhi-hc",
+     "source": "MediaNama",
+     "also": [],
+     "age": "41m",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "The Ministry of Electronics and Information Technology (MeitY) told the Delhi High Court that Section 79(3)(b) of the Information Technology…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Supreme Court sets aside Madras HC order to summon court witnesses in Dayanidhi Maran’s illegal telephone exchange case",
+     "url": "https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece",
+     "source": "The Hindu",
+     "also": [
+      "NDTV"
+     ],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The case pertains to alleged offences committed during Mr. Maran’s tenure as Union Minister for Communications and Information Technology between 2004 and 2007"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "AI Smarter Than Humans Is Almost Here, Says OpenAI CEO Sam Altman",
+     "url": "https://www.ndtv.com/artificial-intelligence/ai-smarter-than-humans-is-almost-here-says-openai-ceo-sam-altman-12428232",
+     "source": "NDTV",
+     "also": [
+      "Al Jazeera"
+     ],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The OpenAI chief says we are on \"the eve of singularity,\" which means AI will invent things no human could, from new chips to \"space elevators\"."
+    }
+   ],
+   "more": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "CERT-In issues critical advisory, urges organisations to prepare for quantum-safe encryption",
+     "url": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/cert-in-issues-critical-advisory-urges-organisations-to-prepare-for-quantum-safe-encryption/136513525",
+     "source": "ETCISO",
+     "also": [],
+     "age": "7h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "India's cybersecurity agency is sounding the alarm on encryption vulnerabilities amid the rise of quantum computing and advanced AI technologies. Organizations…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Charging citizens for Aadhaar cards was once considered: Who should pay for digital public infrastructure?",
+     "url": "https://www.medianama.com/2026/12/223-aadhaar-digital-public-infrastructure-funding",
+     "source": "MediaNama",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "Aadhaar's early strategy considered charging citizens for ID cards, but the government decided to bear the cost. Experts at GTS 2026 discussed how digital…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Woolworths faces data breach as hackers expose 14 million customers' personal information online",
+     "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/woolworths-says-customer-data-sample-published-online-after-cyber-attack/136512916",
+     "source": "ETCISO",
+     "also": [
+      "BleepingComputer"
+     ],
+     "age": "7h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Woolworths has confirmed that a cyber breach has resulted in unauthorized access to customer personal information, including names, birth dates, and contact…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Transnet declares force majeure after cyber attack disrupts container terminals",
+     "url": "https://ciso.economictimes.indiatimes.com/news/ot-security/transnet-declares-force-majeure-after-cyber-attack-disrupts-container-terminals/136512921",
+     "source": "ETCISO",
+     "also": [],
+     "age": "7h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "South Africa's state-owned logistics company Transnet declared force majeure on Sunday after a cyber attack disrupted operations at five container terminals…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Enterprises can outsource data processing, but not accountability: Industry leaders on privacy as a competitive advantage",
+     "url": "https://ciso.economictimes.indiatimes.com/news/corporate/enterprises-can-outsource-data-processing-but-not-accountability-industry-leaders-on-privacy-as-a-competitive-advantage/136518980",
+     "source": "ETCISO",
+     "also": [],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Speaking at the 5th edition of the ETCISO Data Protection and Privacy Summit 2026, Kishan Kendre, Global Head: Information Security, Blue Star Limited, and…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Allow gadgets in session, move to paperless legislature, members tell Karnataka’s Council Chairperson",
+     "url": "https://www.thehindu.com/news/national/karnataka/allow-gadgets-in-session-move-to-paperless-legislature-members-tell-karnatakas-council-chairperson/article71786478.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "13m",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Bhoje Gowda of the JD(S) recalled that three or four persons had lost their Cabinet berths in the past after using mobile phones inappropriately"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "TECH & CHIPS",
+   "color": "#60a5fa",
+   "subs": [
+    "Tech",
+    "Chips & hardware"
+   ],
+   "items": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Indian enterprises strong in AI architecture but lag in scaling business impact: Report",
+     "url": "https://www.livemint.com/technology/indian-enterprises-strong-in-ai-architecture-but-lag-in-scaling-business-impact-report-11796631963657.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "Indian enterprises have strong technological and organisational foundations for adopting agentic artificial intelligence (AI), however, they continue to face challenges in translating AI investments into measurable business outcomes…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself",
+     "url": "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563",
+     "source": "The Register",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "It might sting a bit. Let's pray they nobble the blockchain, though. Worth a trillion of anyone's capex"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+     "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+     "source": "The Verge",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a…"
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Speculative Decoding In AI Chips",
+     "url": "https://semiengineering.com/speculative-decoding-in-ai-chips",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Maximizing throughput and efficiency in AI ICs."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 2,
+     "title": "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10cmhSdHpyQnhOUWo2ZDdpUHFndE1FdUVZQWFGQUF0a3lkZHdndE9LdUQtdjFIWDkzVGFrd01yLTdlMUFwR1RVaVphRGZtOVMwZjk2c1pSaUFNdGxkMXc?oc=5",
+     "source": "India chips watch",
+     "also": [
+      "BBC Business"
+     ],
+     "age": "10h",
+     "tier": 0,
+     "chips": [],
+     "summary": ""
+    }
+   ],
+   "more": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Microsoft Copilot users face new weekly limits despite 'extensive usage' promise: What subscribers should know",
+     "url": "https://www.livemint.com/technology/tech-news/microsoft-copilot-users-face-new-weekly-limits-despite-extensive-usage-promise-what-subscribers-should-know-11796616835751.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "5h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Microsoft has introduced weekly usage limits for Copilot Cowork and Code for Microsoft 365 Premium and Pro subscribers in the US and Canada, effective 1…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
+     "url": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896",
+     "source": "The Register",
+     "also": [],
+     "age": "4h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Microsoft built it a custom Azure SQL Server SKU that couldn’t initially cope"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Linus Torvalds plans to ‘drag my feet’ on next kernel, due to ‘holiday food coma hibernation mode’",
+     "url": "https://www.theregister.com/os-platforms/2026/12/07/linus-torvalds-plans-to-drag-my-feet-on-next-kernel-due-to-holiday-food-coma-hibernation-mode/5314887",
+     "source": "The Register",
+     "also": [],
+     "age": "5h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Kernel devs get a pre-Christmas deadline and a reminder that it may not be worth rushing to hit it"
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "What Happened To High-Level Synthesis?",
+     "url": "https://semiengineering.com/what-happened-to-high-level-synthesis",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Not all technologies have the impact initially expected, so will AI-generated HLS have more success than the first?"
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "AMD’s upcoming FSR Diamond might compete with DLSS 5",
+     "url": "https://www.tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus",
+     "source": "Tom's Hardware",
+     "also": [],
+     "age": "33m",
+     "tier": 0,
+     "chips": [],
+     "summary": "AMD's FSR Diamond potentially competes with DLSS 5 with neural rendering; let's hope it isn't as horrifying as DLSS 5's first impressions."
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "label": "INDIAN STOCKS, IPOs & STARTUPS",
+   "color": "#34d399",
+   "subs": [
+    "Markets",
+    "IPOs",
+    "Startups & funding"
+   ],
+   "items": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 3,
+     "title": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan: Sources",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms",
+     "source": "ET Markets",
+     "also": [
+      "IPO watch",
+      "Reuters"
+     ],
+     "age": "8h",
+     "tier": 2,
+     "chips": [
+      "Breach",
+      "Markets"
+     ],
+     "summary": "WHI Holdings has made the decision to delay its initial public offering pricing announcement following a serious cybersecurity breach. The company disclosed that an attacker unlawfully accessed over 2,000 files containing sensitive…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "India bonds seen rising as Treasury yields dip on weak US data",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms",
+     "source": "ET Markets",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "India",
+      "Markets"
+     ],
+     "summary": "Indian government bonds are anticipated to rise following the decline in US Treasury yields due to weaker economic data. The benchmark 6.94% 2036 India bond yield is expected to range between 7.28% and 7.32% on Monday. The Reserve Bank of…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 3,
+     "title": "Oyo parent seeks $2.5 billion market valuation in IPO, steep cut from earlier target",
+     "url": "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html",
+     "source": "Mint Markets",
+     "also": [
+      "IPO watch",
+      "Reuters"
+     ],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Oyo has reduced its proposed IPO size to ₹3,350 crore from ₹6,650 crore outlined in its updated draft red herring prospectus in June."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Gold and silver volatility fuelled MCX’s rally. What happens when it fades?",
+     "url": "https://www.livemint.com/market/mcx-share-price-outlook-gold-silver-volatility-earnings-growth-11796621768502.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "Record options turnover and rising retail participation have boosted earnings, but moderating bullion volatility could test whether MCX’s near-term growth and rich valuations are sustainable."
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "Namma Yatri Parent Moving Tech Raises ₹27 Cr To Expand Mobility Network",
+     "url": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network",
+     "source": "Inc42",
+     "also": [
+      "YourStory"
+     ],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "Bengaluru-based Moving Tech Innovations, the parent company of ride-hailing platform Namma Yatri, has raised ₹27 Cr (about $3.1Mn) in a…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "YourNest Venture Capital launches fund IV with corpus of Rs 1,500 Cr",
+     "url": "https://yourstory.com/2026/12/yournest-venture-capital-launches-fund-iv-with-corpus-of-rs-1500-cr",
+     "source": "YourStory",
+     "also": [
+      "Inc42"
+     ],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "YourNest will primarily invest in deeptech startups at the seed and pre-Series A stages of funding."
+    }
+   ],
+   "more": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Multibagger defence stock Apollo Micro Systems retraces 8% from record high; opportunity to buy? Experts' views, target",
+     "url": "https://www.livemint.com/market/stock-market-news/multibagger-defence-stock-apollo-micro-systems-retraces-8-from-record-high-opportunity-to-buy-experts-views-target-11796635454527.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "31m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Multibagger defence stock: Apollo Micro Systems share price is trading around ₹440, down ₹38 from the record high of ₹478"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views",
+     "url": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-3-today-ltm-tech-mahindra-tcs-among-top-gainers-which-it-stock-to-buy-experts-views-11796616425855.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "IT stocks on today: The Nifty IT index climbed nearly 3% to 34,033, supported by strong buying across IT stocks. Mid-cap IT company LTM led the gains, with its…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Small-cap stock under ₹50 Sudarshan Pharma hits 20% upper circuit; what's driving the rally?",
+     "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-50-sudarshan-pharma-hits-20-upper-circuit-whats-driving-the-rally-11796634913520.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "30m",
+     "tier": 3,
+     "chips": [
+      "Stock move"
+     ],
+     "summary": "Small-cap stock under ₹50: The pharma stock opened at ₹26.72 apiece on NSE today, as compared to previous close of ₹26.18 on Friday last week and touched an…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "TMC Transformers' Rs 550 crore IPO booked 38% on Day 2 so far. Should you apply?",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-booked-38-on-day-2-so-far-should-you-apply/articleshow/136523420.cms",
+     "source": "ET IPOs",
+     "also": [],
+     "age": "31m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "TMC Transformers' Rs 550-crore IPO was subscribed 0.38 times on the second day of bidding, with retail investors leading demand. SBI Securities assigned a…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "Oyo IPO: Ritesh Agarwal's stake gets Rs 5,500-crore valuation as Prism checks into D-Street",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-ritesh-agarwals-stake-gets-rs-5500-crore-valuation-as-prism-checks-into-d-street/articleshow/136523099.cms",
+     "source": "ET IPOs",
+     "also": [],
+     "age": "35m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Oyo parent Prism's Rs 3,350-crore IPO will value founder Ritesh Agarwal's combined direct and indirect stake at nearly Rs 5,500 crore at the upper end of the…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 2,
+     "title": "OYO IPO At Rs 13 Per Share: Bargain Buy Or Risky Bet? All You Need To Know",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUFTN0VkY1ZHYmJ2eTBjanVkRURqeEJ0SnJIRjN2X3J0ZHR6UDRKRkZWaFNVTTRNdlhvNGtuYUpINGpaMlRHdUZrd3JSYjZmTC1CMkRSQlU3YWNBS0wwaWJmZFRON1dZdnJidWpPdnBsU0ttM0NDajJ0djduc3RBbjNjejJiREJoWURMRE02QXhseFBDaTNVakJ6aGRTVFZEbzRJazNXOGNpVzFrXzlwa0NaSEZBQm_SAb8BQVVfeXFMTnBDdm5Bc3ljeEFacFdaejc3REtLY3FQcVpyY1VlUnJoYm5HcHNNM1RzQ2FaYTRmb21sSDcyZjhCU0ZiTDRVWGhpYm9uS1FfOHh3YjFPSUR6WTdiUzN5TEt1QjBpeF9VbFFQbjVuRHBwZ2xnd0FoN0sweXFYeERYb1Q5U1JNdXU0c0xfbXVRZm5pWnpDVkc2ZklzMWtBcDhERUZKNlk4RG5GQWViMHJUbGZ1dVRRNWl5OHlGWUo5Q28?oc=5",
+     "source": "IPO watch",
+     "also": [
+      "NDTV"
+     ],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
+     "url": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation",
+     "source": "Inc42",
+     "also": [
+      "ET IPOs"
+     ],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Funding",
+      "Markets"
+     ],
+     "summary": "Lending tech startup Fibe has fixed a price band of ₹170 to ₹179 per share for its upcoming IPO, targeting…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Sauce VC Closes Fourth Seed Fund At ₹660 Cr",
+     "url": "https://inc42.com/buzz/sauce-vc-closes-fourth-seed-fund-at-%e2%82%b9660-cr",
+     "source": "Inc42",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "Consumer-focused VC firm Sauce VC has raised ₹660 Cr for its fourth seed-stage fund, exceeding its initial target corpus of …"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Travelstack IPO Subscribed 17% So Far On Day 2, QIBs Lead Demand",
+     "url": "https://inc42.com/buzz/travelstack-ipo-subscribed-17-so-far-on-day-2-qibs-lead-demand",
+     "source": "Inc42",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "FabHotels parent Travelstack Tech continued to see muted investor demand on the second day of bidding for its IPO, with…"
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "GLOBAL & US MARKETS",
+   "color": "#2dd4bf",
+   "subs": [],
+   "items": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html",
+     "source": "OilPrice.com",
+     "also": [],
+     "age": "4h",
+     "tier": 2,
+     "chips": [
+      "Markets",
+      "Escalation"
+     ],
+     "summary": "Crude oil prices ticked slightly higher at the start of the week, after a series of losses reflecting expectations of a continued rebound in exports from the Middle East. Fresh reports of attacks on tankers in and around the Strait of…"
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Stock Market Today: Tech Stocks Dominate First Extended Trading Session",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "24m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Nvidia shares drop premarket; bitcoin regains ground but remains below $50,000"
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "U.S. Stock Indexes Steady as 23-Hour Trade Arrives",
+     "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "29m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "U.S. stock indexes steadied though concerns around Nvidia’s uncertain role at the center of the artificial-intelligence ecosystem dragged sentiment."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 4,
+     "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+     "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "also": [
+      "ET Markets",
+      "Mint Markets",
+      "WSJ Markets"
+     ],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day."
+    }
+   ],
+   "more": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Treasury Yields Broadly Stable Ahead of Fed Meeting; Eurozone Yields Mixed",
+     "url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "39m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Treasury yields were stable to marginally higher in anticipation of an interest-rate hike by the Federal Reserve, while eurozone bond yields traded mixed."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Beyond-Hormuz-Threaten-Gulf-Oil-Export-Recovery.html",
+     "source": "OilPrice.com",
+     "also": [],
+     "age": "48m",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "The tanker attacks near the Strait of Hormuz have expanded to areas outside the chokepoint and offshore Fujairah in the United Arab Emirates (UAE), in what…"
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Oil prices rose amid renewed concerns over the security of Middle Eastern oil shipments following a series of tanker attacks and continued military hostilities…"
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Arrival of Extended U.S. Trading Lands to Much Fanfare, Little Action in Asia",
+     "url": "https://www.wsj.com/finance/stocks/arrival-of-extended-u-s-trading-lands-to-much-fanfare-little-action-in-asia-8cba6998?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Brokers expect most of the action in extended hours to be concentrated on high-end tech counters such as Nvidia and Tesla, which are popular with Asian…"
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 2,
+     "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+     "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+     "source": "CNBC",
+     "also": [
+      "The Guardian"
+     ],
+     "age": "39m",
+     "tier": 0,
+     "chips": [],
+     "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+     "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+     "source": "CNBC",
+     "also": [],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones."
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "label": "SPACE",
+   "color": "#818cf8",
+   "subs": [],
+   "items": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "NASA's Nancy Grace Roman Telescope releases its first images today. Here's how to watch live so you don't miss a thing",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2xlY090ZWZTWlYzNXNnZU50X1ZYUUVHbWN6R3pjN2FqeUoxVGxfNDJmdUpneDZUN3BaU05qcHZfbUpFYTEtSzJlR2tRTXJVNlBCOG9PVG5Oc0xuRFJUbnBZRnIwdG01ZzZ5cGtxR0w0NjYwY1h1SEJ5QnlCcmx1QWY2aHFKQ0F1VWpxblZrM1lEVWFtcUROMWViMnc?oc=5",
+     "source": "NASA & Artemis watch",
+     "also": [],
+     "age": "58m",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "How to watch the release of the first images captured by NASA"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Gaganyaan, Chandrayaan-4 to Space Station: ISRO Chief lists upcoming missions",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbkFRa2lEMnJSOWpwTVZDWUhaak9QVjE1LWZNSXRDM0tsYWM1VVROY2JHTlNGMmVnUkxRVUFxdTV4bGxLc19rRWw3MkpKeGNtUGFmeVo0N2dfVkMwZmhlYlA0SThuSHJqWFAxUF9pZ1hjTi05SFRtTTRCV212aHdEUzlweEoyZUFwRE1uUWxLRlB0cWstODVZVF9PT2dZV1Rqb2xMdlB6Vnh6Q1NpZDg4VmxfUndHSXNRME5VT1JOdlBTa0d0SzU3aWloNHZnQVEzcDVaVGRWYlFpaUJRVFRTeg?oc=5",
+     "source": "ISRO watch",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "China becomes third nation to collect dust from an asteroid",
+     "url": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
+     "source": "The Hindu Science",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The mission is the latest part of China's concerted effort to develop the technologies and infrastructure that will one day support human exploration of the solar system"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Elon Musk’s ‘solar tool shop’ deal could push SpaceX supplier 249% higher, Deutsche Bank says",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45WU1OamM4UktTZ0tkb3dzd3dYZ0RGQWNRVnBDbzczbG01ZHNNSUtsci1DVEhhU2h0SEd5Nm1wci1Qd0cySW5XUHpEN0tMTjZaa19vemZSVjhmakh4YjUwbUpGSHZOOGpKaFF5THhCMGNYLTVOVXc?oc=5",
+     "source": "SpaceX watch",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Deutsche Bank sees 249% upside for an engineering company which won a SpaceX order for solar-cell manufacturing equipment."
+    }
+   ],
+   "more": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "A Greener Anatahan",
+     "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan",
+     "source": "NASA",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "5h",
+     "tier": 0,
+     "chips": [],
+     "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "NASA astronaut Anil Menon completed a 42-km marathon aboard the ISS, 250 miles above Earth",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUXNseDN3MVJ4UzFtaFQ0M19sTXhEd2xpVUR4VnRJcUhMYXVmeDlmenY5Y3ZqdTZSb1BmVmFJRmhkN1VwdGdmczVfVTM1WmtUbzgtUzVhNkN1dG9XcHQ4NzU1THo1NGJSamZkcTZET0tfZ1lXQkY5V1k1dWZjb1lsQzhfMnd6N0taYmJNejZNQzRlLUZWZ2pPR3J0RXkyY2hQZm5tdlljbHRfQmJJRXR5M1FzREpZZnNFVmVqa3I2VnBTSExEWDg1cVZMUjl3VllfQ0xUaTFaeTVXY1RrWWfSAecBQVVfeXFMTm0wOUwxQy1COEo1S1g0OWRLVEZNbWlCYWFxeXU5OG5GLUFpSGdFYkVxZWowWjBxNHp1dUJKUlV1WllPN3JmQ2dzTVAxUjIteVBMUDVfLTNXWHhWS3dkLU5XcmRGVU9mclh0anFKaEVmdUlsbUZ3c0tOY25zXzhIdW9naHZQaDFpcDVZREMtZV9ITXBTSmxFZjFTTGhSZ0pYM2VISEk5QlppRDNIOUY0cS1ZVi13QnRtaHh2NkNaRGhOSUNYajdpS3FXN2lQR2hoemJWS24takR0ZDBlNW5OMFZROWQzT2dB?oc=5",
+     "source": "NASA & Artemis watch",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "NASA astronaut Anil Menon completed a 42-km marathon aboard the International Space Station. Find out how he ran on a treadmill in microgravity and became the…"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "WORLD & DEFENCE",
+   "color": "#94a3b8",
+   "subs": [
+    "World & conflict"
+   ],
+   "items": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Israeli air strike in Gaza kills at least two Palestinians",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "30m",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
+     "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "56m",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "WHI Holdings postpones listing on Tokyo Stock Exchange following data breach."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "South Africa's Transnet expects full port terminal operations to resume after cyberattack",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWhaWENaMzRUQnBQTm9WOTNtaGFwck9uVUFpRFB2V3BzQkhDR2JEYUNEOG5qclV2a2JwRnZGSHJBX250ZzJiSmhaS1ZOb3hUbHVFY0hpdEZDUm9DWURPazllQ24yNVJXSFlOZXQzeVlmaUI1RmwxWTBqWndzd0F6cmMzQlFFZEQ2S1lZallVa05NZTdYdnR3c1Nwb2YwRGJ6UlVualZqZkRMTGduWTFqbXdRR25zVlRwV0N6QVdUTQ?oc=5",
+     "source": "Reuters",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": ""
+    }
+   ],
+   "more": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "The incident comes amid a wave of global attacks as AI advances increase vulnerabilities worldwide."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
+     "url": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france",
+     "source": "The Guardian",
+     "also": [],
+     "age": "4h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Worn during the pivotal battle of Marengo in 1800, it is only the second time the iconic blade will be auctioned The sabre with its curved and gold-encrusted…"
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "German court to rule in 'White Tiger' online murder case",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMURwOU9fU0I0TTQ5QmdNS1NJTnNSZ3dtdmNBMFZPMzRocno5ZlUtTWtlM1o5UU54MUctMmpwX0l5WVF4U3c5Yzl3MmFWR01RS2FIZ0x5d0tJaFp5NHp4bGd4TWtKTWdoQ3ZJSXFZQ09BVTdDaVVRTkxqZ3JPTEowcDlvVzJwaXRqTnpDYnk0b21zTnIw?oc=5",
+     "source": "Reuters",
+     "also": [
+      "Al Jazeera"
+     ],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": ""
+    }
+   ]
+  }
+ ],
+ "script_segments": [
+  [
+   "warm",
+   "Afternoon, boss. Got a minute? Here's what you need to know."
+  ],
+  [
+   "head",
+   "It's Monday, 07 December. I went through 1364 articles from 57 trusted sources, and kept what matters."
+  ],
+  [
+   "label",
+   "Let's start with the five must reads."
+  ],
+  [
+   "label",
+   "Number one. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Microsoft Warns of Exploited Exchange Zero-Day."
+  ],
+  [
+   "body",
+   "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf."
+  ],
+  [
+   "label",
+   "Number two."
+  ],
+  [
+   "head",
+   "DPDP compliance is a continuous journey, not a one-time milestone: NPCI’s Pravin Kumar."
+  ],
+  [
+   "label",
+   "Number three."
+  ],
+  [
+   "head",
+   "CERT-In flags multiple security flaws in Android 17, asks users to install December patch."
+  ],
+  [
+   "body",
+   "CERT-In has issued a critical warning for Android 17 QPR2 devices. Google"
+  ],
+  [
+   "label",
+   "Number four."
+  ],
+  [
+   "head",
+   "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor."
+  ],
+  [
+   "label",
+   "Number five."
+  ],
+  [
+   "head",
+   "India bonds steady as traders await Fed decision."
+  ],
+  [
+   "body",
+   "Indian government bonds maintained stability as traders anticipated the Federal Reserve's policy decisions. Weaker economic indicators decreased expectations for significant rate shifts, influencing US yields."
+  ],
+  [
+   "label",
+   "That's the must reads. Now, the rest of the day, section by section."
+  ],
+  [
+   "label",
+   "First up, cybersecurity."
+  ],
+  [
+   "head",
+   "Android 18 beta adds safeguards against contactless payment fraud."
+  ],
+  [
+   "head",
+   "Also, 3 ways to rearchitect identity for the agentic era."
+  ],
+  [
+   "body",
+   "AI agents broke traditional identity. Time to shift to continuous visibility and control."
+  ],
+  [
+   "head",
+   "Next, Rearchitecting the security data layer: “Feeding the AI machine”."
+  ],
+  [
+   "body",
+   "Agentic AI is outpacing legacy SIEMs, pushing security teams to rebuild their data layer from the ground up."
+  ],
+  [
+   "head",
+   "And, Police dismantle crypto laundering service used by Conti and Rhysida, freeze over 270 million."
+  ],
+  [
+   "head",
+   "And finally, (4th LD) LG Energy Solution resumes production at 7 global plants after cyberattack."
+  ],
+  [
+   "label",
+   "Now, India."
+  ],
+  [
+   "head",
+   "DPDP readiness demands more than consent management; enterprises must demonstrate control effectiveness: Industry leaders."
+  ],
+  [
+   "head",
+   "Also, Section 79(3)(b) of IT Act doesn’t mandate disclosure of legal notice, IT Ministry tells Delhi HC."
+  ],
+  [
+   "head",
+   "And finally, Supreme Court sets aside Madras HC order to summon court witnesses in Dayanidhi Maran’s illegal telephone exchange case."
+  ],
+  [
+   "label",
+   "Next up, tech and chips."
+  ],
+  [
+   "head",
+   "Indian enterprises strong in AI architecture but lag in scaling business impact: Report."
+  ],
+  [
+   "head",
+   "Also, Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself."
+  ],
+  [
+   "body",
+   "It might sting a bit. Let's pray they nobble the blockchain, though. Worth a trillion of anyone's capex"
+  ],
+  [
+   "head",
+   "And finally, Beyond the Spider-Verse’s first trailer asks what makes Miles a hero."
+  ],
+  [
+   "label",
+   "Moving on, Indian stocks, IPOs and startups."
+  ],
+  [
+   "head",
+   "Cyberattack disrupts Bain-backed software firm WHI's IPO plan: Sources."
+  ],
+  [
+   "head",
+   "Also, India bonds seen rising as Treasury yields dip on weak US data."
+  ],
+  [
+   "head",
+   "And finally, Oyo parent seeks $2.5 billion market valuation in IPO, steep cut from earlier target."
+  ],
+  [
+   "label",
+   "Over to global and US markets."
+  ],
+  [
+   "head",
+   "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets."
+  ],
+  [
+   "head",
+   "Also, Stock Market Today: Tech Stocks Dominate First Extended Trading Session."
+  ],
+  [
+   "body",
+   "Nvidia shares drop premarket; bitcoin regains ground but remains below $50,000"
+  ],
+  [
+   "head",
+   "And finally, U.S. Stock Indexes Steady as 23-Hour Trade Arrives."
+  ],
+  [
+   "label",
+   "Turning to space."
+  ],
+  [
+   "head",
+   "NASA's Nancy Grace Roman Telescope releases its first images today. Here's how to watch live so you don't miss a thing."
+  ],
+  [
+   "body",
+   "How to watch the release of the first images captured by NASA"
+  ],
+  [
+   "head",
+   "Also, Gaganyaan, Chandrayaan-4 to Space Station: ISRO Chief lists upcoming missions."
+  ],
+  [
+   "head",
+   "And finally, China becomes third nation to collect dust from an asteroid."
+  ],
+  [
+   "label",
+   "And now, world and defence."
+  ],
+  [
+   "head",
+   "Israeli air strike in Gaza kills at least two Palestinians."
+  ],
+  [
+   "body",
+   "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement."
+  ],
+  [
+   "head",
+   "Also, Japan’s biggest IPO of 2026 suspended after cyberattack."
+  ],
+  [
+   "body",
+   "WHI Holdings postpones listing on Tokyo Stock Exchange following data breach."
+  ],
+  [
+   "head",
+   "And finally, South Africa's Transnet expects full port terminal operations to resume after cyberattack."
+  ],
+  [
+   "close",
+   "And that's your news for the day, boss. The full stories are in the app. Go get 'em."
+  ]
+ ],
+ "script_urls": [
+  null,
+  null,
+  null,
+  "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
+  "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
+  "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day",
+  "https://ciso.economictimes.indiatimes.com/news/corporate/dpdp-compliance-is-a-continuous-journey-not-a-one-time-milestone-npcis-pravin-kumar/136519352",
+  "https://ciso.economictimes.indiatimes.com/news/corporate/dpdp-compliance-is-a-continuous-journey-not-a-one-time-milestone-npcis-pravin-kumar/136519352",
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVmJlaGRiMGFSaGRack9iYjBXVmE0alZWUXVXSHg3X3RQMnM1OGRMbmp4TktlMVhaQ2d4dmUxbExuU1h0QUl0dDhLbE1DWnJTVTNPRTNfanFZRlFYRVp6OWZ0VXdHTWtnaTdkMmc0WjVUdG9qNzJrMzU4ZmQ4RGF5UV9HX1FUSm03QlB3SkJiNXg3MmdiWFFyMVhqNVFTMUZ3al84Y2cxZ1FYNm9fcElmb0xzSEpVVlN4eERxQ1phWlVIVTdYRlpoRExpMHVVdWsxX3Joc3QtdmxxM3BGcC1MQjN1OG7SAeoBQVVfeXFMUHdhb2xoQ0FnMHI0emxhOEpHR1NmbjA0S0RxbHRNdWVNUEFDMnZrQVEybjlWVzNVV3YyZFc0S2l1c29ubEZacGJaRlgxZE5xUk1SeExXTDQwYkIwQWp5d3dzRm5CeFdrTFdnX1FoTERDMklzNGdsa3VkS1hZb0NidU0xMU9KZnRNZng3V1JxRXNvMUc4bUtPd1RNdE5aWTBpdUJiT1ZGUVYyampBZlZtRXlaTXNocWppMm84WTFQTWYzQ2VpRjdwRFhBSkh2b0NJRnZ0bkhKNHdRZGl3N202WGFYamJLSzllamlR?oc=5",
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVmJlaGRiMGFSaGRack9iYjBXVmE0alZWUXVXSHg3X3RQMnM1OGRMbmp4TktlMVhaQ2d4dmUxbExuU1h0QUl0dDhLbE1DWnJTVTNPRTNfanFZRlFYRVp6OWZ0VXdHTWtnaTdkMmc0WjVUdG9qNzJrMzU4ZmQ4RGF5UV9HX1FUSm03QlB3SkJiNXg3MmdiWFFyMVhqNVFTMUZ3al84Y2cxZ1FYNm9fcElmb0xzSEpVVlN4eERxQ1phWlVIVTdYRlpoRExpMHVVdWsxX3Joc3QtdmxxM3BGcC1MQjN1OG7SAeoBQVVfeXFMUHdhb2xoQ0FnMHI0emxhOEpHR1NmbjA0S0RxbHRNdWVNUEFDMnZrQVEybjlWVzNVV3YyZFc0S2l1c29ubEZacGJaRlgxZE5xUk1SeExXTDQwYkIwQWp5d3dzRm5CeFdrTFdnX1FoTERDMklzNGdsa3VkS1hZb0NidU0xMU9KZnRNZng3V1JxRXNvMUc4bUtPd1RNdE5aWTBpdUJiT1ZGUVYyampBZlZtRXlaTXNocWppMm84WTFQTWYzQ2VpRjdwRFhBSkh2b0NJRnZ0bkhKNHdRZGl3N202WGFYamJLSzllamlR?oc=5",
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVmJlaGRiMGFSaGRack9iYjBXVmE0alZWUXVXSHg3X3RQMnM1OGRMbmp4TktlMVhaQ2d4dmUxbExuU1h0QUl0dDhLbE1DWnJTVTNPRTNfanFZRlFYRVp6OWZ0VXdHTWtnaTdkMmc0WjVUdG9qNzJrMzU4ZmQ4RGF5UV9HX1FUSm03QlB3SkJiNXg3MmdiWFFyMVhqNVFTMUZ3al84Y2cxZ1FYNm9fcElmb0xzSEpVVlN4eERxQ1phWlVIVTdYRlpoRExpMHVVdWsxX3Joc3QtdmxxM3BGcC1MQjN1OG7SAeoBQVVfeXFMUHdhb2xoQ0FnMHI0emxhOEpHR1NmbjA0S0RxbHRNdWVNUEFDMnZrQVEybjlWVzNVV3YyZFc0S2l1c29ubEZacGJaRlgxZE5xUk1SeExXTDQwYkIwQWp5d3dzRm5CeFdrTFdnX1FoTERDMklzNGdsa3VkS1hZb0NidU0xMU9KZnRNZng3V1JxRXNvMUc4bUtPd1RNdE5aWTBpdUJiT1ZGUVYyampBZlZtRXlaTXNocWppMm84WTFQTWYzQ2VpRjdwRFhBSkh2b0NJRnZ0bkhKNHdRZGl3N202WGFYamJLSzllamlR?oc=5",
+  "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+  "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+  "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms",
+  "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms",
+  "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms",
+  null,
+  null,
+  "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released",
+  "https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213",
+  "https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213",
+  "https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044",
+  "https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044",
+  "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOOVBrRHl1M1drbEFDclpmYksxdWd0SC1DelJOOHZpaWVUcVByU0tuaHcxNS1wTGxTaDZYNHp3dnBHWE44OUVtUVJFVTdZX0tRRGk1ODJTRVNsQQ?oc=5",
+  null,
+  "https://ciso.economictimes.indiatimes.com/news/corporate/dpdp-readiness-demands-more-than-consent-management-enterprises-must-demonstrate-control-effectiveness-industry-leaders/136519208",
+  "https://www.medianama.com/2026/12/223-section-793b-it-act-disclosure-takedown-notices-it-ministry-delhi-hc",
+  "https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece",
+  null,
+  "https://www.livemint.com/technology/indian-enterprises-strong-in-ai-architecture-but-lag-in-scaling-business-impact-report-11796631963657.html",
+  "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563",
+  "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563",
+  "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero",
+  null,
+  "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms",
+  "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms",
+  "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html",
+  null,
+  "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html",
+  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
+  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main",
+  "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+  null,
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2xlY090ZWZTWlYzNXNnZU50X1ZYUUVHbWN6R3pjN2FqeUoxVGxfNDJmdUpneDZUN3BaU05qcHZfbUpFYTEtSzJlR2tRTXJVNlBCOG9PVG5Oc0xuRFJUbnBZRnIwdG01ZzZ5cGtxR0w0NjYwY1h1SEJ5QnlCcmx1QWY2aHFKQ0F1VWpxblZrM1lEVWFtcUROMWViMnc?oc=5",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2xlY090ZWZTWlYzNXNnZU50X1ZYUUVHbWN6R3pjN2FqeUoxVGxfNDJmdUpneDZUN3BaU05qcHZfbUpFYTEtSzJlR2tRTXJVNlBCOG9PVG5Oc0xuRFJUbnBZRnIwdG01ZzZ5cGtxR0w0NjYwY1h1SEJ5QnlCcmx1QWY2aHFKQ0F1VWpxblZrM1lEVWFtcUROMWViMnc?oc=5",
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbkFRa2lEMnJSOWpwTVZDWUhaak9QVjE1LWZNSXRDM0tsYWM1VVROY2JHTlNGMmVnUkxRVUFxdTV4bGxLc19rRWw3MkpKeGNtUGFmeVo0N2dfVkMwZmhlYlA0SThuSHJqWFAxUF9pZ1hjTi05SFRtTTRCV212aHdEUzlweEoyZUFwRE1uUWxLRlB0cWstODVZVF9PT2dZV1Rqb2xMdlB6Vnh6Q1NpZDg4VmxfUndHSXNRME5VT1JOdlBTa0d0SzU3aWloNHZnQVEzcDVaVGRWYlFpaUJRVFRTeg?oc=5",
+  "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece",
+  null,
+  "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+  "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
+  "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWhaWENaMzRUQnBQTm9WOTNtaGFwck9uVUFpRFB2V3BzQkhDR2JEYUNEOG5qclV2a2JwRnZGSHJBX250ZzJiSmhaS1ZOb3hUbHVFY0hpdEZDUm9DWURPazllQ24yNVJXSFlOZXQzeVlmaUI1RmwxWTBqWndzd0F6cmMzQlFFZEQ2S1lZallVa05NZTdYdnR3c1Nwb2YwRGJ6UlVualZqZkRMTGduWTFqbXdRR25zVlRwV0N6QVdUTQ?oc=5",
+  null
+ ],
+ "script": "Afternoon, boss. Got a minute? Here's what you need to know.\nIt's Monday, 07 December. I went through 1364 articles from 57 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nMicrosoft Warns of Exploited Exchange Zero-Day.\nThe flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.\nNumber two.\nDPDP compliance is a continuous journey, not a one-time milestone: NPCI’s Pravin Kumar.\nNumber three.\nCERT-In flags multiple security flaws in Android 17, asks users to install December patch.\nCERT-In has issued a critical warning for Android 17 QPR2 devices. Google\nNumber four.\nPatchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor.\nNumber five.\nIndia bonds steady as traders await Fed decision.\nIndian government bonds maintained stability as traders anticipated the Federal Reserve's policy decisions. Weaker economic indicators decreased expectations for significant rate shifts, influencing US yields.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nAndroid 18 beta adds safeguards against contactless payment fraud.\nAlso, 3 ways to rearchitect identity for the agentic era.\nAI agents broke traditional identity. Time to shift to continuous visibility and control.\nNext, Rearchitecting the security data layer: “Feeding the AI machine”.\nAgentic AI is outpacing legacy SIEMs, pushing security teams to rebuild their data layer from the ground up.\nAnd, Police dismantle crypto laundering service used by Conti and Rhysida, freeze over 270 million.\nAnd finally, (4th LD) LG Energy Solution resumes production at 7 global plants after cyberattack.\nNow, India.\nDPDP readiness demands more than consent management; enterprises must demonstrate control effectiveness: Industry leaders.\nAlso, Section 79(3)(b) of IT Act doesn’t mandate disclosure of legal notice, IT Ministry tells Delhi HC.\nAnd finally, Supreme Court sets aside Madras HC order to summon court witnesses in Dayanidhi Maran’s illegal telephone exchange case.\nNext up, tech and chips.\nIndian enterprises strong in AI architecture but lag in scaling business impact: Report.\nAlso, Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself.\nIt might sting a bit. Let's pray they nobble the blockchain, though. Worth a trillion of anyone's capex\nAnd finally, Beyond the Spider-Verse’s first trailer asks what makes Miles a hero.\nMoving on, Indian stocks, IPOs and startups.\nCyberattack disrupts Bain-backed software firm WHI's IPO plan: Sources.\nAlso, India bonds seen rising as Treasury yields dip on weak US data.\nAnd finally, Oyo parent seeks $2.5 billion market valuation in IPO, steep cut from earlier target.\nOver to global and US markets.\nOil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets.\nAlso, Stock Market Today: Tech Stocks Dominate First Extended Trading Session.\nNvidia shares drop premarket; bitcoin regains ground but remains below $50,000\nAnd finally, U.S. Stock Indexes Steady as 23-Hour Trade Arrives.\nTurning to space.\nNASA's Nancy Grace Roman Telescope releases its first images today. Here's how to watch live so you don't miss a thing.\nHow to watch the release of the first images captured by NASA\nAlso, Gaganyaan, Chandrayaan-4 to Space Station: ISRO Chief lists upcoming missions.\nAnd finally, China becomes third nation to collect dust from an asteroid.\nAnd now, world and defence.\nIsraeli air strike in Gaza kills at least two Palestinians.\nGaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement.\nAlso, Japan’s biggest IPO of 2026 suspended after cyberattack.\nWHI Holdings postpones listing on Tokyo Stock Exchange following data breach.\nAnd finally, South Africa's Transnet expects full port terminal operations to resume after cyberattack.\nAnd that's your news for the day, boss. The full stories are in the app. Go get 'em.",
+ "section_voice": {
+  "cyber": [
+   [
+    "warm",
+    "Here's cybersecurity, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released"
+   ],
+   [
+    "head",
+    "Android 18 beta adds safeguards against contactless payment fraud.",
+    "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released"
+   ],
+   [
+    "body",
+    "Google released Android 18 Beta 1, previewing security and privacy changes for contactless payments, photo location sharing and file access between apps.",
+    "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213"
+   ],
+   [
+    "head",
+    "3 ways to rearchitect identity for the agentic era.",
+    "https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213"
+   ],
+   [
+    "body",
+    "AI agents broke traditional identity. Time to shift to continuous visibility and control.",
+    "https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044"
+   ],
+   [
+    "head",
+    "Rearchitecting the security data layer: “Feeding the AI machine”.",
+    "https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044"
+   ],
+   [
+    "body",
+    "Agentic AI is outpacing legacy SIEMs, pushing security teams to rebuild their data layer from the ground up. Here's what that migration actually takes.",
+    "https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down"
+   ],
+   [
+    "head",
+    "Police dismantle crypto laundering service used by Conti and Rhysida, freeze over 270 million.",
+    "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down"
+   ],
+   [
+    "body",
+    "A cryptocurrency laundering service whose customers included well-known cybercrime groups has been shut down and four people were arrested in an international police operation.",
+    "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOOVBrRHl1M1drbEFDclpmYksxdWd0SC1DelJOOHZpaWVUcVByU0tuaHcxNS1wTGxTaDZYNHp3dnBHWE44OUVtUVJFVTdZX0tRRGk1ODJTRVNsQQ?oc=5"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOOVBrRHl1M1drbEFDclpmYksxdWd0SC1DelJOOHZpaWVUcVByU0tuaHcxNS1wTGxTaDZYNHp3dnBHWE44OUVtUVJFVTdZX0tRRGk1ODJTRVNsQQ?oc=5"
+   ],
+   [
+    "head",
+    "(4th LD) LG Energy Solution resumes production at 7 global plants after cyberattack.",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOOVBrRHl1M1drbEFDclpmYksxdWd0SC1DelJOOHZpaWVUcVByU0tuaHcxNS1wTGxTaDZYNHp3dnBHWE44OUVtUVJFVTdZX0tRRGk1ODJTRVNsQQ?oc=5"
+   ],
+   [
+    "label",
+    "Now, bug bounty and research.",
+    "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses"
+   ],
+   [
+    "head",
+    "Conference hacking events with Intigriti: a light-touch option for businesses.",
+    "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses"
+   ],
+   [
+    "body",
+    "In our previous article, we explored ‘The pinnacle of crowdsourced security.",
+    "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses"
+   ],
+   [
+    "close",
+    "That's all for cybersecurity. The full stories are in the app.",
+    null
+   ]
+  ],
+  "india": [
+   [
+    "warm",
+    "Here's India, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/dpdp-readiness-demands-more-than-consent-management-enterprises-must-demonstrate-control-effectiveness-industry-leaders/136519208"
+   ],
+   [
+    "head",
+    "DPDP readiness demands more than consent management; enterprises must demonstrate control effectiveness: Industry leaders.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/dpdp-readiness-demands-more-than-consent-management-enterprises-must-demonstrate-control-effectiveness-industry-leaders/136519208"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.medianama.com/2026/12/223-section-793b-it-act-disclosure-takedown-notices-it-ministry-delhi-hc"
+   ],
+   [
+    "head",
+    "Section 79(3)(b) of IT Act doesn’t mandate disclosure of legal notice, IT Ministry tells Delhi HC.",
+    "https://www.medianama.com/2026/12/223-section-793b-it-act-disclosure-takedown-notices-it-ministry-delhi-hc"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece"
+   ],
+   [
+    "head",
+    "Supreme Court sets aside Madras HC order to summon court witnesses in Dayanidhi Maran’s illegal telephone exchange case.",
+    "https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece"
+   ],
+   [
+    "body",
+    "The case pertains to alleged offences committed during Mr. Maran’s tenure as Union Minister for Communications and Information Technology between 2004 and 2007",
+    "https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.ndtv.com/artificial-intelligence/ai-smarter-than-humans-is-almost-here-says-openai-ceo-sam-altman-12428232"
+   ],
+   [
+    "head",
+    "AI Smarter Than Humans Is Almost Here, Says OpenAI CEO Sam Altman.",
+    "https://www.ndtv.com/artificial-intelligence/ai-smarter-than-humans-is-almost-here-says-openai-ceo-sam-altman-12428232"
+   ],
+   [
+    "body",
+    "The OpenAI chief says we are on \"the eve of singularity,\" which means AI will invent things no human could, from new chips to \"space elevators\".",
+    "https://www.ndtv.com/artificial-intelligence/ai-smarter-than-humans-is-almost-here-says-openai-ceo-sam-altman-12428232"
+   ],
+   [
+    "close",
+    "That's all for India. The full stories are in the app.",
+    null
+   ]
+  ],
+  "tech": [
+   [
+    "warm",
+    "Here's tech and chips, boss. Five stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with tech.",
+    "https://www.livemint.com/technology/indian-enterprises-strong-in-ai-architecture-but-lag-in-scaling-business-impact-report-11796631963657.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/technology/indian-enterprises-strong-in-ai-architecture-but-lag-in-scaling-business-impact-report-11796631963657.html"
+   ],
+   [
+    "head",
+    "Indian enterprises strong in AI architecture but lag in scaling business impact: Report.",
+    "https://www.livemint.com/technology/indian-enterprises-strong-in-ai-architecture-but-lag-in-scaling-business-impact-report-11796631963657.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563"
+   ],
+   [
+    "head",
+    "Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself.",
+    "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563"
+   ],
+   [
+    "body",
+    "It might sting a bit. Let's pray they nobble the blockchain, though. Worth a trillion of anyone's capex",
+    "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
+   ],
+   [
+    "head",
+    "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero.",
+    "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
+   ],
+   [
+    "label",
+    "Now, chips and hardware.",
+    "https://semiengineering.com/speculative-decoding-in-ai-chips"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://semiengineering.com/speculative-decoding-in-ai-chips"
+   ],
+   [
+    "head",
+    "Speculative Decoding In AI Chips.",
+    "https://semiengineering.com/speculative-decoding-in-ai-chips"
+   ],
+   [
+    "body",
+    "Maximizing throughput and efficiency in AI ICs.",
+    "https://semiengineering.com/speculative-decoding-in-ai-chips"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10cmhSdHpyQnhOUWo2ZDdpUHFndE1FdUVZQWFGQUF0a3lkZHdndE9LdUQtdjFIWDkzVGFrd01yLTdlMUFwR1RVaVphRGZtOVMwZjk2c1pSaUFNdGxkMXc?oc=5"
+   ],
+   [
+    "head",
+    "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead.",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10cmhSdHpyQnhOUWo2ZDdpUHFndE1FdUVZQWFGQUF0a3lkZHdndE9LdUQtdjFIWDkzVGFrd01yLTdlMUFwR1RVaVphRGZtOVMwZjk2c1pSaUFNdGxkMXc?oc=5"
+   ],
+   [
+    "close",
+    "That's all for tech and chips. The full stories are in the app.",
+    null
+   ]
+  ],
+  "stocks": [
+   [
+    "warm",
+    "Here's Indian stocks, IPOs and startups, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms"
+   ],
+   [
+    "head",
+    "Cyberattack disrupts Bain-backed software firm WHI's IPO plan: Sources.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms"
+   ],
+   [
+    "body",
+    "WHI Holdings has made the decision to delay its initial public offering pricing announcement following a serious cybersecurity breach.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms"
+   ],
+   [
+    "head",
+    "India bonds seen rising as Treasury yields dip on weak US data.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms"
+   ],
+   [
+    "body",
+    "Indian government bonds are anticipated to rise following the decline in US Treasury yields due to weaker economic data.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html"
+   ],
+   [
+    "head",
+    "Oyo parent seeks $2.5 billion market valuation in IPO, steep cut from earlier target.",
+    "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html"
+   ],
+   [
+    "body",
+    "Oyo has reduced its proposed IPO size to 3,350 crore from 6,650 crore outlined in its updated draft red herring prospectus in June.",
+    "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/mcx-share-price-outlook-gold-silver-volatility-earnings-growth-11796621768502.html"
+   ],
+   [
+    "head",
+    "Gold and silver volatility fuelled MCX’s rally. What happens when it fades?",
+    "https://www.livemint.com/market/mcx-share-price-outlook-gold-silver-volatility-earnings-growth-11796621768502.html"
+   ],
+   [
+    "body",
+    "Record options turnover and rising retail participation have boosted earnings, but moderating bullion volatility could test whether MCX’s near-term growth and rich valuations are sustainable.",
+    "https://www.livemint.com/market/mcx-share-price-outlook-gold-silver-volatility-earnings-growth-11796621768502.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network"
+   ],
+   [
+    "head",
+    "Namma Yatri Parent Moving Tech Raises 27 Cr To Expand Mobility Network.",
+    "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://yourstory.com/2026/12/yournest-venture-capital-launches-fund-iv-with-corpus-of-rs-1500-cr"
+   ],
+   [
+    "head",
+    "YourNest Venture Capital launches fund IV with corpus of 1,500 rupees Cr.",
+    "https://yourstory.com/2026/12/yournest-venture-capital-launches-fund-iv-with-corpus-of-rs-1500-cr"
+   ],
+   [
+    "body",
+    "YourNest will primarily invest in deeptech startups at the seed and pre-Series A stages of funding.",
+    "https://yourstory.com/2026/12/yournest-venture-capital-launches-fund-iv-with-corpus-of-rs-1500-cr"
+   ],
+   [
+    "close",
+    "That's all for Indian stocks, IPOs and startups. The full stories are in the app.",
+    null
+   ]
+  ],
+  "economy": [
+   [
+    "warm",
+    "Here's global and US markets, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html"
+   ],
+   [
+    "head",
+    "Oil Prices Edge Higher as Fresh Tanker Attacks Rattle Markets.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html"
+   ],
+   [
+    "body",
+    "Crude oil prices ticked slightly higher at the start of the week, after a series of losses reflecting expectations of a continued rebound in exports from the Middle East.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Stock Market Today: Tech Stocks Dominate First Extended Trading Session.",
+    "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Nvidia shares drop premarket; bitcoin regains ground but remains below $50,000",
+    "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "U.S. Stock Indexes Steady as 23-Hour Trade Arrives.",
+    "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "U.S. stock indexes steadied though concerns around Nvidia’s uncertain role at the center of the artificial-intelligence ecosystem dragged sentiment.",
+    "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "head",
+    "New 23-hour-a-day Wall Street trading kicks off in Asia.",
+    "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "body",
+    "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+    "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "close",
+    "That's all for global and US markets. The full stories are in the app.",
+    null
+   ]
+  ],
+  "space": [
+   [
+    "warm",
+    "Here's space, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2xlY090ZWZTWlYzNXNnZU50X1ZYUUVHbWN6R3pjN2FqeUoxVGxfNDJmdUpneDZUN3BaU05qcHZfbUpFYTEtSzJlR2tRTXJVNlBCOG9PVG5Oc0xuRFJUbnBZRnIwdG01ZzZ5cGtxR0w0NjYwY1h1SEJ5QnlCcmx1QWY2aHFKQ0F1VWpxblZrM1lEVWFtcUROMWViMnc?oc=5"
+   ],
+   [
+    "head",
+    "NASA's Nancy Grace Roman Telescope releases its first images today. Here's how to watch live so you don't miss a thing.",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2xlY090ZWZTWlYzNXNnZU50X1ZYUUVHbWN6R3pjN2FqeUoxVGxfNDJmdUpneDZUN3BaU05qcHZfbUpFYTEtSzJlR2tRTXJVNlBCOG9PVG5Oc0xuRFJUbnBZRnIwdG01ZzZ5cGtxR0w0NjYwY1h1SEJ5QnlCcmx1QWY2aHFKQ0F1VWpxblZrM1lEVWFtcUROMWViMnc?oc=5"
+   ],
+   [
+    "body",
+    "How to watch the release of the first images captured by NASA",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2xlY090ZWZTWlYzNXNnZU50X1ZYUUVHbWN6R3pjN2FqeUoxVGxfNDJmdUpneDZUN3BaU05qcHZfbUpFYTEtSzJlR2tRTXJVNlBCOG9PVG5Oc0xuRFJUbnBZRnIwdG01ZzZ5cGtxR0w0NjYwY1h1SEJ5QnlCcmx1QWY2aHFKQ0F1VWpxblZrM1lEVWFtcUROMWViMnc?oc=5"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbkFRa2lEMnJSOWpwTVZDWUhaak9QVjE1LWZNSXRDM0tsYWM1VVROY2JHTlNGMmVnUkxRVUFxdTV4bGxLc19rRWw3MkpKeGNtUGFmeVo0N2dfVkMwZmhlYlA0SThuSHJqWFAxUF9pZ1hjTi05SFRtTTRCV212aHdEUzlweEoyZUFwRE1uUWxLRlB0cWstODVZVF9PT2dZV1Rqb2xMdlB6Vnh6Q1NpZDg4VmxfUndHSXNRME5VT1JOdlBTa0d0SzU3aWloNHZnQVEzcDVaVGRWYlFpaUJRVFRTeg?oc=5"
+   ],
+   [
+    "head",
+    "Gaganyaan, Chandrayaan-4 to Space Station: ISRO Chief lists upcoming missions.",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbkFRa2lEMnJSOWpwTVZDWUhaak9QVjE1LWZNSXRDM0tsYWM1VVROY2JHTlNGMmVnUkxRVUFxdTV4bGxLc19rRWw3MkpKeGNtUGFmeVo0N2dfVkMwZmhlYlA0SThuSHJqWFAxUF9pZ1hjTi05SFRtTTRCV212aHdEUzlweEoyZUFwRE1uUWxLRlB0cWstODVZVF9PT2dZV1Rqb2xMdlB6Vnh6Q1NpZDg4VmxfUndHSXNRME5VT1JOdlBTa0d0SzU3aWloNHZnQVEzcDVaVGRWYlFpaUJRVFRTeg?oc=5"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
+   ],
+   [
+    "head",
+    "China becomes third nation to collect dust from an asteroid.",
+    "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
+   ],
+   [
+    "body",
+    "The mission is the latest part of China's concerted effort to develop the technologies and infrastructure that will one day support human exploration of the solar system",
+    "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE45WU1OamM4UktTZ0tkb3dzd3dYZ0RGQWNRVnBDbzczbG01ZHNNSUtsci1DVEhhU2h0SEd5Nm1wci1Qd0cySW5XUHpEN0tMTjZaa19vemZSVjhmakh4YjUwbUpGSHZOOGpKaFF5THhCMGNYLTVOVXc?oc=5"
+   ],
+   [
+    "head",
+    "Elon Musk’s ‘solar tool shop’ deal could push SpaceX supplier 249% higher, Deutsche Bank says.",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE45WU1OamM4UktTZ0tkb3dzd3dYZ0RGQWNRVnBDbzczbG01ZHNNSUtsci1DVEhhU2h0SEd5Nm1wci1Qd0cySW5XUHpEN0tMTjZaa19vemZSVjhmakh4YjUwbUpGSHZOOGpKaFF5THhCMGNYLTVOVXc?oc=5"
+   ],
+   [
+    "body",
+    "Deutsche Bank sees 249% upside for an engineering company which won a SpaceX order for solar-cell manufacturing equipment.",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE45WU1OamM4UktTZ0tkb3dzd3dYZ0RGQWNRVnBDbzczbG01ZHNNSUtsci1DVEhhU2h0SEd5Nm1wci1Qd0cySW5XUHpEN0tMTjZaa19vemZSVjhmakh4YjUwbUpGSHZOOGpKaFF5THhCMGNYLTVOVXc?oc=5"
+   ],
+   [
+    "close",
+    "That's all for space. The full stories are in the app.",
+    null
+   ]
+  ],
+  "world": [
+   [
+    "warm",
+    "Here's world and defence, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Israeli air strike in Gaza kills at least two Palestinians.",
+    "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
+   ],
+   [
+    "body",
+    "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement.",
+    "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Japan’s biggest IPO of 2026 suspended after cyberattack.",
+    "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss"
+   ],
+   [
+    "body",
+    "WHI Holdings postpones listing on Tokyo Stock Exchange following data breach.",
+    "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWhaWENaMzRUQnBQTm9WOTNtaGFwck9uVUFpRFB2V3BzQkhDR2JEYUNEOG5qclV2a2JwRnZGSHJBX250ZzJiSmhaS1ZOb3hUbHVFY0hpdEZDUm9DWURPazllQ24yNVJXSFlOZXQzeVlmaUI1RmwxWTBqWndzd0F6cmMzQlFFZEQ2S1lZallVa05NZTdYdnR3c1Nwb2YwRGJ6UlVualZqZkRMTGduWTFqbXdRR25zVlRwV0N6QVdUTQ?oc=5"
+   ],
+   [
+    "head",
+    "South Africa's Transnet expects full port terminal operations to resume after cyberattack.",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWhaWENaMzRUQnBQTm9WOTNtaGFwck9uVUFpRFB2V3BzQkhDR2JEYUNEOG5qclV2a2JwRnZGSHJBX250ZzJiSmhaS1ZOb3hUbHVFY0hpdEZDUm9DWURPazllQ24yNVJXSFlOZXQzeVlmaUI1RmwxWTBqWndzd0F6cmMzQlFFZEQ2S1lZallVa05NZTdYdnR3c1Nwb2YwRGJ6UlVualZqZkRMTGduWTFqbXdRR25zVlRwV0N6QVdUTQ?oc=5"
+   ],
+   [
+    "close",
+    "That's all for world and defence. The full stories are in the app.",
+    null
+   ]
+  ]
+ },
+ "audio": {
+  "file": "audio/2026-12-07.mp3",
+  "seconds": 274,
+  "voice": "en-US-AvaMultilingualNeural",
+  "hash": "8d94e57bedc8",
+  "marks": [
+   [
+    0.0,
+    null
+   ],
+   [
+    14.3,
+    "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day"
+   ],
+   [
+    26.5,
+    "https://ciso.economictimes.indiatimes.com/news/corporate/dpdp-compliance-is-a-continuous-journey-not-a-one-time-milestone-npcis-pravin-kumar/136519352"
+   ],
+   [
+    34.75,
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVmJlaGRiMGFSaGRack9iYjBXVmE0alZWUXVXSHg3X3RQMnM1OGRMbmp4TktlMVhaQ2d4dmUxbExuU1h0QUl0dDhLbE1DWnJTVTNPRTNfanFZRlFYRVp6OWZ0VXdHTWtnaTdkMmc0WjVUdG9qNzJrMzU4ZmQ4RGF5UV9HX1FUSm03QlB3SkJiNXg3MmdiWFFyMVhqNVFTMUZ3al84Y2cxZ1FYNm9fcElmb0xzSEpVVlN4eERxQ1phWlVIVTdYRlpoRExpMHVVdWsxX3Joc3QtdmxxM3BGcC1MQjN1OG7SAeoBQVVfeXFMUHdhb2xoQ0FnMHI0emxhOEpHR1NmbjA0S0RxbHRNdWVNUEFDMnZrQVEybjlWVzNVV3YyZFc0S2l1c29ubEZacGJaRlgxZE5xUk1SeExXTDQwYkIwQWp5d3dzRm5CeFdrTFdnX1FoTERDMklzNGdsa3VkS1hZb0NidU0xMU9KZnRNZng3V1JxRXNvMUc4bUtPd1RNdE5aWTBpdUJiT1ZGUVYyampBZlZtRXlaTXNocWppMm84WTFQTWYzQ2VpRjdwRFhBSkh2b0NJRnZ0bkhKNHdRZGl3N202WGFYamJLSzllamlR?oc=5"
+   ],
+   [
+    48.48,
+    "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+   ],
+   [
+    55.99,
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms"
+   ],
+   [
+    74.09,
+    null
+   ],
+   [
+    81.26,
+    "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released"
+   ],
+   [
+    85.34,
+    "https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213"
+   ],
+   [
+    95.93,
+    "https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044"
+   ],
+   [
+    107.57,
+    "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down"
+   ],
+   [
+    114.58,
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOOVBrRHl1M1drbEFDclpmYksxdWd0SC1DelJOOHZpaWVUcVByU0tuaHcxNS1wTGxTaDZYNHp3dnBHWE44OUVtUVJFVTdZX0tRRGk1ODJTRVNsQQ?oc=5"
+   ],
+   [
+    120.91,
+    null
+   ],
+   [
+    122.78,
+    "https://ciso.economictimes.indiatimes.com/news/corporate/dpdp-readiness-demands-more-than-consent-management-enterprises-must-demonstrate-control-effectiveness-industry-leaders/136519208"
+   ],
+   [
+    130.25,
+    "https://www.medianama.com/2026/12/223-section-793b-it-act-disclosure-takedown-notices-it-ministry-delhi-hc"
+   ],
+   [
+    139.2,
+    "https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece"
+   ],
+   [
+    146.71,
+    null
+   ],
+   [
+    148.73,
+    "https://www.livemint.com/technology/indian-enterprises-strong-in-ai-architecture-but-lag-in-scaling-business-impact-report-11796631963657.html"
+   ],
+   [
+    154.15,
+    "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563"
+   ],
+   [
+    167.02,
+    "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
+   ],
+   [
+    171.29,
+    null
+   ],
+   [
+    174.65,
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms"
+   ],
+   [
+    180.02,
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms"
+   ],
+   [
+    184.99,
+    "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html"
+   ],
+   [
+    192.22,
+    null
+   ],
+   [
+    194.59,
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html"
+   ],
+   [
+    198.46,
+    "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main"
+   ],
+   [
+    210.89,
+    "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main"
+   ],
+   [
+    215.54,
+    null
+   ],
+   [
+    217.42,
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2xlY090ZWZTWlYzNXNnZU50X1ZYUUVHbWN6R3pjN2FqeUoxVGxfNDJmdUpneDZUN3BaU05qcHZfbUpFYTEtSzJlR2tRTXJVNlBCOG9PVG5Oc0xuRFJUbnBZRnIwdG01ZzZ5cGtxR0w0NjYwY1h1SEJ5QnlCcmx1QWY2aHFKQ0F1VWpxblZrM1lEVWFtcUROMWViMnc?oc=5"
+   ],
+   [
+    228.1,
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbkFRa2lEMnJSOWpwTVZDWUhaak9QVjE1LWZNSXRDM0tsYWM1VVROY2JHTlNGMmVnUkxRVUFxdTV4bGxLc19rRWw3MkpKeGNtUGFmeVo0N2dfVkMwZmhlYlA0SThuSHJqWFAxUF9pZ1hjTi05SFRtTTRCV212aHdEUzlweEoyZUFwRE1uUWxLRlB0cWstODVZVF9PT2dZV1Rqb2xMdlB6Vnh6Q1NpZDg4VmxfUndHSXNRME5VT1JOdlBTa0d0SzU3aWloNHZnQVEzcDVaVGRWYlFpaUJRVFRTeg?oc=5"
+   ],
+   [
+    234.12,
+    "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
+   ],
+   [
+    238.37,
+    null
+   ],
+   [
+    240.31,
+    "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
+   ],
+   [
+    251.69,
+    "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss"
+   ],
+   [
+    262.32,
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWhaWENaMzRUQnBQTm9WOTNtaGFwck9uVUFpRFB2V3BzQkhDR2JEYUNEOG5qclV2a2JwRnZGSHJBX250ZzJiSmhaS1ZOb3hUbHVFY0hpdEZDUm9DWURPazllQ24yNVJXSFlOZXQzeVlmaUI1RmwxWTBqWndzd0F6cmMzQlFFZEQ2S1lZallVa05NZTdYdnR3c1Nwb2YwRGJ6UlVualZqZkRMTGduWTFqbXdRR25zVlRwV0N6QVdUTQ?oc=5"
+   ],
+   [
+    268.25,
+    null
+   ]
+  ]
+ },
+ "section_audio": {
+  "cyber": {
+   "file": "audio/2026-12-07-cyber.mp3",
+   "seconds": 95,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "2dd4f34e29da",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.32,
+     "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released"
+    ],
+    [
+     22.34,
+     "https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213"
+    ],
+    [
+     34.1,
+     "https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044"
+    ],
+    [
+     49.51,
+     "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down"
+    ],
+    [
+     68.14,
+     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOOVBrRHl1M1drbEFDclpmYksxdWd0SC1DelJOOHZpaWVUcVByU0tuaHcxNS1wTGxTaDZYNHp3dnBHWE44OUVtUVJFVTdZX0tRRGk1ODJTRVNsQQ?oc=5"
+    ],
+    [
+     77.54,
+     "https://www.intigriti.com/blog/business-insights/conference-hacking-events-with-intigriti-a-light-touch-option-for-businesses"
+    ],
+    [
+     91.25,
+     null
+    ]
+   ]
+  },
+  "india": {
+   "file": "audio/2026-12-07-india.mp3",
+   "seconds": 62,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "5d3b4f49beba",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.74,
+     "https://ciso.economictimes.indiatimes.com/news/corporate/dpdp-readiness-demands-more-than-consent-management-enterprises-must-demonstrate-control-effectiveness-industry-leaders/136519208"
+    ],
+    [
+     13.08,
+     "https://www.medianama.com/2026/12/223-section-793b-it-act-disclosure-takedown-notices-it-ministry-delhi-hc"
+    ],
+    [
+     23.04,
+     "https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece"
+    ],
+    [
+     41.95,
+     "https://www.ndtv.com/artificial-intelligence/ai-smarter-than-humans-is-almost-here-says-openai-ceo-sam-altman-12428232"
+    ],
+    [
+     58.2,
+     null
+    ]
+   ]
+  },
+  "tech": {
+   "file": "audio/2026-12-07-tech.mp3",
+   "seconds": 55,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "8da74e8df739",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.3,
+     "https://www.livemint.com/technology/indian-enterprises-strong-in-ai-architecture-but-lag-in-scaling-business-impact-report-11796631963657.html"
+    ],
+    [
+     13.46,
+     "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563"
+    ],
+    [
+     27.48,
+     "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
+    ],
+    [
+     32.93,
+     "https://semiengineering.com/speculative-decoding-in-ai-chips"
+    ],
+    [
+     42.91,
+     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10cmhSdHpyQnhOUWo2ZDdpUHFndE1FdUVZQWFGQUF0a3lkZHdndE9LdUQtdjFIWDkzVGFrd01yLTdlMUFwR1RVaVphRGZtOVMwZjk2c1pSaUFNdGxkMXc?oc=5"
+    ],
+    [
+     50.33,
+     null
+    ]
+   ]
+  },
+  "stocks": {
+   "file": "audio/2026-12-07-stocks.mp3",
+   "seconds": 101,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "a82234f05ce4",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     5.3,
+     "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms"
+    ],
+    [
+     22.39,
+     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms"
+    ],
+    [
+     35.38,
+     "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html"
+    ],
+    [
+     54.31,
+     "https://www.livemint.com/market/mcx-share-price-outlook-gold-silver-volatility-earnings-growth-11796621768502.html"
+    ],
+    [
+     72.96,
+     "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network"
+    ],
+    [
+     81.91,
+     "https://yourstory.com/2026/12/yournest-venture-capital-launches-fund-iv-with-corpus-of-rs-1500-cr"
+    ],
+    [
+     95.38,
+     null
+    ]
+   ]
+  },
+  "economy": {
+   "file": "audio/2026-12-07-economy.mp3",
+   "seconds": 65,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "543c227fc5ca",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.9,
+     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html"
+    ],
+    [
+     20.52,
+     "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main"
+    ],
+    [
+     33.91,
+     "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main"
+    ],
+    [
+     47.88,
+     "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     59.83,
+     null
+    ]
+   ]
+  },
+  "space": {
+   "file": "audio/2026-12-07-space.mp3",
+   "seconds": 59,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "8f7d31f36b42",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.43,
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2xlY090ZWZTWlYzNXNnZU50X1ZYUUVHbWN6R3pjN2FqeUoxVGxfNDJmdUpneDZUN3BaU05qcHZfbUpFYTEtSzJlR2tRTXJVNlBCOG9PVG5Oc0xuRFJUbnBZRnIwdG01ZzZ5cGtxR0w0NjYwY1h1SEJ5QnlCcmx1QWY2aHFKQ0F1VWpxblZrM1lEVWFtcUROMWViMnc?oc=5"
+    ],
+    [
+     15.98,
+     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbkFRa2lEMnJSOWpwTVZDWUhaak9QVjE1LWZNSXRDM0tsYWM1VVROY2JHTlNGMmVnUkxRVUFxdTV4bGxLc19rRWw3MkpKeGNtUGFmeVo0N2dfVkMwZmhlYlA0SThuSHJqWFAxUF9pZ1hjTi05SFRtTTRCV212aHdEUzlweEoyZUFwRE1uUWxLRlB0cWstODVZVF9PT2dZV1Rqb2xMdlB6Vnh6Q1NpZDg4VmxfUndHSXNRME5VT1JOdlBTa0d0SzU3aWloNHZnQVEzcDVaVGRWYlFpaUJRVFRTeg?oc=5"
+    ],
+    [
+     23.35,
+     "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
+    ],
+    [
+     38.26,
+     "https://news.google.com/rss/articles/CBMidkFVX3lxTE45WU1OamM4UktTZ0tkb3dzd3dYZ0RGQWNRVnBDbzczbG01ZHNNSUtsci1DVEhhU2h0SEd5Nm1wci1Qd0cySW5XUHpEN0tMTjZaa19vemZSVjhmakh4YjUwbUpGSHZOOGpKaFF5THhCMGNYLTVOVXc?oc=5"
+    ],
+    [
+     55.25,
+     null
+    ]
+   ]
+  },
+  "world": {
+   "file": "audio/2026-12-07-world.mp3",
+   "seconds": 41,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "0cf71c56dec5",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.34,
+     "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
+    ],
+    [
+     17.59,
+     "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss"
+    ],
+    [
+     29.5,
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWhaWENaMzRUQnBQTm9WOTNtaGFwck9uVUFpRFB2V3BzQkhDR2JEYUNEOG5qclV2a2JwRnZGSHJBX250ZzJiSmhaS1ZOb3hUbHVFY0hpdEZDUm9DWURPazllQ24yNVJXSFlOZXQzeVlmaUI1RmwxWTBqWndzd0F6cmMzQlFFZEQ2S1lZallVa05NZTdYdnR3c1Nwb2YwRGJ6UlVualZqZkRMTGduWTFqbXdRR25zVlRwV0N6QVdUTQ?oc=5"
+    ],
+    [
+     36.5,
+     null
+    ]
+   ]
+  }
+ }
+}

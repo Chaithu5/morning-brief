@@ -2018,17 +2018,117 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with threats.",
-    "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information"
+    "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain"
+   ],
+   [
+    "head",
+    "TeamViewer urges customers to patch max severity RCE chain.",
+    "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain"
+   ],
+   [
+    "body",
+    "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.",
+    "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+   ],
+   [
+    "head",
+    "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution.",
+    "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+   ],
+   [
+    "body",
+    "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.",
+    "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat"
+   ],
+   [
+    "head",
+    "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat.",
+    "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat"
+   ],
+   [
+    "body",
+    "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation.",
+    "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://economictimes.indiatimes.com/tech/technology/tesla-spacex-call-off-merger-talks-after-valuation-deadlock/articleshow/136529088.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://economictimes.indiatimes.com/tech/technology/tesla-spacex-call-off-merger-talks-after-valuation-deadlock/articleshow/136529088.cms"
+   ],
+   [
+    "head",
+    "Tesla, SpaceX call off merger talks after valuation deadlock.",
+    "https://economictimes.indiatimes.com/tech/technology/tesla-spacex-call-off-merger-talks-after-valuation-deadlock/articleshow/136529088.cms"
+   ],
+   [
+    "body",
+    "Tesla announced on Monday that they've called off their talks about merging with SpaceX.",
+    "https://economictimes.indiatimes.com/tech/technology/tesla-spacex-call-off-merger-talks-after-valuation-deadlock/articleshow/136529088.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://economictimes.indiatimes.com/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/articleshow/136531643.cms"
+   ],
+   [
+    "head",
+    "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation.",
+    "https://economictimes.indiatimes.com/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/articleshow/136531643.cms"
+   ],
+   [
+    "body",
+    "Blue Origin is racing to mature a range of units spanning reusable rockets, moon landers and AI satellite constellations that compete with Elon Musk's SpaceX.",
+    "https://economictimes.indiatimes.com/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/articleshow/136531643.cms"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
+   ],
+   [
+    "head",
+    "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations.",
+    "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
+   ],
+   [
+    "body",
+    "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information"
    ],
    [
@@ -2043,7 +2143,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
    ],
    [
@@ -2063,7 +2163,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html"
    ],
    [
@@ -2073,7 +2173,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main"
    ],
    [
@@ -2088,7 +2188,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main"
    ],
    [
@@ -2108,7 +2208,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify"
    ],
    [
@@ -2522,40 +2622,64 @@
   },
   "since": {
    "file": "audio/2026-12-07-since.mp3",
-   "seconds": 87,
+   "seconds": 189,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "8e1ae18f15c9",
+   "hash": "157d1ca475b1",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.92,
+     4.7,
+     "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain"
+    ],
+    [
+     22.94,
+     "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    ],
+    [
+     41.33,
+     "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat"
+    ],
+    [
+     56.78,
+     "https://economictimes.indiatimes.com/tech/technology/tesla-spacex-call-off-merger-talks-after-valuation-deadlock/articleshow/136529088.cms"
+    ],
+    [
+     69.67,
+     "https://economictimes.indiatimes.com/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/articleshow/136531643.cms"
+    ],
+    [
+     87.7,
+     "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
+    ],
+    [
+     107.35,
      "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information"
     ],
     [
-     21.58,
+     124.01,
      "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
     ],
     [
-     35.38,
+     137.81,
      "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html"
     ],
     [
-     44.9,
+     147.34,
      "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main"
     ],
     [
-     61.34,
+     163.78,
      "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main"
     ],
     [
-     75.0,
+     177.43,
      "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify"
     ],
     [
-     82.32,
+     184.75,
      null
     ]
    ]
@@ -2563,6 +2687,114 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "3h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "3h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690…",
+    "added": "21:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+    "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat",
+    "source": "Spaceflight Now",
+    "also": [
+     "SpaceX watch"
+    ],
+    "age": "53m",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 6,
+    "title": "Tesla, SpaceX call off merger talks after valuation deadlock",
+    "url": "https://economictimes.indiatimes.com/tech/technology/tesla-spacex-call-off-merger-talks-after-valuation-deadlock/articleshow/136529088.cms",
+    "source": "ET Startups",
+    "also": [
+     "TechCrunch AI",
+     "BBC Business",
+     "SpaceX watch"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Funding",
+     "Launch"
+    ],
+    "summary": "Tesla announced on Monday that they've called off their talks about merging with SpaceX. It looks like they couldn't come to an agreement on important details, like how much the companies should be valued at. This decision could really…",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 4,
+    "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
+    "url": "https://economictimes.indiatimes.com/tech/technology/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/articleshow/136531643.cms",
+    "source": "ET Startups",
+    "also": [
+     "Reuters",
+     "NASA & Artemis watch",
+     "CNBC"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Funding",
+     "Launch"
+    ],
+    "summary": "Blue Origin is racing to mature a range of units spanning reusable rockets, moon landers and AI satellite constellations that compete with Elon Musk's SpaceX. The company's fresh capital will speed up its goal to fly its New Glenn rocket…",
+    "added": "21:31"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+    "source": "TechCrunch AI",
+    "also": [],
+    "age": "14m",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "added": "21:31"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -2661,5 +2893,5 @@
    }
   ]
  },
- "updated": "17:31 IST"
+ "updated": "21:31 IST"
 }

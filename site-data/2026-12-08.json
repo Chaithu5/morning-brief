@@ -2521,6 +2521,118 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with exploits and zero-days.",
+    "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks"
+   ],
+   [
+    "head",
+    "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks.",
+    "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks"
+   ],
+   [
+    "body",
+    "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available.",
+    "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
+   ],
+   [
+    "head",
+    "NYC pension fund says vendor incident exposed member data.",
+    "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
+   ],
+   [
+    "body",
+    "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
+    "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
+    "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "‘The door remains open, especially if market conditions shift:’ Musk’s thesis is alive even if the latest deal negotiation is not, Wall Street analysts say.",
+    "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried.",
+    "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Should the S&P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said.",
+    "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026"
+   ],
+   [
+    "head",
+    "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' Space photo of the day for Dec. 8, 2026.",
+    "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026"
+   ],
+   [
+    "body",
+    "The first images from the Roman Space Telescope have been dropped and this one of the Carina Nebula Complex really blew our minds.",
+    "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us"
+   ],
+   [
+    "head",
+    "Roblox brings its AI game creation tool Build to the US.",
+    "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us"
+   ],
+   [
+    "body",
+    "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+    "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2975,6 +3087,152 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-08-since.mp3",
+   "seconds": 106,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "9d658b7e447b",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.92,
+     "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks"
+    ],
+    [
+     21.62,
+     "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
+    ],
+    [
+     37.82,
+     "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
+    ],
+    [
+     54.53,
+     "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories"
+    ],
+    [
+     70.92,
+     "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026"
+    ],
+    [
+     88.01,
+     "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us"
+    ],
+    [
+     100.97,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their…",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "NYC pension fund says vendor incident exposed member data",
+    "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+    "source": "The Record",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Ransomware"
+    ],
+    "summary": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 5,
+    "title": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
+    "url": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [
+     "BBC Business",
+     "SpaceX watch",
+     "OilPrice.com"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Launch"
+    ],
+    "summary": "‘The door remains open, especially if market conditions shift:’ Musk’s thesis is alive even if the latest deal negotiation is not, Wall Street analysts say.",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
+    "url": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "43m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Should the S&P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said.",
+    "added": "21:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 1,
+    "title": "NASA's Roman Space Telescope takes a stunning look at 'cosmic bubble gum' | Space photo of the day for Dec. 8, 2026",
+    "url": "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026",
+    "source": "Space.com",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "The first images from the Roman Space Telescope have been dropped and this one of the Carina Nebula Complex really blew our minds.",
+    "added": "21:31"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us",
+    "source": "TechCrunch AI",
+    "also": [
+     "The Verge"
+    ],
+    "age": "20m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+    "added": "21:31"
+   }
+  ]
+ },
+ "updated": "21:31 IST"
 }

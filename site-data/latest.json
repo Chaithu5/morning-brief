@@ -2525,17 +2525,112 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with exploits and zero-days.",
-    "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks"
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups"
+   ],
+   [
+    "head",
+    "Nestlé investigates cyberattack claimed by two hacking groups.",
+    "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups"
+   ],
+   [
+    "body",
+    "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data.",
+    "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://therecord.media/agco-agriculture-company-ptx-hacked"
+   ],
+   [
+    "head",
+    "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack.",
+    "https://therecord.media/agco-agriculture-company-ptx-hacked"
+   ],
+   [
+    "body",
+    "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+    "https://therecord.media/agco-agriculture-company-ptx-hacked"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo"
+   ],
+   [
+    "head",
+    "InCred Raises 445 Cr From Anchor Investors Ahead Of IPO.",
+    "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html"
+   ],
+   [
+    "head",
+    "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike.",
+    "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html"
+   ],
+   [
+    "body",
+    "Traders expect the Fed to raise rates this week, but with a stock market on edge and AI capex growth set to slow, some market experts expect a bond rally.",
+    "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space"
+   ],
+   [
+    "head",
+    "Craft Prospect builds the foundations of Smart, Secure, Space.",
+    "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space"
+   ],
+   [
+    "body",
+    "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance",
+    "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers"
+   ],
+   [
+    "head",
+    "Google unveils Nano Banana 3 image model supporting transparency and layers.",
+    "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers"
+   ],
+   [
+    "body",
+    "The new model rolls out across Google's Gemini ecosystem today.",
+    "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks"
    ],
    [
@@ -2555,7 +2650,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
    ],
    [
@@ -2570,7 +2665,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
    ],
    [
@@ -2585,7 +2680,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories"
    ],
    [
@@ -2600,7 +2695,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026"
    ],
    [
@@ -2615,7 +2710,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us"
    ],
    [
@@ -3090,40 +3185,64 @@
   },
   "since": {
    "file": "audio/2026-12-08-since.mp3",
-   "seconds": 106,
+   "seconds": 195,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "9d658b7e447b",
+   "hash": "b84fe2e4c18d",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.92,
+     4.7,
+     "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups"
+    ],
+    [
+     21.96,
+     "https://therecord.media/agco-agriculture-company-ptx-hacked"
+    ],
+    [
+     38.04,
+     "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo"
+    ],
+    [
+     46.61,
+     "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html"
+    ],
+    [
+     63.31,
+     "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space"
+    ],
+    [
+     83.4,
+     "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers"
+    ],
+    [
+     94.42,
      "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks"
     ],
     [
-     21.62,
+     111.0,
      "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
     ],
     [
-     37.82,
+     127.2,
      "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories"
     ],
     [
-     54.53,
+     144.02,
      "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories"
     ],
     [
-     70.92,
+     160.42,
      "https://www.space.com/astronomy/nasas-roman-space-telescope-takes-a-stunning-look-at-cosmic-bubble-gum-space-photo-of-the-day-for-dec-8-2026"
     ],
     [
-     88.01,
+     177.5,
      "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us"
     ],
     [
-     100.97,
+     190.46,
      null
     ]
    ]
@@ -3131,6 +3250,109 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+    "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data.",
+    "added": "23:48"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+    "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+    "source": "The Record",
+    "also": [],
+    "age": "2h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+    "added": "23:48"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 2,
+    "title": "InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO",
+    "url": "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo",
+    "source": "Inc42",
+    "also": [
+     "ET IPOs"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Funding",
+     "Markets"
+    ],
+    "summary": "Ahead of opening its IPO, fintech unicorn InCred Holdings has raised ₹445.2 Cr from anchor investors by allotting 3.43 Cr…",
+    "added": "23:48"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+    "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+    "source": "CNBC",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Traders expect the Fed to raise rates this week, but with a stock market on edge and AI capex growth set to slow, some market experts expect a bond rally.",
+    "added": "23:48"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+    "url": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space",
+    "source": "SpaceNews",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […]",
+    "added": "23:48"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 3,
+    "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+    "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers",
+    "source": "Ars Technica AI",
+    "also": [
+     "The Verge AI",
+     "TechCrunch AI"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+    "added": "23:48"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3234,5 +3456,5 @@
    }
   ]
  },
- "updated": "21:31 IST"
+ "updated": "23:48 IST"
 }

@@ -2529,6 +2529,113 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce"
+   ],
+   [
+    "head",
+    "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE.",
+    "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce"
+   ],
+   [
+    "label",
+    "Now, vulnerabilities.",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1"
+   ],
+   [
+    "head",
+    "Cisco Secure Email Gateway Code Injection Vulnerability.",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1"
+   ],
+   [
+    "label",
+    "Now, bug bounty and research.",
+    "https://isc.sans.edu/diary/rss/33592"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://isc.sans.edu/diary/rss/33592"
+   ],
+   [
+    "head",
+    "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th).",
+    "https://isc.sans.edu/diary/rss/33592"
+   ],
+   [
+    "body",
+    "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
+    "https://isc.sans.edu/diary/rss/33592"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber"
+   ],
+   [
+    "head",
+    "Zenity runs AI agent skills in a sandbox to catch malicious behavior.",
+    "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber"
+   ],
+   [
+    "body",
+    "Zenity has expanded AI agent supply chain security capabilities with the addition of Detonation Chamber to its platform and enhancements to its Software Package Protection.",
+    "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track"
+   ],
+   [
+    "head",
+    "A landmark report forecast AI doom by 2030. We checked if it’s on track.",
+    "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station"
+   ],
+   [
+    "head",
+    "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station.",
+    "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station"
+   ],
+   [
+    "body",
+    "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
+    "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2814,7 +2921,7 @@
   },
   "tech": {
    "file": "audio/2026-12-09-tech.mp3",
-   "seconds": 86,
+   "seconds": 85,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "7fa2005e9a7b",
    "marks": [
@@ -2843,7 +2950,7 @@
      "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost"
     ],
     [
-     81.41,
+     80.78,
      null
     ]
    ]
@@ -2983,6 +3090,149 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-09-since.mp3",
+   "seconds": 84,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "b2152cdad537",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.92,
+     "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce"
+    ],
+    [
+     14.88,
+     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1"
+    ],
+    [
+     22.15,
+     "https://isc.sans.edu/diary/rss/33592"
+    ],
+    [
+     39.94,
+     "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber"
+    ],
+    [
+     57.82,
+     "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track"
+    ],
+    [
+     64.66,
+     "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station"
+    ],
+    [
+     79.25,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce",
+    "source": "BleepingComputer",
+    "also": [
+     "The Hacker News"
+    ],
+    "age": "8m",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain…",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Vulnerabilities",
+    "n_sources": 1,
+    "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1",
+    "source": "Cisco PSIRT",
+    "also": [],
+    "age": "1m",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying…",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Bug bounty & research",
+    "n_sources": 1,
+    "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+    "url": "https://isc.sans.edu/diary/rss/33592",
+    "source": "SANS ISC",
+    "also": [],
+    "age": "27m",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Zenity runs AI agent skills in a sandbox to catch malicious behavior",
+    "url": "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber",
+    "source": "Help Net Security",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Supply chain"
+    ],
+    "summary": "Zenity has expanded AI agent supply chain security capabilities with the addition of Detonation Chamber to its platform and enhancements to its Software Package Protection. These advancements help enterprises assess the security risks of…",
+    "added": "21:31"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+    "source": "MIT Technology Review AI",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its…",
+    "added": "21:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 1,
+    "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+    "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station",
+    "source": "Spaceflight Now",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
+    "added": "21:31"
+   }
+  ]
+ },
+ "updated": "21:31 IST"
 }

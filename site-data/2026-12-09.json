@@ -2921,7 +2921,7 @@
   },
   "tech": {
    "file": "audio/2026-12-09-tech.mp3",
-   "seconds": 85,
+   "seconds": 86,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "7fa2005e9a7b",
    "marks": [
@@ -2950,7 +2950,7 @@
      "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost"
     ],
     [
-     80.78,
+     81.41,
      null
     ]
    ]

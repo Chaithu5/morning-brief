@@ -2744,6 +2744,43 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Two stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://oilprice.com/Energy/Energy-General/Americans-Are-More-Worried-About-Heating-Bills-Than-Christmas-Gifts.html"
+   ],
+   [
+    "head",
+    "Americans Are More Worried About Heating Bills Than Christmas Gifts.",
+    "https://oilprice.com/Energy/Energy-General/Americans-Are-More-Worried-About-Heating-Bills-Than-Christmas-Gifts.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms"
+   ],
+   [
+    "head",
+    "Muse now integrates with Adobe, HubSpot, and more business platforms.",
+    "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms"
+   ],
+   [
+    "body",
+    "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+    "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -3214,6 +3251,65 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-10-since.mp3",
+   "seconds": 33,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "2791f423b686",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.73,
+     "https://oilprice.com/Energy/Energy-General/Americans-Are-More-Worried-About-Heating-Bills-Than-Christmas-Gifts.html"
+    ],
+    [
+     9.98,
+     "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms"
+    ],
+    [
+     27.91,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Americans Are More Worried About Heating Bills Than Christmas Gifts",
+    "url": "https://oilprice.com/Energy/Energy-General/Americans-Are-More-Worried-About-Heating-Bills-Than-Christmas-Gifts.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "5m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Keeping the lights on and homes warm has become a bigger financial concern for Americans this Christmas than buying presents, as the energy price shock triggered by the Iran war continues to squeeze household budgets. According to a new…",
+    "added": "21:35"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
+    "source": "TechCrunch AI",
+    "also": [],
+    "age": "5m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+    "added": "21:35"
+   }
+  ]
+ },
+ "updated": "21:35 IST"
 }

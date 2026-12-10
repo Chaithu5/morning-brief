@@ -2954,7 +2954,7 @@
  "section_audio": {
   "cyber": {
    "file": "audio/2026-12-10-cyber.mp3",
-   "seconds": 217,
+   "seconds": 216,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "b0645d8e17bf",
    "marks": [
@@ -3007,19 +3007,19 @@
      "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson"
     ],
     [
-     175.82,
+     175.2,
      "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026"
     ],
     [
-     190.32,
+     189.7,
      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbld3cDRXbW14MVdoQU1NWHI5aHhKXzRfVWxSbnRsTThvWkwydTZxdl8yZEpweFFyT0RzVDk2QXluOHUyYThRbWJKWFVtMTRLbEprOFpidUJVMFNzdTh2NUxpdkNGQktNT1ZSUzdVQnlaM0pRNW5mSklmQXdTZjZNWlpxZmhBaXhhUWtReEJlNzRQaTlGWTFDZnFVU3dIUWZTT3lKSlVCV2JNN2V3UjV2czU5cUJUd19qbEV0X1JXdmlrdWp1VTRNQzFjT01vSzBtRDdRWEx5c3U1WldVVnfSAeMBQVVfeXFMUGJsS3E3YWZJTzdCQ05BVFFrcFM3S2RJZjRxalNrNEw4WHFTTUw1bGlhX2k2ZjFqazFWc2pTYV9KTjV3MUlmOWZ0bGl4bmVRbTBRQ0gxUkdUTFBJYVlKZTRjeDdHbEVpM2haVmVYeXdRM0drZGh2WldfUXBBQ19nalRXYVhBYlpubTVleUUwcXhBbjZRSDhrbU1qVmRMTnUwMERQVERnbmUzYkx0cTdDS3Q4bWRld29wdkVyczFZLWw1UURUVjBoR0dlV1pHNXp6Smk5SjhWR3dldzBfMHFxT3ZnWWM?oc=5"
     ],
     [
-     199.46,
+     198.84,
      "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822"
     ],
     [
-     212.88,
+     212.26,
      null
     ]
    ]

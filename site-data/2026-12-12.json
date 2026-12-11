@@ -2608,17 +2608,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with exploits and zero-days.",
-    "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
+   ],
+   [
+    "head",
+    "Ryanair data breach at payment provider impacts 500,000 passengers.",
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
+   ],
+   [
+    "body",
+    "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.",
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "U.S. Stocks Mixed as Major Indexes Slide for the Week.",
+    "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
+   ],
+   [
+    "head",
+    "Cyberattack on investment giant Principal bars millions from accessing retirement accounts.",
+    "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
+   ],
+   [
+    "body",
+    "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+    "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began.",
+    "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
+    "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "head",
+    "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "body",
+    "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+    "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
+   ],
+   [
+    "head",
+    "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
+   ],
+   [
+    "body",
+    "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
    ],
    [
@@ -2633,7 +2723,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://openai.com/index/introducing-gpt-6-3-astra"
    ],
    [
@@ -2653,7 +2743,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
    ],
    [
@@ -2663,7 +2753,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
    ],
    [
@@ -2678,7 +2768,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
    ],
    [
@@ -2698,7 +2788,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
    ],
    [
@@ -3168,40 +3258,64 @@
   },
   "since": {
    "file": "audio/2026-12-12-since.mp3",
-   "seconds": 77,
+   "seconds": 161,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "2c70a06d4b38",
+   "hash": "0d10971cf231",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.92,
+     4.7,
+     "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
+    ],
+    [
+     24.05,
+     "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main"
+    ],
+    [
+     29.42,
+     "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
+    ],
+    [
+     43.22,
+     "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories"
+    ],
+    [
+     60.05,
+     "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     73.78,
+     "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
+    ],
+    [
+     88.82,
      "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
     ],
     [
-     20.93,
+     104.71,
      "https://openai.com/index/introducing-gpt-6-3-astra"
     ],
     [
-     31.8,
+     115.58,
      "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
     ],
     [
-     39.91,
+     123.7,
      "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
     ],
     [
-     52.97,
+     136.75,
      "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
     ],
     [
-     64.32,
+     148.1,
      "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
     ],
     [
-     72.05,
+     155.83,
      null
     ]
    ]
@@ -3209,6 +3323,107 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers",
+    "source": "BleepingComputer",
+    "also": [
+     "BBC Business"
+    ],
+    "age": "2h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.",
+    "added": "03:53"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+    "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "10m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "U.S. stocks finished mixed Friday, failing to reverse deep losses for the week, as a plunge in oil prices offset fears that the artificial-intelligence buildout would have to be scaled back.",
+    "added": "03:53"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+    "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+    "source": "The Record",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+    "added": "03:53"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+    "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "15m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia.",
+    "added": "03:53"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "also": [],
+    "age": "34m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+    "added": "03:53"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 2,
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+    "source": "TechCrunch AI",
+    "also": [
+     "SpaceX watch"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "added": "03:53"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3310,5 +3525,5 @@
    }
   ]
  },
- "updated": "01:31 IST"
+ "updated": "03:53 IST"
 }

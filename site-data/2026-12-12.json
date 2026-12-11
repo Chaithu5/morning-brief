@@ -2608,17 +2608,117 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 12 stories, in brief.",
+    "Here's what's new since this morning, boss. 18 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with threats.",
-    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
+    "Starting with ransomware.",
+    "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
    ],
    [
     "label",
     "Number one.",
+    "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+   ],
+   [
+    "head",
+    "International Police Take Down Chaos Ransomware, Arrest 4.",
+    "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+   ],
+   [
+    "body",
+    "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+    "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160"
+   ],
+   [
+    "head",
+    "Trump memo stresses unmet cyber defenses amid AI-fueled attack surge.",
+    "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160"
+   ],
+   [
+    "body",
+    "Many efforts outlined in Trump’s directive are already underway and remain mostly unfulfilled.",
+    "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "19 stocks that were up at least 5% as the S&P 500 sank this week.",
+    "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+    "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+   ],
+   [
+    "head",
+    "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens.",
+    "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+   ],
+   [
+    "body",
+    "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+    "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkUtNHRXSFhFUXJHaUNQbUJVMTJKLW9ZaGtKb0pJYWN2UGp2MG5XUEFtYm9JY3k2bnJJS3ExNERLcVZnYXAyS3M3THZVU3FQNTcwMnZUa0RiOV9La2dzRlU2dFEtRF9sQ0pMaVdVRWhzUFJ1TnJkeENHR2hPbVI3SlNLSGJvbW9rS3ctRmZUd1l4b3ZlR1pJUEpQVGlJTkdiRjdabGFCT3BVZHdHWjdHR0VB?oc=5"
+   ],
+   [
+    "head",
+    "Voyager 1 stopped communicating, so NASA tried turning it off and on again.",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkUtNHRXSFhFUXJHaUNQbUJVMTJKLW9ZaGtKb0pJYWN2UGp2MG5XUEFtYm9JY3k2bnJJS3ExNERLcVZnYXAyS3M3THZVU3FQNTcwMnZUa0RiOV9La2dzRlU2dFEtRF9sQ0pMaVdVRWhzUFJ1TnJkeENHR2hPbVI3SlNLSGJvbW9rS3ctRmZUd1l4b3ZlR1pJUEpQVGlJTkdiRjdabGFCT3BVZHdHWjdHR0VB?oc=5"
+   ],
+   [
+    "label",
+    "Now, bug bounty and research.",
+    "https://isc.sans.edu/diary/rss/33616"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://isc.sans.edu/diary/rss/33616"
+   ],
+   [
+    "head",
+    "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th).",
+    "https://isc.sans.edu/diary/rss/33616"
+   ],
+   [
+    "body",
+    "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action.",
+    "https://isc.sans.edu/diary/rss/33616"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
    ],
    [
@@ -2633,7 +2733,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main"
    ],
    [
@@ -2643,7 +2743,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
    ],
    [
@@ -2658,7 +2758,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories"
    ],
    [
@@ -2673,7 +2773,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
    ],
    [
@@ -2688,7 +2788,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
    ],
    [
@@ -2708,7 +2808,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
    ],
    [
@@ -2723,7 +2823,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://openai.com/index/introducing-gpt-6-3-astra"
    ],
    [
@@ -2743,7 +2843,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
    ],
    [
@@ -2753,7 +2853,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
    ],
    [
@@ -2768,7 +2868,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
    ],
    [
@@ -2788,7 +2888,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
    ],
    [
@@ -3258,64 +3358,88 @@
   },
   "since": {
    "file": "audio/2026-12-12-since.mp3",
-   "seconds": 161,
+   "seconds": 246,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "0d10971cf231",
+   "hash": "0257a679e916",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.7,
+     4.97,
+     "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+    ],
+    [
+     20.86,
+     "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160"
+    ],
+    [
+     34.87,
+     "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
+    ],
+    [
+     48.02,
+     "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+    ],
+    [
+     61.75,
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkUtNHRXSFhFUXJHaUNQbUJVMTJKLW9ZaGtKb0pJYWN2UGp2MG5XUEFtYm9JY3k2bnJJS3ExNERLcVZnYXAyS3M3THZVU3FQNTcwMnZUa0RiOV9La2dzRlU2dFEtRF9sQ0pMaVdVRWhzUFJ1TnJkeENHR2hPbVI3SlNLSGJvbW9rS3ctRmZUd1l4b3ZlR1pJUEpQVGlJTkdiRjdabGFCT3BVZHdHWjdHR0VB?oc=5"
+    ],
+    [
+     68.21,
+     "https://isc.sans.edu/diary/rss/33616"
+    ],
+    [
+     90.6,
      "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
     ],
     [
-     24.05,
+     109.94,
      "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main"
     ],
     [
-     29.42,
+     115.32,
      "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
     ],
     [
-     43.22,
+     129.12,
      "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories"
     ],
     [
-     60.05,
+     145.94,
      "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
     ],
     [
-     73.78,
+     159.67,
      "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
     ],
     [
-     88.82,
+     174.72,
      "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
     ],
     [
-     104.71,
+     190.61,
      "https://openai.com/index/introducing-gpt-6-3-astra"
     ],
     [
-     115.58,
+     201.48,
      "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
     ],
     [
-     123.7,
+     209.59,
      "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
     ],
     [
-     136.75,
+     222.65,
      "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
     ],
     [
-     148.1,
+     234.0,
      "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
     ],
     [
-     155.83,
+     241.73,
      null
     ]
    ]
@@ -3323,6 +3447,100 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+    "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+    "source": "Dark Reading",
+    "also": [],
+    "age": "2h",
+    "tier": 2,
+    "chips": [
+     "Ransomware"
+    ],
+    "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+    "added": "04:54"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Trump memo stresses unmet cyber defenses amid AI-fueled attack surge",
+    "url": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160",
+    "source": "Cybersecurity Dive",
+    "also": [],
+    "age": "54m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Many efforts outlined in Trump’s directive are already underway and remain mostly unfulfilled.",
+    "added": "04:54"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+    "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "51m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+    "added": "04:54"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+    "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+    "source": "CNBC",
+    "also": [],
+    "age": "55m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+    "added": "04:54"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkUtNHRXSFhFUXJHaUNQbUJVMTJKLW9ZaGtKb0pJYWN2UGp2MG5XUEFtYm9JY3k2bnJJS3ExNERLcVZnYXAyS3M3THZVU3FQNTcwMnZUa0RiOV9La2dzRlU2dFEtRF9sQ0pMaVdVRWhzUFJ1TnJkeENHR2hPbVI3SlNLSGJvbW9rS3ctRmZUd1l4b3ZlR1pJUEpQVGlJTkdiRjdabGFCT3BVZHdHWjdHR0VB?oc=5",
+    "source": "NASA & Artemis watch",
+    "also": [
+     "Ars Technica"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "",
+    "added": "04:54"
+   },
+   {
+    "group": "cyber",
+    "sub": "Bug bounty & research",
+    "n_sources": 1,
+    "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+    "url": "https://isc.sans.edu/diary/rss/33616",
+    "source": "SANS ISC",
+    "also": [],
+    "age": "4h",
+    "tier": 0,
+    "chips": [],
+    "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady…",
+    "added": "04:54"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3525,5 +3743,5 @@
    }
   ]
  },
- "updated": "03:53 IST"
+ "updated": "04:54 IST"
 }

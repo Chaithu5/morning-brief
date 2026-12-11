@@ -2604,6 +2604,113 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with exploits and zero-days.",
+    "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+   ],
+   [
+    "head",
+    "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS.",
+    "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+   ],
+   [
+    "body",
+    "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+    "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://openai.com/index/introducing-gpt-6-3-astra"
+   ],
+   [
+    "head",
+    "Introducing GPT 6.3 Astra.",
+    "https://openai.com/index/introducing-gpt-6-3-astra"
+   ],
+   [
+    "body",
+    "We’re introducing GPT 6.3 Astra, our new flagship model for your hardest work.",
+    "https://openai.com/index/introducing-gpt-6-3-astra"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
+   ],
+   [
+    "head",
+    "Logitech Harmony cloud outage leaves TV remotes unusable for days.",
+    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
+   ],
+   [
+    "head",
+    "Historical Wind Tunnel Gallery.",
+    "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
+   ],
+   [
+    "body",
+    "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.",
+    "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook.",
+    "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Oil prices tumbled amid a broader risk-off mood across markets and thinning year-end trading liquidity.",
+    "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Now, defence.",
+    "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
+   ],
+   [
+    "head",
+    "Troops’ pay raises outlined as Congress debates budget Headlines.",
+    "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -3058,6 +3165,150 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-12-since.mp3",
+   "seconds": 77,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "2c70a06d4b38",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.92,
+     "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+    ],
+    [
+     20.93,
+     "https://openai.com/index/introducing-gpt-6-3-astra"
+    ],
+    [
+     31.8,
+     "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
+    ],
+    [
+     39.91,
+     "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
+    ],
+    [
+     52.97,
+     "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
+    ],
+    [
+     64.32,
+     "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
+    ],
+    [
+     72.05,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 3,
+    "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+    "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+    "source": "The Register Security",
+    "also": [
+     "BleepingComputer",
+     "The Hindu Tech"
+    ],
+    "age": "30m",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+    "added": "01:31"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "OpenAI",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "added": "01:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+    "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "33m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices.",
+    "added": "01:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Historical Wind Tunnel Gallery",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
+    "source": "NASA",
+    "also": [
+     "NASA & Artemis watch"
+    ],
+    "age": "39m",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA…",
+    "added": "01:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook",
+    "url": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Oil prices tumbled amid a broader risk-off mood across markets and thinning year-end trading liquidity.",
+    "added": "01:31"
+   },
+   {
+    "group": "world",
+    "sub": "Defence",
+    "n_sources": 1,
+    "title": "Troops’ pay raises outlined as Congress debates budget | Headlines",
+    "url": "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines",
+    "source": "Defense News",
+    "also": [],
+    "age": "45m",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "Lawmakers are poised to finalize the amount of pay increases for service members as the Department of War suffers a setback on an official name change — those and other stories in this week’s headlines.",
+    "added": "01:31"
+   }
+  ]
+ },
+ "updated": "01:31 IST"
 }

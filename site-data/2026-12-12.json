@@ -2608,17 +2608,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 18 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with ransomware.",
-    "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+    "Starting with threats.",
+    "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies"
    ],
    [
     "label",
     "Number one.",
+    "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies"
+   ],
+   [
+    "head",
+    "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says.",
+    "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear.",
+    "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
+    "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece"
+   ],
+   [
+    "head",
+    "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas.",
+    "https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://therecord.media/nasem-report-rejects-idea-cyber-force"
+   ],
+   [
+    "head",
+    "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’.",
+    "https://therecord.media/nasem-report-rejects-idea-cyber-force"
+   ],
+   [
+    "body",
+    "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
+    "https://therecord.media/nasem-report-rejects-idea-cyber-force"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+    "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week.",
+    "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Now, privacy and law.",
+    "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption"
+   ],
+   [
+    "head",
+    "Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption.",
+    "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption"
+   ],
+   [
+    "body",
+    "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates .",
+    "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
    ],
    [
@@ -2638,7 +2728,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160"
    ],
    [
@@ -2653,7 +2743,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
    ],
    [
@@ -2668,7 +2758,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
    ],
    [
@@ -2683,7 +2773,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkUtNHRXSFhFUXJHaUNQbUJVMTJKLW9ZaGtKb0pJYWN2UGp2MG5XUEFtYm9JY3k2bnJJS3ExNERLcVZnYXAyS3M3THZVU3FQNTcwMnZUa0RiOV9La2dzRlU2dFEtRF9sQ0pMaVdVRWhzUFJ1TnJkeENHR2hPbVI3SlNLSGJvbW9rS3ctRmZUd1l4b3ZlR1pJUEpQVGlJTkdiRjdabGFCT3BVZHdHWjdHR0VB?oc=5"
    ],
    [
@@ -2698,7 +2788,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://isc.sans.edu/diary/rss/33616"
    ],
    [
@@ -2718,7 +2808,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
    ],
    [
@@ -2733,7 +2823,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main"
    ],
    [
@@ -2743,7 +2833,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
    ],
    [
@@ -2758,7 +2848,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories"
    ],
    [
@@ -2773,7 +2863,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
    ],
    [
@@ -2788,7 +2878,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
    ],
    [
@@ -2808,7 +2898,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
    ],
    [
@@ -2823,7 +2913,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://openai.com/index/introducing-gpt-6-3-astra"
    ],
    [
@@ -2835,66 +2925,6 @@
     "body",
     "We’re introducing GPT 6.3 Astra, our new flagship model for your hardest work.",
     "https://openai.com/index/introducing-gpt-6-3-astra"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
-   ],
-   [
-    "head",
-    "Logitech Harmony cloud outage leaves TV remotes unusable for days.",
-    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
-   ],
-   [
-    "head",
-    "Historical Wind Tunnel Gallery.",
-    "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
-   ],
-   [
-    "body",
-    "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels.",
-    "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
-   ],
-   [
-    "head",
-    "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook.",
-    "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
-   ],
-   [
-    "body",
-    "Oil prices tumbled amid a broader risk-off mood across markets and thinning year-end trading liquidity.",
-    "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
-   ],
-   [
-    "label",
-    "Now, defence.",
-    "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
-   ],
-   [
-    "head",
-    "Troops’ pay raises outlined as Congress debates budget Headlines.",
-    "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
    ],
    [
     "close",
@@ -3358,88 +3388,96 @@
   },
   "since": {
    "file": "audio/2026-12-12-since.mp3",
-   "seconds": 246,
+   "seconds": 287,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "0257a679e916",
+   "hash": "78f863f47b01",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.97,
+     4.78,
+     "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies"
+    ],
+    [
+     14.42,
+     "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
+    ],
+    [
+     29.71,
+     "https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece"
+    ],
+    [
+     36.77,
+     "https://therecord.media/nasem-report-rejects-idea-cyber-force"
+    ],
+    [
+     54.24,
+     "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories"
+    ],
+    [
+     67.66,
+     "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption"
+    ],
+    [
+     85.85,
      "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
     ],
     [
-     20.86,
+     101.74,
      "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160"
     ],
     [
-     34.87,
+     115.75,
      "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories"
     ],
     [
-     48.02,
+     128.9,
      "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
     ],
     [
-     61.75,
+     142.63,
      "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkUtNHRXSFhFUXJHaUNQbUJVMTJKLW9ZaGtKb0pJYWN2UGp2MG5XUEFtYm9JY3k2bnJJS3ExNERLcVZnYXAyS3M3THZVU3FQNTcwMnZUa0RiOV9La2dzRlU2dFEtRF9sQ0pMaVdVRWhzUFJ1TnJkeENHR2hPbVI3SlNLSGJvbW9rS3ctRmZUd1l4b3ZlR1pJUEpQVGlJTkdiRjdabGFCT3BVZHdHWjdHR0VB?oc=5"
     ],
     [
-     68.21,
+     149.09,
      "https://isc.sans.edu/diary/rss/33616"
     ],
     [
-     90.6,
+     171.48,
      "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers"
     ],
     [
-     109.94,
+     190.82,
      "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main"
     ],
     [
-     115.32,
+     196.2,
      "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
     ],
     [
-     129.12,
+     210.0,
      "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories"
     ],
     [
-     145.94,
+     226.82,
      "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
     ],
     [
-     159.67,
+     240.55,
      "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
     ],
     [
-     174.72,
+     255.6,
      "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
     ],
     [
-     190.61,
+     271.49,
      "https://openai.com/index/introducing-gpt-6-3-astra"
     ],
     [
-     201.48,
-     "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days"
-    ],
-    [
-     209.59,
-     "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery"
-    ],
-    [
-     222.65,
-     "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main"
-    ],
-    [
-     234.0,
-     "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines"
-    ],
-    [
-     241.73,
+     282.36,
      null
     ]
    ]
@@ -3447,6 +3485,96 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+    "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+    "source": "The Record",
+    "also": [],
+    "age": "2h",
+    "tier": 0,
+    "chips": [],
+    "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and…",
+    "added": "05:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+    "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
+    "added": "05:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
+    "url": "https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "20m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "\"The visit will provide an opportunity to further strengthen the India- Canada Strategic Partnership and advance cooperation across key areas of mutual interest,\" Ministry of External Affairs Spokesperson Randhir Jaiswal said on X.",
+    "added": "05:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+    "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+    "source": "The Record",
+    "also": [],
+    "age": "4h",
+    "tier": 0,
+    "chips": [],
+    "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
+    "added": "05:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+    "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week.",
+    "added": "05:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Privacy & law",
+    "n_sources": 1,
+    "title": "Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption",
+    "url": "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption",
+    "source": "EFF",
+    "also": [],
+    "age": "3h",
+    "tier": 0,
+    "chips": [],
+    "summary": "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates . On Tuesday, we followed through with the release of Certbot 5.11.0…",
+    "added": "05:31"
+   },
    {
     "group": "cyber",
     "sub": "Ransomware",
@@ -3676,72 +3804,8 @@
     ],
     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
     "added": "01:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-    "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days",
-    "source": "BleepingComputer",
-    "also": [],
-    "age": "33m",
-    "tier": 0,
-    "chips": [],
-    "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices.",
-    "added": "01:31"
-   },
-   {
-    "group": "space",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Historical Wind Tunnel Gallery",
-    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery",
-    "source": "NASA",
-    "also": [
-     "NASA & Artemis watch"
-    ],
-    "age": "39m",
-    "tier": 3,
-    "chips": [
-     "Launch"
-    ],
-    "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA…",
-    "added": "01:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook",
-    "url": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main",
-    "source": "WSJ Markets",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Oil prices tumbled amid a broader risk-off mood across markets and thinning year-end trading liquidity.",
-    "added": "01:31"
-   },
-   {
-    "group": "world",
-    "sub": "Defence",
-    "n_sources": 1,
-    "title": "Troops’ pay raises outlined as Congress debates budget | Headlines",
-    "url": "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines",
-    "source": "Defense News",
-    "also": [],
-    "age": "45m",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "Lawmakers are poised to finalize the amount of pay increases for service members as the Department of War suffers a setback on an official name change — those and other stories in this week’s headlines.",
-    "added": "01:31"
    }
   ]
  },
- "updated": "04:54 IST"
+ "updated": "05:31 IST"
 }

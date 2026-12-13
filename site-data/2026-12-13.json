@@ -1580,6 +1580,28 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. One story, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5"
+   ],
+   [
+    "head",
+    "Iran says five tankers hit naval mines in Strait of Hormuz.",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -1685,47 +1707,47 @@
     null
    ],
    [
-    216.0,
+    215.95,
     "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main"
    ],
    [
-    223.15,
+    223.1,
     "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories"
    ],
    [
-    236.23,
+    236.18,
     "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories"
    ],
    [
-    248.54,
+    248.5,
     null
    ],
    [
-    250.42,
+    250.37,
     "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy"
    ],
    [
-    255.1,
+    255.05,
     "https://news.google.com/rss/articles/CBMimgJBVV95cUxPNEhNbXRURVl6cTNVMkdRZVlWd3Rsb3NmUmVhQjM5RFFkXzFJdVdVYTVFLUx5SFA4cmZpTVBzV2ptYU9wNmJIaXFTblBRZEVKbi1qQTBBX1ExMmpYcjJMd3g3SDZSM0ZVdEMwYVpuV0d0LWdKZ29UTWdZYi1WbGs2VThDVzlkcGI2V3pJLVBtMUR4WHZTZkU1Zi1nRmp6R0ZxMGVlQmlsN0k5SFZLbVZORTU4a1RGTnl5bHd5My02Y015UG51bFJaVVRydjk5NDl1dnBsZGZfS21zYzJ0b09wcUFZVlFuWjhacUNmekhlYUFGME9KTF96aTJVbFFybjBNS3dhVUZuaGs5SXpSNkNzQTl0OHdwTk5JWXfSAZ8CQVVfeXFMTUZmNU0zZlVRdDRLZFVxRjVNYjdYaVB1TEw0T1JEbEY3R2EwWUNRQnFFM1dOSy1Gc1NHY0JtZlV5dFZLZ2FOdEVBRnZRSV80LWdIMFBMWll1Nk1YUS1UXzAyOFRTNFMzSi1RRmhWNlB4YWs3ODdINHhETTZuTVZyN1ZJem5CV25PV0ljSGFacjcwSHVGSzhqRzdTbHRlalpiakJvUlJQSFFYbEZxVDlwdDkxSjJlM3hQUFI4SHlfWUpFenVsUzZEenQwSnFDbEo5SjVzdjR5QUNNd3lrLXpyOGRQZUtia1d4ekFGR1JoN2tmNUZQV3Q5T0lyNzlpTzF1WmhSeHE3WGo0eGhaRHZZR2xyNFl0eVlZc2lXWGR1aVE?oc=5"
    ],
    [
-    263.21,
+    263.16,
     "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby"
    ],
    [
-    269.02,
+    268.97,
     null
    ],
    [
-    270.96,
+    270.91,
     "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss"
    ],
    [
-    282.02,
+    281.98,
     "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss"
    ],
    [
-    287.35,
+    287.3,
     null
    ]
   ]
@@ -1942,6 +1964,49 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-13-since.mp3",
+   "seconds": 15,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "b39c40e0f8a0",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.61,
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5"
+    ],
+    [
+     10.32,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 2,
+    "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+    "source": "Reuters",
+    "also": [
+     "CNBC"
+    ],
+    "age": "20m",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "",
+    "added": "21:31"
+   }
+  ]
+ },
+ "updated": "21:31 IST"
 }

@@ -2649,6 +2649,118 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with exploits and zero-days.",
+    "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+   ],
+   [
+    "head",
+    "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets.",
+    "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+   ],
+   [
+    "body",
+    "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+    "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+   ],
+   [
+    "head",
+    "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain.",
+    "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+   ],
+   [
+    "body",
+    "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+    "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
+   ],
+   [
+    "head",
+    "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation.",
+    "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
+   ],
+   [
+    "body",
+    "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+    "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Dow Drifts Into Red Amid Inflation Fears.",
+    "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Plus, Oracle’s surge fails to lift tech stocks.",
+    "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html"
+   ],
+   [
+    "head",
+    "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble.",
+    "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html"
+   ],
+   [
+    "body",
+    "Five years ago, BP was the most ambitious Big Oil major in energy transition plans.",
+    "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html"
+   ],
+   [
+    "head",
+    "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm.",
+    "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2938,7 +3050,7 @@
   },
   "tech": {
    "file": "audio/2026-12-16-tech.mp3",
-   "seconds": 84,
+   "seconds": 85,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "681f3bd65d14",
    "marks": [
@@ -2947,27 +3059,27 @@
      null
     ],
     [
-     4.13,
+     4.58,
      "https://www.livemint.com/technology/google-launches-new-gemini-agent-to-manage-emails-plan-trips-and-handle-daily-tasks-how-the-new-ai-assistant-works-11797336555004.html"
     ],
     [
-     23.71,
+     24.17,
      "https://www.livemint.com/technology/apple-watch-s-planned-listening-features-paused-what-are-siri-recap-and-live-rewind-and-why-are-they-delayed-11797350589414.html"
     ],
     [
-     41.16,
+     41.62,
      "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge"
     ],
     [
-     51.72,
+     52.18,
      "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcjltMV93aklyQ0RBWVdIbzUwOGV4bVdkRVJReEhlcEU4MFpfYkd4VmUyTEFlZzNWMWxQNmtGb3ZTbG5UaVRaOEpwNnBPbXNhVDJJTDl0YkJ1eXdUcEJFVS1EXzNrSzl0YjlUbzRuUkIwaVgxUlRuX3pIY1N3OEtyMVdYU1ZINlR3UmJ6NEE3XzI2NXJtQVJXUFhaZTNjR0NDTEdVZmRGYmc2X3d6eW4xdlMtMURQZWZ3T3FSZmRjalNKaHdUTGtaSHNaUW1jMUZGX1dXUS1fbm00VkVjbTg2eWdYcm5ialRIOXdWTGRqZkVHYmVubVhsT21ES2w2Z9IBgwJBVV95cUxNbDdjZTRnXzRGZ3NrRS1pSV9MQmV6MzhVSlpqNlZjXzU1VWhXZDh6WWVRdVBucVRMX0VJM2FSeHhpWlFISXZoeVMwUmd3d2dfTWtLQjUzSXhodkhfSGNaZ0xMMmV5TzZrUE9PNGpieHl4NmIwV2N2em9mOUdLZHV2NVNtVEZOUDNjaXhvaXBmUDVZQUZzWW16bXAwczFpT1FIYi1OLTdiTXRIWkNuSVNfc19laXI3LXNfQUg0Z0pQOXFkbUtZUlNxdy04ZG5SQ0N6ZUlKUzZGT0k2Rm1FcGZoSkVtaGgzcjg4TTB3ZnE2Uksxa0psY2FnUDUxbWluM0ZKdmhB?oc=5"
     ],
     [
-     71.71,
+     72.17,
      "https://semiengineering.com/what-comes-after-axi-bridges"
     ],
     [
-     80.16,
+     80.62,
      null
     ]
    ]
@@ -3107,6 +3219,152 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-16-since.mp3",
+   "seconds": 95,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "087d094ac8a9",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+    ],
+    [
+     23.42,
+     "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+    ],
+    [
+     42.29,
+     "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
+    ],
+    [
+     61.42,
+     "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
+    ],
+    [
+     69.86,
+     "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html"
+    ],
+    [
+     82.01,
+     "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html"
+    ],
+    [
+     90.6,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+    "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+    "source": "The Register Security",
+    "also": [],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+    "added": "05:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 3,
+    "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+    "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+    "source": "Dark Reading",
+    "also": [
+     "SecurityWeek",
+     "Microsoft Security Blog"
+    ],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Supply chain",
+     "Threat actor"
+    ],
+    "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+    "added": "05:31"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+    "source": "TechCrunch AI",
+    "also": [],
+    "age": "26m",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+    "added": "05:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Dow Drifts Into Red Amid Inflation Fears",
+    "url": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Plus, Oracle’s surge fails to lift tech stocks.",
+    "added": "05:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
+    "url": "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "1m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Five years ago, BP was the most ambitious Big Oil major in energy transition plans. As these failed to generate the returns promised, BP began to pivot back to its traditional business of producing, refining, and selling oil and gas. Now…",
+    "added": "05:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
+    "url": "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "45m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The drama surrounding Nvidia Corp. sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of Chief Executive Officer Jensen Huang.",
+    "added": "05:31"
+   }
+  ]
+ },
+ "updated": "05:31 IST"
 }

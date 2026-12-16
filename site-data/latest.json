@@ -2658,12 +2658,107 @@
    ],
    [
     "label",
-    "Starting with exploits and zero-days.",
-    "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure"
+    "Starting with threats.",
+    "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability"
    ],
    [
     "label",
     "Number one.",
+    "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability"
+   ],
+   [
+    "head",
+    "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017).",
+    "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability"
+   ],
+   [
+    "body",
+    "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned.",
+    "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+   ],
+   [
+    "head",
+    "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images.",
+    "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities"
+   ],
+   [
+    "head",
+    "Rapido Expands Its Food Delivery App Ownly To 8 New Cities.",
+    "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities"
+   ],
+   [
+    "body",
+    "Ride-hailing unicorn Rapido has expanded its commission-free food delivery service, Ownly, to seven new cities beyond Bengaluru.",
+    "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+   ],
+   [
+    "head",
+    "Advancing frontier cyber defense with Gemini Titanium.",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/will-nifty-hit-29-500-level-in-2027-jefferies-sees-indian-stocks-outperforming-emerging-markets-know-full-details-11797428815381.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.livemint.com/market/stock-market-news/will-nifty-hit-29-500-level-in-2027-jefferies-sees-indian-stocks-outperforming-emerging-markets-know-full-details-11797428815381.html"
+   ],
+   [
+    "head",
+    "Will Nifty hit 29,500 level in 2027? Jefferies sees Indian stocks outperforming emerging markets - Know full details.",
+    "https://www.livemint.com/market/stock-market-news/will-nifty-hit-29-500-level-in-2027-jefferies-sees-indian-stocks-outperforming-emerging-markets-know-full-details-11797428815381.html"
+   ],
+   [
+    "body",
+    "Jefferies' optimistic outlook comes amid renewed foreign investor interest in Indian equities, following a period of relative underperformance.",
+    "https://www.livemint.com/market/stock-market-news/will-nifty-hit-29-500-level-in-2027-jefferies-sees-indian-stocks-outperforming-emerging-markets-know-full-details-11797428815381.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html"
+   ],
+   [
+    "head",
+    "Data Patterns, Godrej Prop shares: Top 2 stocks to buy in near term; check target price, stop loss by Nagaraj Shetti.",
+    "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html"
+   ],
+   [
+    "body",
+    "Indian equities fell for a third straight session on concerns about tighter US monetary policy, with the Sensex down 1.09% and Nifty 0.90%.",
+    "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure"
    ],
    [
@@ -2678,7 +2773,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack"
    ],
    [
@@ -2698,7 +2793,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+VPN+Web+Server+Remote+Code+Execution+Vulnerability%26vs_k%3D1"
    ],
    [
@@ -2713,7 +2808,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms"
    ],
    [
@@ -2733,7 +2828,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVzIwQWMxb1o5d2ZaVHlwcmh0czZYOHdoUG8yVXRETG0wMVB3UHA0dGl1Y0N4RFpiWkVpUWluXzZUXzVlWXZRMDZ6TGRxbFJjSTY5U2Z2LUxsSTRhWFZ2ZERkUEMzSElITloxOTZkQXFNSVp3TkQwSWhNUWVVOE03YUhESkN6X0JLZzd6azBLeGNWR2Myb2tqemNqT2I3aDA2dzBCYURsLXVxUi1RVjBWYjhTbGVWQ2g0S3FEa2xtcGRjOEJhRlRBT1lhZXZxeDhUOUJwSkZMUTJGZGhqZmZYYnRIY3lNZUxjckhBUGt3NTg5d9IB9wFBVV95cUxQSVBJMFZJMmFMZlFhSDg4MC1IUHIxb29MRGNJbHhtZGY5bl94Y3RBMllScFVsZUxZSENBYXFXREVHZjFILXc1OExZYld5Ny11V1VvdG1DYWdvdnB0akQycEVhQ2lwbVhOQjBaQ1ZYaHh5bTRuSW0xRmxaUks0TWw3bHJkV25WWllwRHgtdHVubW1Zb0EwTko4d0ZKU2t1LXlHVTdZeGFjdFBOZkhIanJRNWFvYkcyRUVfSzFsWmFwODBfbW51X2RDRlhzVDYwX3NWQkdaaUhvakNETU9WeDhQM3hGN3EyQXhNT3V5bUpjNjlsM2xKMlFz?oc=5"
    ],
    [
@@ -2748,7 +2843,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.livemint.com/market/stock-market-news/honasa-consumer-block-deal-peak-xv-sequoia-among-investors-likely-to-sell-10-stake-report-11797434390378.html"
    ],
    [
@@ -2763,7 +2858,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day"
    ],
    [
@@ -2783,7 +2878,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
    ],
    [
@@ -2798,7 +2893,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece"
    ],
    [
@@ -2808,7 +2903,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption"
    ],
    [
@@ -2823,7 +2918,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
    ],
    [
@@ -2838,7 +2933,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
    ],
    [
@@ -2858,7 +2953,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
    ],
    [
@@ -2873,7 +2968,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
    ],
    [
@@ -2885,96 +2980,6 @@
     "body",
     "TMPST-007. Indian payment histories held — UPI addresses and unmasked contacts.",
     "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
-   ],
-   [
-    "head",
-    "Insurance giant MetLife discloses breach of groups benefits portals.",
-    "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps"
-   ],
-   [
-    "head",
-    "NPCI integrates MyUPI with 12 payment apps; Google Pay, Amazon Pay and CRED absent.",
-    "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps"
-   ],
-   [
-    "body",
-    "Users can access MyUPI through the web, but features such as the UPI Safety Switch and Transaction Replay require a supported payment app.",
-    "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns"
-   ],
-   [
-    "head",
-    "Meta’s Muse AI agent launched in India: Why does it raise competition concerns on WhatsApp?",
-    "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns"
-   ],
-   [
-    "body",
-    "Meta's Muse launch has renewed questions about whether WhatsApp is favouring its own AI agent by restricting competing services on its platform.",
-    "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
-   ],
-   [
-    "head",
-    "Dynolt raises $5M in pre-Series A led by Transition VC.",
-    "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
-   ],
-   [
-    "label",
-    "Now, exploits and zero-days.",
-    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
-   ],
-   [
-    "head",
-    "AI Attack Tools are Making Margin Calls on Tech Debt.",
-    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
-   ],
-   [
-    "head",
-    "How Indian enterprises can build secure, scalable infrastructure for AI and digital growth.",
-    "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
-   ],
-   [
-    "body",
-    "Indian enterprises are ramping up technology investment, with spending expected to hit 16.9 trillion by 2027, Gartner reports.",
-    "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
    ],
    [
     "close",
@@ -3442,9 +3447,9 @@
   },
   "since": {
    "file": "audio/2026-12-16-since.mp3",
-   "seconds": 284,
+   "seconds": 309,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "bf491d88c8b6",
+   "hash": "f1fa408fdfc6",
    "marks": [
     [
      0.0,
@@ -3452,86 +3457,86 @@
     ],
     [
      4.85,
+     "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability"
+    ],
+    [
+     32.74,
+     "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+    ],
+    [
+     40.15,
+     "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities"
+    ],
+    [
+     56.66,
+     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+    ],
+    [
+     62.09,
+     "https://www.livemint.com/market/stock-market-news/will-nifty-hit-29-500-level-in-2027-jefferies-sees-indian-stocks-outperforming-emerging-markets-know-full-details-11797428815381.html"
+    ],
+    [
+     82.75,
+     "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html"
+    ],
+    [
+     103.08,
      "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure"
     ],
     [
-     21.38,
+     119.62,
      "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack"
     ],
     [
-     38.52,
+     136.75,
      "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+VPN+Web+Server+Remote+Code+Execution+Vulnerability%26vs_k%3D1"
     ],
     [
-     50.95,
+     149.18,
      "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms"
     ],
     [
-     67.08,
+     165.31,
      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVzIwQWMxb1o5d2ZaVHlwcmh0czZYOHdoUG8yVXRETG0wMVB3UHA0dGl1Y0N4RFpiWkVpUWluXzZUXzVlWXZRMDZ6TGRxbFJjSTY5U2Z2LUxsSTRhWFZ2ZERkUEMzSElITloxOTZkQXFNSVp3TkQwSWhNUWVVOE03YUhESkN6X0JLZzd6azBLeGNWR2Myb2tqemNqT2I3aDA2dzBCYURsLXVxUi1RVjBWYjhTbGVWQ2g0S3FEa2xtcGRjOEJhRlRBT1lhZXZxeDhUOUJwSkZMUTJGZGhqZmZYYnRIY3lNZUxjckhBUGt3NTg5d9IB9wFBVV95cUxQSVBJMFZJMmFMZlFhSDg4MC1IUHIxb29MRGNJbHhtZGY5bl94Y3RBMllScFVsZUxZSENBYXFXREVHZjFILXc1OExZYld5Ny11V1VvdG1DYWdvdnB0akQycEVhQ2lwbVhOQjBaQ1ZYaHh5bTRuSW0xRmxaUks0TWw3bHJkV25WWllwRHgtdHVubW1Zb0EwTko4d0ZKU2t1LXlHVTdZeGFjdFBOZkhIanJRNWFvYkcyRUVfSzFsWmFwODBfbW51X2RDRlhzVDYwX3NWQkdaaUhvakNETU9WeDhQM3hGN3EyQXhNT3V5bUpjNjlsM2xKMlFz?oc=5"
     ],
     [
-     77.74,
+     175.94,
      "https://www.livemint.com/market/stock-market-news/honasa-consumer-block-deal-peak-xv-sequoia-among-investors-likely-to-sell-10-stake-report-11797434390378.html"
     ],
     [
-     88.46,
+     186.67,
      "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day"
     ],
     [
-     103.82,
+     202.03,
      "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
     ],
     [
-     123.43,
+     221.64,
      "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece"
     ],
     [
-     131.4,
+     229.61,
      "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption"
     ],
     [
-     147.65,
+     245.86,
      "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
     ],
     [
-     165.5,
+     263.71,
      "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
     ],
     [
-     178.39,
+     276.6,
      "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
     ],
     [
-     188.42,
+     286.63,
      "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
     ],
     [
-     205.68,
-     "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
-    ],
-    [
-     213.24,
-     "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps"
-    ],
-    [
-     229.92,
-     "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns"
-    ],
-    [
-     245.09,
-     "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
-    ],
-    [
-     253.85,
-     "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
-    ],
-    [
-     261.62,
-     "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
-    ],
-    [
-     278.81,
+     303.89,
      null
     ]
    ]
@@ -3539,6 +3544,109 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+    "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability",
+    "source": "Help Net Security",
+    "also": [
+     "SecurityWeek"
+    ],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML…",
+    "added": "21:48"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "4h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as…",
+    "added": "21:48"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 2,
+    "title": "Rapido Expands Its Food Delivery App Ownly To 8 New Cities",
+    "url": "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities",
+    "source": "Inc42",
+    "also": [
+     "ET Startups"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Ride-hailing unicorn Rapido has expanded its commission-free food delivery service, Ownly, to seven new cities beyond Bengaluru. Rapido’s Ownly is…",
+    "added": "21:48"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "source": "Google DeepMind",
+    "also": [],
+    "age": "18m",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "",
+    "added": "21:48"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Will Nifty hit 29,500 level in 2027? Jefferies sees Indian stocks outperforming emerging markets - Know full details",
+    "url": "https://www.livemint.com/market/stock-market-news/will-nifty-hit-29-500-level-in-2027-jefferies-sees-indian-stocks-outperforming-emerging-markets-know-full-details-11797428815381.html",
+    "source": "Mint Markets",
+    "also": [
+     "Reuters"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Jefferies' optimistic outlook comes amid renewed foreign investor interest in Indian equities, following a period of relative underperformance.",
+    "added": "21:48"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Data Patterns, Godrej Prop shares: Top 2 stocks to buy in near term; check target price, stop loss by Nagaraj Shetti",
+    "url": "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Indian equities fell for a third straight session on concerns about tighter US monetary policy, with the Sensex down 1.09% and Nifty 0.90%. Analysts see Nifty 50 support near 25,500 and resistance around 26,050–26,100, while recommending…",
+    "added": "21:48"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3777,106 +3885,8 @@
     ],
     "summary": "TMPST-007. Indian payment histories held — UPI addresses and unmasked contacts. Two RazorPay tenants: payer emails, raw phone/contact values (zero masked at rest), 97,722 unique UPI VPAs, amounts, statuses, refunds, failure reasons, and…",
     "added": "13:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals",
-    "source": "BleepingComputer",
-    "also": [],
-    "age": "42m",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals.",
-    "added": "13:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "NPCI integrates MyUPI with 12 payment apps; Google Pay, Amazon Pay and CRED absent",
-    "url": "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps",
-    "source": "MediaNama",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "Users can access MyUPI through the web, but features such as the UPI Safety Switch and Transaction Replay require a supported payment app.",
-    "added": "13:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 3,
-    "title": "Meta’s Muse AI agent launched in India: Why does it raise competition concerns on WhatsApp?",
-    "url": "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns",
-    "source": "MediaNama",
-    "also": [
-     "Inc42",
-     "The Hindu Tech"
-    ],
-    "age": "3m",
-    "tier": 0,
-    "chips": [],
-    "summary": "Meta's Muse launch has renewed questions about whether WhatsApp is favouring its own AI agent by restricting competing services on its platform.",
-    "added": "13:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 1,
-    "title": "Dynolt raises $5M in pre-Series A led by Transition VC",
-    "url": "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc",
-    "source": "YourStory",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "India",
-     "Funding"
-    ],
-    "summary": "The Bengaluru-based company will use the funds to strengthen R&D, expand its existing facility and set up a new manufacturing unit with an annual capacity of over one million units. It has also received a Rs 2 crore MeitY grant for…",
-    "added": "13:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Exploits & zero-days",
-    "n_sources": 1,
-    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-    "source": "Krebs on Security",
-    "also": [],
-    "age": "1h",
-    "tier": 1,
-    "chips": [
-     "Exploited"
-    ],
-    "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms…",
-    "added": "09:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "How Indian enterprises can build secure, scalable infrastructure for AI and digital growth",
-    "url": "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126",
-    "source": "ETCISO",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "Indian enterprises are ramping up technology investment, with spending expected to hit ₹16.9 trillion by 2027, Gartner reports. To limit technical debt, organizations should evaluate current systems and workloads before selecting cloud…",
-    "added": "09:31"
    }
   ]
  },
- "updated": "21:31 IST"
+ "updated": "21:48 IST"
 }

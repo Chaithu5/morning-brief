@@ -2653,12 +2653,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 18 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
+    "Starting with exploits and zero-days.",
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
+   ],
+   [
+    "label",
     "Number one.",
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
+   ],
+   [
+    "head",
+    "AI Attack Tools are Making Margin Calls on Tech Debt.",
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
+   ],
+   [
+    "head",
+    "How Indian enterprises can build secure, scalable infrastructure for AI and digital growth.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
+   ],
+   [
+    "body",
+    "Indian enterprises are ramping up technology investment, with spending expected to hit 16.9 trillion by 2027, Gartner reports.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
+   ],
+   [
+    "label",
+    "Now, ipos.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-ipo-opens-today-should-you-apply-or-skip-check-price-band-objectives-and-brokerage-views/articleshow/136775776.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-ipo-opens-today-should-you-apply-or-skip-check-price-band-objectives-and-brokerage-views/articleshow/136775776.cms"
+   ],
+   [
+    "head",
+    "Sillverton Industries IPO opens today; Should you apply or skip? Check price band, objectives and brokerage views.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-ipo-opens-today-should-you-apply-or-skip-check-price-band-objectives-and-brokerage-views/articleshow/136775776.cms"
+   ],
+   [
+    "body",
+    "Sillverton Industries’ IPO opens September 16, seeking 425 crore rupees through fresh shares and an offer for sale.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-ipo-opens-today-should-you-apply-or-skip-check-price-band-objectives-and-brokerage-views/articleshow/136775776.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Asian Stocks Fall on AI Jitters, Inflation Worries.",
+    "https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Investors are concerned over the prospect of further Federal Reserve tightening that would increase borrowing costs for the AI build-out.",
+    "https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/ai-powered-hacks-hit-nasa-and-nearly-80-government-agencies-via-microsoft-iis-flaw/136744873"
+   ],
+   [
+    "head",
+    "AI-powered hacks hit NASA and nearly 80 government agencies via Microsoft IIS flaw.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/ai-powered-hacks-hit-nasa-and-nearly-80-government-agencies-via-microsoft-iis-flaw/136744873"
+   ],
+   [
+    "body",
+    "AI-assisted hackers exploited a vulnerability in Microsoft IIS to breach NASA and dozens of government agencies.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/ai-powered-hacks-hit-nasa-and-nearly-80-government-agencies-via-microsoft-iis-flaw/136744873"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings.",
+    "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "The state inquiry focuses on what the company knew about the CEO’s relationship with a former Megaspeed executive and dealings with her company.",
+    "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main"
    ],
    [
@@ -2673,7 +2768,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main"
    ],
    [
@@ -2688,12 +2783,12 @@
    ],
    [
     "label",
-    "Starting with markets.",
+    "Now, markets.",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html"
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html"
    ],
    [
@@ -2702,13 +2797,8 @@
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html"
    ],
    [
-    "body",
-    "Stock market prediction for Wednesday, 16 December, 2026: The Indian stock market is likely to open on a negative note with GIFT Nifty pointing towards a gap-down start on Wednesday.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html"
-   ],
-   [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
    ],
    [
@@ -2718,7 +2808,7 @@
    ],
    [
     "body",
-    "Asian shares fell as US inflation revived Fed hike expectations, rattling tech investors. South Korean and Japanese stocks led losses, while chipmakers tracked overnight declines in US tech shares.",
+    "Asian shares fell as US inflation revived Fed hike expectations, rattling tech investors.",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
    ],
    [
@@ -2728,7 +2818,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future"
    ],
    [
@@ -2743,7 +2833,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
    ],
    [
@@ -2753,12 +2843,12 @@
    ],
    [
     "body",
-    "Life on Mars is not guaranteed, but we can keep searching. Odyssey's 25 years of data could include evidence of hotspots with potentially habitable conditions.",
+    "Life on Mars is not guaranteed, but we can keep searching.",
     "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
    ],
    [
@@ -2773,7 +2863,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
    ],
    [
@@ -2793,7 +2883,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
    ],
    [
@@ -2813,7 +2903,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
    ],
    [
@@ -2822,13 +2912,8 @@
     "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
    ],
    [
-    "body",
-    "Gold steadied, as traders weighed a retreat in oil prices against the prospect of further interest-rate hikes by the Federal Reserve after data showed inflation remained stubbornly high.",
-    "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
-   ],
-   [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main"
    ],
    [
@@ -2843,7 +2928,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors"
    ],
    [
@@ -2858,7 +2943,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
    ],
    [
@@ -2878,7 +2963,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
    ],
    [
@@ -2890,66 +2975,6 @@
     "body",
     "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
     "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
-   ],
-   [
-    "head",
-    "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation.",
-    "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
-   ],
-   [
-    "body",
-    "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-    "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
-   ],
-   [
-    "head",
-    "Dow Drifts Into Red Amid Inflation Fears.",
-    "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
-   ],
-   [
-    "body",
-    "Plus, Oracle’s surge fails to lift tech stocks.",
-    "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html"
-   ],
-   [
-    "head",
-    "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble.",
-    "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html"
-   ],
-   [
-    "body",
-    "Five years ago, BP was the most ambitious Big Oil major in energy transition plans.",
-    "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html"
-   ],
-   [
-    "head",
-    "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm.",
-    "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html"
    ],
    [
     "close",
@@ -3417,88 +3442,96 @@
   },
   "since": {
    "file": "audio/2026-12-16-since.mp3",
-   "seconds": 295,
+   "seconds": 300,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "0c79b93805a8",
+   "hash": "00cda9035198",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.75,
+     4.85,
+     "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
+    ],
+    [
+     12.62,
+     "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
+    ],
+    [
+     29.81,
+     "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-ipo-opens-today-should-you-apply-or-skip-check-price-band-objectives-and-brokerage-views/articleshow/136775776.cms"
+    ],
+    [
+     50.66,
+     "https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main"
+    ],
+    [
+     63.22,
+     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/ai-powered-hacks-hit-nasa-and-nearly-80-government-agencies-via-microsoft-iis-flaw/136744873"
+    ],
+    [
+     78.12,
+     "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main"
+    ],
+    [
+     92.71,
      "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main"
     ],
     [
-     18.82,
+     106.78,
      "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main"
     ],
     [
-     33.34,
+     121.3,
      "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html"
     ],
     [
-     58.25,
+     134.9,
      "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
     ],
     [
-     78.77,
+     148.51,
      "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future"
     ],
     [
-     97.01,
+     166.75,
      "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
     ],
     [
-     114.53,
+     178.01,
      "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
     ],
     [
-     130.82,
+     194.3,
      "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
     ],
     [
-     146.16,
+     209.64,
      "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
     ],
     [
-     164.26,
+     227.74,
      "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
     ],
     [
-     182.5,
+     235.7,
      "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main"
     ],
     [
-     197.64,
+     250.85,
      "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors"
     ],
     [
-     204.53,
+     257.74,
      "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
     ],
     [
-     222.98,
+     276.19,
      "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
     ],
     [
-     241.85,
-     "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
-    ],
-    [
-     260.98,
-     "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
-    ],
-    [
-     269.42,
-     "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html"
-    ],
-    [
-     281.57,
-     "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html"
-    ],
-    [
-     290.16,
+     295.06,
      null
     ]
    ]
@@ -3506,6 +3539,109 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+    "source": "Krebs on Security",
+    "also": [],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms…",
+    "added": "09:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "How Indian enterprises can build secure, scalable infrastructure for AI and digital growth",
+    "url": "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126",
+    "source": "ETCISO",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "Indian enterprises are ramping up technology investment, with spending expected to hit ₹16.9 trillion by 2027, Gartner reports. To limit technical debt, organizations should evaluate current systems and workloads before selecting cloud…",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "IPOs",
+    "n_sources": 2,
+    "title": "Sillverton Industries IPO opens today; Should you apply or skip? Check price band, objectives and brokerage views",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-ipo-opens-today-should-you-apply-or-skip-check-price-band-objectives-and-brokerage-views/articleshow/136775776.cms",
+    "source": "ET IPOs",
+    "also": [
+     "IPO watch"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Sillverton Industries’ IPO opens September 16, seeking Rs 425 crore through fresh shares and an offer for sale. The issue offers 3.55 crore new shares and 2.35 crore existing shares at Rs 68–72. Funds will support power and biogas plants…",
+    "added": "09:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Asian Stocks Fall on AI Jitters, Inflation Worries",
+    "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [
+     "Business Standard Markets"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Investors are concerned over the prospect of further Federal Reserve tightening that would increase borrowing costs for the AI build-out.",
+    "added": "09:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "AI-powered hacks hit NASA and nearly 80 government agencies via Microsoft IIS flaw",
+    "url": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/ai-powered-hacks-hit-nasa-and-nearly-80-government-agencies-via-microsoft-iis-flaw/136744873",
+    "source": "ETCISO",
+    "also": [
+     "NASA & Artemis watch"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "AI-assisted hackers exploited a vulnerability in Microsoft IIS to breach NASA and dozens of government agencies. Reuters reviewed records naming about 80 federal, state, and local victims, while companies reported over 300 targets. Logs…",
+    "added": "09:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+    "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "8m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The state inquiry focuses on what the company knew about the CEO’s relationship with a former Megaspeed executive and dealings with her company.",
+    "added": "09:31"
+   },
    {
     "group": "economy",
     "sub": "",
@@ -3741,73 +3877,8 @@
     ],
     "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
     "added": "05:31"
-   },
-   {
-    "group": "ai",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
-    "source": "TechCrunch AI",
-    "also": [],
-    "age": "26m",
-    "tier": 3,
-    "chips": [
-     "Frontier AI"
-    ],
-    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-    "added": "05:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Dow Drifts Into Red Amid Inflation Fears",
-    "url": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main",
-    "source": "WSJ Markets",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Plus, Oracle’s surge fails to lift tech stocks.",
-    "added": "05:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
-    "url": "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html",
-    "source": "OilPrice.com",
-    "also": [],
-    "age": "1m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Five years ago, BP was the most ambitious Big Oil major in energy transition plans. As these failed to generate the returns promised, BP began to pivot back to its traditional business of producing, refining, and selling oil and gas. Now…",
-    "added": "05:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
-    "url": "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "45m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "The drama surrounding Nvidia Corp. sent the stock tumbling 50% from its all-time high on Tuesday, as its historically volatile run continues amid intense public scrutiny of Chief Executive Officer Jensen Huang.",
-    "added": "05:31"
    }
   ]
  },
- "updated": "07:47 IST"
+ "updated": "09:31 IST"
 }

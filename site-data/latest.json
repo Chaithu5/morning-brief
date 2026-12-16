@@ -2659,11 +2659,106 @@
    [
     "label",
     "Starting with exploits and zero-days.",
-    "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day"
    ],
    [
     "label",
     "Number one.",
+    "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day"
+   ],
+   [
+    "head",
+    "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day.",
+    "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day"
+   ],
+   [
+    "body",
+    "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands.",
+    "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
+   ],
+   [
+    "head",
+    "CISA: Ransomware gangs now exploiting VMware auth bypass flaw.",
+    "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
+   ],
+   [
+    "body",
+    "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
+    "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece"
+   ],
+   [
+    "head",
+    "Supreme Court seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired.",
+    "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption"
+   ],
+   [
+    "head",
+    "UIDAI directs Aadhaar authentication agencies to adopt post-quantum encryption by January 2027.",
+    "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption"
+   ],
+   [
+    "body",
+    "UIDAI has mandated post-quantum cryptography for Aadhaar authentication links by January 15, 2027.",
+    "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist.",
+    "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.",
+    "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "head",
+    "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach.",
+    "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "body",
+    "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+    "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
    ],
    [
@@ -2678,7 +2773,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
    ],
    [
@@ -2698,7 +2793,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
    ],
    [
@@ -2708,7 +2803,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps"
    ],
    [
@@ -2723,7 +2818,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns"
    ],
    [
@@ -2743,7 +2838,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
    ],
    [
@@ -2758,7 +2853,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
    ],
    [
@@ -2768,7 +2863,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
    ],
    [
@@ -2788,7 +2883,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-ipo-opens-today-should-you-apply-or-skip-check-price-band-objectives-and-brokerage-views/articleshow/136775776.cms"
    ],
    [
@@ -2803,7 +2898,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main"
    ],
    [
@@ -2818,7 +2913,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/ai-powered-hacks-hit-nasa-and-nearly-80-government-agencies-via-microsoft-iis-flaw/136744873"
    ],
    [
@@ -2833,7 +2928,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main"
    ],
    [
@@ -2848,7 +2943,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main"
    ],
    [
@@ -2863,7 +2958,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main"
    ],
    [
@@ -2875,101 +2970,6 @@
     "body",
     "The Nikkei Stock Average fell 2.4% to 56814.47, tracking Wall Street’s losses overnight.",
     "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html"
-   ],
-   [
-    "head",
-    "Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
-   ],
-   [
-    "head",
-    "Global Market Today: Asian stocks decline on Fed, AI trade concerns.",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
-   ],
-   [
-    "body",
-    "Asian shares fell as US inflation revived Fed hike expectations, rattling tech investors.",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
-   ],
-   [
-    "label",
-    "Now, defence.",
-    "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future"
-   ],
-   [
-    "head",
-    "Estonian defense plan delays ballistic missile push, outlines CV90 future.",
-    "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future"
-   ],
-   [
-    "body",
-    "Estonia Defense Minister Martin Herem warned today that “Russia’s objectives have not changed, and the threat they pose to Estonia’s security is existential.”",
-    "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
-   ],
-   [
-    "head",
-    "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life.",
-    "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
-   ],
-   [
-    "body",
-    "Life on Mars is not guaranteed, but we can keep searching.",
-    "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
-   ],
-   [
-    "head",
-    "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force.",
-    "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
-   ],
-   [
-    "body",
-    "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation.",
-    "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
-   ],
-   [
-    "head",
-    "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang.",
-    "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
-   ],
-   [
-    "body",
-    "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-    "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
    ],
    [
     "close",
@@ -3437,9 +3437,9 @@
   },
   "since": {
    "file": "audio/2026-12-16-since.mp3",
-   "seconds": 290,
+   "seconds": 292,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "f93903ef0589",
+   "hash": "98bd7e571000",
    "marks": [
     [
      0.0,
@@ -3447,86 +3447,86 @@
     ],
     [
      4.85,
+     "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day"
+    ],
+    [
+     20.21,
+     "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
+    ],
+    [
+     39.82,
+     "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece"
+    ],
+    [
+     47.78,
+     "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption"
+    ],
+    [
+     64.03,
+     "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
+    ],
+    [
+     81.89,
+     "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     94.78,
      "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
     ],
     [
-     14.88,
+     104.81,
      "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
     ],
     [
-     32.14,
+     122.06,
      "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
     ],
     [
-     39.7,
+     129.62,
      "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps"
     ],
     [
-     56.38,
+     146.3,
      "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns"
     ],
     [
-     71.54,
+     161.47,
      "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
     ],
     [
-     80.3,
+     170.23,
      "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
     ],
     [
-     88.08,
+     178.01,
      "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
     ],
     [
-     105.26,
+     195.19,
      "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-ipo-opens-today-should-you-apply-or-skip-check-price-band-objectives-and-brokerage-views/articleshow/136775776.cms"
     ],
     [
-     126.12,
+     216.05,
      "https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main"
     ],
     [
-     138.67,
+     228.6,
      "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/ai-powered-hacks-hit-nasa-and-nearly-80-government-agencies-via-microsoft-iis-flaw/136744873"
     ],
     [
-     153.58,
+     243.5,
      "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main"
     ],
     [
-     168.17,
+     258.1,
      "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main"
     ],
     [
-     182.23,
+     272.16,
      "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main"
     ],
     [
-     196.85,
-     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html"
-    ],
-    [
-     210.46,
-     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
-    ],
-    [
-     224.06,
-     "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future"
-    ],
-    [
-     242.3,
-     "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
-    ],
-    [
-     253.56,
-     "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
-    ],
-    [
-     269.86,
-     "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
-    ],
-    [
-     285.19,
+     286.78,
      null
     ]
    ]
@@ -3534,6 +3534,110 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+    "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day",
+    "source": "SecurityWeek",
+    "also": [],
+    "age": "2h",
+    "tier": 1,
+    "chips": [
+     "Exploited",
+     "Critical"
+    ],
+    "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands.",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 2,
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks",
+    "source": "BleepingComputer",
+    "also": [
+     "Ransomware watch"
+    ],
+    "age": "3h",
+    "tier": 1,
+    "chips": [
+     "Critical",
+     "Ransomware"
+    ],
+    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
+    "added": "17:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Supreme Court seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired",
+    "url": "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "31m",
+    "tier": 3,
+    "chips": [
+     "India",
+     "National"
+    ],
+    "summary": "The Supreme Court also expressed concern over visually impaired persons being required to physically visit banks or LPG agencies for completing KYC formalities when others could access such services digitally",
+    "added": "17:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "UIDAI directs Aadhaar authentication agencies to adopt post-quantum encryption by January 2027",
+    "url": "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption",
+    "source": "MediaNama",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "UIDAI has mandated post-quantum cryptography for Aadhaar authentication links by January 15, 2027. Why is India rushing to protect encrypted data against future quantum computing threats?",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+    "url": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 2,
+    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+    "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "also": [
+     "The Register Security"
+    ],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+    "added": "17:31"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3767,108 +3871,8 @@
     ],
     "summary": "The Nikkei Stock Average fell 2.4% to 56814.47, tracking Wall Street’s losses overnight.",
     "added": "07:47"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-    "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "54m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Stock market prediction for Wednesday, 16 December, 2026: The Indian stock market is likely to open on a negative note with GIFT Nifty pointing towards a gap-down start on Wednesday.",
-    "added": "07:47"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms",
-    "source": "ET Markets",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Asian shares fell as US inflation revived Fed hike expectations, rattling tech investors. South Korean and Japanese stocks led losses, while chipmakers tracked overnight declines in US tech shares. The S&P 500 neared erasing gains, while…",
-    "added": "07:47"
-   },
-   {
-    "group": "world",
-    "sub": "Defence",
-    "n_sources": 1,
-    "title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
-    "url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future",
-    "source": "Breaking Defense",
-    "also": [],
-    "age": "4h",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "Estonia Defense Minister Martin Herem warned today that “Russia’s objectives have not changed, and the threat they pose to Estonia’s security is existential.”",
-    "added": "07:47"
-   },
-   {
-    "group": "space",
-    "sub": "",
-    "n_sources": 1,
-    "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
-    "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
-    "source": "Space.com",
-    "also": [],
-    "age": "4h",
-    "tier": 3,
-    "chips": [
-     "Launch"
-    ],
-    "summary": "Life on Mars is not guaranteed, but we can keep searching. Odyssey's 25 years of data could include evidence of hotspots with potentially habitable conditions.",
-    "added": "07:47"
-   },
-   {
-    "group": "space",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-    "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force",
-    "source": "Spaceflight Now",
-    "also": [
-     "SpaceX watch"
-    ],
-    "age": "52m",
-    "tier": 3,
-    "chips": [
-     "Launch"
-    ],
-    "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21…",
-    "added": "07:01"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-    "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-    "source": "CNBC",
-    "also": [
-     "Reuters"
-    ],
-    "age": "17m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-    "added": "07:01"
    }
   ]
  },
- "updated": "13:31 IST"
+ "updated": "17:31 IST"
 }

@@ -2659,11 +2659,96 @@
    [
     "label",
     "Starting with threats.",
-    "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability"
+    "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383"
    ],
    [
     "label",
     "Number one.",
+    "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383"
+   ],
+   [
+    "head",
+    "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383).",
+    "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://therecord.media/nhs-cyberattack-scotland-ransomware"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://therecord.media/nhs-cyberattack-scotland-ransomware"
+   ],
+   [
+    "head",
+    "Scottish health board warned twice before hackers stole two decades of patient data.",
+    "https://therecord.media/nhs-cyberattack-scotland-ransomware"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+   ],
+   [
+    "head",
+    "200 million worth of Nvidia chips found in stolen tractor-trailers in California.",
+    "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+   ],
+   [
+    "body",
+    "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+    "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html"
+   ],
+   [
+    "head",
+    "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia.",
+    "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead.",
+    "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "The policy cannot act on the supply factors — military conflicts, trade wars, resource shortages — behind inflationary pressures.",
+    "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones"
+   ],
+   [
+    "head",
+    "Contractor to Civil Servant: NASA Welcomes Micah Jones.",
+    "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones"
+   ],
+   [
+    "body",
+    "What does a highly specialized plumber for rockets look like? Meet Micah Jones.",
+    "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability"
    ],
    [
@@ -2678,7 +2763,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
    ],
    [
@@ -2693,7 +2778,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities"
    ],
    [
@@ -2708,7 +2793,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
    ],
    [
@@ -2723,7 +2808,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.livemint.com/market/stock-market-news/will-nifty-hit-29-500-level-in-2027-jefferies-sees-indian-stocks-outperforming-emerging-markets-know-full-details-11797428815381.html"
    ],
    [
@@ -2738,7 +2823,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html"
    ],
    [
@@ -2758,7 +2843,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure"
    ],
    [
@@ -2773,7 +2858,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack"
    ],
    [
@@ -2793,7 +2878,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+VPN+Web+Server+Remote+Code+Execution+Vulnerability%26vs_k%3D1"
    ],
    [
@@ -2808,7 +2893,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms"
    ],
    [
@@ -2828,7 +2913,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVzIwQWMxb1o5d2ZaVHlwcmh0czZYOHdoUG8yVXRETG0wMVB3UHA0dGl1Y0N4RFpiWkVpUWluXzZUXzVlWXZRMDZ6TGRxbFJjSTY5U2Z2LUxsSTRhWFZ2ZERkUEMzSElITloxOTZkQXFNSVp3TkQwSWhNUWVVOE03YUhESkN6X0JLZzd6azBLeGNWR2Myb2tqemNqT2I3aDA2dzBCYURsLXVxUi1RVjBWYjhTbGVWQ2g0S3FEa2xtcGRjOEJhRlRBT1lhZXZxeDhUOUJwSkZMUTJGZGhqZmZYYnRIY3lNZUxjckhBUGt3NTg5d9IB9wFBVV95cUxQSVBJMFZJMmFMZlFhSDg4MC1IUHIxb29MRGNJbHhtZGY5bl94Y3RBMllScFVsZUxZSENBYXFXREVHZjFILXc1OExZYld5Ny11V1VvdG1DYWdvdnB0akQycEVhQ2lwbVhOQjBaQ1ZYaHh5bTRuSW0xRmxaUks0TWw3bHJkV25WWllwRHgtdHVubW1Zb0EwTko4d0ZKU2t1LXlHVTdZeGFjdFBOZkhIanJRNWFvYkcyRUVfSzFsWmFwODBfbW51X2RDRlhzVDYwX3NWQkdaaUhvakNETU9WeDhQM3hGN3EyQXhNT3V5bUpjNjlsM2xKMlFz?oc=5"
    ],
    [
@@ -2843,7 +2928,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.livemint.com/market/stock-market-news/honasa-consumer-block-deal-peak-xv-sequoia-among-investors-likely-to-sell-10-stake-report-11797434390378.html"
    ],
    [
@@ -2858,7 +2943,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day"
    ],
    [
@@ -2878,7 +2963,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
    ],
    [
@@ -2890,96 +2975,6 @@
     "body",
     "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
     "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece"
-   ],
-   [
-    "head",
-    "Supreme Court seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired.",
-    "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption"
-   ],
-   [
-    "head",
-    "UIDAI directs Aadhaar authentication agencies to adopt post-quantum encryption by January 2027.",
-    "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption"
-   ],
-   [
-    "body",
-    "UIDAI has mandated post-quantum cryptography for Aadhaar authentication links by January 15, 2027.",
-    "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
-   ],
-   [
-    "head",
-    "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist.",
-    "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
-   ],
-   [
-    "body",
-    "Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.",
-    "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
-   ],
-   [
-    "head",
-    "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach.",
-    "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
-   ],
-   [
-    "body",
-    "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-    "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
-   ],
-   [
-    "label",
-    "Now, exploits and zero-days.",
-    "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-   ],
-   [
-    "head",
-    "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks.",
-    "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-   ],
-   [
-    "label",
-    "Now, ransomware.",
-    "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
-   ],
-   [
-    "head",
-    "Tempest ransomware gang claims HAPPENSTANCE + UNLIMITED EDUCATION.",
-    "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
-   ],
-   [
-    "body",
-    "TMPST-007. Indian payment histories held — UPI addresses and unmasked contacts.",
-    "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
    ],
    [
     "close",
@@ -3192,27 +3187,27 @@
      "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
     ],
     [
-     102.36,
+     102.38,
      "https://isc.sans.edu/diary/rss/33626"
     ],
     [
-     123.43,
+     123.46,
      "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum"
     ],
     [
-     143.66,
+     143.69,
      "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks"
     ],
     [
-     160.73,
+     160.75,
      "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ3N3S1F0UjBPbVRZdHhBb3lqenN0ZzlWZVlWTGp2ZGNMZXFnTV96aGstQTNiOUpCeHUxNG5OQl9QVm5jSk9KcEszN3BIZmg3REctVnhVVDEwODFKdjFFejZzQko4djRRc05zNUR2U0l4bFdfZlcxSFlMZ2pNc1JMZ0t2YklPSVpiWFdtT0hFdE1RZ0syU3hyQTVsOUJ0b19XZ2p1aHVhc0pXM1ZfVXluQjRrUnNleHk4X0pzNUJPMC0wamdUblJJSW1oNVBCemViN2lGbVdEUk1Nam5tYTNBeTlialFzSmVsQ2d30gHwAUFVX3lxTFBKNmpEVzdDVXM5REptS3FQVmJ1c1QyODR0cUNXNkp3dTQyZHRJa3dxaTZLZTdfZ0dMeUZZOXEwSERoQmVSYUxMRE5HR0xQaWtfbGszdGloSlZQWHFwcE5DemZ2N3pjaXkxbl9QZ1g5YUdFcXo1b1diMmZBdHZxQzV5UjNTaW9DazhuNnFBcF9CRW1oODN1MFNIOFNKXzV1MUxYWFNTWl9OSkRxRWtZRE1JVkJSTzhCUkFrNzI0THNNYkphME9ONGxtSXlxbUNGbFFRdUJ0S1kyMFNKeDhkTlpCb0VtU2NVTTBFa3F6bDdHQg?oc=5"
     ],
     [
-     169.66,
+     169.68,
      "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai"
     ],
     [
-     174.62,
+     174.65,
      null
     ]
    ]
@@ -3264,11 +3259,11 @@
      "https://www.thehindu.com/news/cities/bangalore/fir-against-lokayukta-dsp-four-others-over-1-crore-extortion-bid-dsp-suspended/article71819216.ece"
     ],
     [
-     49.68,
+     49.85,
      "https://www.thehindu.com/news/national/rahul-gandhi-on-india-us-trade-deal/article71817698.ece"
     ],
     [
-     57.19,
+     57.36,
      null
     ]
    ]
@@ -3447,9 +3442,9 @@
   },
   "since": {
    "file": "audio/2026-12-16-since.mp3",
-   "seconds": 309,
+   "seconds": 295,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "f1fa408fdfc6",
+   "hash": "30116d348fe1",
    "marks": [
     [
      0.0,
@@ -3457,86 +3452,86 @@
     ],
     [
      4.85,
+     "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383"
+    ],
+    [
+     17.02,
+     "https://therecord.media/nhs-cyberattack-scotland-ransomware"
+    ],
+    [
+     25.27,
+     "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+    ],
+    [
+     40.44,
+     "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html"
+    ],
+    [
+     46.7,
+     "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories"
+    ],
+    [
+     62.04,
+     "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones"
+    ],
+    [
+     73.39,
      "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability"
     ],
     [
-     32.74,
+     101.28,
      "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
     ],
     [
-     40.15,
+     108.7,
      "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities"
     ],
     [
-     56.66,
+     125.21,
      "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
     ],
     [
-     62.09,
+     130.63,
      "https://www.livemint.com/market/stock-market-news/will-nifty-hit-29-500-level-in-2027-jefferies-sees-indian-stocks-outperforming-emerging-markets-know-full-details-11797428815381.html"
     ],
     [
-     82.75,
+     151.3,
      "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html"
     ],
     [
-     103.08,
+     171.62,
      "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure"
     ],
     [
-     119.62,
+     188.16,
      "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack"
     ],
     [
-     136.75,
+     205.3,
      "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+VPN+Web+Server+Remote+Code+Execution+Vulnerability%26vs_k%3D1"
     ],
     [
-     149.18,
+     217.73,
      "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms"
     ],
     [
-     165.31,
+     233.86,
      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVzIwQWMxb1o5d2ZaVHlwcmh0czZYOHdoUG8yVXRETG0wMVB3UHA0dGl1Y0N4RFpiWkVpUWluXzZUXzVlWXZRMDZ6TGRxbFJjSTY5U2Z2LUxsSTRhWFZ2ZERkUEMzSElITloxOTZkQXFNSVp3TkQwSWhNUWVVOE03YUhESkN6X0JLZzd6azBLeGNWR2Myb2tqemNqT2I3aDA2dzBCYURsLXVxUi1RVjBWYjhTbGVWQ2g0S3FEa2xtcGRjOEJhRlRBT1lhZXZxeDhUOUJwSkZMUTJGZGhqZmZYYnRIY3lNZUxjckhBUGt3NTg5d9IB9wFBVV95cUxQSVBJMFZJMmFMZlFhSDg4MC1IUHIxb29MRGNJbHhtZGY5bl94Y3RBMllScFVsZUxZSENBYXFXREVHZjFILXc1OExZYld5Ny11V1VvdG1DYWdvdnB0akQycEVhQ2lwbVhOQjBaQ1ZYaHh5bTRuSW0xRmxaUks0TWw3bHJkV25WWllwRHgtdHVubW1Zb0EwTko4d0ZKU2t1LXlHVTdZeGFjdFBOZkhIanJRNWFvYkcyRUVfSzFsWmFwODBfbW51X2RDRlhzVDYwX3NWQkdaaUhvakNETU9WeDhQM3hGN3EyQXhNT3V5bUpjNjlsM2xKMlFz?oc=5"
     ],
     [
-     175.94,
+     244.51,
      "https://www.livemint.com/market/stock-market-news/honasa-consumer-block-deal-peak-xv-sequoia-among-investors-likely-to-sell-10-stake-report-11797434390378.html"
     ],
     [
-     186.67,
+     255.24,
      "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day"
     ],
     [
-     202.03,
+     270.6,
      "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks"
     ],
     [
-     221.64,
-     "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece"
-    ],
-    [
-     229.61,
-     "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption"
-    ],
-    [
-     245.86,
-     "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories"
-    ],
-    [
-     263.71,
-     "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     276.6,
-     "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-    ],
-    [
-     286.63,
-     "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
-    ],
-    [
-     303.89,
+     290.21,
      null
     ]
    ]
@@ -3544,6 +3539,111 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+    "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383",
+    "source": "Help Net Security",
+    "also": [],
+    "age": "34m",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned today. The…",
+    "added": "22:41"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+    "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+    "source": "The Record",
+    "also": [],
+    "age": "3h",
+    "tier": 2,
+    "chips": [
+     "Ransomware",
+     "Breach"
+    ],
+    "summary": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results…",
+    "added": "22:41"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 5,
+    "title": "200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+    "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+    "source": "CNBC",
+    "also": [
+     "ET Startups",
+     "Tom's Hardware",
+     "The Verge"
+    ],
+    "age": "13m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+    "added": "22:41"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 2,
+    "title": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia",
+    "url": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html",
+    "source": "OilPrice.com",
+    "also": [
+     "BBC World"
+    ],
+    "age": "11m",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "World leaders directly challenged Russian President Vladimir Putin over the war in Ukraine, rejecting Moscow's justification for the invasion and pressing him to bring the fighting to an end. Putin addressed the G20 summit on December 14…",
+    "added": "22:41"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+    "url": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "29m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The policy cannot act on the supply factors — military conflicts, trade wars, resource shortages — behind inflationary pressures.",
+    "added": "22:41"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+    "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones",
+    "source": "NASA",
+    "also": [
+     "NASA & Artemis watch"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For…",
+    "added": "22:41"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3784,109 +3884,8 @@
     ],
     "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
     "added": "17:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Supreme Court seeks fresh affidavit on steps to make Aadhaar, e-KYC accessible for visually impaired",
-    "url": "https://www.thehindu.com/news/national/supreme-court-seeks-fresh-affidavit-on-steps-to-make-aadhaar-e-kyc-accessible-for-visually-impaired/article71822169.ece",
-    "source": "The Hindu",
-    "also": [],
-    "age": "31m",
-    "tier": 3,
-    "chips": [
-     "India",
-     "National"
-    ],
-    "summary": "The Supreme Court also expressed concern over visually impaired persons being required to physically visit banks or LPG agencies for completing KYC formalities when others could access such services digitally",
-    "added": "17:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "UIDAI directs Aadhaar authentication agencies to adopt post-quantum encryption by January 2027",
-    "url": "https://www.medianama.com/2026/12/223-uidai-aadhaar-authentication-post-quantum-encryption",
-    "source": "MediaNama",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "UIDAI has mandated post-quantum cryptography for Aadhaar authentication links by January 15, 2027. Why is India rushing to protect encrypted data against future quantum computing threats?",
-    "added": "17:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
-    "url": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.",
-    "added": "17:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 2,
-    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-    "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "also": [
-     "The Register Security"
-    ],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-    "added": "17:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Exploits & zero-days",
-    "n_sources": 1,
-    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-    "source": "The Hacker News",
-    "also": [],
-    "age": "2h",
-    "tier": 1,
-    "chips": [
-     "Exploited"
-    ],
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
-    "added": "13:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Ransomware",
-    "n_sources": 1,
-    "title": "Tempest ransomware gang claims HAPPENSTANCE + UNLIMITED EDUCATION",
-    "url": "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0",
-    "source": "Ransomware.live (India)",
-    "also": [],
-    "age": "45m",
-    "tier": 2,
-    "chips": [
-     "Ransomware",
-     "India"
-    ],
-    "summary": "TMPST-007. Indian payment histories held — UPI addresses and unmasked contacts. Two RazorPay tenants: payer emails, raw phone/contact values (zero masked at rest), 97,722 unique UPI VPAs, amounts, statuses, refunds, failure reasons, and…",
-    "added": "13:31"
    }
   ]
  },
- "updated": "21:48 IST"
+ "updated": "22:41 IST"
 }

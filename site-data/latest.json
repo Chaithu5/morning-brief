@@ -2659,11 +2659,106 @@
    [
     "label",
     "Starting with exploits and zero-days.",
-    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
+    "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
    ],
    [
     "label",
     "Number one.",
+    "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+   ],
+   [
+    "head",
+    "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks.",
+    "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
+   ],
+   [
+    "head",
+    "Tempest ransomware gang claims HAPPENSTANCE + UNLIMITED EDUCATION.",
+    "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
+   ],
+   [
+    "body",
+    "TMPST-007. Indian payment histories held — UPI addresses and unmasked contacts.",
+    "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
+   ],
+   [
+    "head",
+    "Insurance giant MetLife discloses breach of groups benefits portals.",
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps"
+   ],
+   [
+    "head",
+    "NPCI integrates MyUPI with 12 payment apps; Google Pay, Amazon Pay and CRED absent.",
+    "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps"
+   ],
+   [
+    "body",
+    "Users can access MyUPI through the web, but features such as the UPI Safety Switch and Transaction Replay require a supported payment app.",
+    "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns"
+   ],
+   [
+    "head",
+    "Meta’s Muse AI agent launched in India: Why does it raise competition concerns on WhatsApp?",
+    "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns"
+   ],
+   [
+    "body",
+    "Meta's Muse launch has renewed questions about whether WhatsApp is favouring its own AI agent by restricting competing services on its platform.",
+    "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
+   ],
+   [
+    "head",
+    "Dynolt raises $5M in pre-Series A led by Transition VC.",
+    "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
    ],
    [
@@ -2673,7 +2768,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
    ],
    [
@@ -2693,7 +2788,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-ipo-opens-today-should-you-apply-or-skip-check-price-band-objectives-and-brokerage-views/articleshow/136775776.cms"
    ],
    [
@@ -2708,7 +2803,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main"
    ],
    [
@@ -2723,7 +2818,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/ai-powered-hacks-hit-nasa-and-nearly-80-government-agencies-via-microsoft-iis-flaw/136744873"
    ],
    [
@@ -2738,7 +2833,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main"
    ],
    [
@@ -2753,7 +2848,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main"
    ],
    [
@@ -2768,7 +2863,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main"
    ],
    [
@@ -2788,7 +2883,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html"
    ],
    [
@@ -2798,7 +2893,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
    ],
    [
@@ -2818,7 +2913,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future"
    ],
    [
@@ -2833,7 +2928,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
    ],
    [
@@ -2848,7 +2943,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
    ],
    [
@@ -2863,7 +2958,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
    ],
    [
@@ -2875,106 +2970,6 @@
     "body",
     "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
     "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
-   ],
-   [
-    "label",
-    "Now, ransomware.",
-    "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
-   ],
-   [
-    "head",
-    "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem.",
-    "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
-   ],
-   [
-    "body",
-    "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-    "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
-   ],
-   [
-    "head",
-    "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation.",
-    "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main"
-   ],
-   [
-    "head",
-    "Oil Steady as Market Hopes for Gradual Supply Normalization.",
-    "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main"
-   ],
-   [
-    "body",
-    "Oil prices hovered around four-month lows after settling lower as optimism about a gradual normalization of supply countered continued Middle East hostilities.",
-    "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors"
-   ],
-   [
-    "head",
-    "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors.",
-    "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors"
-   ],
-   [
-    "label",
-    "Now, exploits and zero-days.",
-    "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
-   ],
-   [
-    "head",
-    "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets.",
-    "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
-   ],
-   [
-    "body",
-    "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-    "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-   ],
-   [
-    "head",
-    "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain.",
-    "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-   ],
-   [
-    "body",
-    "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-    "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
    ],
    [
     "close",
@@ -3002,151 +2997,151 @@
     "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
    ],
    [
-    48.62,
+    48.55,
     "https://github.com/lostfnm/hotd0g"
    ],
    [
-    55.78,
+    55.7,
     "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer"
    ],
    [
-    73.82,
+    73.75,
     "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed"
    ],
    [
-    90.62,
+    90.55,
     null
    ],
    [
-    97.54,
+    97.46,
     "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702"
    ],
    [
-    108.17,
+    108.1,
     "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
    ],
    [
-    113.69,
+    113.62,
     "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals"
    ],
    [
-    118.58,
+    118.51,
     "https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914"
    ],
    [
-    123.05,
+    122.98,
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZTJiLXA1eHNOOW9BdjRvYS15SWE0OVVGbUlWSkdGeW5ERHBEZ3p5TUZXVG5UYjVwajJlZmRPbUNoWWpLd2pST2RPWjVOaGFJQ1pJTVEyeGVocExiUWR3aWJqMWZhVHBLaEYyT29DMUJIQjdJVF80Y3J3TDZBcEt0VUdZUGdTbmJqOFZraHNLdTJoajBfMUM2VHB0LXhwRG9HU0lFTVJ3am9ibVcwdHdQWnJZYw?oc=5"
    ],
    [
-    128.71,
+    128.64,
     null
    ],
    [
-    131.18,
+    131.11,
     "https://openai.com/index/dynamic-weird-machine-programming"
    ],
    [
-    142.01,
+    141.94,
     "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research"
    ],
    [
-    154.01,
+    153.94,
     null
    ],
    [
-    155.88,
+    155.81,
     "https://www.medianama.com/2026/12/223-meity-relaxes-cctv-procurement-rules"
    ],
    [
-    161.3,
+    161.23,
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWQzbWctakVNY1ZyZ1lDemJGck9CMU1SN29nNmRrM2Y3Z0h4YXVqaU0xTmNCcERwQVFlMlVtNzJBaHo1MEc5UUpBQUdNVVVURlNoWnFSTzJTUktDbTVFcUNTR0U5b0taUEhkQmN5cUVmWE9kOXZiTG5UNzdBVVN4WnpXMXZ2RUhMUWtxZnZjN3ZWZUhXVk1nNXJmZFFfNHUtaS1fMGVsREZ2d0pOejMw?oc=5"
    ],
    [
-    168.46,
+    168.38,
     "https://www.thehindu.com/news/cities/bangalore/fir-against-lokayukta-dsp-four-others-over-1-crore-extortion-bid-dsp-suspended/article71819216.ece"
    ],
    [
-    178.01,
+    177.94,
     null
    ],
    [
-    179.88,
+    179.81,
     "https://www.livemint.com/technology/google-launches-new-gemini-agent-to-manage-emails-plan-trips-and-handle-daily-tasks-how-the-new-ai-assistant-works-11797336555004.html"
    ],
    [
-    187.13,
+    187.06,
     "https://www.livemint.com/technology/apple-watch-s-planned-listening-features-paused-what-are-siri-recap-and-live-rewind-and-why-are-they-delayed-11797350589414.html"
    ],
    [
-    193.56,
+    193.49,
     "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge"
    ],
    [
-    203.42,
+    203.35,
     null
    ],
    [
-    206.42,
+    206.35,
     "https://www.livemint.com/market/stock-market-news/oracle-shares-climb-11-after-q2-earnings-beat-estimates-cloud-revenue-jumps-80-to-14-3-billion-11797351567612.html"
    ],
    [
-    222.67,
+    222.6,
     "https://www.business-standard.com/markets/ipo/ananya-birla-led-svatantra-microfin-raises-631-cr-from-anchor-investors-126121501575_1.html"
    ],
    [
-    228.79,
+    228.72,
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms"
    ],
    [
-    237.7,
+    237.62,
     null
    ],
    [
-    240.43,
+    240.36,
     "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html"
    ],
    [
-    244.3,
+    244.22,
     "https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories"
    ],
    [
-    255.1,
+    255.02,
     "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html"
    ],
    [
-    269.88,
+    269.81,
     null
    ],
    [
-    271.75,
+    271.68,
     "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation"
    ],
    [
-    276.34,
+    276.26,
     "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos"
    ],
    [
-    290.78,
+    290.71,
     "https://www.space.com/space-exploration/artemis/kazakhstan-home-of-baikonur-cosmodrome-signs-us-led-artemis-accords-for-moon-exploration"
    ],
    [
-    297.65,
+    297.58,
     null
    ],
    [
-    299.66,
+    299.59,
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWl1N0M2VkUxQVdnNVY0cWt2bjZXUjRXTDhwM25FTmRaaWVWQmVaTHNTdWpzQjdMM0ZnRTdfYVg4SlgtZ3ZmdHMxRVltQm03dGlNdEtqLVRwdF83V0hpbklXZ2NGYnU0NGtWdDhUcmFPMVNSOFhuTkozbWtPR3Noc1k4c2hlclZxWkVsZFBYX1h5WmRrdTdnejB5RlN0QkNCVUl6ZFpKdFcxbm1KX1FvUjY0WFljcFU4ZVYxcEJqcXI?oc=5"
    ],
    [
-    305.04,
+    304.97,
     "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss"
    ],
    [
-    319.3,
+    319.22,
     "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat"
    ],
    [
-    325.44,
+    325.37,
     null
    ]
   ]
@@ -3442,9 +3437,9 @@
   },
   "since": {
    "file": "audio/2026-12-16-since.mp3",
-   "seconds": 300,
+   "seconds": 290,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "00cda9035198",
+   "hash": "f93903ef0589",
    "marks": [
     [
      0.0,
@@ -3452,86 +3447,86 @@
     ],
     [
      4.85,
+     "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    ],
+    [
+     14.88,
+     "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0"
+    ],
+    [
+     32.14,
+     "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals"
+    ],
+    [
+     39.7,
+     "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps"
+    ],
+    [
+     56.38,
+     "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns"
+    ],
+    [
+     71.54,
+     "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
+    ],
+    [
+     80.3,
      "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt"
     ],
     [
-     12.62,
+     88.08,
      "https://ciso.economictimes.indiatimes.com/news/corporate/how-indian-enterprises-can-build-secure-scalable-infrastructure-for-ai-and-digital-growth/136776126"
     ],
     [
-     29.81,
+     105.26,
      "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-ipo-opens-today-should-you-apply-or-skip-check-price-band-objectives-and-brokerage-views/articleshow/136775776.cms"
     ],
     [
-     50.66,
+     126.12,
      "https://www.wsj.com/finance/stocks/asian-stocks-fall-on-ai-jitters-inflation-worries-5add05fb?mod=rss_markets_main"
     ],
     [
-     63.22,
+     138.67,
      "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/ai-powered-hacks-hit-nasa-and-nearly-80-government-agencies-via-microsoft-iis-flaw/136744873"
     ],
     [
-     78.12,
+     153.58,
      "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main"
     ],
     [
-     92.71,
+     168.17,
      "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main"
     ],
     [
-     106.78,
+     182.23,
      "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main"
     ],
     [
-     121.3,
+     196.85,
      "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-16-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797381844466.html"
     ],
     [
-     134.9,
+     210.46,
      "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
     ],
     [
-     148.51,
+     224.06,
      "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future"
     ],
     [
-     166.75,
+     242.3,
      "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
     ],
     [
-     178.01,
+     253.56,
      "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
     ],
     [
-     194.3,
+     269.86,
      "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
     ],
     [
-     209.64,
-     "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
-    ],
-    [
-     227.74,
-     "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
-    ],
-    [
-     235.7,
-     "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main"
-    ],
-    [
-     250.85,
-     "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors"
-    ],
-    [
-     257.74,
-     "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
-    ],
-    [
-     276.19,
-     "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-    ],
-    [
-     295.06,
+     285.19,
      null
     ]
    ]
@@ -3539,6 +3534,105 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "2h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
+    "added": "13:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "Tempest ransomware gang claims HAPPENSTANCE + UNLIMITED EDUCATION",
+    "url": "https://www.ransomware.live/id/SEFQUEVOU1RBTkNFICsgVU5MSU1JVEVEIEVEVUNBVElPTkBUZW1wZXN0",
+    "source": "Ransomware.live (India)",
+    "also": [],
+    "age": "45m",
+    "tier": 2,
+    "chips": [
+     "Ransomware",
+     "India"
+    ],
+    "summary": "TMPST-007. Indian payment histories held — UPI addresses and unmasked contacts. Two RazorPay tenants: payer emails, raw phone/contact values (zero masked at rest), 97,722 unique UPI VPAs, amounts, statuses, refunds, failure reasons, and…",
+    "added": "13:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "42m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals.",
+    "added": "13:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "NPCI integrates MyUPI with 12 payment apps; Google Pay, Amazon Pay and CRED absent",
+    "url": "https://www.medianama.com/2026/12/223-google-pay-amazon-pay-npci-myupi-payment-apps",
+    "source": "MediaNama",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "Users can access MyUPI through the web, but features such as the UPI Safety Switch and Transaction Replay require a supported payment app.",
+    "added": "13:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 3,
+    "title": "Meta’s Muse AI agent launched in India: Why does it raise competition concerns on WhatsApp?",
+    "url": "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns",
+    "source": "MediaNama",
+    "also": [
+     "Inc42",
+     "The Hindu Tech"
+    ],
+    "age": "3m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Meta's Muse launch has renewed questions about whether WhatsApp is favouring its own AI agent by restricting competing services on its platform.",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Dynolt raises $5M in pre-Series A led by Transition VC",
+    "url": "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc",
+    "source": "YourStory",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Funding"
+    ],
+    "summary": "The Bengaluru-based company will use the funds to strengthen R&D, expand its existing facility and set up a new manufacturing unit with an annual capacity of over one million units. It has also received a Rs 2 crore MeitY grant for…",
+    "added": "13:31"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3773,112 +3867,8 @@
     ],
     "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
     "added": "07:01"
-   },
-   {
-    "group": "cyber",
-    "sub": "Ransomware",
-    "n_sources": 1,
-    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-    "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-    "source": "Dark Reading",
-    "also": [],
-    "age": "3h",
-    "tier": 2,
-    "chips": [
-     "Ransomware"
-    ],
-    "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-    "added": "07:01"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 2,
-    "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
-    "url": "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html",
-    "source": "Mint Markets",
-    "also": [
-     "Energy & Fed"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Gold steadied, as traders weighed a retreat in oil prices against the prospect of further interest-rate hikes by the Federal Reserve after data showed inflation remained stubbornly high.",
-    "added": "07:01"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Oil Steady as Market Hopes for Gradual Supply Normalization",
-    "url": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main",
-    "source": "WSJ Markets",
-    "also": [],
-    "age": "13m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Oil prices hovered around four-month lows after settling lower as optimism about a gradual normalization of supply countered continued Middle East hostilities.",
-    "added": "07:01"
-   },
-   {
-    "group": "space",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-    "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
-    "source": "NASA",
-    "also": [
-     "NASA & Artemis watch"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Launch"
-    ],
-    "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact…",
-    "added": "07:01"
-   },
-   {
-    "group": "cyber",
-    "sub": "Exploits & zero-days",
-    "n_sources": 1,
-    "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
-    "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-    "source": "The Register Security",
-    "also": [],
-    "age": "1h",
-    "tier": 1,
-    "chips": [
-     "Exploited"
-    ],
-    "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-    "added": "05:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 3,
-    "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-    "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-    "source": "Dark Reading",
-    "also": [
-     "SecurityWeek",
-     "Microsoft Security Blog"
-    ],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Supply chain",
-     "Threat actor"
-    ],
-    "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-    "added": "05:31"
    }
   ]
  },
- "updated": "09:31 IST"
+ "updated": "13:31 IST"
 }

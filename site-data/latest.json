@@ -2653,17 +2653,112 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with exploits and zero-days.",
+    "Number one.",
+    "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
+   ],
+   [
+    "head",
+    "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force.",
+    "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
+   ],
+   [
+    "body",
+    "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation.",
+    "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+   ],
+   [
+    "head",
+    "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang.",
+    "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+   ],
+   [
+    "body",
+    "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+    "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+   ],
+   [
+    "label",
+    "Starting with ransomware.",
+    "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
+   ],
+   [
+    "head",
+    "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem.",
+    "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
+   ],
+   [
+    "body",
+    "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+    "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
+   ],
+   [
+    "head",
+    "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation.",
+    "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
+   ],
+   [
+    "body",
+    "Gold steadied, as traders weighed a retreat in oil prices against the prospect of further interest-rate hikes by the Federal Reserve after data showed inflation remained stubbornly high.",
+    "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Oil Steady as Market Hopes for Gradual Supply Normalization.",
+    "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Oil prices hovered around four-month lows after settling lower as optimism about a gradual normalization of supply countered continued Middle East hostilities.",
+    "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors"
+   ],
+   [
+    "head",
+    "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors.",
+    "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
     "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
    ],
    [
     "label",
-    "Number one.",
+    "Number seven.",
     "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
    ],
    [
@@ -2683,7 +2778,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
    ],
    [
@@ -2698,7 +2793,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
    ],
    [
@@ -2713,7 +2808,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
    ],
    [
@@ -2728,7 +2823,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html"
    ],
    [
@@ -2748,7 +2843,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html"
    ],
    [
@@ -3222,40 +3317,64 @@
   },
   "since": {
    "file": "audio/2026-12-16-since.mp3",
-   "seconds": 95,
+   "seconds": 185,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "087d094ac8a9",
+   "hash": "d35052e2605d",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.97,
+     4.75,
+     "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force"
+    ],
+    [
+     21.05,
+     "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+    ],
+    [
+     36.38,
+     "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
+    ],
+    [
+     54.48,
+     "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
+    ],
+    [
+     72.72,
+     "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main"
+    ],
+    [
+     87.86,
+     "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors"
+    ],
+    [
+     94.75,
      "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
     ],
     [
-     23.42,
+     113.21,
      "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
     ],
     [
-     42.29,
+     132.07,
      "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
     ],
     [
-     61.42,
+     151.2,
      "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
     ],
     [
-     69.86,
+     159.65,
      "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html"
     ],
     [
-     82.01,
+     171.79,
      "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html"
     ],
     [
-     90.6,
+     180.38,
      null
     ]
    ]
@@ -3263,6 +3382,110 @@
  },
  "since": {
   "items": [
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+    "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force",
+    "source": "Spaceflight Now",
+    "also": [
+     "SpaceX watch"
+    ],
+    "age": "52m",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21…",
+    "added": "07:01"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+    "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+    "source": "CNBC",
+    "also": [
+     "Reuters"
+    ],
+    "age": "17m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+    "added": "07:01"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+    "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+    "source": "Dark Reading",
+    "also": [],
+    "age": "3h",
+    "tier": 2,
+    "chips": [
+     "Ransomware"
+    ],
+    "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+    "added": "07:01"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
+    "url": "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html",
+    "source": "Mint Markets",
+    "also": [
+     "Energy & Fed"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Gold steadied, as traders weighed a retreat in oil prices against the prospect of further interest-rate hikes by the Federal Reserve after data showed inflation remained stubbornly high.",
+    "added": "07:01"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Oil Steady as Market Hopes for Gradual Supply Normalization",
+    "url": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "13m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Oil prices hovered around four-month lows after settling lower as optimism about a gradual normalization of supply countered continued Middle East hostilities.",
+    "added": "07:01"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+    "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors",
+    "source": "NASA",
+    "also": [
+     "NASA & Artemis watch"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact…",
+    "added": "07:01"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3366,5 +3589,5 @@
    }
   ]
  },
- "updated": "05:31 IST"
+ "updated": "07:01 IST"
 }

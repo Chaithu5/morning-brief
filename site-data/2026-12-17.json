@@ -2594,17 +2594,112 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Two stories, in brief.",
+    "Here's what's new since this morning, boss. Eight stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with markets.",
-    "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
+    "Starting with exploits and zero-days.",
+    "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
    ],
    [
     "label",
     "Number one.",
+    "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
+   ],
+   [
+    "head",
+    "Google opens its new zero-day hunting AI to vetted defenders only.",
+    "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
+   ],
+   [
+    "body",
+    "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners.",
+    "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent"
+   ],
+   [
+    "head",
+    "Harness automates container image hardening to accelerate zero-day remediation.",
+    "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
+   ],
+   [
+    "head",
+    "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus.",
+    "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
+   ],
+   [
+    "body",
+    "US Stock Market Today: US stock futures rallied on Thursday as fresh AI deals lifted sentiment, with Nvidia shares gaining 5% and Nasdaq futures jumping nearly 2%.",
+    "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
+   ],
+   [
+    "head",
+    "Atomberg IPO allotment status check online by PAN number on NSE, BSE, MUFG Intime website; massive 132 times subscribed.",
+    "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
+   ],
+   [
+    "body",
+    "Atomberg Technologies’ IPO allotment has been finalised.",
+    "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
+   ],
+   [
+    "head",
+    "India-EU FTA: Why is it called the ‘mother of all deals’?",
+    "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
+   ],
+   [
+    "body",
+    "The Free Trade Agreement (FTA) will bring together about two billion people and account for a quarter of global GDP",
+    "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
+   ],
+   [
+    "head",
+    "Atomberg IPO: Investors Mint Big Returns, A91 Partners Pockets 442 Cr.",
+    "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
    ],
    [
@@ -2624,7 +2719,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
    ],
    [
@@ -3047,7 +3142,7 @@
   },
   "world": {
    "file": "audio/2026-12-17-world.mp3",
-   "seconds": 56,
+   "seconds": 55,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "aab0061dffd5",
    "marks": [
@@ -3056,47 +3151,71 @@
      null
     ],
     [
-     4.37,
+     4.25,
      "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships"
     ],
     [
-     13.58,
+     13.46,
      "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss"
     ],
     [
-     25.94,
+     25.82,
      "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf"
     ],
     [
-     39.43,
+     39.31,
      "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm"
     ],
     [
-     50.88,
+     50.76,
      null
     ]
    ]
   },
   "since": {
    "file": "audio/2026-12-17-since.mp3",
-   "seconds": 49,
+   "seconds": 138,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "c7dc97a89dd9",
+   "hash": "2a2c2d1c995c",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.73,
-     "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
+     4.8,
+     "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
+    ],
+    [
+     22.82,
+     "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent"
     ],
     [
      29.26,
+     "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
+    ],
+    [
+     54.1,
+     "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
+    ],
+    [
+     69.34,
+     "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
+    ],
+    [
+     82.66,
+     "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
+    ],
+    [
+     93.05,
+     "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
+    ],
+    [
+     117.58,
      "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
     ],
     [
-     44.45,
+     132.77,
      null
     ]
    ]
@@ -3104,6 +3223,113 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "Google opens its new zero-day hunting AI to vetted defenders only",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model",
+    "source": "Help Net Security",
+    "also": [],
+    "age": "2h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted…",
+    "added": "17:24"
+   },
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "Harness automates container image hardening to accelerate zero-day remediation",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent",
+    "source": "Help Net Security",
+    "also": [],
+    "age": "3h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation results developers can…",
+    "added": "17:24"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus",
+    "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html",
+    "source": "Mint Markets",
+    "also": [
+     "WSJ Markets"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "US Stock Market Today: US stock futures rallied on Thursday as fresh AI deals lifted sentiment, with Nvidia shares gaining 5% and Nasdaq futures jumping nearly 2%. Investors now await Micron's earnings and key US economic data for fresh…",
+    "added": "17:24"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 3,
+    "title": "Atomberg IPO allotment status check online by PAN number on NSE, BSE, MUFG Intime website; massive 132 times subscribed",
+    "url": "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html",
+    "source": "Mint Markets",
+    "also": [
+     "IPO watch",
+     "ET IPOs"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Atomberg Technologies’ IPO allotment has been finalised. Investors can check their status on the NSE, MUFG Intime or BSE websites using details such as their PAN, application number, client ID or bank account number. The issue was…",
+    "added": "17:24"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 4,
+    "title": "India-EU FTA: Why is it called the ‘mother of all deals’?",
+    "url": "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece",
+    "source": "The Hindu",
+    "also": [
+     "Mint Markets",
+     "BBC Business",
+     "NDTV"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "National",
+     "Markets"
+    ],
+    "summary": "The Free Trade Agreement (FTA) will bring together about two billion people and account for a quarter of global GDP",
+    "added": "17:24"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Atomberg IPO: Investors Mint Big Returns, A91 Partners Pockets ₹442 Cr",
+    "url": "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "The IPO of Atomberg Technologies, whose shares are scheduled to list on the stock exchanges tomorrow, has delivered ₹904.6 Cr…",
+    "added": "17:24"
+   },
    {
     "group": "stocks",
     "sub": "Markets",
@@ -3137,5 +3363,5 @@
    }
   ]
  },
- "updated": "13:32 IST"
+ "updated": "17:24 IST"
 }

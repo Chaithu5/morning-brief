@@ -2590,6 +2590,58 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Two stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
+   ],
+   [
+    "head",
+    "Buy, sell or hold: Up 25% in 1 month, NSE share price hits record high today, rallies 58% from 52-week low; check target.",
+    "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
+   ],
+   [
+    "body",
+    "NSE shares rose 2.5% to a record 2,597 on December 17, extending gains to 44% in 2026.",
+    "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
+   ],
+   [
+    "head",
+    "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived.",
+    "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
+   ],
+   [
+    "body",
+    "Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list.",
+    "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -3024,6 +3076,66 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-17-since.mp3",
+   "seconds": 49,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "c7dc97a89dd9",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.73,
+     "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
+    ],
+    [
+     29.26,
+     "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
+    ],
+    [
+     44.45,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Buy, sell or hold: Up 25% in 1 month, NSE share price hits record high today, rallies 58% from 52-week low; check target",
+    "url": "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "NSE shares rose 2.5% to a record ₹2,597 on December 17, extending gains to 44% in 2026. Morgan Stanley raised its target to ₹2,785, while ICICI Securities initiated coverage with a Buy rating and ₹2,650 target, citing market leadership and…",
+    "added": "13:32"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026",
+    "source": "Help Net Security",
+    "also": [],
+    "age": "2m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list. Of the 409,080 flaws published as CVEs, the ID numbers given to publicly known bugs, 625 turn up in cyber…",
+    "added": "13:32"
+   }
+  ]
+ },
+ "updated": "13:32 IST"
 }

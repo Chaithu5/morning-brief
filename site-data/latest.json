@@ -2594,17 +2594,117 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Eight stories, in brief.",
+    "Here's what's new since this morning, boss. 14 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with exploits and zero-days.",
-    "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
+    "Starting with threats.",
+    "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
    ],
    [
     "label",
     "Number one.",
+    "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
+   ],
+   [
+    "head",
+    "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability.",
+    "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
+   ],
+   [
+    "body",
+    "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.",
+    "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+   ],
+   [
+    "head",
+    "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs.",
+    "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+   ],
+   [
+    "body",
+    "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.",
+    "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html"
+   ],
+   [
+    "head",
+    "IndusInd shifts from firefighting to growth, but execution will be key.",
+    "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html"
+   ],
+   [
+    "body",
+    "From its 52-week low of 750.50 in March 2026, the stock has rallied 30%.",
+    "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+   ],
+   [
+    "head",
+    "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial.",
+    "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+   ],
+   [
+    "body",
+    "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
+    "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html"
+   ],
+   [
+    "head",
+    "Carlsberg India IPO: what’s actually brewing for investors.",
+    "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html"
+   ],
+   [
+    "body",
+    "Carlsberg India’s 3,673-crore IPO offers investors a fast-growing brewer, but its profits are lagging sales. Here are the risks investors should weigh before subscribing to the IPO",
+    "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "The Perils of Pressuring the Fed.",
+    "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Plus, America’s falling birthrate, Epstein in the boardroom, and how higher energy costs raise non-energy prices.",
+    "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
    ],
    [
@@ -2619,7 +2719,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent"
    ],
    [
@@ -2634,7 +2734,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
    ],
    [
@@ -2649,7 +2749,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
    ],
    [
@@ -2664,7 +2764,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
    ],
    [
@@ -2684,7 +2784,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
    ],
    [
@@ -2699,7 +2799,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
    ],
    [
@@ -2719,7 +2819,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
    ],
    [
@@ -3142,7 +3242,7 @@
   },
   "world": {
    "file": "audio/2026-12-17-world.mp3",
-   "seconds": 55,
+   "seconds": 56,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "aab0061dffd5",
    "marks": [
@@ -3151,71 +3251,95 @@
      null
     ],
     [
-     4.25,
+     4.37,
      "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships"
     ],
     [
-     13.46,
+     13.58,
      "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss"
     ],
     [
-     25.82,
+     25.94,
      "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf"
     ],
     [
-     39.31,
+     39.43,
      "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm"
     ],
     [
-     50.76,
+     50.88,
      null
     ]
    ]
   },
   "since": {
    "file": "audio/2026-12-17-since.mp3",
-   "seconds": 138,
+   "seconds": 244,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "2a2c2d1c995c",
+   "hash": "67dc6d6e0607",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.8,
+     5.18,
+     "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
+    ],
+    [
+     27.12,
+     "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    ],
+    [
+     47.93,
+     "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html"
+    ],
+    [
+     63.89,
+     "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+    ],
+    [
+     80.45,
+     "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html"
+    ],
+    [
+     99.79,
+     "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main"
+    ],
+    [
+     111.29,
      "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
     ],
     [
-     22.82,
+     129.31,
      "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent"
     ],
     [
-     29.26,
+     135.74,
      "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
     ],
     [
-     54.1,
+     160.58,
      "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
     ],
     [
-     69.34,
+     175.82,
      "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
     ],
     [
-     82.66,
+     189.14,
      "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
     ],
     [
-     93.05,
+     199.54,
      "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
     ],
     [
-     117.58,
+     224.06,
      "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
     ],
     [
-     132.77,
+     239.26,
      null
     ]
    ]
@@ -3223,6 +3347,109 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+    "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability",
+    "source": "SecurityWeek",
+    "also": [],
+    "age": "8m",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "source": "The Hacker News",
+    "also": [
+     "BleepingComputer"
+    ],
+    "age": "3h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an…",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "IndusInd shifts from firefighting to growth, but execution will be key",
+    "url": "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "From its 52-week low of ₹750.50 in March 2026, the stock has rallied 30%. However, so far in CY26, it has fetched 10% returns, largely in line with the Nifty Private Bank Index. Can the bank’s new three-year roadmap catalyse an…",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
+    "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+    "source": "CNBC",
+    "also": [
+     "MarketWatch"
+    ],
+    "age": "7m",
+    "tier": 3,
+    "chips": [
+     "Stock move"
+    ],
+    "summary": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Carlsberg India IPO: what’s actually brewing for investors",
+    "url": "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html",
+    "source": "Mint Markets",
+    "also": [
+     "IPO watch"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Carlsberg India’s ₹3,673-crore IPO offers investors a fast-growing brewer, but its profits are lagging sales. Here are the risks investors should weigh before subscribing to the IPO",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "The Perils of Pressuring the Fed",
+    "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Plus, America’s falling birthrate, Epstein in the boardroom, and how higher energy costs raise non-energy prices.",
+    "added": "17:31"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3363,5 +3590,5 @@
    }
   ]
  },
- "updated": "17:24 IST"
+ "updated": "17:31 IST"
 }

@@ -3047,7 +3047,7 @@
   },
   "world": {
    "file": "audio/2026-12-17-world.mp3",
-   "seconds": 55,
+   "seconds": 56,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "aab0061dffd5",
    "marks": [
@@ -3056,23 +3056,23 @@
      null
     ],
     [
-     4.25,
+     4.37,
      "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships"
     ],
     [
-     13.46,
+     13.58,
      "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss"
     ],
     [
-     25.82,
+     25.94,
      "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf"
     ],
     [
-     39.31,
+     39.43,
      "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm"
     ],
     [
-     50.76,
+     50.88,
      null
     ]
    ]

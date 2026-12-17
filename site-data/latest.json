@@ -2594,17 +2594,97 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 14 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with threats.",
-    "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
+    "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos"
    ],
    [
     "label",
     "Number one.",
+    "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos"
+   ],
+   [
+    "head",
+    "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524).",
+    "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall"
+   ],
+   [
+    "head",
+    "Microsoft: Users may need to reinstall Windows to fix update failures.",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall"
+   ],
+   [
+    "body",
+    "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+   ],
+   [
+    "head",
+    "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears.",
+    "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+   ],
+   [
+    "body",
+    "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+    "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement"
+   ],
+   [
+    "head",
+    "Google to let schools and parents turn off AI in Search for children under proposed FTC settlement.",
+    "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation"
+   ],
+   [
+    "head",
+    "Men’s Fashion Startup Drip Club Raises $9 million At $30 million Valuation.",
+    "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+   ],
+   [
+    "head",
+    "Bank of England holds interest rates at 4%, against expectations.",
+    "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
    ],
    [
@@ -2619,17 +2699,12 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
    ],
    [
     "head",
     "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs.",
-    "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
-   ],
-   [
-    "body",
-    "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.",
     "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
    ],
    [
@@ -2639,7 +2714,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html"
    ],
    [
@@ -2654,7 +2729,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
    ],
    [
@@ -2663,13 +2738,8 @@
     "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
    ],
    [
-    "body",
-    "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
-    "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
-   ],
-   [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html"
    ],
    [
@@ -2679,12 +2749,12 @@
    ],
    [
     "body",
-    "Carlsberg India’s 3,673-crore IPO offers investors a fast-growing brewer, but its profits are lagging sales. Here are the risks investors should weigh before subscribing to the IPO",
+    "Carlsberg India’s 3,673-crore IPO offers investors a fast-growing brewer, but its profits are lagging sales.",
     "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html"
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main"
    ],
    [
@@ -2704,7 +2774,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
    ],
    [
@@ -2719,7 +2789,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent"
    ],
    [
@@ -2734,7 +2804,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
    ],
    [
@@ -2743,13 +2813,8 @@
     "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
    ],
    [
-    "body",
-    "US Stock Market Today: US stock futures rallied on Thursday as fresh AI deals lifted sentiment, with Nvidia shares gaining 5% and Nasdaq futures jumping nearly 2%.",
-    "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
-   ],
-   [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
    ],
    [
@@ -2764,7 +2829,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
    ],
    [
@@ -2784,7 +2849,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
    ],
    [
@@ -2799,7 +2864,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
    ],
    [
@@ -2819,7 +2884,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
    ],
    [
@@ -3274,72 +3339,96 @@
   },
   "since": {
    "file": "audio/2026-12-17-since.mp3",
-   "seconds": 244,
+   "seconds": 276,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "67dc6d6e0607",
+   "hash": "ac741cfa05fa",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.18,
+     4.85,
+     "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos"
+    ],
+    [
+     17.23,
+     "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall"
+    ],
+    [
+     32.95,
+     "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+    ],
+    [
+     50.5,
+     "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement"
+    ],
+    [
+     58.27,
+     "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation"
+    ],
+    [
+     67.68,
+     "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    ],
+    [
+     74.06,
      "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
     ],
     [
-     27.12,
+     96.0,
      "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
     ],
     [
-     47.93,
+     103.66,
      "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html"
     ],
     [
-     63.89,
+     119.62,
      "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
     ],
     [
-     80.45,
+     128.28,
      "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html"
     ],
     [
-     99.79,
+     143.62,
      "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main"
     ],
     [
-     111.29,
+     155.11,
      "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
     ],
     [
-     129.31,
+     173.14,
      "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent"
     ],
     [
-     135.74,
+     179.57,
      "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
     ],
     [
-     160.58,
+     192.26,
      "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
     ],
     [
-     175.82,
+     207.5,
      "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
     ],
     [
-     189.14,
+     220.82,
      "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
     ],
     [
-     199.54,
+     231.22,
      "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
     ],
     [
-     224.06,
+     255.74,
      "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
     ],
     [
-     239.26,
+     270.94,
      null
     ]
    ]
@@ -3347,6 +3436,107 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos",
+    "source": "Help Net Security",
+    "also": [
+     "The Hacker News"
+    ],
+    "age": "27m",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday…",
+    "added": "18:27"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "36m",
+    "tier": 2,
+    "chips": [
+     "Patch day"
+    ],
+    "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
+    "added": "18:27"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+    "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+    "source": "CNBC",
+    "also": [],
+    "age": "57m",
+    "tier": 2,
+    "chips": [
+     "Breach",
+     "Markets"
+    ],
+    "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+    "added": "18:27"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 4,
+    "title": "Google to let schools and parents turn off AI in Search for children under proposed FTC settlement",
+    "url": "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement",
+    "source": "MediaNama",
+    "also": [
+     "TechCrunch AI",
+     "NDTV",
+     "The Hindu Tech"
+    ],
+    "age": "22m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Access the copy of the court order here: [PDF] Google said schools and parents could choose a version of Google…",
+    "added": "18:27"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
+    "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation",
+    "source": "Inc42",
+    "also": [],
+    "age": "57m",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Men’s fashion startup Drip Club has raised $9 Mn (about ₹83 Cr) in a seed funding round at a valuation…",
+    "added": "18:27"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Bank of England holds interest rates at 4%, against expectations",
+    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+    "source": "CNBC",
+    "also": [],
+    "age": "23m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The Bank of England surprised markets on Thursday by holding interest rates steady, defying expectations it would follow the Fed with its second hike of 2026.",
+    "added": "18:27"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3590,5 +3780,5 @@
    }
   ]
  },
- "updated": "17:31 IST"
+ "updated": "18:27 IST"
 }

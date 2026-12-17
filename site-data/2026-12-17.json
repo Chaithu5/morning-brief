@@ -2599,12 +2599,107 @@
    ],
    [
     "label",
-    "Starting with threats.",
-    "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos"
+    "Starting with exploits and zero-days.",
+    "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
    ],
    [
     "label",
     "Number one.",
+    "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+   ],
+   [
+    "head",
+    "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027.",
+    "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+   ],
+   [
+    "label",
+    "Now, vulnerabilities.",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+   ],
+   [
+    "head",
+    "Crebri Technologies ERP.",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+   ],
+   [
+    "body",
+    "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts.",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks"
+   ],
+   [
+    "head",
+    "Hackers now exploit max-severity SAP NetWeaver flaw in attacks.",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks"
+   ],
+   [
+    "body",
+    "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.",
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record.",
+    "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html"
+   ],
+   [
+    "head",
+    "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html"
+   ],
+   [
+    "body",
+    "Wall Street extended its rebound for a second day, with the Nasdaq gaining 3% and Nvidia surging 10% as investors returned to AI-linked stocks.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission"
+   ],
+   [
+    "head",
+    "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission.",
+    "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos"
    ],
    [
@@ -2614,7 +2709,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall"
    ],
    [
@@ -2629,7 +2724,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
    ],
    [
@@ -2644,7 +2739,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement"
    ],
    [
@@ -2659,7 +2754,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation"
    ],
    [
@@ -2669,7 +2764,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
    ],
    [
@@ -2684,7 +2779,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
    ],
    [
@@ -2699,7 +2794,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
    ],
    [
@@ -2714,7 +2809,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html"
    ],
    [
@@ -2729,7 +2824,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
    ],
    [
@@ -2739,7 +2834,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html"
    ],
    [
@@ -2754,7 +2849,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main"
    ],
    [
@@ -2774,7 +2869,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
    ],
    [
@@ -2789,113 +2884,13 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent"
    ],
    [
     "head",
     "Harness automates container image hardening to accelerate zero-day remediation.",
     "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
-   ],
-   [
-    "head",
-    "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus.",
-    "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
-   ],
-   [
-    "head",
-    "Atomberg IPO allotment status check online by PAN number on NSE, BSE, MUFG Intime website; massive 132 times subscribed.",
-    "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
-   ],
-   [
-    "body",
-    "Atomberg Technologies’ IPO allotment has been finalised.",
-    "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
-   ],
-   [
-    "head",
-    "India-EU FTA: Why is it called the ‘mother of all deals’?",
-    "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
-   ],
-   [
-    "body",
-    "The Free Trade Agreement (FTA) will bring together about two billion people and account for a quarter of global GDP",
-    "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
-   ],
-   [
-    "head",
-    "Atomberg IPO: Investors Mint Big Returns, A91 Partners Pockets 442 Cr.",
-    "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
-   ],
-   [
-    "head",
-    "Buy, sell or hold: Up 25% in 1 month, NSE share price hits record high today, rallies 58% from 52-week low; check target.",
-    "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
-   ],
-   [
-    "body",
-    "NSE shares rose 2.5% to a record 2,597 on December 17, extending gains to 44% in 2026.",
-    "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
-   ],
-   [
-    "head",
-    "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived.",
-    "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
-   ],
-   [
-    "body",
-    "Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list.",
-    "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
    ],
    [
     "close",
@@ -3104,7 +3099,7 @@
      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMm85a3BFVTRQbFJEanNYNkFhUTlNQ0hoNVhjQ29ib21IcS1ZcW83ZjFSX0hSY0hsYXlUd2VFcWdJT2E2YXF5Zzl5M2R3Q3pRc0I1dk1SN3lzQWxCQmh3alp1UWZ4dl9mMTFyVi12VXVQMDIzbW5sRk11azJuYUtmR0lZSUxnZ3dLSzRGeXU2M2FnNFpOZDRlaldrQ05KTFdKbFRWY2FuTGpQQ01zZ0RzaTBfd19icU9vakFkUndtdnZwNzQxZnZiT2hXdjk4Vnp3WEpPbNIB2gFBVV95cUxNa2xHZndtWVYxXzJ2NEZWaG5QUlZHcVNYYm5oLWh5ZmtjMEVURzdPSVRaVHhnTnhLZVEtVlZOX1RFT3JuU1JhR1R1ZHR6cmNZeGJFUmJFUHJqbDNwVWdLNnlrMHlrYzl5RWkyUTExN0dGVDFPcm54US1GVl82ZGRlRlFNZFB3U2RhaUFMM183TzFGVUpvc05rWEZjMUg5am03czF3a3NVZjNtcnNnWW5FUlNLTE1oamxPU1cwbnRuS1gybHN3ZmVyZVA5RlZwa0RCc3UzcllFbkUxQQ?oc=5"
     ],
     [
-     186.72,
+     186.62,
      null
     ]
    ]
@@ -3339,9 +3334,9 @@
   },
   "since": {
    "file": "audio/2026-12-17-since.mp3",
-   "seconds": 276,
+   "seconds": 262,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "ac741cfa05fa",
+   "hash": "79ae188448e9",
    "marks": [
     [
      0.0,
@@ -3349,86 +3344,86 @@
     ],
     [
      4.85,
+     "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+    ],
+    [
+     14.93,
+     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+    ],
+    [
+     29.02,
+     "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks"
+    ],
+    [
+     46.39,
+     "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories"
+    ],
+    [
+     53.26,
+     "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html"
+    ],
+    [
+     76.61,
+     "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission"
+    ],
+    [
+     82.66,
      "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos"
     ],
     [
-     17.23,
+     95.04,
      "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall"
     ],
     [
-     32.95,
+     110.76,
      "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
     ],
     [
-     50.5,
+     128.3,
      "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement"
     ],
     [
-     58.27,
+     136.08,
      "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation"
     ],
     [
-     67.68,
+     145.49,
      "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
     ],
     [
-     74.06,
+     151.87,
      "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
     ],
     [
-     96.0,
+     173.81,
      "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
     ],
     [
-     103.66,
+     181.46,
      "https://www.livemint.com/market/mark-to-market/indusind-bank-three-year-growth-roadmap-roa-targets-11797489022878.html"
     ],
     [
-     119.62,
+     197.42,
      "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
     ],
     [
-     128.28,
+     206.09,
      "https://www.livemint.com/market/ipo/carlsberg-india-ipo-stock-market-investors-beer-market-india-alcohol-industry-11797492923697.html"
     ],
     [
-     143.62,
+     221.42,
      "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main"
     ],
     [
-     155.11,
+     232.92,
      "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model"
     ],
     [
-     173.14,
+     250.94,
      "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent"
     ],
     [
-     179.57,
-     "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html"
-    ],
-    [
-     192.26,
-     "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
-    ],
-    [
-     207.5,
-     "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece"
-    ],
-    [
-     220.82,
-     "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr"
-    ],
-    [
-     231.22,
-     "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html"
-    ],
-    [
-     255.74,
-     "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026"
-    ],
-    [
-     270.94,
+     257.38,
      null
     ]
    ]
@@ -3436,6 +3431,106 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "3h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and…",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Vulnerabilities",
+    "n_sources": 1,
+    "title": "Crebri Technologies ERP",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+    "source": "CISA Advisories",
+    "also": [],
+    "age": "4h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS…",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks",
+    "source": "BleepingComputer",
+    "also": [
+     "SecurityWeek"
+    ],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+    "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "4m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making…",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
+    "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "16m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Wall Street extended its rebound for a second day, with the Nasdaq gaining 3% and Nvidia surging 10% as investors returned to AI-linked stocks. Despite the rally, the S&P 500 remains about 9% below its record high and faces a fourth…",
+    "added": "21:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
+    "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission",
+    "source": "SpaceNews",
+    "also": [],
+    "age": "8m",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […]",
+    "added": "21:31"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3671,114 +3766,8 @@
     ],
     "summary": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation results developers can…",
     "added": "17:24"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 2,
-    "title": "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus",
-    "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html",
-    "source": "Mint Markets",
-    "also": [
-     "WSJ Markets"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "US Stock Market Today: US stock futures rallied on Thursday as fresh AI deals lifted sentiment, with Nvidia shares gaining 5% and Nasdaq futures jumping nearly 2%. Investors now await Micron's earnings and key US economic data for fresh…",
-    "added": "17:24"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 3,
-    "title": "Atomberg IPO allotment status check online by PAN number on NSE, BSE, MUFG Intime website; massive 132 times subscribed",
-    "url": "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html",
-    "source": "Mint Markets",
-    "also": [
-     "IPO watch",
-     "ET IPOs"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Atomberg Technologies’ IPO allotment has been finalised. Investors can check their status on the NSE, MUFG Intime or BSE websites using details such as their PAN, application number, client ID or bank account number. The issue was…",
-    "added": "17:24"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 4,
-    "title": "India-EU FTA: Why is it called the ‘mother of all deals’?",
-    "url": "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece",
-    "source": "The Hindu",
-    "also": [
-     "Mint Markets",
-     "BBC Business",
-     "NDTV"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "National",
-     "Markets"
-    ],
-    "summary": "The Free Trade Agreement (FTA) will bring together about two billion people and account for a quarter of global GDP",
-    "added": "17:24"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 1,
-    "title": "Atomberg IPO: Investors Mint Big Returns, A91 Partners Pockets ₹442 Cr",
-    "url": "https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-%e2%82%b9442-cr",
-    "source": "Inc42",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Funding"
-    ],
-    "summary": "The IPO of Atomberg Technologies, whose shares are scheduled to list on the stock exchanges tomorrow, has delivered ₹904.6 Cr…",
-    "added": "17:24"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Buy, sell or hold: Up 25% in 1 month, NSE share price hits record high today, rallies 58% from 52-week low; check target",
-    "url": "https://www.livemint.com/market/stock-market-news/buy-sell-or-hold-up-25-in-1-month-nse-share-price-hits-record-high-today-rallies-58-from-52-week-low-check-target-11797492754853.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "1m",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "NSE shares rose 2.5% to a record ₹2,597 on December 17, extending gains to 44% in 2026. Morgan Stanley raised its target to ₹2,785, while ICICI Securities initiated coverage with a Buy rating and ₹2,650 target, citing market leadership and…",
-    "added": "13:32"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived",
-    "url": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026",
-    "source": "Help Net Security",
-    "also": [],
-    "age": "2m",
-    "tier": 0,
-    "chips": [],
-    "summary": "Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list. Of the 409,080 flaws published as CVEs, the ID numbers given to publicly known bugs, 625 turn up in cyber…",
-    "added": "13:32"
    }
   ]
  },
- "updated": "18:27 IST"
+ "updated": "21:31 IST"
 }

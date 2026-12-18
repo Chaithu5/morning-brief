@@ -1,0 +1,3257 @@
+{
+ "version": 1,
+ "owner": "Chaithu",
+ "date": "2026-12-18",
+ "label": "Friday, 18 December 2026",
+ "generated": "12:45 IST",
+ "stats": {
+  "scanned": 2289,
+  "sources": 80,
+  "must_read": 5,
+  "stories": 46,
+  "minutes": 23
+ },
+ "threat": {
+  "level": "Severe",
+  "text": "5 actively exploited flaws and 5 critical bugs",
+  "exploited": 5,
+  "critical": 5
+ },
+ "must_read": [
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Alerts (KEV)",
+   "also": [],
+   "age": "19h",
+   "tier": 1,
+   "chips": [
+    "Exploited"
+   ],
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability…",
+   "why": "Attackers are using this right now. If you run the affected product, it is a patch-first item, ahead of anything merely critical."
+  },
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "Old OT vulnerabilities can stay dangerous for years",
+   "url": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities",
+   "source": "Help Net Security",
+   "also": [],
+   "age": "1h",
+   "tier": 1,
+   "chips": [
+    "Exploited"
+   ],
+   "summary": "Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged years after…",
+   "why": "Another flaw already under attack. If you run the affected product, move it to the top of the patch queue."
+  },
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "Actively exploited: Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754)",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+   "source": "CISA KEV catalog",
+   "also": [],
+   "age": "31h",
+   "tier": 1,
+   "chips": [
+    "Exploited",
+    "Critical"
+   ],
+   "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. CISA's fix-by date is…",
+   "why": "Attackers are using this right now. If you run Barracuda Networks Email Security Gateway (ESG), it is a patch-first item, ahead of anything merely critical."
+  },
+  {
+   "group": "cyber",
+   "sub": "Threats",
+   "n_sources": 1,
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "1h",
+   "tier": 1,
+   "chips": [
+    "Critical"
+   ],
+   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated…",
+   "why": "Not known to be exploited yet, but flaws this severe usually are within days. Check your exposure before then."
+  },
+  {
+   "group": "cyber",
+   "sub": "Vulnerabilities",
+   "n_sources": 1,
+   "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+   "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+   "source": "Palo Alto Security",
+   "also": [],
+   "age": "5h",
+   "tier": 2,
+   "chips": [
+    "Patch day"
+   ],
+   "summary": "Palo Alto Networks Security Advisory: PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS The Palo Alto Networks Product Security Assurance team has evaluated the following open source software (OSS) CVEs as they relate to PAN-OS software. While PAN-OS software may incl…",
+   "why": "Another batch for the patch queue. Start with anything internet-facing."
+  }
+ ],
+ "sections": [
+  {
+   "id": "cyber",
+   "label": "CYBERSECURITY",
+   "color": "#fb7185",
+   "subs": [
+    "Threats",
+    "Ransomware",
+    "Exploits & zero-days",
+    "Vulnerabilities",
+    "Bug bounty & research",
+    "Supply chain & cloud"
+   ],
+   "items": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+     "source": "The Hacker News",
+     "also": [],
+     "age": "1h",
+     "tier": 1,
+     "chips": [
+      "Critical"
+     ],
+     "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 2,
+     "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+     "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php",
+     "source": "BleepingComputer",
+     "also": [
+      "The Hacker News"
+     ],
+     "age": "14h",
+     "tier": 1,
+     "chips": [
+      "Critical"
+     ],
+     "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers."
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 2,
+     "title": "Germany sends Android device alerts to Keenadu malware victims",
+     "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims",
+     "source": "BleepingComputer",
+     "also": [
+      "The Record"
+     ],
+     "age": "13h",
+     "tier": 3,
+     "chips": [
+      "Threat actor"
+     ],
+     "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices."
+    },
+    {
+     "group": "cyber",
+     "sub": "Exploits & zero-days",
+     "n_sources": 1,
+     "title": "Actively exploited: Drupal Core (CVE-2026-154269)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+     "source": "CISA KEV catalog",
+     "also": [],
+     "age": "31h",
+     "tier": 1,
+     "chips": [
+      "Exploited",
+      "Critical"
+     ],
+     "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Exploits & zero-days",
+     "n_sources": 1,
+     "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+     "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+     "source": "The Register Security",
+     "also": [],
+     "age": "7h",
+     "tier": 1,
+     "chips": [
+      "Exploited"
+     ],
+     "summary": "CVE-2026-131524 allows attackers to get root and run rampant"
+    },
+    {
+     "group": "cyber",
+     "sub": "Vulnerabilities",
+     "n_sources": 1,
+     "title": "Lantronix Inc. EDS5000",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+     "source": "CISA Advisories",
+     "also": [],
+     "age": "19h",
+     "tier": 1,
+     "chips": [
+      "Critical"
+     ],
+     "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Vulnerabilities",
+     "n_sources": 1,
+     "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
+     "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+SSL+VPN+Vulnerabilities%26vs_k%3D1",
+     "source": "Cisco PSIRT",
+     "also": [],
+     "age": "39h",
+     "tier": 1,
+     "chips": [
+      "Critical"
+     ],
+     "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+     "url": "https://isc.sans.edu/diary/rss/33636",
+     "source": "SANS ISC",
+     "also": [],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Threat actor"
+     ],
+     "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "What damage can you do with response header injection?",
+     "url": "https://portswigger.net/research/response-header-injection",
+     "source": "PortSwigger Research",
+     "also": [],
+     "age": "17h",
+     "tier": 0,
+     "chips": [],
+     "summary": "A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "What the CrowdRecon beta taught us",
+     "url": "https://www.intigriti.com/blog/business-insights/what-the-crowdrecon-beta-taught-us",
+     "source": "Intigriti Bug Bytes",
+     "also": [],
+     "age": "31h",
+     "tier": 0,
+     "chips": [],
+     "summary": "In Beyond asset discovery, I demonstrated that researcher attention does not equal risk, but rather it provides context. That was the theory. Over the past 6 months, security teams in the CrowdRecon beta put it to the test on their own…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Supply chain & cloud",
+     "n_sources": 1,
+     "title": "Pour one out for our incident response friends",
+     "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends",
+     "source": "Cisco Talos",
+     "also": [],
+     "age": "12h",
+     "tier": 3,
+     "chips": [
+      "Threat actor"
+     ],
+     "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane."
+    },
+    {
+     "group": "cyber",
+     "sub": "Supply chain & cloud",
+     "n_sources": 1,
+     "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+     "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+     "source": "GitHub Security Blog",
+     "also": [],
+     "age": "7h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable."
+    }
+   ],
+   "more": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+     "source": "The Hacker News",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+     "source": "The Hacker News",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Booking.com warns of third-party breach exposing ID verification data",
+     "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data",
+     "source": "BleepingComputer",
+     "also": [],
+     "age": "10h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 1,
+     "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware",
+     "source": "BleepingComputer",
+     "also": [],
+     "age": "16h",
+     "tier": 2,
+     "chips": [
+      "Ransomware"
+     ],
+     "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 1,
+     "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+     "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+     "source": "The Record",
+     "also": [],
+     "age": "17h",
+     "tier": 2,
+     "chips": [
+      "Ransomware"
+     ],
+     "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Exploits & zero-days",
+     "n_sources": 1,
+     "title": "Actively exploited: Ping Identity PingAM (CVE-2026-133146)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+     "source": "CISA KEV catalog",
+     "also": [],
+     "age": "31h",
+     "tier": 1,
+     "chips": [
+      "Exploited"
+     ],
+     "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Exploits & zero-days",
+     "n_sources": 1,
+     "title": "Actively exploited: Veeam Service Provider Console (CVE-2026-58073)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+     "source": "CISA KEV catalog",
+     "also": [],
+     "age": "2d",
+     "tier": 1,
+     "chips": [
+      "Exploited",
+      "Critical"
+     ],
+     "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Exploits & zero-days",
+     "n_sources": 1,
+     "title": "Actively exploited: Liferay Portal and DXP (CVE-2025-4388)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+     "source": "CISA KEV catalog",
+     "also": [],
+     "age": "2d",
+     "tier": 1,
+     "chips": [
+      "Exploited",
+      "Critical"
+     ],
+     "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Vulnerabilities",
+     "n_sources": 1,
+     "title": "LPD-MAX LPD-503",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+     "source": "CISA Advisories",
+     "also": [],
+     "age": "19h",
+     "tier": 1,
+     "chips": [
+      "Critical"
+     ],
+     "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Vulnerabilities",
+     "n_sources": 1,
+     "title": "ZDI-26-1269: (0Day) Siemens SICAM FCM Configurator Directory Traversal Remote Code Execution Vulnerability",
+     "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1269",
+     "source": "Zero Day Initiative",
+     "also": [],
+     "age": "25h",
+     "tier": 1,
+     "chips": [
+      "Critical"
+     ],
+     "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator. Authentication is not…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Vulnerabilities",
+     "n_sources": 1,
+     "title": "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
+     "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1281",
+     "source": "Zero Day Initiative",
+     "also": [],
+     "age": "25h",
+     "tier": 1,
+     "chips": [
+      "Critical"
+     ],
+     "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "[tl;dr sec] #358 - Dynamic Weird Machine Programming, AWS re:Invent Security Talks, AI for Security Improvements at Scale",
+     "url": "https://tldrsec.com/p/tldr-sec-358",
+     "source": "tl;dr sec",
+     "also": [],
+     "age": "12h",
+     "tier": 0,
+     "chips": [],
+     "summary": "A new exploitation technique in which a model dynamically customizes the payload, 117 talks to watch by the hearth, lessons learned from Plaid's 3B token…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+     "url": "https://isc.sans.edu/diary/rss/33596",
+     "source": "SANS ISC",
+     "also": [],
+     "age": "19h",
+     "tier": 0,
+     "chips": [],
+     "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]"
+    },
+    {
+     "group": "cyber",
+     "sub": "Supply chain & cloud",
+     "n_sources": 1,
+     "title": "How Project Hyenas found a missing reference in ksmbd",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd",
+     "source": "Microsoft Security Blog",
+     "also": [],
+     "age": "10h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server."
+    },
+    {
+     "group": "cyber",
+     "sub": "Supply chain & cloud",
+     "n_sources": 1,
+     "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+     "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore",
+     "source": "AWS Security Blog",
+     "also": [],
+     "age": "11h",
+     "tier": 0,
+     "chips": [],
+     "summary": "This post shows you how to build a natural language assistant that answers questions from a database while the services that process prompts, model output, and…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Supply chain & cloud",
+     "n_sources": 1,
+     "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+     "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access",
+     "source": "AWS Security Blog",
+     "also": [],
+     "age": "11h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Today, we’re announcing AWS IAM Cross Organization Delegation and Access (CODA), a new capability in AWS Identity and Access Management (IAM). CODA lets…"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI & AI SECURITY",
+   "color": "#22d3ee",
+   "subs": [],
+   "items": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Global post-election report",
+     "url": "https://openai.com/index/global-post-election-report",
+     "source": "OpenAI",
+     "also": [],
+     "age": "14h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+     "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+     "source": "Ars Technica AI",
+     "also": [],
+     "age": "9h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "OpenAI canceled plans to unveil the gadget this year."
+    }
+   ],
+   "more": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Claude will now let you trigger tasks and write emails by voice",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "13h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "Claude can also now live translate a conversation with another person"
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+     "source": "The Verge AI",
+     "also": [],
+     "age": "12h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model…"
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "source": "The Verge AI",
+     "also": [],
+     "age": "13h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux…"
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "5h",
+     "tier": 0,
+     "chips": [],
+     "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "6h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "source": "The Verge AI",
+     "also": [],
+     "age": "5h",
+     "tier": 0,
+     "chips": [],
+     "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how…"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "label": "INDIA",
+   "color": "#fbbf24",
+   "subs": [],
+   "items": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "AI, War And Supply Chain Risks: Inside Corporate India's New Challenge",
+     "url": "https://www.ndtv.com/business-news/artificial-intelligence-war-and-supply-chain-risks-inside-corporate-indias-new-challenge-12481782",
+     "source": "NDTV",
+     "also": [],
+     "age": "10m",
+     "tier": 2,
+     "chips": [
+      "Supply chain",
+      "National"
+     ],
+     "summary": "Companies are now moving beyond traditional security arrangements."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+     "url": "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/136837956",
+     "source": "ETCISO",
+     "also": [],
+     "age": "4h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Mercor disclosed a cyberattack discovered in late November, temporarily pausing projects for security reviews. Forbes reported Anthropic and Google paused work with the company. CEO Brendan Foody said the breach affected limited…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "AI can help draft, not decide: Telangana HC sets aside nearly 30 Collector orders over alleged AI use",
+     "url": "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders",
+     "source": "MediaNama",
+     "also": [
+      "The Hindu"
+     ],
+     "age": "29m",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The Jangaon District Collector denied using AI to generate the orders, but the High Court remained unconvinced."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Sambhal mosque row: Supreme Court refuses to stay survey order in Shahi Jama Masjid-Harihar temple dispute",
+     "url": "https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece",
+     "source": "The Hindu",
+     "also": [
+      "NDTV"
+     ],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The top court directed that the report of the Advocate Commissioner, who surveyed the mosque, shall be dealt with by the trial court in accordance with Order 26 Rule 10 of the Code of Civil Procedure (CPC) after giving an opportunity of…"
+    }
+   ],
+   "more": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "UK cyberattack surge drives fivefold to tenfold boom in crisis communications demand",
+     "url": "https://ciso.economictimes.indiatimes.com/news/corporate/uk-cyberattack-surge-drives-fivefold-to-tenfold-boom-in-crisis-communications-demand/136807383",
+     "source": "ETCISO",
+     "also": [],
+     "age": "4h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Cyberattacks across Britain have increased demand for crisis communications support, with firms reporting up to tenfold rises. Businesses facing breaches are…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Companies urged to overhaul privacy policies and data systems before India’s DPDP rules take effect",
+     "url": "https://ciso.economictimes.indiatimes.com/news/corporate/companies-urged-to-overhaul-privacy-policies-and-data-systems-before-indias-dpdp-rules-take-effect/136807417",
+     "source": "ETCISO",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "With India’s DPDP obligations set to take effect on May 13, 2027, companies are reviewing gaps in data inventories, processor oversight, consent, retention…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Zscaler extends AI Guard to inspect audio inputs for enterprise AI security",
+     "url": "https://ciso.economictimes.indiatimes.com/news/corporate/zscaler-extends-ai-guard-to-inspect-audio-inputs-for-enterprise-ai-security/136837857",
+     "source": "ETCISO",
+     "also": [],
+     "age": "4h",
+     "tier": 0,
+     "chips": [],
+     "summary": "As organizations bring recordings into AI workflows, Zscaler says its expanded AI Guard inspects uploaded or streamed audio before applications process it…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Cybersecurity in 2026: Beyond the perimeter, across the enterprise",
+     "url": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/cybersecurity-in-2026-beyond-the-perimeter-across-the-enterprise/136837559",
+     "source": "ETCISO",
+     "also": [],
+     "age": "4h",
+     "tier": 0,
+     "chips": [],
+     "summary": "From AI-enabled attacks and compromised software supply chains to vulnerable APIs and autonomous agents, 2026 exposed the limitations of conventional cyber…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "13 trekkers lose their way in forest, rescued near Karnataka-Goa border",
+     "url": "https://www.thehindu.com/news/national/karnataka/13-trekkers-lose-their-way-in-forest-rescued-near-karnataka-goa-border/article71829967.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "38m",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Forest Department warns young people to stay away from wildlife areas"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Supreme Court Collegium recommends ASG K.M. Nataraj as top court judge",
+     "url": "https://www.thehindu.com/news/national/supreme-court-collegium-recommends-asg-km-nataraj-as-top-court-judge/article71830068.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "38m",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Judge Nataraj was appointed as ASG for the Supreme Court on January 14, 2019, he was reappointed in July 2023 and is serving a third successive term running…"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "TECH & CHIPS",
+   "color": "#60a5fa",
+   "subs": [
+    "Tech",
+    "Chips & hardware"
+   ],
+   "items": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 2,
+     "title": "Meta CEO Mark Zuckerberg, wife Priscilla Chan welcome first son Leo; couple now have four children",
+     "url": "https://www.livemint.com/technology/tech-news/meta-ceo-mark-zuckerberg-welcomes-first-son-leo-with-wife-priscilla-chan-couple-now-have-four-children-11797563804032.html",
+     "source": "Mint Technology",
+     "also": [
+      "ET Startups"
+     ],
+     "age": "3h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Meta CEO Mark Zuckerberg and his wife, Priscilla Chan, have welcomed their fourth child, a baby boy named Leo, announcing the news via social media posts on 18 December. Leo joins the couple's three daughters, Max, August and Aurelia."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
+     "url": "https://www.livemint.com/technology/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says-11797577428946.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "11m",
+     "tier": 0,
+     "chips": [],
+     "summary": ""
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 2,
+     "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+     "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory",
+     "source": "Ars Technica",
+     "also": [
+      "ET Startups"
+     ],
+     "age": "11h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Memory production for Apple's in-house modems is expected to begin in 2028."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "For Tata, a Year to Forget. Ambani and Adani Emerge as Winners",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ0x1VXFzTGxKLW1XRFZlaEJZX2pwZjZ5U0J1UTJvOEwtV1ZRT2FMS3ZIZDNWVEFPM2U3YVYzaFJZMUV0TjFadHhuT2cxNU1oRUEzczNFVkw2emEtM0NmNHF1YWVhT0loTENwSTFYenJFUW9ZX2laRWNfRk1MQnRKOXVlNkpOcWh3UV9QNmhDTjBJMmx6MDVDdU41Q1NLbndKUEk1LUNiVkxydDdyZ1hwUmFCUjdLT0Y3MGJNUUl0eGNpUEJ4?oc=5",
+     "source": "India chips watch",
+     "also": [],
+     "age": "5h",
+     "tier": 0,
+     "chips": [],
+     "summary": ""
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "High-NA EUV: Up In Stitches",
+     "url": "https://semiengineering.com/high-na-euv-up-in-stitches",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "23h",
+     "tier": 0,
+     "chips": [],
+     "summary": "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge."
+    }
+   ],
+   "more": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Claude Conjectures",
+     "url": "https://www.anthropic.com/conjectures",
+     "source": "Hacker News",
+     "also": [],
+     "age": "14h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 3,
+     "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+     "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+     "source": "The Verge",
+     "also": [
+      "CNBC",
+      "Al Jazeera"
+     ],
+     "age": "18h",
+     "tier": 0,
+     "chips": [],
+     "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+     "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
+     "source": "TechCrunch",
+     "also": [],
+     "age": "8h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Tata Electronics named title sponsor of inaugural Guwahati Marathon",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVJ4S2tUQWRnOUt0czFKc1hqZmhOR1lwakRqS2lTSW9td3hRNlVEaDh3X2M2bV9CbWxTY2FxWXZoaHh4ajlqUXdLbHhBcHd6RzZkWFRlZS1TZ1UzU21BeV9ZcHBJYzNCbi1ib0h2ZzFIT2NqYTA3N2NDc3FIMng1d2N3RHB3bVc5dzBpTDY0M1FLakFuUFVZclhpTGFMblVHbm9iQzFjMWhvV0FfNk85MmgyX05DSEpGZ1FpQUh5dktfMzdER29meXNWbEHSAdIBQVVfeXFMUEtGdkdKZjZqZk9yQUhNdG1pVll0T0xacHgtY1h1Vno5eWxUdUpvOUdLVTVHazJndENzTGxfUXpOMzZQYmlGRUxxYUozczNXM3E3cE1vdy1JUTBsdkdIcnFhOUhneEpXb1hvdEx5V05nZm56cW9sNU5aTkZCTG11WlFQdWF4azd5cGxjbWg2WXlMMkdCOHE3U0dLbGlsUEZQai1zaHdKZDNPckc0a3kxaWxnVzktc3Y4QnktZEIyVXlnNUlsa2VyblR4THpyYWJWMWZn?oc=5",
+     "source": "India chips watch",
+     "also": [],
+     "age": "13h",
+     "tier": 0,
+     "chips": [],
+     "summary": ""
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
+     "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "23h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Using a unique 2D ID to connect a finished device's test results to its complete manufacturing history."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+     "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "23h",
+     "tier": 0,
+     "chips": [],
+     "summary": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck."
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "label": "INDIAN STOCKS, IPOs & STARTUPS",
+   "color": "#34d399",
+   "subs": [
+    "Markets",
+    "IPOs",
+    "Startups & funding"
+   ],
+   "items": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "India bonds sink further on oil spike, supply glut",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
+     "source": "ET Markets",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "India",
+      "Markets"
+     ],
+     "summary": "Indian government bond yields rose for a third session as investors prepared for a debt sale. Tanker attacks and higher oil prices raised concerns about import costs, rupee pressure and inflation. November inflation hit 6.17%, above the…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 2,
+     "title": "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises",
+     "url": "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
+     "source": "Business Standard Markets",
+     "also": [
+      "Mint Markets"
+     ],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "Stocks to watch today: BSE announced upward revisions to transaction charges on its Sensex and Bankex options contracts, bringing them in line with the charges by the National Stock Exchange (NSE)."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "BSE shares rally 6%; MOFSL says transaction fee hike boosts outlook, tags 'Buy' rating | Check target price",
+     "url": "https://www.livemint.com/market/stock-market-news/bse-shares-rally-6-mofsl-says-transaction-fee-hike-boosts-outlook-tags-buy-rating-check-target-price-11797570181909.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "BSE share price today: BSE has raised transaction charges on Sensex and Bankex options by around 9.2%, effective from January 1, 2027. After this, Motilal Oswal has reiterated buy rating for a target of ₹5,100."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 2,
+     "title": "OYO shares off to a steady start, list at nearly 4% premium over IPO price",
+     "url": "https://www.business-standard.com/markets/news/oyo-shares-off-to-a-steady-start-list-at-nearly-4-premium-over-ipo-price-126121800168_1.html",
+     "source": "Business Standard Markets",
+     "also": [
+      "IPO watch"
+     ],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "On both the National Stock Exchange (NSE) and the BSE, OYO's share price opened at ₹13.5, up 3.85 per cent against the offer price of ₹13."
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 3,
+     "title": "Anjali LabTech IPO opens today; Should you apply? Check price band, financials and brokerage views",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/anjali-labtech-ipo-opens-today-should-you-apply-check-price-band-financials-and-brokerage-views/articleshow/136837709.cms",
+     "source": "ET IPOs",
+     "also": [
+      "Business Standard Markets",
+      "IPO watch"
+     ],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "Anjali LabTech’s Rs 1,100 crore IPO opens December 18, closing December 22. It includes fresh shares and promoter sales, valuing the company at Rs 9,010 crore after issue. The diamond and jewellery maker sells through Geer and plans wafer…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "Atomberg Lists At 31% Premium Over IPO Price on NSE",
+     "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse",
+     "source": "Inc42",
+     "also": [
+      "ET Startups"
+     ],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "Consumer appliances maker Atomberg Technologies made a blockbuster stock market debut today, listing at ₹166.00 per share on the NSE,…"
+    }
+   ],
+   "more": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "IPO Listings Today: OYO vs Atomberg Technologies; Check gains, discount, share price band | buy, sell or hold?",
+     "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-oyo-vs-atomberg-technologies-check-gains-discount-share-price-band-buy-sell-or-hold-11797574757305.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "34m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "IPO Listings Today: OYO and Atomberg Technologies made their stock market debut on December 18, with both shares listing at a premium to their IPO issue…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Buyback after demerger: Vedanta Group company set to announce 1st share repurchase after listing; do you own?",
+     "url": "https://www.livemint.com/market/stock-market-news/buyback-after-demerger-vedanta-group-company-set-to-announce-1st-share-repurchase-after-listing-do-you-own-11797574751688.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "45m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Buyback after demerger: Vedanta Aluminium Metal was demerged from Vedanta Limited and listed in June 2026. Vedanta Aluminium Metal has announced that a bord…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 2,
+     "title": "Indian shares likely to open higher; elevated crude prices to weigh",
+     "url": "https://www.livemint.com/market/stock-market-news/indian-shares-likely-to-open-higher-elevated-crude-prices-to-weigh-11797561527321.html",
+     "source": "Mint Markets",
+     "also": [
+      "Energy & Fed"
+     ],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "The GIFT Nifty futures traded at 25,748 points at 7:52 a.m. IST, indicating a positive start for the benchmark Nifty 50, which closed at 25,660.25 in the…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 2,
+     "title": "NDR InvIT Trust IPO opens today: Price band, lot size, other key details",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ndr-invit-trust-ipo-opens-today-price-band-lot-size-other-key-details/articleshow/136837666.cms",
+     "source": "ET IPOs",
+     "also": [
+      "IPO watch"
+     ],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "NDR InvIT Trust’s IPO opens December 18, seeking Rs 750 crore. It comprises Rs 450 crore in units and a Rs 300 crore offer for sale by one unitholder. Bidding…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "Jio moment and a three-decade high: 5 records that defined India's IPO market in 2026",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/jio-moment-and-a-three-decade-high-5-records-that-defined-indias-ipo-market-in-2026/articleshow/136839244.cms",
+     "source": "ET IPOs",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "India’s IPO market raised a record Rs 1.94 lakh crore through 136 companies in 2026, led by Jio Platforms’ Rs 30,188 crore offering—the country’s largest ever…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "Apar Advertisers IPO opens today: From price band to key dates, all you need to know about the SME issue",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/apar-advertisers-ipo-opens-today-from-price-band-to-key-dates-all-you-need-to-know-about-the-sme-issue/articleshow/136837807.cms",
+     "source": "ET IPOs",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Apar Advertisers’ Rs 18.74 crore IPO opens for subscription on December 18 and closes on December 22. It comprises 25.07 lakh fresh shares priced between Rs 71…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "‘Not For Sale’: Cashfree Rejects Reports Of Paytm Acquisition Talks",
+     "url": "https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks",
+     "source": "Inc42",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "Fintech startup Cashfree has rejected reports that it is in acquisition talks with Paytm, saying it is not for sale…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+     "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care",
+     "source": "Inc42",
+     "also": [
+      "YourStory"
+     ],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "Bengaluru-based healthtech startup Sugar.fit has raised $17 Mn (about ₹156.8 Cr) in a Series B funding round led by Bertelsmann…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "OYO Parent PRISM Makes Stock Market Debut At 3.85% Premium To IPO Price",
+     "url": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price",
+     "source": "Inc42",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "OYO parent PRISM made a modest stock market debut today, with its shares listing at ₹13.50 apiece on the BSE…"
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "GLOBAL & US MARKETS",
+   "color": "#2dd4bf",
+   "subs": [],
+   "items": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 3,
+     "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
+     "source": "OilPrice.com",
+     "also": [
+      "CNBC",
+      "Energy & Fed"
+     ],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Markets",
+      "Escalation"
+     ],
+     "summary": "Intensifying attacks on tankers in the Strait of Hormuz this week prompted a reversal of a decline in crude oil prices from earlier this month, as glut predictions took a back seat to security of supply. At the time of writing, Brent crude…"
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Nikkei Rises 1.4%, Tracking Wall Street’s Rally",
+     "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "The Nikkei Stock Average was up 1.4%. Risk appetite was strong with the AI trade leading the move, NAB said."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+     "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+     "source": "CNBC",
+     "also": [
+      "Energy & Fed"
+     ],
+     "age": "7h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+     "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+     "source": "CNBC",
+     "also": [],
+     "age": "7h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory."
+    }
+   ],
+   "more": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+     "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+     "source": "CNBC",
+     "also": [],
+     "age": "7h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Tech Stocks Soar as Investors Rush Back in to AI",
+     "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "9h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "The Nasdaq jumps 4.1%, wrapping up its best two-day stretch of the year."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+     "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "also": [],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+     "url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "7h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in stockholdings."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Tech Stocks Surge",
+     "url": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "10h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 3,
+     "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+     "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+     "source": "CNBC",
+     "also": [
+      "Al Jazeera",
+      "The Verge"
+     ],
+     "age": "8h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups."
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "label": "SPACE",
+   "color": "#818cf8",
+   "subs": [],
+   "items": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+     "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite",
+     "source": "Spaceflight Now",
+     "also": [
+      "Space.com"
+     ],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036 UTC)."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+     "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing",
+     "source": "Spaceflight Now",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Perseverance Update: The Martian Graffiti Artist",
+     "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+     "source": "NASA",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "A Gold View of the Blue Planet",
+     "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet",
+     "source": "NASA",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet."
+    }
+   ],
+   "more": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+     "source": "Space.com",
+     "also": [],
+     "age": "7h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Northern Coalsack Nebula",
+     "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula",
+     "source": "NASA",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "14h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+     "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
+     "source": "NASA",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "14h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 3,
+     "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+     "source": "SpaceX watch",
+     "also": [
+      "CNBC",
+      "NDTV"
+     ],
+     "age": "9h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+     "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
+     "source": "NASA",
+     "also": [],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video)",
+     "url": "https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video",
+     "source": "Space.com",
+     "also": [],
+     "age": "11h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Even in space, your crush isn't always who you want them to be."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "WORLD & DEFENCE",
+   "color": "#94a3b8",
+   "subs": [
+    "World & conflict",
+    "Defence"
+   ],
+   "items": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+     "source": "The Guardian",
+     "also": [],
+     "age": "2h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered…"
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 3,
+     "title": "Death toll from India coal mine explosion rises to 42",
+     "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "NDTV",
+      "Reuters"
+     ],
+     "age": "34m",
+     "tier": 0,
+     "chips": [],
+     "summary": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "Israel’s Elbit, Germany’s Diehl to set up missile shop as part of $5 billion deal",
+     "url": "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal",
+     "source": "Breaking Defense",
+     "also": [],
+     "age": "14h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "The arrangement amounts to “one of the largest defense export deals in Israel’s history,” the Israeli Defense Ministry said."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+     "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks",
+     "source": "Defense News",
+     "also": [],
+     "age": "18h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "German lawmakers approved €20.7 billion ($22.16 billion) in defense procurement projects on Wednesday, rounding out a year of significant purchases by the Berlin government."
+    }
+   ],
+   "more": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "Reuters"
+     ],
+     "age": "13h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 3,
+     "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "also": [
+      "The Guardian",
+      "Reuters"
+     ],
+     "age": "5h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+     "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "India defence watch"
+     ],
+     "age": "3h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners",
+     "url": "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners",
+     "source": "The War Zone",
+     "also": [],
+     "age": "17h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "SPECTATOR streams a horizon-stabilized day and thermal view from the gun barrel to a helmet-mounted monocular."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 2,
+     "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
+     "url": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time",
+     "source": "Defense News",
+     "also": [
+      "The Guardian"
+     ],
+     "age": "14h",
+     "tier": 0,
+     "chips": [],
+     "summary": "U.S. lawmakers scrambled on Wednesday to find a way to pass a $1.15 trillion defense policy bill after opposition stalled it in the House of Representatives."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 2,
+     "title": "Indian Navy to induct INS Amini, diving support craft in Visakhapatnam",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUGFkUHZmWHNORU1TWVEyVXhaRWpLZi1tU2lhbVF0cTZSRnAweWFRYTdEaEtPd3VLTnJ6OUk1ekZLcllLbUtKYTBPVmgxcWlkbjllVE1RTkpPY19JSmVkRU1UdUQtUVFhMlBmWGRLdXhBY253YlpjenNXSmxyNTNEWGZvTDhJczJndmhSZ0NvWEpUYXpQMVRlOTRXQ1BfZWw0Y1ZNSHFUTVJKS2p0Tm9YdWt0RklVNml4Z1VUb3djdjNYTE1WdFZraTRnV0JkRWxfbGfSAd8BQVVfeXFMUGpUMGVWMW92dTgyRmNOZVZqZ2JMMzgzbWY0WUdIcm1GQnpWTmpPZk9PN3drTFdMVlExVm5ycHN6UmhvVFIwNS1NUWllOWZpWjBmdGVhNTRpQzF0RlNqcUFSS0pLODdZRFdRdENmTjliU09STEFzLWhHYzdhLWRXT3dEcVZnNFl1am94dE1wQUFPekl5RUxoWS1id3NidkVKN3lYeS1Sd3BEMWE1UzB6MTl3MXZxdnNpTy00elVwa0YxT1hTSzFaQS1rRjlTeHAyT04zdlI4OVAtR01HUU84RQ?oc=5",
+     "source": "India defence watch",
+     "also": [
+      "The Hindu"
+     ],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": ""
+    }
+   ]
+  }
+ ],
+ "script_segments": [
+  [
+   "warm",
+   "Hey boss, good afternoon. Here's your news for the day."
+  ],
+  [
+   "head",
+   "It's Friday, 18 December. I went through 2289 articles from 80 trusted sources, and kept what matters."
+  ],
+  [
+   "label",
+   "Let's start with the five must reads."
+  ],
+  [
+   "label",
+   "Number one. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "CISA Adds Three Known Exploited Vulnerabilities to Catalog."
+  ],
+  [
+   "body",
+   "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation."
+  ],
+  [
+   "label",
+   "Number two. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Old OT vulnerabilities can stay dangerous for years."
+  ],
+  [
+   "body",
+   "Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration."
+  ],
+  [
+   "label",
+   "Number three. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Actively exploited: Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754)."
+  ],
+  [
+   "body",
+   "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands."
+  ],
+  [
+   "label",
+   "Number four. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution."
+  ],
+  [
+   "body",
+   "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance."
+  ],
+  [
+   "label",
+   "Number five."
+  ],
+  [
+   "head",
+   "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)."
+  ],
+  [
+   "label",
+   "That's the must reads. Now, the rest of the day, section by section."
+  ],
+  [
+   "label",
+   "First up, cybersecurity."
+  ],
+  [
+   "head",
+   "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability."
+  ],
+  [
+   "head",
+   "Also, PHP fixes two critical RCE flaws in Apache mod_php."
+  ],
+  [
+   "head",
+   "Next, Germany sends Android device alerts to Keenadu malware victims."
+  ],
+  [
+   "head",
+   "And, Actively exploited: Drupal Core (CVE-2026-154269)."
+  ],
+  [
+   "head",
+   "And finally, Cisco inferno: 10.0-rated firewall flaw already under attack."
+  ],
+  [
+   "label",
+   "And now, AI and AI security."
+  ],
+  [
+   "head",
+   "Global post-election report."
+  ],
+  [
+   "body",
+   "OpenAI reviews how ChatGPT helped voters find reliable information in 2026."
+  ],
+  [
+   "head",
+   "Also, OpenAI reportedly delays smart speaker as it mulls potential business use."
+  ],
+  [
+   "body",
+   "OpenAI canceled plans to unveil the gadget this year."
+  ],
+  [
+   "label",
+   "Now, India."
+  ],
+  [
+   "head",
+   "AI, War And Supply Chain Risks: Inside Corporate India's New Challenge."
+  ],
+  [
+   "body",
+   "Companies are now moving beyond traditional security arrangements."
+  ],
+  [
+   "head",
+   "Also, AI startup Mercor confirms second cyberattack this year after Anthropic pause."
+  ],
+  [
+   "body",
+   "Mercor disclosed a cyberattack discovered in late November, temporarily pausing projects for security reviews."
+  ],
+  [
+   "head",
+   "And finally, AI can help draft, not decide: Telangana HC sets aside nearly 30 Collector orders over alleged AI use."
+  ],
+  [
+   "body",
+   "The Jangaon District Collector denied using AI to generate the orders, but the High Court remained unconvinced."
+  ],
+  [
+   "label",
+   "Next up, tech and chips."
+  ],
+  [
+   "head",
+   "Meta CEO Mark Zuckerberg, wife Priscilla Chan welcome first son Leo; couple now have four children."
+  ],
+  [
+   "head",
+   "Also, South Korea eyes AI exports as foreign interest grows, deputy PM says."
+  ],
+  [
+   "head",
+   "And finally, Apple and Micron announce $8.5 billion deal for American-made memory."
+  ],
+  [
+   "body",
+   "Memory production for Apple's in-house modems is expected to begin in 2028."
+  ],
+  [
+   "label",
+   "Moving on, Indian stocks, IPOs and startups."
+  ],
+  [
+   "head",
+   "India bonds sink further on oil spike, supply glut."
+  ],
+  [
+   "body",
+   "Indian government bond yields rose for a third session as investors prepared for a debt sale."
+  ],
+  [
+   "head",
+   "Also, Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises."
+  ],
+  [
+   "head",
+   "And finally, BSE shares rally 6%; MOFSL says transaction fee hike boosts outlook, tags 'Buy' rating Check target price."
+  ],
+  [
+   "label",
+   "Over to global and US markets."
+  ],
+  [
+   "head",
+   "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks."
+  ],
+  [
+   "head",
+   "Also, Nikkei Rises 1.4%, Tracking Wall Street’s Rally."
+  ],
+  [
+   "body",
+   "The Nikkei Stock Average was up 1.4%."
+  ],
+  [
+   "head",
+   "And finally, Japan core inflation surges to highest in a year as markets brace for BOJ decision."
+  ],
+  [
+   "label",
+   "Turning to space."
+  ],
+  [
+   "head",
+   "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite."
+  ],
+  [
+   "body",
+   "The mission is the second in the first pair of Metop Second Generation satellites."
+  ],
+  [
+   "head",
+   "Also, SpaceX places first Starship booster on Florida launch pad ahead of testing."
+  ],
+  [
+   "head",
+   "And finally, Perseverance Update: The Martian Graffiti Artist."
+  ],
+  [
+   "body",
+   "Written by Alex Jones, Ph.D. student at Imperial College London Dec."
+  ],
+  [
+   "label",
+   "And now, world and defence."
+  ],
+  [
+   "head",
+   "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia."
+  ],
+  [
+   "head",
+   "Also, Death toll from India coal mine explosion rises to 42."
+  ],
+  [
+   "body",
+   "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit."
+  ],
+  [
+   "head",
+   "And finally, Israel’s Elbit, Germany’s Diehl to set up missile shop as part of $5 billion deal."
+  ],
+  [
+   "close",
+   "And that's a wrap, boss. Everything else is waiting in the app. Have a great one."
+  ]
+ ],
+ "script_urls": [
+  null,
+  null,
+  null,
+  "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities",
+  "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities",
+  "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+  "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+  null,
+  null,
+  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php",
+  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+  "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
+  null,
+  "https://openai.com/index/global-post-election-report",
+  "https://openai.com/index/global-post-election-report",
+  "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+  "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+  null,
+  "https://www.ndtv.com/business-news/artificial-intelligence-war-and-supply-chain-risks-inside-corporate-indias-new-challenge-12481782",
+  "https://www.ndtv.com/business-news/artificial-intelligence-war-and-supply-chain-risks-inside-corporate-indias-new-challenge-12481782",
+  "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/136837956",
+  "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/136837956",
+  "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders",
+  "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders",
+  null,
+  "https://www.livemint.com/technology/tech-news/meta-ceo-mark-zuckerberg-welcomes-first-son-leo-with-wife-priscilla-chan-couple-now-have-four-children-11797563804032.html",
+  "https://www.livemint.com/technology/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says-11797577428946.html",
+  "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory",
+  "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory",
+  null,
+  "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
+  "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
+  "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html",
+  "https://www.livemint.com/market/stock-market-news/bse-shares-rally-6-mofsl-says-transaction-fee-hike-boosts-outlook-tags-buy-rating-check-target-price-11797570181909.html",
+  null,
+  "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
+  "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main",
+  "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main",
+  "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+  null,
+  "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite",
+  "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite",
+  "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing",
+  "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+  "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist",
+  null,
+  "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+  "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
+  "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal",
+  null
+ ],
+ "script": "Hey boss, good afternoon. Here's your news for the day.\nIt's Friday, 18 December. I went through 2289 articles from 80 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nCISA Adds Three Known Exploited Vulnerabilities to Catalog.\nCISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.\nNumber two. Heads up, this one's imperative.\nOld OT vulnerabilities can stay dangerous for years.\nIndustrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration.\nNumber three. Heads up, this one's imperative.\nActively exploited: Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754).\nBarracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands.\nNumber four. Heads up, this one's imperative.\nCritical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution.\nServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\nNumber five.\nPAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL).\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nSonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability.\nAlso, PHP fixes two critical RCE flaws in Apache mod_php.\nNext, Germany sends Android device alerts to Keenadu malware victims.\nAnd, Actively exploited: Drupal Core (CVE-2026-154269).\nAnd finally, Cisco inferno: 10.0-rated firewall flaw already under attack.\nAnd now, AI and AI security.\nGlobal post-election report.\nOpenAI reviews how ChatGPT helped voters find reliable information in 2026.\nAlso, OpenAI reportedly delays smart speaker as it mulls potential business use.\nOpenAI canceled plans to unveil the gadget this year.\nNow, India.\nAI, War And Supply Chain Risks: Inside Corporate India's New Challenge.\nCompanies are now moving beyond traditional security arrangements.\nAlso, AI startup Mercor confirms second cyberattack this year after Anthropic pause.\nMercor disclosed a cyberattack discovered in late November, temporarily pausing projects for security reviews.\nAnd finally, AI can help draft, not decide: Telangana HC sets aside nearly 30 Collector orders over alleged AI use.\nThe Jangaon District Collector denied using AI to generate the orders, but the High Court remained unconvinced.\nNext up, tech and chips.\nMeta CEO Mark Zuckerberg, wife Priscilla Chan welcome first son Leo; couple now have four children.\nAlso, South Korea eyes AI exports as foreign interest grows, deputy PM says.\nAnd finally, Apple and Micron announce $8.5 billion deal for American-made memory.\nMemory production for Apple's in-house modems is expected to begin in 2028.\nMoving on, Indian stocks, IPOs and startups.\nIndia bonds sink further on oil spike, supply glut.\nIndian government bond yields rose for a third session as investors prepared for a debt sale.\nAlso, Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises.\nAnd finally, BSE shares rally 6%; MOFSL says transaction fee hike boosts outlook, tags 'Buy' rating Check target price.\nOver to global and US markets.\nOil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks.\nAlso, Nikkei Rises 1.4%, Tracking Wall Street’s Rally.\nThe Nikkei Stock Average was up 1.4%.\nAnd finally, Japan core inflation surges to highest in a year as markets brace for BOJ decision.\nTurning to space.\nLive coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite.\nThe mission is the second in the first pair of Metop Second Generation satellites.\nAlso, SpaceX places first Starship booster on Florida launch pad ahead of testing.\nAnd finally, Perseverance Update: The Martian Graffiti Artist.\nWritten by Alex Jones, Ph.D. student at Imperial College London Dec.\nAnd now, world and defence.\nKushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia.\nAlso, Death toll from India coal mine explosion rises to 42.\nCarbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.\nAnd finally, Israel’s Elbit, Germany’s Diehl to set up missile shop as part of $5 billion deal.\nAnd that's a wrap, boss. Everything else is waiting in the app. Have a great one.",
+ "section_voice": {
+  "cyber": [
+   [
+    "warm",
+    "Here's cybersecurity, boss. 12 stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+   ],
+   [
+    "head",
+    "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability.",
+    "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+   ],
+   [
+    "body",
+    "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.",
+    "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php"
+   ],
+   [
+    "head",
+    "PHP fixes two critical RCE flaws in Apache mod_php.",
+    "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php"
+   ],
+   [
+    "body",
+    "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.",
+    "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims"
+   ],
+   [
+    "head",
+    "Germany sends Android device alerts to Keenadu malware victims.",
+    "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims"
+   ],
+   [
+    "body",
+    "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.",
+    "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+   ],
+   [
+    "head",
+    "Actively exploited: Drupal Core (CVE-2026-154269).",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+   ],
+   [
+    "body",
+    "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values.",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+   ],
+   [
+    "head",
+    "Cisco inferno: 10.0-rated firewall flaw already under attack.",
+    "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+   ],
+   [
+    "body",
+    "CVE-2026-131524 allows attackers to get root and run rampant",
+    "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+   ],
+   [
+    "label",
+    "Now, vulnerabilities.",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+   ],
+   [
+    "head",
+    "Lantronix Inc. EDS5000.",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+   ],
+   [
+    "body",
+    "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content.",
+    "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+   ],
+   [
+    "label",
+    "Number seven.",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+SSL+VPN+Vulnerabilities%26vs_k%3D1"
+   ],
+   [
+    "head",
+    "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities.",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+SSL+VPN+Vulnerabilities%26vs_k%3D1"
+   ],
+   [
+    "label",
+    "Now, bug bounty and research.",
+    "https://isc.sans.edu/diary/rss/33636"
+   ],
+   [
+    "label",
+    "Number eight.",
+    "https://isc.sans.edu/diary/rss/33636"
+   ],
+   [
+    "head",
+    "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th).",
+    "https://isc.sans.edu/diary/rss/33636"
+   ],
+   [
+    "body",
+    "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out.",
+    "https://isc.sans.edu/diary/rss/33636"
+   ],
+   [
+    "label",
+    "Number nine.",
+    "https://portswigger.net/research/response-header-injection"
+   ],
+   [
+    "head",
+    "What damage can you do with response header injection?",
+    "https://portswigger.net/research/response-header-injection"
+   ],
+   [
+    "body",
+    "A response header injection is often written off as a low-impact bug.",
+    "https://portswigger.net/research/response-header-injection"
+   ],
+   [
+    "label",
+    "Number ten.",
+    "https://www.intigriti.com/blog/business-insights/what-the-crowdrecon-beta-taught-us"
+   ],
+   [
+    "head",
+    "What the CrowdRecon beta taught us.",
+    "https://www.intigriti.com/blog/business-insights/what-the-crowdrecon-beta-taught-us"
+   ],
+   [
+    "body",
+    "In Beyond asset discovery, I demonstrated that researcher attention does not equal risk, but rather it provides context. That was the theory.",
+    "https://www.intigriti.com/blog/business-insights/what-the-crowdrecon-beta-taught-us"
+   ],
+   [
+    "label",
+    "Now, supply chain and cloud.",
+    "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends"
+   ],
+   [
+    "label",
+    "Number 11.",
+    "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends"
+   ],
+   [
+    "head",
+    "Pour one out for our incident response friends.",
+    "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends"
+   ],
+   [
+    "body",
+    "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+    "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends"
+   ],
+   [
+    "label",
+    "Number 12.",
+    "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day"
+   ],
+   [
+    "head",
+    "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day.",
+    "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day"
+   ],
+   [
+    "body",
+    "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+    "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day"
+   ],
+   [
+    "close",
+    "That's all for cybersecurity. The full stories are in the app.",
+    null
+   ]
+  ],
+  "ai": [
+   [
+    "warm",
+    "Here's AI and AI security, boss. Two stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://openai.com/index/global-post-election-report"
+   ],
+   [
+    "head",
+    "Global post-election report.",
+    "https://openai.com/index/global-post-election-report"
+   ],
+   [
+    "body",
+    "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "https://openai.com/index/global-post-election-report"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use"
+   ],
+   [
+    "head",
+    "OpenAI reportedly delays smart speaker as it mulls potential business use.",
+    "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use"
+   ],
+   [
+    "body",
+    "OpenAI canceled plans to unveil the gadget this year.",
+    "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use"
+   ],
+   [
+    "close",
+    "That's all for AI and AI security. The full stories are in the app.",
+    null
+   ]
+  ],
+  "india": [
+   [
+    "warm",
+    "Here's India, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.ndtv.com/business-news/artificial-intelligence-war-and-supply-chain-risks-inside-corporate-indias-new-challenge-12481782"
+   ],
+   [
+    "head",
+    "AI, War And Supply Chain Risks: Inside Corporate India's New Challenge.",
+    "https://www.ndtv.com/business-news/artificial-intelligence-war-and-supply-chain-risks-inside-corporate-indias-new-challenge-12481782"
+   ],
+   [
+    "body",
+    "Companies are now moving beyond traditional security arrangements.",
+    "https://www.ndtv.com/business-news/artificial-intelligence-war-and-supply-chain-risks-inside-corporate-indias-new-challenge-12481782"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/136837956"
+   ],
+   [
+    "head",
+    "AI startup Mercor confirms second cyberattack this year after Anthropic pause.",
+    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/136837956"
+   ],
+   [
+    "body",
+    "Mercor disclosed a cyberattack discovered in late November, temporarily pausing projects for security reviews. Forbes reported Anthropic and Google paused work with the company.",
+    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/136837956"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders"
+   ],
+   [
+    "head",
+    "AI can help draft, not decide: Telangana HC sets aside nearly 30 Collector orders over alleged AI use.",
+    "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders"
+   ],
+   [
+    "body",
+    "The Jangaon District Collector denied using AI to generate the orders, but the High Court remained unconvinced.",
+    "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece"
+   ],
+   [
+    "head",
+    "Sambhal mosque row: Supreme Court refuses to stay survey order in Shahi Jama Masjid-Harihar temple dispute.",
+    "https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece"
+   ],
+   [
+    "close",
+    "That's all for India. The full stories are in the app.",
+    null
+   ]
+  ],
+  "tech": [
+   [
+    "warm",
+    "Here's tech and chips, boss. Five stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with tech.",
+    "https://www.livemint.com/technology/tech-news/meta-ceo-mark-zuckerberg-welcomes-first-son-leo-with-wife-priscilla-chan-couple-now-have-four-children-11797563804032.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/technology/tech-news/meta-ceo-mark-zuckerberg-welcomes-first-son-leo-with-wife-priscilla-chan-couple-now-have-four-children-11797563804032.html"
+   ],
+   [
+    "head",
+    "Meta CEO Mark Zuckerberg, wife Priscilla Chan welcome first son Leo; couple now have four children.",
+    "https://www.livemint.com/technology/tech-news/meta-ceo-mark-zuckerberg-welcomes-first-son-leo-with-wife-priscilla-chan-couple-now-have-four-children-11797563804032.html"
+   ],
+   [
+    "body",
+    "Meta CEO Mark Zuckerberg and his wife, Priscilla Chan, have welcomed their fourth child, a baby boy named Leo, announcing the news via social media posts on 18 December.",
+    "https://www.livemint.com/technology/tech-news/meta-ceo-mark-zuckerberg-welcomes-first-son-leo-with-wife-priscilla-chan-couple-now-have-four-children-11797563804032.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/technology/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says-11797577428946.html"
+   ],
+   [
+    "head",
+    "South Korea eyes AI exports as foreign interest grows, deputy PM says.",
+    "https://www.livemint.com/technology/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says-11797577428946.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory"
+   ],
+   [
+    "head",
+    "Apple and Micron announce $8.5 billion deal for American-made memory.",
+    "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory"
+   ],
+   [
+    "body",
+    "Memory production for Apple's in-house modems is expected to begin in 2028.",
+    "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory"
+   ],
+   [
+    "label",
+    "Now, chips and hardware.",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ0x1VXFzTGxKLW1XRFZlaEJZX2pwZjZ5U0J1UTJvOEwtV1ZRT2FMS3ZIZDNWVEFPM2U3YVYzaFJZMUV0TjFadHhuT2cxNU1oRUEzczNFVkw2emEtM0NmNHF1YWVhT0loTENwSTFYenJFUW9ZX2laRWNfRk1MQnRKOXVlNkpOcWh3UV9QNmhDTjBJMmx6MDVDdU41Q1NLbndKUEk1LUNiVkxydDdyZ1hwUmFCUjdLT0Y3MGJNUUl0eGNpUEJ4?oc=5"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ0x1VXFzTGxKLW1XRFZlaEJZX2pwZjZ5U0J1UTJvOEwtV1ZRT2FMS3ZIZDNWVEFPM2U3YVYzaFJZMUV0TjFadHhuT2cxNU1oRUEzczNFVkw2emEtM0NmNHF1YWVhT0loTENwSTFYenJFUW9ZX2laRWNfRk1MQnRKOXVlNkpOcWh3UV9QNmhDTjBJMmx6MDVDdU41Q1NLbndKUEk1LUNiVkxydDdyZ1hwUmFCUjdLT0Y3MGJNUUl0eGNpUEJ4?oc=5"
+   ],
+   [
+    "head",
+    "For Tata, a Year to Forget. Ambani and Adani Emerge as Winners.",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ0x1VXFzTGxKLW1XRFZlaEJZX2pwZjZ5U0J1UTJvOEwtV1ZRT2FMS3ZIZDNWVEFPM2U3YVYzaFJZMUV0TjFadHhuT2cxNU1oRUEzczNFVkw2emEtM0NmNHF1YWVhT0loTENwSTFYenJFUW9ZX2laRWNfRk1MQnRKOXVlNkpOcWh3UV9QNmhDTjBJMmx6MDVDdU41Q1NLbndKUEk1LUNiVkxydDdyZ1hwUmFCUjdLT0Y3MGJNUUl0eGNpUEJ4?oc=5"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://semiengineering.com/high-na-euv-up-in-stitches"
+   ],
+   [
+    "head",
+    "High-NA EUV: Up In Stitches.",
+    "https://semiengineering.com/high-na-euv-up-in-stitches"
+   ],
+   [
+    "body",
+    "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge.",
+    "https://semiengineering.com/high-na-euv-up-in-stitches"
+   ],
+   [
+    "close",
+    "That's all for tech and chips. The full stories are in the app.",
+    null
+   ]
+  ],
+  "stocks": [
+   [
+    "warm",
+    "Here's Indian stocks, IPOs and startups, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms"
+   ],
+   [
+    "head",
+    "India bonds sink further on oil spike, supply glut.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms"
+   ],
+   [
+    "body",
+    "Indian government bond yields rose for a third session as investors prepared for a debt sale.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html"
+   ],
+   [
+    "head",
+    "Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises.",
+    "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/stock-market-news/bse-shares-rally-6-mofsl-says-transaction-fee-hike-boosts-outlook-tags-buy-rating-check-target-price-11797570181909.html"
+   ],
+   [
+    "head",
+    "BSE shares rally 6%; MOFSL says transaction fee hike boosts outlook, tags 'Buy' rating Check target price.",
+    "https://www.livemint.com/market/stock-market-news/bse-shares-rally-6-mofsl-says-transaction-fee-hike-boosts-outlook-tags-buy-rating-check-target-price-11797570181909.html"
+   ],
+   [
+    "body",
+    "BSE share price today: BSE has raised transaction charges on Sensex and Bankex options by around 9.2%, effective from January 1, 2027.",
+    "https://www.livemint.com/market/stock-market-news/bse-shares-rally-6-mofsl-says-transaction-fee-hike-boosts-outlook-tags-buy-rating-check-target-price-11797570181909.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.business-standard.com/markets/news/oyo-shares-off-to-a-steady-start-list-at-nearly-4-premium-over-ipo-price-126121800168_1.html"
+   ],
+   [
+    "head",
+    "OYO shares off to a steady start, list at nearly 4% premium over IPO price.",
+    "https://www.business-standard.com/markets/news/oyo-shares-off-to-a-steady-start-list-at-nearly-4-premium-over-ipo-price-126121800168_1.html"
+   ],
+   [
+    "body",
+    "On both the National Stock Exchange (NSE) and the BSE, OYO's share price opened at 13.5, up 3.85 per cent against the offer price of 13.",
+    "https://www.business-standard.com/markets/news/oyo-shares-off-to-a-steady-start-list-at-nearly-4-premium-over-ipo-price-126121800168_1.html"
+   ],
+   [
+    "label",
+    "Now, ipos.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/anjali-labtech-ipo-opens-today-should-you-apply-check-price-band-financials-and-brokerage-views/articleshow/136837709.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/anjali-labtech-ipo-opens-today-should-you-apply-check-price-band-financials-and-brokerage-views/articleshow/136837709.cms"
+   ],
+   [
+    "head",
+    "Anjali LabTech IPO opens today; Should you apply? Check price band, financials and brokerage views.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/anjali-labtech-ipo-opens-today-should-you-apply-check-price-band-financials-and-brokerage-views/articleshow/136837709.cms"
+   ],
+   [
+    "body",
+    "Anjali LabTech’s 1,100 crore rupees IPO opens December 18, closing December 22. It includes fresh shares and promoter sales, valuing the company at 9,010 crore rupees after issue.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/anjali-labtech-ipo-opens-today-should-you-apply-check-price-band-financials-and-brokerage-views/articleshow/136837709.cms"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse"
+   ],
+   [
+    "head",
+    "Atomberg Lists At 31% Premium Over IPO Price on NSE.",
+    "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse"
+   ],
+   [
+    "close",
+    "That's all for Indian stocks, IPOs and startups. The full stories are in the app.",
+    null
+   ]
+  ],
+  "economy": [
+   [
+    "warm",
+    "Here's global and US markets, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
+   ],
+   [
+    "head",
+    "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Nikkei Rises 1.4%, Tracking Wall Street’s Rally.",
+    "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "The Nikkei Stock Average was up 1.4%. Risk appetite was strong with the AI trade leading the move, NAB said.",
+    "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+   ],
+   [
+    "head",
+    "Japan core inflation surges to highest in a year as markets brace for BOJ decision.",
+    "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+   ],
+   [
+    "body",
+    "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+    "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+   ],
+   [
+    "head",
+    "Micron beats on earnings as revenue more than quadruples. Stock still drops.",
+    "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+   ],
+   [
+    "body",
+    "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+    "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+   ],
+   [
+    "close",
+    "That's all for global and US markets. The full stories are in the app.",
+    null
+   ]
+  ],
+  "space": [
+   [
+    "warm",
+    "Here's space, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite"
+   ],
+   [
+    "head",
+    "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite.",
+    "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite"
+   ],
+   [
+    "body",
+    "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m.",
+    "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing"
+   ],
+   [
+    "head",
+    "SpaceX places first Starship booster on Florida launch pad ahead of testing.",
+    "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist"
+   ],
+   [
+    "head",
+    "Perseverance Update: The Martian Graffiti Artist.",
+    "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist"
+   ],
+   [
+    "body",
+    "Written by Alex Jones, Ph.D. student at Imperial College London Dec.",
+    "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet"
+   ],
+   [
+    "head",
+    "A Gold View of the Blue Planet.",
+    "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet"
+   ],
+   [
+    "body",
+    "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+    "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet"
+   ],
+   [
+    "close",
+    "That's all for space. The full stories are in the app.",
+    null
+   ]
+  ],
+  "world": [
+   [
+    "warm",
+    "Here's world and defence, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with world and conflict.",
+    "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine"
+   ],
+   [
+    "head",
+    "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia.",
+    "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Death toll from India coal mine explosion rises to 42.",
+    "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss"
+   ],
+   [
+    "body",
+    "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.",
+    "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Now, defence.",
+    "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal"
+   ],
+   [
+    "head",
+    "Israel’s Elbit, Germany’s Diehl to set up missile shop as part of $5 billion deal.",
+    "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal"
+   ],
+   [
+    "body",
+    "The arrangement amounts to “one of the largest defense export deals in Israel’s history,” the Israeli Defense Ministry said.",
+    "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks"
+   ],
+   [
+    "head",
+    "Germany goes on year-end 20 billion military shopping spree: new Taurus missile and more Leopard tanks.",
+    "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks"
+   ],
+   [
+    "body",
+    "German lawmakers approved 20.7 billion ($22.16 billion) in defense procurement projects on Wednesday, rounding out a year of significant purchases by the Berlin government.",
+    "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks"
+   ],
+   [
+    "close",
+    "That's all for world and defence. The full stories are in the app.",
+    null
+   ]
+  ]
+ },
+ "audio": {
+  "file": "audio/2026-12-18.mp3",
+  "seconds": 329,
+  "voice": "en-US-AvaMultilingualNeural",
+  "hash": "c32bac72503f",
+  "marks": [
+   [
+    0.0,
+    null
+   ],
+   [
+    13.49,
+    "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+   ],
+   [
+    29.16,
+    "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities"
+   ],
+   [
+    44.98,
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+   ],
+   [
+    71.26,
+    "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+   ],
+   [
+    91.9,
+    "https://security.paloaltonetworks.com/PAN-SA-2026-0006"
+   ],
+   [
+    104.02,
+    null
+   ],
+   [
+    110.93,
+    "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+   ],
+   [
+    116.76,
+    "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php"
+   ],
+   [
+    122.16,
+    "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims"
+   ],
+   [
+    126.79,
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+   ],
+   [
+    134.04,
+    "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+   ],
+   [
+    139.49,
+    null
+   ],
+   [
+    142.2,
+    "https://openai.com/index/global-post-election-report"
+   ],
+   [
+    150.31,
+    "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use"
+   ],
+   [
+    159.14,
+    null
+   ],
+   [
+    161.02,
+    "https://www.ndtv.com/business-news/artificial-intelligence-war-and-supply-chain-risks-inside-corporate-indias-new-challenge-12481782"
+   ],
+   [
+    170.14,
+    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/136837956"
+   ],
+   [
+    182.64,
+    "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders"
+   ],
+   [
+    197.9,
+    null
+   ],
+   [
+    199.87,
+    "https://www.livemint.com/technology/tech-news/meta-ceo-mark-zuckerberg-welcomes-first-son-leo-with-wife-priscilla-chan-couple-now-have-four-children-11797563804032.html"
+   ],
+   [
+    205.82,
+    "https://www.livemint.com/technology/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says-11797577428946.html"
+   ],
+   [
+    211.39,
+    "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory"
+   ],
+   [
+    222.14,
+    null
+   ],
+   [
+    225.36,
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms"
+   ],
+   [
+    234.29,
+    "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html"
+   ],
+   [
+    241.75,
+    "https://www.livemint.com/market/stock-market-news/bse-shares-rally-6-mofsl-says-transaction-fee-hike-boosts-outlook-tags-buy-rating-check-target-price-11797570181909.html"
+   ],
+   [
+    250.85,
+    null
+   ],
+   [
+    253.13,
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
+   ],
+   [
+    257.86,
+    "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main"
+   ],
+   [
+    266.3,
+    "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+   ],
+   [
+    272.3,
+    null
+   ],
+   [
+    274.18,
+    "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite"
+   ],
+   [
+    284.28,
+    "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing"
+   ],
+   [
+    289.56,
+    "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist"
+   ],
+   [
+    299.09,
+    null
+   ],
+   [
+    301.06,
+    "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine"
+   ],
+   [
+    306.41,
+    "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss"
+   ],
+   [
+    316.54,
+    "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal"
+   ],
+   [
+    322.44,
+    null
+   ]
+  ]
+ },
+ "section_audio": {
+  "cyber": {
+   "file": "audio/2026-12-18-cyber.mp3",
+   "seconds": 202,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "4485c1c47646",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.15,
+     "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    ],
+    [
+     25.01,
+     "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php"
+    ],
+    [
+     43.58,
+     "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims"
+    ],
+    [
+     61.51,
+     "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    ],
+    [
+     83.23,
+     "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+    ],
+    [
+     97.54,
+     "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+    ],
+    [
+     116.52,
+     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Firewall+Adaptive+Security+Appliance+and+Secure+Firewall+Threat+Defense+Software+SSL+VPN+Vulnerabilities%26vs_k%3D1"
+    ],
+    [
+     125.69,
+     "https://isc.sans.edu/diary/rss/33636"
+    ],
+    [
+     142.78,
+     "https://portswigger.net/research/response-header-injection"
+    ],
+    [
+     152.09,
+     "https://www.intigriti.com/blog/business-insights/what-the-crowdrecon-beta-taught-us"
+    ],
+    [
+     165.43,
+     "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends"
+    ],
+    [
+     179.57,
+     "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day"
+    ],
+    [
+     197.47,
+     null
+    ]
+   ]
+  },
+  "ai": {
+   "file": "audio/2026-12-18-ai.mp3",
+   "seconds": 34,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "a9bfa84259cc",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://openai.com/index/global-post-election-report"
+    ],
+    [
+     19.75,
+     "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use"
+    ],
+    [
+     29.45,
+     null
+    ]
+   ]
+  },
+  "india": {
+   "file": "audio/2026-12-18-india.mp3",
+   "seconds": 60,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "7d8ae3d4179b",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.7,
+     "https://www.ndtv.com/business-news/artificial-intelligence-war-and-supply-chain-risks-inside-corporate-indias-new-challenge-12481782"
+    ],
+    [
+     14.69,
+     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/136837956"
+    ],
+    [
+     31.63,
+     "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders"
+    ],
+    [
+     47.9,
+     "https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute/article71830015.ece"
+    ],
+    [
+     56.52,
+     null
+    ]
+   ]
+  },
+  "tech": {
+   "file": "audio/2026-12-18-tech.mp3",
+   "seconds": 70,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "d3b254f75422",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.58,
+     "https://www.livemint.com/technology/tech-news/meta-ceo-mark-zuckerberg-welcomes-first-son-leo-with-wife-priscilla-chan-couple-now-have-four-children-11797563804032.html"
+    ],
+    [
+     25.8,
+     "https://www.livemint.com/technology/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says-11797577428946.html"
+    ],
+    [
+     32.64,
+     "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory"
+    ],
+    [
+     44.42,
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ0x1VXFzTGxKLW1XRFZlaEJZX2pwZjZ5U0J1UTJvOEwtV1ZRT2FMS3ZIZDNWVEFPM2U3YVYzaFJZMUV0TjFadHhuT2cxNU1oRUEzczNFVkw2emEtM0NmNHF1YWVhT0loTENwSTFYenJFUW9ZX2laRWNfRk1MQnRKOXVlNkpOcWh3UV9QNmhDTjBJMmx6MDVDdU41Q1NLbndKUEk1LUNiVkxydDdyZ1hwUmFCUjdLT0Y3MGJNUUl0eGNpUEJ4?oc=5"
+    ],
+    [
+     53.74,
+     "https://semiengineering.com/high-na-euv-up-in-stitches"
+    ],
+    [
+     65.38,
+     null
+    ]
+   ]
+  },
+  "stocks": {
+   "file": "audio/2026-12-18-stocks.mp3",
+   "seconds": 106,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "17a8a607a1f3",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     5.4,
+     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms"
+    ],
+    [
+     18.07,
+     "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html"
+    ],
+    [
+     26.66,
+     "https://www.livemint.com/market/stock-market-news/bse-shares-rally-6-mofsl-says-transaction-fee-hike-boosts-outlook-tags-buy-rating-check-target-price-11797570181909.html"
+    ],
+    [
+     48.31,
+     "https://www.business-standard.com/markets/news/oyo-shares-off-to-a-steady-start-list-at-nearly-4-premium-over-ipo-price-126121800168_1.html"
+    ],
+    [
+     66.55,
+     "https://economictimes.indiatimes.com/markets/ipos/fpos/anjali-labtech-ipo-opens-today-should-you-apply-check-price-band-financials-and-brokerage-views/articleshow/136837709.cms"
+    ],
+    [
+     91.46,
+     "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse"
+    ],
+    [
+     100.1,
+     null
+    ]
+   ]
+  },
+  "economy": {
+   "file": "audio/2026-12-18-economy.mp3",
+   "seconds": 62,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "affa1c70d24c",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.87,
+     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
+    ],
+    [
+     11.47,
+     "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main"
+    ],
+    [
+     26.04,
+     "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    ],
+    [
+     45.43,
+     "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    ],
+    [
+     57.36,
+     null
+    ]
+   ]
+  },
+  "space": {
+   "file": "audio/2026-12-18-space.mp3",
+   "seconds": 55,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "42cce6a526f8",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.48,
+     "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite"
+    ],
+    [
+     23.16,
+     "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing"
+    ],
+    [
+     29.5,
+     "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist"
+    ],
+    [
+     40.13,
+     "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet"
+    ],
+    [
+     51.38,
+     null
+    ]
+   ]
+  },
+  "world": {
+   "file": "audio/2026-12-18-world.mp3",
+   "seconds": 67,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "99a8d9903b31",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.37,
+     "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine"
+    ],
+    [
+     13.8,
+     "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss"
+    ],
+    [
+     24.98,
+     "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal"
+    ],
+    [
+     41.02,
+     "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks"
+    ],
+    [
+     62.04,
+     null
+    ]
+   ]
+  }
+ }
+}

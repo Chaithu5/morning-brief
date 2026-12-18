@@ -2794,17 +2794,122 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 11 stories, in brief.",
+    "Here's what's new since this morning, boss. 17 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with exploits and zero-days.",
-    "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack"
+    "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
    ],
    [
     "label",
     "Number one.",
+    "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+   ],
+   [
+    "head",
+    "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal.",
+    "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
+   ],
+   [
+    "head",
+    "SonicWall warns of critical SMA1000 flaw targeted in attacks.",
+    "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
+   ],
+   [
+    "body",
+    "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday.",
+    "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
+   ],
+   [
+    "head",
+    "L Catterton leads 330 rupees Cr funding round in logistics co Prozo.",
+    "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
+   ],
+   [
+    "body",
+    "The investment will help Prozo expand its operations to meet the growing demand for technology-driven supply chain and fulfilment solutions as India's retail sector evolves.",
+    "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html"
+   ],
+   [
+    "head",
+    "Urban Company shares jump 8% to record high, remain above listing price; what's behind rally? Stock up 54% in 2026.",
+    "https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html"
+   ],
+   [
+    "body",
+    "Urban Company shares rose 8% on Friday to a record 206.25, with trading volume reaching 4.52 times its weekly average. The stock is up 54% in 2026.",
+    "https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html"
+   ],
+   [
+    "head",
+    "Sensex prediction: 1,00,000 by 2027? Top stocks to buy; ICICI Direct sees earnings recovery driving next leg of rally.",
+    "https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html"
+   ],
+   [
+    "body",
+    "Sensex prediction: Can the Sensex hit 1,00,000 by December 2027? ICICI Direct sees earnings growth and easing headwinds driving the rally.",
+    "https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Nvidia’s Smooth Profit Margins Deserve More Scrutiny.",
+    "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Subtle accounting tweaks over the past two years have made the difference between beats and misses.",
+    "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack"
    ],
    [
@@ -2819,7 +2924,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks"
    ],
    [
@@ -2834,7 +2939,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.medianama.com/2026/12/223-amazon-pay-ceo-vikas-bansal-quits-venture"
    ],
    [
@@ -2849,7 +2954,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
    ],
    [
@@ -2869,7 +2974,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round"
    ],
    [
@@ -2879,7 +2984,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://ciso.economictimes.indiatimes.com/news/brand-solution/the-dpdp-countdown-turning-compliance-into-an-enterprise-capability/136849840"
    ],
    [
@@ -2899,7 +3004,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
    ],
    [
@@ -2914,7 +3019,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html"
    ],
    [
@@ -2924,7 +3029,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.livemint.com/market/stock-market-news/creditaccess-share-price-creditaccess-earnings-microfinance-loans-india-11797574471741.html"
    ],
    [
@@ -2939,7 +3044,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.thehindu.com/news/national/bilkis-bano-case-supreme-court-dismisses-convict-chandanas-review-petition-against-conviction/article71830278.ece"
    ],
    [
@@ -2954,7 +3059,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.thehindu.com/news/national/supreme-court-agrees-to-hear-plea-challenging-ugc-panels-terms-of-reference-on-equity-regulations/article71830259.ece"
    ],
    [
@@ -3437,60 +3542,84 @@
   },
   "since": {
    "file": "audio/2026-12-18-since.mp3",
-   "seconds": 173,
+   "seconds": 282,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "7a64325de546",
+   "hash": "6f4cc5077f66",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.87,
+     5.11,
+     "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    ],
+    [
+     15.74,
+     "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
+    ],
+    [
+     32.66,
+     "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
+    ],
+    [
+     51.14,
+     "https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html"
+    ],
+    [
+     77.98,
+     "https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html"
+    ],
+    [
+     103.99,
+     "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main"
+    ],
+    [
+     114.29,
      "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack"
     ],
     [
-     24.6,
+     134.02,
      "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks"
     ],
     [
-     39.82,
+     149.23,
      "https://www.medianama.com/2026/12/223-amazon-pay-ceo-vikas-bansal-quits-venture"
     ],
     [
-     50.86,
+     160.27,
      "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
     ],
     [
-     67.75,
+     177.17,
      "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round"
     ],
     [
-     76.32,
+     185.74,
      "https://ciso.economictimes.indiatimes.com/news/brand-solution/the-dpdp-countdown-turning-compliance-into-an-enterprise-capability/136849840"
     ],
     [
-     94.99,
+     204.41,
      "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
     ],
     [
-     113.71,
+     223.13,
      "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html"
     ],
     [
-     119.38,
+     228.79,
      "https://www.livemint.com/market/stock-market-news/creditaccess-share-price-creditaccess-earnings-microfinance-loans-india-11797574471741.html"
     ],
     [
-     133.49,
+     242.9,
      "https://www.thehindu.com/news/national/bilkis-bano-case-supreme-court-dismisses-convict-chandanas-review-petition-against-conviction/article71830278.ece"
     ],
     [
-     150.26,
+     259.68,
      "https://www.thehindu.com/news/national/supreme-court-agrees-to-hear-plea-challenging-ugc-panels-terms-of-reference-on-equity-regulations/article71830259.ece"
     ],
     [
-     167.81,
+     277.22,
      null
     ]
    ]
@@ -3498,6 +3627,105 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "3h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog…",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "2h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday.",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "L Catterton leads Rs 330 Cr funding round in logistics co Prozo",
+    "url": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo",
+    "source": "YourStory",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Supply chain",
+     "Funding"
+    ],
+    "summary": "The investment will help Prozo expand its operations to meet the growing demand for technology-driven supply chain and fulfilment solutions as India's retail sector evolves.",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Urban Company shares jump 8% to record high, remain above listing price; what's behind rally? Stock up 54% in 2026",
+    "url": "https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "40m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Urban Company shares rose 8% on Friday to a record ₹206.25, with trading volume reaching 4.52 times its weekly average. The stock is up 54% in 2026. The company recently raised ₹2,500 crore through a QIP, while its September-quarter net…",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Sensex prediction: 1,00,000 by 2027? Top stocks to buy; ICICI Direct sees earnings recovery driving next leg of rally",
+    "url": "https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "49m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Sensex prediction: Can the Sensex hit 1,00,000 by December 2027? ICICI Direct sees earnings growth and easing headwinds driving the rally. The brokerage has also identified its top stock picks for CY27, with potential upside of up to 28…",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+    "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Subtle accounting tweaks over the past two years have made the difference between beats and misses.",
+    "added": "17:31"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3690,5 +3918,5 @@
    }
   ]
  },
- "updated": "17:07 IST"
+ "updated": "17:31 IST"
 }

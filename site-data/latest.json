@@ -2790,6 +2790,93 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Five stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
+   ],
+   [
+    "head",
+    "Gold, silver prices fall again amid fears of further Fed rate hikes.",
+    "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
+   ],
+   [
+    "body",
+    "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
+    "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html"
+   ],
+   [
+    "head",
+    "Why Oil Prices Could Remain Stubbornly High in 2027.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/stock-market-news/creditaccess-share-price-creditaccess-earnings-microfinance-loans-india-11797574471741.html"
+   ],
+   [
+    "head",
+    "CreditAccess’ collection efficiency put to test as stress builds in Maharashtra.",
+    "https://www.livemint.com/market/stock-market-news/creditaccess-share-price-creditaccess-earnings-microfinance-loans-india-11797574471741.html"
+   ],
+   [
+    "body",
+    "CreditAccess’ stock has declined 4% since its cautious December quarter update and has also seen earnings downgrades",
+    "https://www.livemint.com/market/stock-market-news/creditaccess-share-price-creditaccess-earnings-microfinance-loans-india-11797574471741.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.thehindu.com/news/national/bilkis-bano-case-supreme-court-dismisses-convict-chandanas-review-petition-against-conviction/article71830278.ece"
+   ],
+   [
+    "head",
+    "Bilkis Bano case: Supreme Court dismisses convict Chandana’s review petition against conviction.",
+    "https://www.thehindu.com/news/national/bilkis-bano-case-supreme-court-dismisses-convict-chandanas-review-petition-against-conviction/article71830278.ece"
+   ],
+   [
+    "body",
+    "The court held that the plea was barred by an inordinate delay of 1,431 days, and that no case for review had been made out on merits either",
+    "https://www.thehindu.com/news/national/bilkis-bano-case-supreme-court-dismisses-convict-chandanas-review-petition-against-conviction/article71830278.ece"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.thehindu.com/news/national/supreme-court-agrees-to-hear-plea-challenging-ugc-panels-terms-of-reference-on-equity-regulations/article71830259.ece"
+   ],
+   [
+    "head",
+    "Supreme Court agrees to hear plea challenging UGC panel’s terms of reference on equity regulations.",
+    "https://www.thehindu.com/news/national/supreme-court-agrees-to-hear-plea-challenging-ugc-panels-terms-of-reference-on-equity-regulations/article71830259.ece"
+   ],
+   [
+    "body",
+    "Indira Jaising questions the committee’s authority to examine constitutional questions relating to discrimination; Supreme Court says it will independently decide questions of law",
+    "https://www.thehindu.com/news/national/supreme-court-agrees-to-hear-plea-challenging-ugc-panels-terms-of-reference-on-equity-regulations/article71830259.ece"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2891,71 +2978,71 @@
     "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory"
    ],
    [
-    222.14,
+    222.07,
     null
    ],
    [
-    225.36,
+    225.29,
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms"
    ],
    [
-    234.29,
+    234.22,
     "https://www.business-standard.com/markets/news/stocks-to-watch-december-18-oyo-tata-motors-pv-it-sector-bse-adani-enterprises-126121800073_1.html"
    ],
    [
-    241.75,
+    241.68,
     "https://www.livemint.com/market/stock-market-news/bse-shares-rally-6-mofsl-says-transaction-fee-hike-boosts-outlook-tags-buy-rating-check-target-price-11797570181909.html"
    ],
    [
-    250.85,
+    250.78,
     null
    ],
    [
-    253.13,
+    253.06,
     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
    ],
    [
-    257.86,
+    257.78,
     "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main"
    ],
    [
-    266.3,
+    266.23,
     "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
    ],
    [
-    272.3,
+    272.23,
     null
    ],
    [
-    274.18,
+    274.1,
     "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite"
    ],
    [
-    284.28,
+    284.21,
     "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing"
    ],
    [
-    289.56,
+    289.49,
     "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist"
    ],
    [
-    299.09,
+    299.02,
     null
    ],
    [
-    301.06,
+    300.98,
     "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine"
    ],
    [
-    306.41,
+    306.34,
     "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss"
    ],
    [
-    316.54,
+    316.46,
     "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal"
    ],
    [
-    322.44,
+    322.37,
     null
    ]
   ]
@@ -3252,6 +3339,131 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-18-since.mp3",
+   "seconds": 82,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "967076e76bad",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.61,
+     "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
+    ],
+    [
+     23.33,
+     "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html"
+    ],
+    [
+     28.99,
+     "https://www.livemint.com/market/stock-market-news/creditaccess-share-price-creditaccess-earnings-microfinance-loans-india-11797574471741.html"
+    ],
+    [
+     43.1,
+     "https://www.thehindu.com/news/national/bilkis-bano-case-supreme-court-dismisses-convict-chandanas-review-petition-against-conviction/article71830278.ece"
+    ],
+    [
+     59.88,
+     "https://www.thehindu.com/news/national/supreme-court-agrees-to-hear-plea-challenging-ugc-panels-terms-of-reference-on-equity-regulations/article71830259.ece"
+    ],
+    [
+     77.42,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 5,
+    "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
+    "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html",
+    "source": "Business Standard Markets",
+    "also": [
+     "Energy & Fed",
+     "ET Markets",
+     "Reuters"
+    ],
+    "age": "23m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
+    "added": "13:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "31m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Crude oil prices could remain elevated in 2027, with Brent crude ranging between $80 and $90 per barrel for most of the year, ICICI Bank has forecast, citing the war in the Middle East and the resulting supply disruption. According to the…",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "CreditAccess’ collection efficiency put to test as stress builds in Maharashtra",
+    "url": "https://www.livemint.com/market/stock-market-news/creditaccess-share-price-creditaccess-earnings-microfinance-loans-india-11797574471741.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "26m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "CreditAccess’ stock has declined 4% since its cautious December quarter update and has also seen earnings downgrades",
+    "added": "13:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Bilkis Bano case: Supreme Court dismisses convict Chandana’s review petition against conviction",
+    "url": "https://www.thehindu.com/news/national/bilkis-bano-case-supreme-court-dismisses-convict-chandanas-review-petition-against-conviction/article71830278.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "6m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "The court held that the plea was barred by an inordinate delay of 1,431 days, and that no case for review had been made out on merits either",
+    "added": "13:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Supreme Court agrees to hear plea challenging UGC panel’s terms of reference on equity regulations",
+    "url": "https://www.thehindu.com/news/national/supreme-court-agrees-to-hear-plea-challenging-ugc-panels-terms-of-reference-on-equity-regulations/article71830259.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "13m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "Indira Jaising questions the committee’s authority to examine constitutional questions relating to discrimination; Supreme Court says it will independently decide questions of law",
+    "added": "13:31"
+   }
+  ]
+ },
+ "updated": "13:31 IST"
 }

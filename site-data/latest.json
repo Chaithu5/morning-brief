@@ -2799,12 +2799,112 @@
    ],
    [
     "label",
-    "Starting with threats.",
-    "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+    "Starting with exploits and zero-days.",
+    "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754"
    ],
    [
     "label",
     "Number one.",
+    "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754"
+   ],
+   [
+    "head",
+    "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754).",
+    "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing"
+   ],
+   [
+    "head",
+    "Can Navi’s UPI Flywheel Keep Its Lending Engine Growing?",
+    "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing"
+   ],
+   [
+    "body",
+    "Sachin Bansal’s Navi filed its draft IPO papers with SEBI last week.",
+    "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+   ],
+   [
+    "head",
+    "British tax agency was hacked and never told 8.5 million people their data was stolen.",
+    "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement"
+   ],
+   [
+    "head",
+    "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement.",
+    "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement"
+   ],
+   [
+    "body",
+    "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them.",
+    "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html"
+   ],
+   [
+    "head",
+    "BSE shares surge over 9% as brokerages raise targets after fee hike.",
+    "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html"
+   ],
+   [
+    "body",
+    "Brokerages raise earnings estimates after exchange aligns options fees with NSE",
+    "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie"
+   ],
+   [
+    "head",
+    "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE).",
+    "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
    ],
    [
@@ -2814,7 +2914,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees"
    ],
    [
@@ -2824,7 +2924,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories"
    ],
    [
@@ -2844,7 +2944,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms"
    ],
    [
@@ -2859,7 +2959,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.livemint.com/market/stock-market-news/radhakishan-damani-portfolio-stock-vst-industries-share-price-lost-1-4th-investor-wealth-in-2026-how-others-performed-11797580405185.html"
    ],
    [
@@ -2874,7 +2974,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://oilprice.com/Energy/Energy-General/The-Red-Sea-Could-Become-the-Next-Strait-of-Hormuz.html"
    ],
    [
@@ -2894,7 +2994,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
    ],
    [
@@ -2909,7 +3009,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
    ],
    [
@@ -2929,7 +3029,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
    ],
    [
@@ -2944,7 +3044,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html"
    ],
    [
@@ -2959,7 +3059,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html"
    ],
    [
@@ -2974,7 +3074,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main"
    ],
    [
@@ -2994,7 +3094,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack"
    ],
    [
@@ -3009,7 +3109,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks"
    ],
    [
@@ -3021,91 +3121,6 @@
     "body",
     "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.",
     "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.medianama.com/2026/12/223-amazon-pay-ceo-vikas-bansal-quits-venture"
-   ],
-   [
-    "head",
-    "Amazon Pay India CEO Vikas Bansal quits to start his own venture.",
-    "https://www.medianama.com/2026/12/223-amazon-pay-ceo-vikas-bansal-quits-venture"
-   ],
-   [
-    "body",
-    "Amazon Pay India CEO Vikas Bansal has stepped down to launch his own venture.",
-    "https://www.medianama.com/2026/12/223-amazon-pay-ceo-vikas-bansal-quits-venture"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-   ],
-   [
-    "head",
-    "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz.",
-    "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round"
-   ],
-   [
-    "head",
-    "Supply Chain Startup Prozo Raises 330 Cr In L Catterton-Led Round.",
-    "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://ciso.economictimes.indiatimes.com/news/brand-solution/the-dpdp-countdown-turning-compliance-into-an-enterprise-capability/136849840"
-   ],
-   [
-    "head",
-    "The DPDP countdown: Turning compliance into an enterprise capability.",
-    "https://ciso.economictimes.indiatimes.com/news/brand-solution/the-dpdp-countdown-turning-compliance-into-an-enterprise-capability/136849840"
-   ],
-   [
-    "body",
-    "As organisations prepare for India’s data protection regime, 63SATS Cybertech is bringing together cybersecurity, technology and legal expertise to address the complexities of compliance.",
-    "https://ciso.economictimes.indiatimes.com/news/brand-solution/the-dpdp-countdown-turning-compliance-into-an-enterprise-capability/136849840"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
-   ],
-   [
-    "head",
-    "Gold, silver prices fall again amid fears of further Fed rate hikes.",
-    "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
-   ],
-   [
-    "body",
-    "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
-    "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html"
-   ],
-   [
-    "head",
-    "Why Oil Prices Could Remain Stubbornly High in 2027.",
-    "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html"
    ],
    [
     "close",
@@ -3577,9 +3592,9 @@
   },
   "since": {
    "file": "audio/2026-12-18-since.mp3",
-   "seconds": 286,
+   "seconds": 288,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "82ee04bb4f4e",
+   "hash": "044ae541cdee",
    "marks": [
     [
      0.0,
@@ -3587,86 +3602,86 @@
     ],
     [
      4.85,
+     "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754"
+    ],
+    [
+     18.62,
+     "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing"
+    ],
+    [
+     31.46,
+     "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+    ],
+    [
+     40.25,
+     "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement"
+    ],
+    [
+     57.67,
+     "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html"
+    ],
+    [
+     71.47,
+     "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie"
+    ],
+    [
+     77.38,
      "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
     ],
     [
-     11.52,
+     84.05,
      "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees"
     ],
     [
-     18.36,
+     90.89,
      "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories"
     ],
     [
-     36.19,
+     108.72,
      "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms"
     ],
     [
-     51.7,
+     124.22,
      "https://www.livemint.com/market/stock-market-news/radhakishan-damani-portfolio-stock-vst-industries-share-price-lost-1-4th-investor-wealth-in-2026-how-others-performed-11797580405185.html"
     ],
     [
-     69.31,
+     141.84,
      "https://oilprice.com/Energy/Energy-General/The-Red-Sea-Could-Become-the-Next-Strait-of-Hormuz.html"
     ],
     [
-     80.06,
+     152.59,
      "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
     ],
     [
-     90.7,
+     163.22,
      "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks"
     ],
     [
-     107.62,
+     180.14,
      "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
     ],
     [
-     116.62,
+     189.14,
      "https://www.livemint.com/market/stock-market-news/urban-company-shares-jump-8-to-record-high-remain-above-listing-price-whats-behind-rally-stock-up-54-in-2026-11797590910154.html"
     ],
     [
-     139.78,
+     212.3,
      "https://www.livemint.com/market/stock-market-news/sensex-prediction-1-00-000-by-2027-top-stocks-to-buy-icici-direct-sees-earnings-recovery-driving-next-leg-of-rally-11797589951031.html"
     ],
     [
-     165.79,
+     238.32,
      "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main"
     ],
     [
-     176.09,
+     248.62,
      "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack"
     ],
     [
-     195.82,
+     268.34,
      "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks"
     ],
     [
-     211.03,
-     "https://www.medianama.com/2026/12/223-amazon-pay-ceo-vikas-bansal-quits-venture"
-    ],
-    [
-     222.07,
-     "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-    ],
-    [
-     229.22,
-     "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round"
-    ],
-    [
-     237.79,
-     "https://ciso.economictimes.indiatimes.com/news/brand-solution/the-dpdp-countdown-turning-compliance-into-an-enterprise-capability/136849840"
-    ],
-    [
-     256.46,
-     "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html"
-    ],
-    [
-     275.18,
-     "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html"
-    ],
-    [
-     280.85,
+     283.56,
      null
     ]
    ]
@@ -3674,6 +3689,107 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+    "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754",
+    "source": "Help Net Security",
+    "also": [],
+    "age": "2h",
+    "tier": 1,
+    "chips": [
+     "Exploited",
+     "Critical"
+    ],
+    "summary": "A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices’ own log files has been exploited in the wild, Barracuda confirmed in a security advisory…",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Can Navi’s UPI Flywheel Keep Its Lending Engine Growing?",
+    "url": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Funding"
+    ],
+    "summary": "Sachin Bansal’s Navi filed its draft IPO papers with SEBI last week. That’s a headline we first saw in 2022. …",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+    "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "source": "The Record",
+    "also": [],
+    "age": "39m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+    "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement",
+    "source": "Unit 42",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Ransomware"
+    ],
+    "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them.",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "BSE shares surge over 9% as brokerages raise targets after fee hike",
+    "url": "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html",
+    "source": "Business Standard Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Brokerages raise earnings estimates after exchange aligns options fees with NSE",
+    "added": "21:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+    "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie",
+    "source": "NASA",
+    "also": [
+     "NASA & Artemis watch"
+    ],
+    "age": "38m",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study…",
+    "added": "21:31"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3907,115 +4023,8 @@
     ],
     "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.",
     "added": "17:07"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 3,
-    "title": "Amazon Pay India CEO Vikas Bansal quits to start his own venture",
-    "url": "https://www.medianama.com/2026/12/223-amazon-pay-ceo-vikas-bansal-quits-venture",
-    "source": "MediaNama",
-    "also": [
-     "Inc42",
-     "ET Startups"
-    ],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "Amazon Pay India CEO Vikas Bansal has stepped down to launch his own venture. His exit comes as the company expands beyond payments and loses ground to rivals in India’s UPI market.",
-    "added": "17:07"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-    "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-    "source": "CNBC",
-    "also": [
-     "Energy & Fed"
-    ],
-    "age": "1m",
-    "tier": 2,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
-    "added": "17:07"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 1,
-    "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
-    "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round",
-    "source": "Inc42",
-    "also": [],
-    "age": "4h",
-    "tier": 2,
-    "chips": [
-     "Supply chain",
-     "Funding"
-    ],
-    "summary": "Supply chain startup Prozo has raised ₹330 Cr (about 36 Mn) in a Series C funding round led by global…",
-    "added": "17:07"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "The DPDP countdown: Turning compliance into an enterprise capability",
-    "url": "https://ciso.economictimes.indiatimes.com/news/brand-solution/the-dpdp-countdown-turning-compliance-into-an-enterprise-capability/136849840",
-    "source": "ETCISO",
-    "also": [],
-    "age": "27m",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "As organisations prepare for India’s data protection regime, 63SATS Cybertech is bringing together cybersecurity, technology and legal expertise to address the complexities of compliance. Its engagement at ETCISO DPPS 2026 highlighted the…",
-    "added": "17:07"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 5,
-    "title": "Gold, silver prices fall again amid fears of further Fed rate hikes",
-    "url": "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-again-amid-fears-of-further-fed-rate-hikes-126121800414_1.html",
-    "source": "Business Standard Markets",
-    "also": [
-     "Energy & Fed",
-     "ET Markets",
-     "Reuters"
-    ],
-    "age": "23m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "At the time of writing, gold futures on Comex were trading at around $3,695 per ounce, while silver was hovering around $43 per ounce",
-    "added": "13:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Why-Oil-Prices-Could-Remain-Stubbornly-High-in-2027.html",
-    "source": "OilPrice.com",
-    "also": [],
-    "age": "31m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Crude oil prices could remain elevated in 2027, with Brent crude ranging between $80 and $90 per barrel for most of the year, ICICI Bank has forecast, citing the war in the Middle East and the resulting supply disruption. According to the…",
-    "added": "13:31"
    }
   ]
  },
- "updated": "18:09 IST"
+ "updated": "21:31 IST"
 }

@@ -2472,8 +2472,23 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 14 stories, in brief.",
+    "Here's what's new since this morning, boss. 15 stories, in brief.",
     null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
+   ],
+   [
+    "head",
+    "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus.",
+    "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
+   ],
+   [
+    "body",
+    "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+    "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
    ],
    [
     "label",
@@ -2482,7 +2497,7 @@
    ],
    [
     "label",
-    "Number one.",
+    "Number two.",
     "https://www.livemint.com/market/stock-market-news/can-nifty-50-climb-to-new-peak-amid-santa-claus-rally-2026-buzz-in-indian-stock-market-top-3-factor-10-stocks-to-watch-11797673783558.html"
    ],
    [
@@ -2497,7 +2512,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number three.",
     "https://www.livemint.com/market/stock-market-news/us-stock-market-micron-technology-dividend-explained-check-amount-record-date-payment-date-eligibility-11797675030407.html"
    ],
    [
@@ -2517,7 +2532,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number four.",
     "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment"
    ],
    [
@@ -2532,7 +2547,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number five.",
     "https://inc42.com/features/indias-2026-unicorn-story-a-tale-of-unequal-fortunes"
    ],
    [
@@ -2542,7 +2557,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number six.",
     "https://www.thehindu.com/news/national/four-jem-associates-held-in-jks-pulwama-ak-rifles-four-chinese-hand-grenades-recovered/article71834909.ece"
    ],
    [
@@ -2557,7 +2572,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number seven.",
     "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html"
    ],
    [
@@ -2577,7 +2592,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number eight.",
     "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
    ],
    [
@@ -2597,7 +2612,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number nine.",
     "https://inc42.com/buzz/ipo-bound-battery-smart-reports-50-5-employee-attrition-in-fy26"
    ],
    [
@@ -2612,7 +2627,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number ten.",
     "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
    ],
    [
@@ -2627,7 +2642,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 11.",
     "https://www.thehindu.com/news/national/kerala/sir-constitution-amendment-bill-exposed-pm-modi-bjp-says-cjp-leader-saurav-das/article71834721.ece"
    ],
    [
@@ -2647,7 +2662,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 12.",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5"
    ],
    [
@@ -2662,7 +2677,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 13.",
     "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
    ],
    [
@@ -2677,7 +2692,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 14.",
     "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html"
    ],
    [
@@ -2692,7 +2707,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 15.",
     "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
    ],
    [
@@ -3163,72 +3178,76 @@
   },
   "since": {
    "file": "audio/2026-12-19-since.mp3",
-   "seconds": 226,
+   "seconds": 244,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "8856b2e732f3",
+   "hash": "31950cee84dd",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.18,
+     5.47,
+     "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
+    ],
+    [
+     22.85,
      "https://www.livemint.com/market/stock-market-news/can-nifty-50-climb-to-new-peak-amid-santa-claus-rally-2026-buzz-in-indian-stock-market-top-3-factor-10-stocks-to-watch-11797673783558.html"
     ],
     [
-     23.76,
+     41.42,
      "https://www.livemint.com/market/stock-market-news/us-stock-market-micron-technology-dividend-explained-check-amount-record-date-payment-date-eligibility-11797675030407.html"
     ],
     [
-     50.16,
+     67.82,
      "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment"
     ],
     [
-     67.58,
+     85.25,
      "https://inc42.com/features/indias-2026-unicorn-story-a-tale-of-unequal-fortunes"
     ],
     [
-     74.47,
+     92.14,
      "https://www.thehindu.com/news/national/four-jem-associates-held-in-jks-pulwama-ak-rifles-four-chinese-hand-grenades-recovered/article71834909.ece"
     ],
     [
-     83.28,
+     100.94,
      "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html"
     ],
     [
-     104.5,
+     122.16,
      "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
     ],
     [
-     115.75,
+     133.42,
      "https://inc42.com/buzz/ipo-bound-battery-smart-reports-50-5-employee-attrition-in-fy26"
     ],
     [
-     125.78,
+     143.45,
      "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
     ],
     [
-     149.28,
+     166.94,
      "https://www.thehindu.com/news/national/kerala/sir-constitution-amendment-bill-exposed-pm-modi-bjp-says-cjp-leader-saurav-das/article71834721.ece"
     ],
     [
-     164.83,
+     182.5,
      "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5"
     ],
     [
-     172.49,
+     190.15,
      "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
     ],
     [
-     181.15,
+     198.82,
      "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html"
     ],
     [
-     204.72,
+     222.38,
      "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
     ],
     [
-     221.14,
+     238.8,
      null
     ]
    ]
@@ -3236,6 +3255,22 @@
  },
  "since": {
   "items": [
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+    "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+    "source": "CNBC",
+    "also": [],
+    "age": "1m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+    "added": "17:31"
+   },
    {
     "group": "stocks",
     "sub": "Markets",
@@ -3469,5 +3504,5 @@
    }
   ]
  },
- "updated": "17:29 IST"
+ "updated": "17:31 IST"
 }

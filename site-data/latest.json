@@ -2468,6 +2468,68 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+   ],
+   [
+    "head",
+    "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP.",
+    "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html"
+   ],
+   [
+    "head",
+    "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
+    "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html"
+   ],
+   [
+    "body",
+    "Sterlite Technologies shares have fallen sharply after a major rally, dropping 49% from their October peak while remaining substantially higher year to date.",
+    "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
+   ],
+   [
+    "head",
+    "Concurrent Gainers: 9 stocks gained for 5 days in a row.",
+    "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
+   ],
+   [
+    "body",
+    "Nine BSE 500 stocks gained for five consecutive trading sessions between December 11 and 18, delivering returns of 2% to 18.28%.",
+    "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2918,6 +2980,89 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-19-since.mp3",
+   "seconds": 58,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "27e2548aa57a",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.82,
+     "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+    ],
+    [
+     13.49,
+     "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html"
+    ],
+    [
+     37.06,
+     "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
+    ],
+    [
+     53.47,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "37m",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the…",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
+    "url": "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "16m",
+    "tier": 2,
+    "chips": [
+     "Supply chain",
+     "Stock move"
+    ],
+    "summary": "Sterlite Technologies shares have fallen sharply after a major rally, dropping 49% from their October peak while remaining substantially higher year to date. Strong quarterly results and a large order book contrast with profit-taking…",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Concurrent Gainers: 9 stocks gained for 5 days in a row",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms",
+    "source": "ET Stocks",
+    "also": [],
+    "age": "41m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Nine BSE 500 stocks gained for five consecutive trading sessions between December 11 and 18, delivering returns of 2% to 18.28%. Poly Medicure led the rally, followed by Rubicon Research and NSE, despite muted gains in the Sensex.",
+    "added": "13:31"
+   }
+  ]
+ },
+ "updated": "13:31 IST"
 }

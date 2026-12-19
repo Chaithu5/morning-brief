@@ -2472,12 +2472,102 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 15 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
     "Number one.",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUS0xb1k4MmJOWUdFT0NRZ1Q3enp1OUpKVTlsRG9KZGYtWXRFVDVpLUtCbEwyV1lJLWk3QTlUR0IzbXZRQTJJMUZIaFdPZmVGbzBob0YzRG10aFk2MUZuS3NqUDBhdk16aDFHV095Q2p1Zi1VdXVCb0tCVlVPbHAwbzFoeWoyQk1FR1d2ek9ZZ1FoS1BVVTJIaTZwX0o1Y3BPcGdSLVdYbnRuZkRJbmlIWGhOQkhBOWV2eG1Yd2lqZkVYd29NUmhNalRNQzRPOTBMUEFhSTFRWDZGQ3h6Zy1qN0ZR0gHnAUFVX3lxTE9uS0JhT19lX1FzaEZGRDBWdm55aHNURm45bTBST1VpRllxTjlQT3N4U2pQU09Fbnp0ajBpTU9XaGZVR2xVMjFnNFJqaHFXZnJsSzJkcWxUbi1xZTJOTGM2LWRwM29rQUlDQXhmVUZvYUJtSG1SNGhaRk9CaVJON1Zyc2hQTlY1U2htQWYwTjJ5V1BEYmZFV24wMzRVaS1wdUZ1UG01RFAtVXpjakVLNXFFektQQVY0Y3FaM0ZrUV9yOXJobTBYR3lUYS02U29BMXFldlFkeTcySWRodEQ3MThsWENwaVNvbw?oc=5"
+   ],
+   [
+    "head",
+    "Two VIT-AP University students flag critical flaw in NASA system, earn Letter of Recognition.",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUS0xb1k4MmJOWUdFT0NRZ1Q3enp1OUpKVTlsRG9KZGYtWXRFVDVpLUtCbEwyV1lJLWk3QTlUR0IzbXZRQTJJMUZIaFdPZmVGbzBob0YzRG10aFk2MUZuS3NqUDBhdk16aDFHV095Q2p1Zi1VdXVCb0tCVlVPbHAwbzFoeWoyQk1FR1d2ek9ZZ1FoS1BVVTJIaTZwX0o1Y3BPcGdSLVdYbnRuZkRJbmlIWGhOQkhBOWV2eG1Yd2lqZkVYd29NUmhNalRNQzRPOTBMUEFhSTFRWDZGQ3h6Zy1qN0ZR0gHnAUFVX3lxTE9uS0JhT19lX1FzaEZGRDBWdm55aHNURm45bTBST1VpRllxTjlQT3N4U2pQU09Fbnp0ajBpTU9XaGZVR2xVMjFnNFJqaHFXZnJsSzJkcWxUbi1xZTJOTGM2LWRwM29rQUlDQXhmVUZvYUJtSG1SNGhaRk9CaVJON1Zyc2hQTlY1U2htQWYwTjJ5V1BEYmZFV24wMzRVaS1wdUZ1UG01RFAtVXpjakVLNXFFektQQVY0Y3FaM0ZrUV9yOXJobTBYR3lUYS02U29BMXFldlFkeTcySWRodEQ3MThsWENwaVNvbw?oc=5"
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware"
+   ],
+   [
+    "head",
+    "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware.",
+    "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware"
+   ],
+   [
+    "body",
+    "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
+    "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/news/national/karnataka/five-police-commissionerates-mark-major-shift-in-bengalurus-policing-amid-rising-crime-in-2026/article71814612.ece"
+   ],
+   [
+    "head",
+    "Five police commissionerates mark major shift in Bengaluru’s policing amid rising crime in 2026.",
+    "https://www.thehindu.com/news/national/karnataka/five-police-commissionerates-mark-major-shift-in-bengalurus-policing-amid-rising-crime-in-2026/article71814612.ece"
+   ],
+   [
+    "body",
+    "From shocking murders and organised drug networks to cyber fraud and extortion, 2026 laid bare the challenges facing the restructured police administration",
+    "https://www.thehindu.com/news/national/karnataka/five-police-commissionerates-mark-major-shift-in-bengalurus-policing-amid-rising-crime-in-2026/article71814612.ece"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt"
+   ],
+   [
+    "head",
+    "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try.",
+    "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt"
+   ],
+   [
+    "body",
+    "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
+    "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+    "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+    "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Why this bond-market indicator suggests the stock market’s selloff has further to go.",
+    "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
+    "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
    ],
    [
@@ -2492,12 +2582,12 @@
    ],
    [
     "label",
-    "Starting with markets.",
+    "Now, markets.",
     "https://www.livemint.com/market/stock-market-news/can-nifty-50-climb-to-new-peak-amid-santa-claus-rally-2026-buzz-in-indian-stock-market-top-3-factor-10-stocks-to-watch-11797673783558.html"
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.livemint.com/market/stock-market-news/can-nifty-50-climb-to-new-peak-amid-santa-claus-rally-2026-buzz-in-indian-stock-market-top-3-factor-10-stocks-to-watch-11797673783558.html"
    ],
    [
@@ -2512,7 +2602,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.livemint.com/market/stock-market-news/us-stock-market-micron-technology-dividend-explained-check-amount-record-date-payment-date-eligibility-11797675030407.html"
    ],
    [
@@ -2532,7 +2622,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment"
    ],
    [
@@ -2547,7 +2637,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://inc42.com/features/indias-2026-unicorn-story-a-tale-of-unequal-fortunes"
    ],
    [
@@ -2557,7 +2647,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.thehindu.com/news/national/four-jem-associates-held-in-jks-pulwama-ak-rifles-four-chinese-hand-grenades-recovered/article71834909.ece"
    ],
    [
@@ -2572,7 +2662,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html"
    ],
    [
@@ -2592,7 +2682,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
    ],
    [
@@ -2612,7 +2702,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://inc42.com/buzz/ipo-bound-battery-smart-reports-50-5-employee-attrition-in-fy26"
    ],
    [
@@ -2627,7 +2717,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
    ],
    [
@@ -2642,7 +2732,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.thehindu.com/news/national/kerala/sir-constitution-amendment-bill-exposed-pm-modi-bjp-says-cjp-leader-saurav-das/article71834721.ece"
    ],
    [
@@ -2662,7 +2752,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5"
    ],
    [
@@ -2677,7 +2767,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
    ],
    [
@@ -2692,7 +2782,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html"
    ],
    [
@@ -2704,21 +2794,6 @@
     "body",
     "Sterlite Technologies shares have fallen sharply after a major rally, dropping 49% from their October peak while remaining substantially higher year to date.",
     "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
-   ],
-   [
-    "head",
-    "Concurrent Gainers: 9 stocks gained for 5 days in a row.",
-    "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
-   ],
-   [
-    "body",
-    "Nine BSE 500 stocks gained for five consecutive trading sessions between December 11 and 18, delivering returns of 2% to 18.28%.",
-    "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
    ],
    [
     "close",
@@ -2750,143 +2825,143 @@
     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/openai-demonstrates-how-ai-can-adapt-cyberattacks-to-exploit-software-flaws-in-real-time/136867561"
    ],
    [
-    75.17,
+    75.05,
     "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo"
    ],
    [
-    82.87,
+    82.75,
     "https://ciso.economictimes.indiatimes.com/news/data-breaches/customer-data-in-2-state-health-exchanges-was-exposed-after-cyberattack-hit-tech-vendor/136867572"
    ],
    [
-    90.5,
+    90.38,
     null
    ],
    [
-    97.42,
+    97.3,
     "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients"
    ],
    [
-    102.86,
+    102.74,
     "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview"
    ],
    [
-    107.09,
+    106.97,
     "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach"
    ],
    [
-    113.42,
+    113.3,
     "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
    ],
    [
-    121.25,
+    121.13,
     "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
    ],
    [
-    126.12,
+    126.0,
     null
    ],
    [
-    128.71,
+    128.59,
     "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away"
    ],
    [
-    139.37,
+    139.25,
     "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
    ],
    [
-    143.59,
+    143.47,
     null
    ],
    [
-    145.46,
+    145.34,
     "https://ciso.economictimes.indiatimes.com/news/corporate/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-on-ai-threats/136867881"
    ],
    [
-    151.01,
+    150.89,
     "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece"
    ],
    [
-    159.91,
+    159.79,
     "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece"
    ],
    [
-    166.46,
+    166.34,
     null
    ],
    [
-    168.43,
+    168.31,
     "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation"
    ],
    [
-    177.02,
+    176.9,
     "https://www.livemint.com/technology/faa-officials-push-for-ai-to-take-some-air-traffic-control-duties-nyt-reports-11797657547317.html"
    ],
    [
-    182.9,
+    182.78,
     "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright"
    ],
    [
-    186.05,
+    185.93,
     null
    ],
    [
-    189.02,
+    188.9,
     "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms"
    ],
    [
-    193.08,
+    192.96,
     "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms"
    ],
    [
-    199.87,
+    199.75,
     "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms"
    ],
    [
-    207.86,
+    207.74,
     null
    ],
    [
-    210.31,
+    210.19,
     "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories"
    ],
    [
-    217.1,
+    216.98,
     "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
    ],
    [
-    227.42,
+    227.3,
     null
    ],
    [
-    229.3,
+    229.18,
     "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida"
    ],
    [
-    233.95,
+    233.83,
     "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships"
    ],
    [
-    239.83,
+    239.71,
     "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data"
    ],
    [
-    244.82,
+    244.7,
     null
    ],
    [
-    246.7,
+    246.58,
     "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
    ],
    [
-    251.69,
+    251.57,
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5"
    ],
    [
-    255.65,
+    255.53,
     "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon"
    ],
    [
-    260.23,
+    260.11,
     null
    ]
   ]
@@ -3178,76 +3253,96 @@
   },
   "since": {
    "file": "audio/2026-12-19-since.mp3",
-   "seconds": 244,
+   "seconds": 310,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "31950cee84dd",
+   "hash": "7be1d2fc255a",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.47,
+     4.85,
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUS0xb1k4MmJOWUdFT0NRZ1Q3enp1OUpKVTlsRG9KZGYtWXRFVDVpLUtCbEwyV1lJLWk3QTlUR0IzbXZRQTJJMUZIaFdPZmVGbzBob0YzRG10aFk2MUZuS3NqUDBhdk16aDFHV095Q2p1Zi1VdXVCb0tCVlVPbHAwbzFoeWoyQk1FR1d2ek9ZZ1FoS1BVVTJIaTZwX0o1Y3BPcGdSLVdYbnRuZkRJbmlIWGhOQkhBOWV2eG1Yd2lqZkVYd29NUmhNalRNQzRPOTBMUEFhSTFRWDZGQ3h6Zy1qN0ZR0gHnAUFVX3lxTE9uS0JhT19lX1FzaEZGRDBWdm55aHNURm45bTBST1VpRllxTjlQT3N4U2pQU09Fbnp0ajBpTU9XaGZVR2xVMjFnNFJqaHFXZnJsSzJkcWxUbi1xZTJOTGM2LWRwM29rQUlDQXhmVUZvYUJtSG1SNGhaRk9CaVJON1Zyc2hQTlY1U2htQWYwTjJ5V1BEYmZFV24wMzRVaS1wdUZ1UG01RFAtVXpjakVLNXFFektQQVY0Y3FaM0ZrUV9yOXJobTBYR3lUYS02U29BMXFldlFkeTcySWRodEQ3MThsWENwaVNvbw?oc=5"
+    ],
+    [
+     12.65,
+     "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware"
+    ],
+    [
+     29.45,
+     "https://www.thehindu.com/news/national/karnataka/five-police-commissionerates-mark-major-shift-in-bengalurus-policing-amid-rising-crime-in-2026/article71814612.ece"
+    ],
+    [
+     47.62,
+     "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt"
+    ],
+    [
+     62.86,
+     "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories"
+    ],
+    [
+     75.34,
+     "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories"
+    ],
+    [
+     88.01,
      "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
     ],
     [
-     22.85,
+     105.38,
      "https://www.livemint.com/market/stock-market-news/can-nifty-50-climb-to-new-peak-amid-santa-claus-rally-2026-buzz-in-indian-stock-market-top-3-factor-10-stocks-to-watch-11797673783558.html"
     ],
     [
-     41.42,
+     123.96,
      "https://www.livemint.com/market/stock-market-news/us-stock-market-micron-technology-dividend-explained-check-amount-record-date-payment-date-eligibility-11797675030407.html"
     ],
     [
-     67.82,
+     150.36,
      "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment"
     ],
     [
-     85.25,
+     167.78,
      "https://inc42.com/features/indias-2026-unicorn-story-a-tale-of-unequal-fortunes"
     ],
     [
-     92.14,
+     174.67,
      "https://www.thehindu.com/news/national/four-jem-associates-held-in-jks-pulwama-ak-rifles-four-chinese-hand-grenades-recovered/article71834909.ece"
     ],
     [
-     100.94,
+     183.48,
      "https://www.livemint.com/market/stock-market-news/micron-shares-crash-6-after-q1-results-but-us-stock-market-rally-extends-to-3rd-day-how-nvidia-amd-performed-11797668605959.html"
     ],
     [
-     122.16,
+     204.7,
      "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
     ],
     [
-     133.42,
+     215.95,
      "https://inc42.com/buzz/ipo-bound-battery-smart-reports-50-5-employee-attrition-in-fy26"
     ],
     [
-     143.45,
+     225.98,
      "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
     ],
     [
-     166.94,
+     249.48,
      "https://www.thehindu.com/news/national/kerala/sir-constitution-amendment-bill-exposed-pm-modi-bjp-says-cjp-leader-saurav-das/article71834721.ece"
     ],
     [
-     182.5,
+     265.03,
      "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5"
     ],
     [
-     190.15,
+     272.69,
      "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
     ],
     [
-     198.82,
+     281.35,
      "https://www.livemint.com/market/stock-market-news/sterlite-technologies-shares-why-multibagger-stock-fell-35-in-last-3-months-after-415-rally-in-2026-ytd-buy-or-sell-11797665571832.html"
     ],
     [
-     222.38,
-     "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
-    ],
-    [
-     238.8,
+     304.92,
      null
     ]
    ]
@@ -3255,6 +3350,104 @@
  },
  "since": {
   "items": [
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Two VIT-AP University students flag critical flaw in NASA system, earn Letter of Recognition",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUS0xb1k4MmJOWUdFT0NRZ1Q3enp1OUpKVTlsRG9KZGYtWXRFVDVpLUtCbEwyV1lJLWk3QTlUR0IzbXZRQTJJMUZIaFdPZmVGbzBob0YzRG10aFk2MUZuS3NqUDBhdk16aDFHV095Q2p1Zi1VdXVCb0tCVlVPbHAwbzFoeWoyQk1FR1d2ek9ZZ1FoS1BVVTJIaTZwX0o1Y3BPcGdSLVdYbnRuZkRJbmlIWGhOQkhBOWV2eG1Yd2lqZkVYd29NUmhNalRNQzRPOTBMUEFhSTFRWDZGQ3h6Zy1qN0ZR0gHnAUFVX3lxTE9uS0JhT19lX1FzaEZGRDBWdm55aHNURm45bTBST1VpRllxTjlQT3N4U2pQU09Fbnp0ajBpTU9XaGZVR2xVMjFnNFJqaHFXZnJsSzJkcWxUbi1xZTJOTGM2LWRwM29rQUlDQXhmVUZvYUJtSG1SNGhaRk9CaVJON1Zyc2hQTlY1U2htQWYwTjJ5V1BEYmZFV24wMzRVaS1wdUZ1UG01RFAtVXpjakVLNXFFektQQVY0Y3FaM0ZrUV9yOXJobTBYR3lUYS02U29BMXFldlFkeTcySWRodEQ3MThsWENwaVNvbw?oc=5",
+    "source": "NASA & Artemis watch",
+    "also": [],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Critical",
+     "Launch"
+    ],
+    "summary": "",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+    "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "35m",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code…",
+    "added": "21:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Five police commissionerates mark major shift in Bengaluru’s policing amid rising crime in 2026",
+    "url": "https://www.thehindu.com/news/national/karnataka/five-police-commissionerates-mark-major-shift-in-bengalurus-policing-amid-rising-crime-in-2026/article71814612.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Ransomware",
+     "National"
+    ],
+    "summary": "From shocking murders and organised drug networks to cyber fraud and extortion, 2026 laid bare the challenges facing the restructured police administration",
+    "added": "21:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 1,
+    "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
+    "source": "Space.com",
+    "also": [],
+    "age": "20m",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+    "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+    "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
+    "added": "21:31"
+   },
    {
     "group": "economy",
     "sub": "",
@@ -3484,25 +3677,8 @@
     ],
     "summary": "Sterlite Technologies shares have fallen sharply after a major rally, dropping 49% from their October peak while remaining substantially higher year to date. Strong quarterly results and a large order book contrast with profit-taking…",
     "added": "13:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Concurrent Gainers: 9 stocks gained for 5 days in a row",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms",
-    "source": "ET Stocks",
-    "also": [],
-    "age": "41m",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Nine BSE 500 stocks gained for five consecutive trading sessions between December 11 and 18, delivering returns of 2% to 18.28%. Poly Medicure led the rally, followed by Rubicon Research and NSE, despite muted gains in the Sensex.",
-    "added": "13:31"
    }
   ]
  },
- "updated": "17:31 IST"
+ "updated": "21:31 IST"
 }

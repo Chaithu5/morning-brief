@@ -1262,8 +1262,23 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. Seven stories, in brief.",
     null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+   ],
+   [
+    "head",
+    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics.",
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+   ],
+   [
+    "body",
+    "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
    ],
    [
     "label",
@@ -1272,7 +1287,7 @@
    ],
    [
     "label",
-    "Number one.",
+    "Number two.",
     "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
    ],
    [
@@ -1287,7 +1302,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number three.",
     "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
    ],
    [
@@ -1307,7 +1322,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number four.",
     "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
    ],
    [
@@ -1327,7 +1342,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number five.",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
    ],
    [
@@ -1337,7 +1352,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number six.",
     "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
    ],
    [
@@ -1352,7 +1367,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number seven.",
     "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
    ],
    [
@@ -1691,40 +1706,44 @@
   },
   "since": {
    "file": "audio/2026-12-20-since.mp3",
-   "seconds": 101,
+   "seconds": 118,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "e2ec5e8a8ec1",
+   "hash": "024068617b8d",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.97,
+     5.04,
+     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    ],
+    [
+     21.79,
      "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
     ],
     [
-     15.05,
+     31.87,
      "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
     ],
     [
-     36.26,
+     53.09,
      "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
     ],
     [
-     52.37,
+     69.19,
      "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
     ],
     [
-     64.68,
+     81.5,
      "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
     ],
     [
-     76.39,
+     93.22,
      "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
     ],
     [
-     96.14,
+     112.97,
      null
     ]
    ]
@@ -1732,6 +1751,22 @@
  },
  "since": {
   "items": [
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge AI",
+    "also": [],
+    "age": "2m",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI…",
+    "added": "17:31"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -1829,5 +1864,5 @@
    }
   ]
  },
- "updated": "16:38 IST"
+ "updated": "17:31 IST"
 }

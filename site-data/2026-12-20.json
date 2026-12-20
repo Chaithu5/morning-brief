@@ -1262,17 +1262,72 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Three stories, in brief.",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with markets.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
+    "Starting with threats.",
+    "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
    ],
    [
     "label",
     "Number one.",
+    "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
+   ],
+   [
+    "head",
+    "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware.",
+    "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
+   ],
+   [
+    "head",
+    "Oil, FII trading, US GDP, inflation data likely to drive market this week.",
+    "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
+   ],
+   [
+    "body",
+    "Stock markets' movement in a holiday-shortened week ahead would depend largely on crude oil prices, trading activity of foreign investors, and the US GDP data and inflation readings, analysts said.",
+    "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
+   ],
+   [
+    "head",
+    "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm.",
+    "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
+   ],
+   [
+    "body",
+    "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.",
+    "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
+   ],
+   [
+    "label",
+    "Number four.",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
    ],
    [
@@ -1282,7 +1337,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number five.",
     "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
    ],
    [
@@ -1297,7 +1352,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number six.",
     "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
    ],
    [
@@ -1636,28 +1691,40 @@
   },
   "since": {
    "file": "audio/2026-12-20-since.mp3",
-   "seconds": 53,
+   "seconds": 101,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "164a6efc0e60",
+   "hash": "e2ec5e8a8ec1",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.82,
+     4.97,
+     "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
+    ],
+    [
+     15.05,
+     "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
+    ],
+    [
+     36.26,
+     "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
+    ],
+    [
+     52.37,
      "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
     ],
     [
-     17.14,
+     64.68,
      "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
     ],
     [
-     28.85,
+     76.39,
      "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
     ],
     [
-     48.6,
+     96.14,
      null
     ]
    ]
@@ -1665,6 +1732,53 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+    "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware",
+    "source": "Help Net Security",
+    "also": [
+     "Ransomware watch"
+    ],
+    "age": "2h",
+    "tier": 0,
+    "chips": [],
+    "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the…",
+    "added": "16:38"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Oil, FII trading, US GDP, inflation data likely to drive market this week",
+    "url": "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html",
+    "source": "Business Standard Markets",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Stock markets' movement in a holiday-shortened week ahead would depend largely on crude oil prices, trading activity of foreign investors, and the US GDP data and inflation readings, analysts said. \"Markets will enter the holiday-shortened…",
+    "added": "16:38"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+    "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm",
+    "source": "SecurityWeek",
+    "also": [],
+    "age": "8m",
+    "tier": 0,
+    "chips": [],
+    "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.",
+    "added": "16:38"
+   },
    {
     "group": "stocks",
     "sub": "Markets",
@@ -1715,5 +1829,5 @@
    }
   ]
  },
- "updated": "13:31 IST"
+ "updated": "16:38 IST"
 }

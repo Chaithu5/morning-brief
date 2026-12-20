@@ -1262,12 +1262,97 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 13 stories, in brief.",
+    "Here's what's new since this morning, boss. 19 stories, in brief.",
     null
    ],
    [
     "label",
     "Number one.",
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+   ],
+   [
+    "head",
+    "Senate approves chip export control bills amid Nvidia scandal, sends to House.",
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+   ],
+   [
+    "body",
+    "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
+   ],
+   [
+    "head",
+    "Senate approves FISA renewal, sending it to Trump.",
+    "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
+   ],
+   [
+    "body",
+    "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+    "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
+   ],
+   [
+    "head",
+    "Cyber czar nominee in jeopardy as lawmakers adjourn for the year.",
+    "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece"
+   ],
+   [
+    "head",
+    "India at historic juncture with women’s reservation and trade deals: PM Modi.",
+    "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "How Micron morphed into one of America’s biggest moneymakers — in three charts.",
+    "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+    "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Now, tech.",
+    "https://www.livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html"
+   ],
+   [
+    "head",
+    "'Not just a tick-box approach': Cyber expert flags AI risks following Bank of Maharashtra cyber breach.",
+    "https://www.livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16"
    ],
    [
@@ -1282,12 +1367,12 @@
    ],
    [
     "label",
-    "Starting with startups and funding.",
+    "Now, startups and funding.",
     "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms"
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms"
    ],
    [
@@ -1297,7 +1382,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
    ],
    [
@@ -1317,7 +1402,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
    ],
    [
@@ -1332,7 +1417,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html"
    ],
    [
@@ -1352,7 +1437,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
    ],
    [
@@ -1362,7 +1447,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
    ],
    [
@@ -1377,7 +1462,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
    ],
    [
@@ -1392,7 +1477,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
    ],
    [
@@ -1412,7 +1497,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
    ],
    [
@@ -1432,7 +1517,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
    ],
    [
@@ -1442,7 +1527,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
    ],
    [
@@ -1457,7 +1542,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
    ],
    [
@@ -1796,9 +1881,9 @@
   },
   "since": {
    "file": "audio/2026-12-20-since.mp3",
-   "seconds": 198,
+   "seconds": 266,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "1aaef1ccf142",
+   "hash": "275f445607d5",
    "marks": [
     [
      0.0,
@@ -1806,58 +1891,82 @@
     ],
     [
      5.02,
+     "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    ],
+    [
+     18.12,
+     "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
+    ],
+    [
+     37.63,
+     "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
+    ],
+    [
+     43.22,
+     "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece"
+    ],
+    [
+     50.06,
+     "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
+    ],
+    [
+     63.41,
+     "https://www.livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html"
+    ],
+    [
+     73.22,
      "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16"
     ],
     [
-     22.97,
+     91.18,
      "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms"
     ],
     [
-     30.17,
+     98.23,
      "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
     ],
     [
-     44.04,
+     112.1,
      "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
     ],
     [
-     63.77,
+     131.83,
      "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html"
     ],
     [
-     79.2,
+     147.26,
      "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
     ],
     [
-     86.62,
+     154.68,
      "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
     ],
     [
-     103.37,
+     171.43,
      "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
     ],
     [
-     111.58,
+     179.64,
      "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
     ],
     [
-     132.79,
+     200.86,
      "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
     ],
     [
-     148.9,
+     216.96,
      "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
     ],
     [
-     161.21,
+     229.27,
      "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
     ],
     [
-     172.92,
+     240.98,
      "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
     ],
     [
-     192.67,
+     260.74,
      null
     ]
    ]
@@ -1865,6 +1974,101 @@
  },
  "since": {
   "items": [
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 3,
+    "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "source": "CNBC",
+    "also": [
+     "ET Startups",
+     "NDTV"
+    ],
+    "age": "16m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+    "added": "23:26"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Senate approves FISA renewal, sending it to Trump",
+    "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+    "source": "The Record",
+    "also": [],
+    "age": "1h",
+    "tier": 0,
+    "chips": [],
+    "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+    "added": "23:26"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+    "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+    "source": "The Record",
+    "also": [],
+    "age": "1h",
+    "tier": 0,
+    "chips": [],
+    "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+    "added": "23:26"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
+    "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "18m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian economy to grow multifold in coming years",
+    "added": "23:26"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+    "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+    "added": "23:26"
+   },
+   {
+    "group": "tech",
+    "sub": "Tech",
+    "n_sources": 1,
+    "title": "'Not just a tick-box approach': Cyber expert flags AI risks following Bank of Maharashtra cyber breach",
+    "url": "https://www.livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html",
+    "source": "Mint Technology",
+    "also": [],
+    "age": "3h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "The recent cyber breach involving Bank of Maharashtra, in which around ₹92 crore was allegedly siphoned off, highlights the need for the Reserve Bank of India (RBI) to further strengthen cybersecurity guidelines for banks in view of…",
+    "added": "23:26"
+   },
    {
     "group": "space",
     "sub": "",
@@ -2081,5 +2285,5 @@
    }
   ]
  },
- "updated": "21:31 IST"
+ "updated": "23:26 IST"
 }

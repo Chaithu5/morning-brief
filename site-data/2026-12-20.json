@@ -1,0 +1,1581 @@
+{
+ "version": 1,
+ "owner": "Chaithu",
+ "date": "2026-12-20",
+ "label": "Sunday, 20 December 2026",
+ "generated": "12:37 IST",
+ "stats": {
+  "scanned": 1388,
+  "sources": 62,
+  "must_read": 5,
+  "stories": 23,
+  "minutes": 12
+ },
+ "threat": {
+  "level": "Elevated",
+  "text": "2 actively exploited flaws and 1 ransomware claim",
+  "exploited": 2,
+  "critical": 0
+ },
+ "must_read": [
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "Actively exploited: Acronis Backup (CVE-2026-152079)",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+   "source": "CISA KEV catalog",
+   "also": [],
+   "age": "2d",
+   "tier": 1,
+   "chips": [
+    "Exploited"
+   ],
+   "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. CISA's fix-by date is 2027-01-01.",
+   "why": "Attackers are using this right now. If you run Acronis Backup, it is a patch-first item, ahead of anything merely critical."
+  },
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "24h",
+   "tier": 1,
+   "chips": [
+    "Exploited"
+   ],
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of…",
+   "why": "Attackers are using this right now. If you run the affected product, it is a patch-first item, ahead of anything merely critical."
+  },
+  {
+   "group": "space",
+   "sub": "",
+   "n_sources": 2,
+   "title": "SpaceX aims again for double catch on Starship rocket launch",
+   "url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+   "source": "The Hindu Science",
+   "also": [
+    "SpaceX watch"
+   ],
+   "age": "3h",
+   "tier": 3,
+   "chips": [
+    "Launch"
+   ],
+   "summary": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
+   "why": ""
+  },
+  {
+   "group": "space",
+   "sub": "",
+   "n_sources": 2,
+   "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+   "source": "Space.com",
+   "also": [
+    "SpaceX watch"
+   ],
+   "age": "2h",
+   "tier": 3,
+   "chips": [
+    "Launch"
+   ],
+   "summary": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
+   "why": ""
+  },
+  {
+   "group": "india",
+   "sub": "",
+   "n_sources": 2,
+   "title": "Maharashtra Minister's Son-In-Law Arrested In Rs 25 Lakh Extortion Case",
+   "url": "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241",
+   "source": "NDTV",
+   "also": [
+    "The Hindu"
+   ],
+   "age": "4h",
+   "tier": 2,
+   "chips": [
+    "Ransomware"
+   ],
+   "summary": "Anandkumar and Ashtankar also allegedly threatened to kill the complainant.",
+   "why": "Shows who the active gangs are hitting this week. Check whether a vendor or partner of yours is on the list."
+  }
+ ],
+ "sections": [
+  {
+   "id": "cyber",
+   "label": "CYBERSECURITY",
+   "color": "#fb7185",
+   "subs": [
+    "Threats",
+    "Bug bounty & research"
+   ],
+   "items": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+     "source": "BleepingComputer",
+     "also": [],
+     "age": "15h",
+     "tier": 3,
+     "chips": [
+      "Threat actor"
+     ],
+     "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+     "url": "https://isc.sans.edu/diary/rss/33596",
+     "source": "SANS ISC",
+     "also": [],
+     "age": "2d",
+     "tier": 0,
+     "chips": [],
+     "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]"
+    }
+   ],
+   "more": []
+  },
+  {
+   "id": "ai",
+   "label": "AI & AI SECURITY",
+   "color": "#22d3ee",
+   "subs": [],
+   "items": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "11h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+    }
+   ],
+   "more": []
+  },
+  {
+   "id": "india",
+   "label": "INDIA",
+   "color": "#fbbf24",
+   "subs": [],
+   "items": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Egypt’s Defence Minister to visit India on December 21-22, hold talks with Rajnath",
+     "url": "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "7m",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The visit underscores the “growing momentum” in India-Egypt defence cooperation and reflects the commitment on both sides to further expand the ties, says Indian Defence Ministry"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks",
+     "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "9m",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The bank, in a statement, said it has taken necessary steps and the cyber security incident “is expected not to have a material impact on the bank's operation/ business continuity”"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "India's IT Job Dream Fades As AI Takes Over Entry-Level Roles: Report",
+     "url": "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485",
+     "source": "NDTV",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The way AI is being implemented in workplaces so far is largely replacing cognitive grunt work"
+    }
+   ],
+   "more": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "After 2024 Elections, Congress' Income Declined By 40%, But Spent 51% More",
+     "url": "https://www.ndtv.com/india-news/after-2024-elections-congress-income-declined-by-40-but-spent-51-more-12485785",
+     "source": "NDTV",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The party's dependence on coupon collections has grown considerably since the Supreme Court struck down the electoral bond scheme in February 2024."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia",
+     "url": "https://www.thehindu.com/news/national/modi-government-should-have-ministry-of-targeting-opposition-sibal-after-fir-against-sonia/article71837334.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Rajya Sabha member Kapil Sibal also alleged that the central government was attempting to tide over its inability to focus on issues affecting people on a…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+     "url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "7h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December…"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "TECH & CHIPS",
+   "color": "#60a5fa",
+   "subs": [
+    "Tech"
+   ],
+   "items": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+     "url": "https://news.ycombinator.com/item?id=50968353",
+     "source": "Hacker News",
+     "also": [],
+     "age": "12h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared",
+     "url": "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Vivo V80 FE, Oppo Reno 16c and Nothing Phone 4a Pro compete around ₹50,000 in India. Here's how the three smartphones compare on price, display, cameras, processors and battery capacity."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman",
+     "url": "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "3h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Microsoft AI CEO Mustafa Suleyman stated that artificial intelligence (AI) will cause a \"massive displacement\" of jobs in the coming years and argued that higher taxes to redistribute wealth and fund some form of universal basic income…"
+    }
+   ],
+   "more": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+     "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages",
+     "source": "Ars Technica",
+     "also": [],
+     "age": "9h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+     "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free",
+     "source": "TechCrunch",
+     "also": [],
+     "age": "13h",
+     "tier": 0,
+     "chips": [],
+     "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "The best gadgets to make traveling easier this holiday season",
+     "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season",
+     "source": "TechCrunch",
+     "also": [],
+     "age": "13h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more…"
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "label": "INDIAN STOCKS, IPOs & STARTUPS",
+   "color": "#34d399",
+   "subs": [
+    "Markets",
+    "Startups & funding"
+   ],
+   "items": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
+     "url": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
+     "source": "Business Standard Markets",
+     "also": [],
+     "age": "36m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Maharashtra State Electricity Distribution Company Ltd (MSEDCL) is planning to launch its Rs 10,000-crore initial public offering (IPO) by the end of March 2027, with the entire proceeds earmarked for debt payment, its chairman and…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
+     "url": "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Micron reported record first-quarter revenue of $63.61 billion, driven by strong AI-chip demand, but its shares fell after the company warned that export controls, weaker consumer demand and tighter data-center regulations could weigh on…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global",
+     "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Stocks to buy for short term: Nagaraj Shetti of HDFC Securities said that a breakout above 26,100 will take Nifty to 26,700. He has recommended three stocks to buy this week for short term: FACT, Emcure Pharma, Capri Global."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
+     "url": "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html",
+     "source": "Business Standard Markets",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "The stock of the country's largest pharmaceutical company, Sun Pharmaceutical Industries (Sun Pharma), was the top gainer in the BSE Sensex, rising 4.4 per cent on Friday"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class",
+     "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class",
+     "source": "Inc42",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "India’s unicorn class of 2026 could build you an app, handle your payments, deliver your order, and even put a…"
+    }
+   ],
+   "more": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027?",
+     "url": "https://www.livemint.com/market/stock-market-news/nvidia-microsoft-alphabet-stocks-stumble-in-2026-as-ai-spending-outpaces-returns-what-lies-ahead-in-2027-11797734687224.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "AI stocks weakened in 2026 as investors questioned whether soaring infrastructure spending will generate sustainable returns."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Nvidia stock down 24% in 2026: Why Wells Fargo, BOA, others are turning cautious despite seeing 42% upside",
+     "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Nvidia shares have fallen 24.28% year to date, underperforming the S&P 500, as China-related export controls and other concerns weigh on the company."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+     "url": "https://www.livemint.com/market/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting-11797733301597.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Why Atomberg Needs More Than Fans After Dream Debut",
+     "url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut",
+     "source": "Inc42",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Winning the first battle does not necessarily mean winning the war. For Atomberg Technologies, which made a stellar debut on…"
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "label": "SPACE",
+   "color": "#818cf8",
+   "subs": [],
+   "items": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+     "source": "Space.com",
+     "also": [],
+     "age": "15h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket."
+    }
+   ],
+   "more": []
+  },
+  {
+   "id": "world",
+   "label": "WORLD & DEFENCE",
+   "color": "#94a3b8",
+   "subs": [
+    "World & conflict"
+   ],
+   "items": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 3,
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "BBC World",
+      "Reuters"
+     ],
+     "age": "3h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Australia’s most powerful government department has come under cyber attack."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+     "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+     "source": "The Guardian",
+     "also": [],
+     "age": "7m",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years…"
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "US strike on alleged drug boat in Caribbean kills four",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "Reuters"
+     ],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean."
+    }
+   ],
+   "more": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 3,
+     "title": "Three survivors rescued after US boat strike in Pacific",
+     "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "The Guardian",
+      "Reuters"
+     ],
+     "age": "9h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+     "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "10h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "Jordan to execute three men for deadly church attack, state media say",
+     "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "Reuters"
+     ],
+     "age": "6h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November."
+    }
+   ]
+  }
+ ],
+ "script_segments": [
+  [
+   "warm",
+   "Hey boss, good afternoon. Here's your news for the day."
+  ],
+  [
+   "head",
+   "It's Sunday, 20 December. I went through 1388 articles from 62 trusted sources, and kept what matters."
+  ],
+  [
+   "label",
+   "Let's start with the five must reads."
+  ],
+  [
+   "label",
+   "Number one. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Actively exploited: Acronis Backup (CVE-2026-152079)."
+  ],
+  [
+   "body",
+   "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. CISA's fix-by date is 2027-01-01."
+  ],
+  [
+   "label",
+   "Number two. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers."
+  ],
+  [
+   "body",
+   "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation."
+  ],
+  [
+   "label",
+   "Number three."
+  ],
+  [
+   "head",
+   "SpaceX aims again for double catch on Starship rocket launch."
+  ],
+  [
+   "body",
+   "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas"
+  ],
+  [
+   "label",
+   "Number four."
+  ],
+  [
+   "head",
+   "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)."
+  ],
+  [
+   "body",
+   "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida."
+  ],
+  [
+   "label",
+   "Number five."
+  ],
+  [
+   "head",
+   "Maharashtra Minister's Son-In-Law Arrested In 25 Lakh rupees Extortion Case."
+  ],
+  [
+   "body",
+   "Anandkumar and Ashtankar also allegedly threatened to kill the complainant."
+  ],
+  [
+   "label",
+   "That's the must reads. Now, the rest of the day, section by section."
+  ],
+  [
+   "label",
+   "First up, cybersecurity."
+  ],
+  [
+   "head",
+   "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware."
+  ],
+  [
+   "head",
+   "Also, Probing for AI Tooling: MCP Scans and AI-Named SSH Logins Guest Diary , (Thu, Dec 17th)."
+  ],
+  [
+   "body",
+   "This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program"
+  ],
+  [
+   "label",
+   "Next up, AI and AI security."
+  ],
+  [
+   "head",
+   "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+  ],
+  [
+   "body",
+   "Anthropic said, \"We expect this approach to be unpopular.\""
+  ],
+  [
+   "label",
+   "Moving on, India."
+  ],
+  [
+   "head",
+   "Egypt’s Defence Minister to visit India on December 21-22, hold talks with Rajnath."
+  ],
+  [
+   "head",
+   "Also, Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks."
+  ],
+  [
+   "head",
+   "And finally, India's IT Job Dream Fades As AI Takes Over Entry-Level Roles: Report."
+  ],
+  [
+   "body",
+   "The way AI is being implemented in workplaces so far is largely replacing cognitive grunt work"
+  ],
+  [
+   "label",
+   "Over to tech and chips."
+  ],
+  [
+   "head",
+   "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code."
+  ],
+  [
+   "body",
+   "I'm a postdoc and work in biomedical research."
+  ],
+  [
+   "head",
+   "Also, Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared."
+  ],
+  [
+   "body",
+   "Vivo V80 FE, Oppo Reno 16c and Nothing Phone 4a Pro compete around 50,000 in India."
+  ],
+  [
+   "head",
+   "And finally, Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman."
+  ],
+  [
+   "label",
+   "Turning to Indian stocks, IPOs and startups."
+  ],
+  [
+   "head",
+   "MSEDCL targets March 2027 launch of 10,000 crore IPO to cut debt."
+  ],
+  [
+   "head",
+   "Also, US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?"
+  ],
+  [
+   "head",
+   "Next, Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global."
+  ],
+  [
+   "body",
+   "Stocks to buy for short term: Nagaraj Shetti of HDFC Securities said that a breakout above 26,100 will take Nifty to 26,700."
+  ],
+  [
+   "head",
+   "And finally, Sun Pharma eyes revenue growth, cost synergies after Organon acquisition."
+  ],
+  [
+   "label",
+   "And now, space."
+  ],
+  [
+   "head",
+   "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)."
+  ],
+  [
+   "body",
+   "SpaceX gave one of its competitors a lift today (Dec."
+  ],
+  [
+   "label",
+   "Now, world and defence."
+  ],
+  [
+   "head",
+   "Australia’s Department of Home Affairs hit by cyberattack."
+  ],
+  [
+   "body",
+   "Australia’s most powerful government department has come under cyber attack."
+  ],
+  [
+   "head",
+   "Also, Sellafield nuclear waste dump cleanup cost jumps 40bn in a year."
+  ],
+  [
+   "head",
+   "And finally, US strike on alleged drug boat in Caribbean kills four."
+  ],
+  [
+   "body",
+   "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean."
+  ],
+  [
+   "close",
+   "That's the lot for today, boss. Stay sharp out there."
+  ]
+ ],
+ "script_urls": [
+  null,
+  null,
+  null,
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+  "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+  "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+  "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+  "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+  "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+  "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241",
+  "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241",
+  "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241",
+  null,
+  null,
+  "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+  "https://isc.sans.edu/diary/rss/33596",
+  "https://isc.sans.edu/diary/rss/33596",
+  null,
+  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+  null,
+  "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece",
+  "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece",
+  "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485",
+  "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485",
+  null,
+  "https://news.ycombinator.com/item?id=50968353",
+  "https://news.ycombinator.com/item?id=50968353",
+  "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html",
+  "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html",
+  "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html",
+  null,
+  "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
+  "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html",
+  "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html",
+  "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html",
+  "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html",
+  null,
+  "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+  "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+  null,
+  "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+  "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+  null
+ ],
+ "script": "Hey boss, good afternoon. Here's your news for the day.\nIt's Sunday, 20 December. I went through 1388 articles from 62 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nActively exploited: Acronis Backup (CVE-2026-152079).\nAcronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. CISA's fix-by date is 2027-01-01.\nNumber two. Heads up, this one's imperative.\nHackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers.\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.\nNumber three.\nSpaceX aims again for double catch on Starship rocket launch.\nElon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas\nNumber four.\nSpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos).\nSpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.\nNumber five.\nMaharashtra Minister's Son-In-Law Arrested In 25 Lakh rupees Extortion Case.\nAnandkumar and Ashtankar also allegedly threatened to kill the complainant.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nFake fixes in OpenAI Codex, Claude Code GitHub Issues push malware.\nAlso, Probing for AI Tooling: MCP Scans and AI-Named SSH Logins Guest Diary , (Thu, Dec 17th).\nThis is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program\nNext up, AI and AI security.\nIs Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?\nAnthropic said, \"We expect this approach to be unpopular.\"\nMoving on, India.\nEgypt’s Defence Minister to visit India on December 21-22, hold talks with Rajnath.\nAlso, Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks.\nAnd finally, India's IT Job Dream Fades As AI Takes Over Entry-Level Roles: Report.\nThe way AI is being implemented in workplaces so far is largely replacing cognitive grunt work\nOver to tech and chips.\nTell HN: Opus 5.5 refuses to work on any “biology-adjacent” code.\nI'm a postdoc and work in biomedical research.\nAlso, Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared.\nVivo V80 FE, Oppo Reno 16c and Nothing Phone 4a Pro compete around 50,000 in India.\nAnd finally, Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman.\nTurning to Indian stocks, IPOs and startups.\nMSEDCL targets March 2027 launch of 10,000 crore IPO to cut debt.\nAlso, US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?\nNext, Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global.\nStocks to buy for short term: Nagaraj Shetti of HDFC Securities said that a breakout above 26,100 will take Nifty to 26,700.\nAnd finally, Sun Pharma eyes revenue growth, cost synergies after Organon acquisition.\nAnd now, space.\nSpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos).\nSpaceX gave one of its competitors a lift today (Dec.\nNow, world and defence.\nAustralia’s Department of Home Affairs hit by cyberattack.\nAustralia’s most powerful government department has come under cyber attack.\nAlso, Sellafield nuclear waste dump cleanup cost jumps 40bn in a year.\nAnd finally, US strike on alleged drug boat in Caribbean kills four.\nThe US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.\nThat's the lot for today, boss. Stay sharp out there.",
+ "section_voice": {
+  "cyber": [
+   [
+    "warm",
+    "Here's cybersecurity, boss. Two stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+   ],
+   [
+    "head",
+    "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware.",
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+   ],
+   [
+    "body",
+    "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+   ],
+   [
+    "label",
+    "Now, bug bounty and research.",
+    "https://isc.sans.edu/diary/rss/33596"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://isc.sans.edu/diary/rss/33596"
+   ],
+   [
+    "head",
+    "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins Guest Diary , (Thu, Dec 17th).",
+    "https://isc.sans.edu/diary/rss/33596"
+   ],
+   [
+    "body",
+    "This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program",
+    "https://isc.sans.edu/diary/rss/33596"
+   ],
+   [
+    "close",
+    "That's all for cybersecurity. The full stories are in the app.",
+    null
+   ]
+  ],
+  "ai": [
+   [
+    "warm",
+    "Here's AI and AI security, boss. One story, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+   ],
+   [
+    "head",
+    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+   ],
+   [
+    "body",
+    "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+   ],
+   [
+    "close",
+    "That's all for AI and AI security. The full stories are in the app.",
+    null
+   ]
+  ],
+  "india": [
+   [
+    "warm",
+    "Here's India, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece"
+   ],
+   [
+    "head",
+    "Egypt’s Defence Minister to visit India on December 21-22, hold talks with Rajnath.",
+    "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece"
+   ],
+   [
+    "body",
+    "The visit underscores the “growing momentum” in India-Egypt defence cooperation and reflects the commitment on both sides to further expand the ties, says Indian Defence Ministry",
+    "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
+   ],
+   [
+    "head",
+    "Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks.",
+    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
+   ],
+   [
+    "body",
+    "The bank, in a statement, said it has taken necessary steps and the cyber security incident “is expected not to have a material impact on the bank's operation/ business continuity”",
+    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
+   ],
+   [
+    "head",
+    "India's IT Job Dream Fades As AI Takes Over Entry-Level Roles: Report.",
+    "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
+   ],
+   [
+    "body",
+    "The way AI is being implemented in workplaces so far is largely replacing cognitive grunt work",
+    "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
+   ],
+   [
+    "close",
+    "That's all for India. The full stories are in the app.",
+    null
+   ]
+  ],
+  "tech": [
+   [
+    "warm",
+    "Here's tech and chips, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://news.ycombinator.com/item?id=50968353"
+   ],
+   [
+    "head",
+    "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code.",
+    "https://news.ycombinator.com/item?id=50968353"
+   ],
+   [
+    "body",
+    "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.",
+    "https://news.ycombinator.com/item?id=50968353"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html"
+   ],
+   [
+    "head",
+    "Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared.",
+    "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html"
+   ],
+   [
+    "body",
+    "Vivo V80 FE, Oppo Reno 16c and Nothing Phone 4a Pro compete around 50,000 in India. Here's how the three smartphones compare on price, display, cameras, processors and battery capacity.",
+    "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html"
+   ],
+   [
+    "head",
+    "Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman.",
+    "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html"
+   ],
+   [
+    "close",
+    "That's all for tech and chips. The full stories are in the app.",
+    null
+   ]
+  ],
+  "stocks": [
+   [
+    "warm",
+    "Here's Indian stocks, IPOs and startups, boss. Five stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+   ],
+   [
+    "head",
+    "MSEDCL targets March 2027 launch of 10,000 crore IPO to cut debt.",
+    "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html"
+   ],
+   [
+    "head",
+    "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
+    "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+   ],
+   [
+    "head",
+    "Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global.",
+    "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+   ],
+   [
+    "body",
+    "Stocks to buy for short term: Nagaraj Shetti of HDFC Securities said that a breakout above 26,100 will take Nifty to 26,700.",
+    "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html"
+   ],
+   [
+    "head",
+    "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition.",
+    "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html"
+   ],
+   [
+    "body",
+    "The stock of the country's largest pharmaceutical company, Sun Pharmaceutical Industries (Sun Pharma), was the top gainer in the BSE Sensex, rising 4.4 per cent on Friday",
+    "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class"
+   ],
+   [
+    "head",
+    "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class.",
+    "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class"
+   ],
+   [
+    "close",
+    "That's all for Indian stocks, IPOs and startups. The full stories are in the app.",
+    null
+   ]
+  ],
+  "space": [
+   [
+    "warm",
+    "Here's space, boss. One story, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+   ],
+   [
+    "head",
+    "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos).",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+   ],
+   [
+    "body",
+    "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+   ],
+   [
+    "close",
+    "That's all for space. The full stories are in the app.",
+    null
+   ]
+  ],
+  "world": [
+   [
+    "warm",
+    "Here's world and defence, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Australia’s Department of Home Affairs hit by cyberattack.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+   ],
+   [
+    "body",
+    "Australia’s most powerful government department has come under cyber attack.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+   ],
+   [
+    "head",
+    "Sellafield nuclear waste dump cleanup cost jumps 40bn in a year.",
+    "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+   ],
+   [
+    "head",
+    "US strike on alleged drug boat in Caribbean kills four.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+   ],
+   [
+    "body",
+    "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+   ],
+   [
+    "close",
+    "That's all for world and defence. The full stories are in the app.",
+    null
+   ]
+  ]
+ },
+ "audio": {
+  "file": "audio/2026-12-20.mp3",
+  "seconds": 297,
+  "voice": "en-US-AvaMultilingualNeural",
+  "hash": "e988ffe2c4e6",
+  "marks": [
+   [
+    0.0,
+    null
+   ],
+   [
+    12.86,
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+   ],
+   [
+    36.36,
+    "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+   ],
+   [
+    64.56,
+    "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece"
+   ],
+   [
+    81.62,
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
+   ],
+   [
+    100.01,
+    "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241"
+   ],
+   [
+    111.6,
+    null
+   ],
+   [
+    118.51,
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+   ],
+   [
+    123.0,
+    "https://isc.sans.edu/diary/rss/33596"
+   ],
+   [
+    138.02,
+    null
+   ],
+   [
+    140.98,
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+   ],
+   [
+    150.58,
+    null
+   ],
+   [
+    152.45,
+    "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece"
+   ],
+   [
+    158.18,
+    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
+   ],
+   [
+    168.1,
+    "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
+   ],
+   [
+    180.89,
+    null
+   ],
+   [
+    182.76,
+    "https://news.ycombinator.com/item?id=50968353"
+   ],
+   [
+    191.16,
+    "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html"
+   ],
+   [
+    207.79,
+    "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html"
+   ],
+   [
+    216.36,
+    null
+   ],
+   [
+    219.6,
+    "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+   ],
+   [
+    225.1,
+    "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html"
+   ],
+   [
+    232.99,
+    "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+   ],
+   [
+    251.04,
+    "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html"
+   ],
+   [
+    256.13,
+    null
+   ],
+   [
+    258.0,
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+   ],
+   [
+    268.03,
+    null
+   ],
+   [
+    269.9,
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+   ],
+   [
+    277.94,
+    "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+   ],
+   [
+    282.96,
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+   ],
+   [
+    293.71,
+    null
+   ]
+  ]
+ },
+ "section_audio": {
+  "cyber": {
+   "file": "audio/2026-12-20-cyber.mp3",
+   "seconds": 44,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "fff460bdf51e",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.3,
+     "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+    ],
+    [
+     20.93,
+     "https://isc.sans.edu/diary/rss/33596"
+    ],
+    [
+     39.58,
+     null
+    ]
+   ]
+  },
+  "ai": {
+   "file": "audio/2026-12-20-ai.mp3",
+   "seconds": 21,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "69f4e65d88ac",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.85,
+     "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+    ],
+    [
+     16.32,
+     null
+    ]
+   ]
+  },
+  "india": {
+   "file": "audio/2026-12-20-india.mp3",
+   "seconds": 61,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "988bfc0cd191",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.96,
+     "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece"
+    ],
+    [
+     22.32,
+     "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
+    ],
+    [
+     43.9,
+     "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
+    ],
+    [
+     57.77,
+     null
+    ]
+   ]
+  },
+  "tech": {
+   "file": "audio/2026-12-20-tech.mp3",
+   "seconds": 60,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "d4d7912c2a3b",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.13,
+     "https://news.ycombinator.com/item?id=50968353"
+    ],
+    [
+     22.13,
+     "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html"
+    ],
+    [
+     46.46,
+     "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html"
+    ],
+    [
+     55.94,
+     null
+    ]
+   ]
+  },
+  "stocks": {
+   "file": "audio/2026-12-20-stocks.mp3",
+   "seconds": 75,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "a4d59ebeb3f9",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     5.45,
+     "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+    ],
+    [
+     14.69,
+     "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html"
+    ],
+    [
+     24.12,
+     "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+    ],
+    [
+     43.34,
+     "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html"
+    ],
+    [
+     60.5,
+     "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class"
+    ],
+    [
+     69.53,
+     null
+    ]
+   ]
+  },
+  "space": {
+   "file": "audio/2026-12-20-space.mp3",
+   "seconds": 25,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "3009062a7ee4",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.5,
+     "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+    ],
+    [
+     20.98,
+     null
+    ]
+   ]
+  },
+  "world": {
+   "file": "audio/2026-12-20-world.mp3",
+   "seconds": 37,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "4f4444629dd6",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.61,
+     "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+    ],
+    [
+     14.52,
+     "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+    ],
+    [
+     20.64,
+     "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+    ],
+    [
+     32.38,
+     null
+    ]
+   ]
+  }
+ }
+}

@@ -1262,12 +1262,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Seven stories, in brief.",
+    "Here's what's new since this morning, boss. 13 stories, in brief.",
     null
    ],
    [
     "label",
     "Number one.",
+    "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16"
+   ],
+   [
+    "head",
+    "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16.",
+    "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16"
+   ],
+   [
+    "body",
+    "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec.",
+    "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16"
+   ],
+   [
+    "label",
+    "Starting with startups and funding.",
+    "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms"
+   ],
+   [
+    "head",
+    "Cyberattack disrupts Libyan state websites.",
+    "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
+   ],
+   [
+    "head",
+    "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027.",
+    "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
+   ],
+   [
+    "body",
+    "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+    "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
+   ],
+   [
+    "head",
+    "India's largest power discom MSEDCL plans 10,000 crore IPO in March.",
+    "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
+   ],
+   [
+    "body",
+    "MSEDCL plans to use up to 9,500 crore from its proposed 10,000-crore IPO to pare debt, following a restructuring of its agricultural power supply business.",
+    "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html"
+   ],
+   [
+    "head",
+    "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis.",
+    "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html"
+   ],
+   [
+    "body",
+    "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security.",
+    "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
+   ],
+   [
+    "head",
+    "Hacker sentenced for Russian-backed attacks on U.S. energy sector.",
+    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
    ],
    [
@@ -1282,12 +1377,7 @@
    ],
    [
     "label",
-    "Starting with threats.",
-    "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
-   ],
-   [
-    "label",
-    "Number two.",
+    "Number eight.",
     "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
    ],
    [
@@ -1302,7 +1392,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
    ],
    [
@@ -1322,7 +1412,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
    ],
    [
@@ -1342,7 +1432,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
    ],
    [
@@ -1352,7 +1442,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
    ],
    [
@@ -1367,7 +1457,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
    ],
    [
@@ -1583,11 +1673,11 @@
      "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
     ],
     [
-     43.9,
+     43.85,
      "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
     ],
     [
-     57.77,
+     57.72,
      null
     ]
    ]
@@ -1706,44 +1796,68 @@
   },
   "since": {
    "file": "audio/2026-12-20-since.mp3",
-   "seconds": 118,
+   "seconds": 198,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "024068617b8d",
+   "hash": "1aaef1ccf142",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.04,
+     5.02,
+     "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16"
+    ],
+    [
+     22.97,
+     "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms"
+    ],
+    [
+     30.17,
+     "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
+    ],
+    [
+     44.04,
+     "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
+    ],
+    [
+     63.77,
+     "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html"
+    ],
+    [
+     79.2,
+     "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
+    ],
+    [
+     86.62,
      "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
     ],
     [
-     21.79,
+     103.37,
      "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
     ],
     [
-     31.87,
+     111.58,
      "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
     ],
     [
-     53.09,
+     132.79,
      "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm"
     ],
     [
-     69.19,
+     148.9,
      "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
     ],
     [
-     81.5,
+     161.21,
      "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
     ],
     [
-     93.22,
+     172.92,
      "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
     ],
     [
-     112.97,
+     192.67,
      null
     ]
    ]
@@ -1751,6 +1865,109 @@
  },
  "since": {
   "items": [
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16",
+    "source": "Spaceflight Now",
+    "also": [
+     "SpaceX watch"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 2,
+    "title": "Cyberattack disrupts Libyan state websites",
+    "url": "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms",
+    "source": "ET Startups",
+    "also": [
+     "Reuters"
+    ],
+    "age": "2h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Saturday's attack on the Libya Telecommunications and Technology Company (LTT) triggered an emergency response plan to contain the impact and protect affected systems, Libya's National Information Security and Safety Authority (NISSA) said.",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+    "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+    "source": "CNBC",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "India's largest power discom MSEDCL plans ₹10,000 crore IPO in March",
+    "url": "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html",
+    "source": "Business Standard Markets",
+    "also": [
+     "IPO watch"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "MSEDCL plans to use up to ₹9,500 crore from its proposed ₹10,000-crore IPO to pare debt, following a restructuring of its agricultural power supply business.",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
+    "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "1m",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security. After almost a year of energy trade restrictions following the…",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "34m",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
+    "added": "21:31"
+   },
    {
     "group": "ai",
     "sub": "",
@@ -1864,5 +2081,5 @@
    }
   ]
  },
- "updated": "17:38 IST"
+ "updated": "21:31 IST"
 }

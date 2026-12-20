@@ -1258,6 +1258,63 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
+   ],
+   [
+    "head",
+    "Stock market outlook for upcoming week Dec 21-25: US inflation data to FII flows - 5 factors to dictate Sensex, Nifty.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
+   ],
+   [
+    "head",
+    "Government hopes for meaningful discussions during Winter Session: Rijiju.",
+    "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
+   ],
+   [
+    "body",
+    "The Winter Session of Parliament starts on December 21 and ends on December 30",
+    "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
+   ],
+   [
+    "head",
+    "Agri and All Trade Chamber seeks food processing hub in Madurai; suggests to include in Union budget.",
+    "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
+   ],
+   [
+    "body",
+    "Rationalisation and reduction of GST rates, effective implementation and expansion of e-NAM across South India, a dedicated MSME Export Promotion Fund, were some of the recommendations",
+    "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -1576,6 +1633,87 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-20-since.mp3",
+   "seconds": 53,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "164a6efc0e60",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.82,
+     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html"
+    ],
+    [
+     17.14,
+     "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"
+    ],
+    [
+     28.85,
+     "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece"
+    ],
+    [
+     48.6,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Stock market outlook for upcoming week Dec 21-25: US inflation data to FII flows - 5 factors to dictate Sensex, Nifty",
+    "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "23m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Stock market outlook: According to Ponmudi R, CEO - Enrich Money, Indian equities will head into the coming week after a volatile trading period, with Friday’s modest recovery offering some respite from the recent selling pressure.",
+    "added": "13:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Government hopes for meaningful discussions during Winter Session: Rijiju",
+    "url": "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "15m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "The Winter Session of Parliament starts on December 21 and ends on December 30",
+    "added": "13:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Agri and All Trade Chamber seeks food processing hub in Madurai; suggests to include in Union budget",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "16m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "Rationalisation and reduction of GST rates, effective implementation and expansion of e-NAM across South India, a dedicated MSME Export Promotion Fund, were some of the recommendations",
+    "added": "13:31"
+   }
+  ]
+ },
+ "updated": "13:31 IST"
 }

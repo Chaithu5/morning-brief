@@ -1797,6 +1797,118 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
+   ],
+   [
+    "head",
+    "European railway operator Eurostar discloses data breach.",
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
+   ],
+   [
+    "body",
+    "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.",
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts"
+   ],
+   [
+    "head",
+    "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003.",
+    "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts"
+   ],
+   [
+    "body",
+    "A cyberattack on Konami Style, the Japanese game publisher’s online store, may have exposed customer records going back to 2003.",
+    "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
+   ],
+   [
+    "head",
+    "NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own?",
+    "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
+   ],
+   [
+    "body",
+    "Multibagger stock: The NSE SME stock recently received BSE nod for mainboard listing",
+    "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html"
+   ],
+   [
+    "head",
+    "US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html"
+   ],
+   [
+    "body",
+    "Anthropic stock price today is around $155, which is around 87% higher than the Anthropic IPO price of $83 per equity share",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece"
+   ],
+   [
+    "head",
+    "AI 171 crash report to be made public after probe: Centre.",
+    "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece"
+   ],
+   [
+    "body",
+    "Earlier, the Supreme Court had ordered a sealed copy of the final investigation report and set a timeline of January for completing it",
+    "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital"
+   ],
+   [
+    "head",
+    "House Of Brands Kharesiya Raises 20 Cr From FAAD, Nandan Capital.",
+    "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2207,7 +2319,153 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-21-since.mp3",
+   "seconds": 106,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "7c85fb374bbc",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
+    ],
+    [
+     22.8,
+     "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts"
+    ],
+    [
+     39.58,
+     "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
+    ],
+    [
+     55.8,
+     "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html"
+    ],
+    [
+     77.45,
+     "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece"
+    ],
+    [
+     92.11,
+     "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital"
+    ],
+    [
+     101.06,
+     null
+    ]
+   ]
   }
  },
- "updated": "13:31 IST"
+ "updated": "17:31 IST",
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "European railway operator Eurostar discloses data breach",
+    "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "23m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
+    "url": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts",
+    "source": "Help Net Security",
+    "also": [
+     "SecurityWeek"
+    ],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "A cyberattack on Konami Style, the Japanese game publisher’s online store, may have exposed customer records going back to 2003. Konami Digital Entertainment, maker of the Metal Gear and Silent Hill video games and the Yu-Gi-Oh! trading…",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own?",
+    "url": "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Multibagger stock: The NSE SME stock recently received BSE nod for mainboard listing",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027",
+    "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Anthropic stock price today is around $155, which is around 87% higher than the Anthropic IPO price of $83 per equity share",
+    "added": "17:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "AI 171 crash report to be made public after probe: Centre",
+    "url": "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece",
+    "source": "The Hindu",
+    "also": [
+     "Reuters"
+    ],
+    "age": "54m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "Earlier, the Supreme Court had ordered a sealed copy of the final investigation report and set a timeline of January for completing it",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "House Of Brands Kharesiya Raises ₹20 Cr From FAAD, Nandan Capital",
+    "url": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "New Delhi-based house of brands Kharesiya Brands has raised ₹20 Cr (about $2.2 Mn) in its first institutional funding round,…",
+    "added": "17:31"
+   }
+  ]
+ }
 }

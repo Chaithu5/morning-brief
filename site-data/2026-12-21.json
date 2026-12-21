@@ -1801,17 +1801,102 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 12 stories, in brief.",
+    "Here's what's new since this morning, boss. 18 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with threats.",
-    "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection"
+   ],
+   [
+    "head",
+    "Why Infostealer-Stolen Passwords Outlive the Infection.",
+    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection"
+   ],
+   [
+    "body",
+    "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated.",
+    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl"
+   ],
+   [
+    "head",
+    "Moneymessage ransomware gang claims Punjab Milk Foods.",
+    "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html"
+   ],
+   [
+    "head",
+    "Nifty PSU Bank index tumbles 4.3% as cyberattack fears add to sector woes.",
+    "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://openai.com/index/voyager"
+   ],
+   [
+    "head",
+    "Introducing OpenAI Voyager.",
+    "https://openai.com/index/voyager"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+   ],
+   [
+    "head",
+    "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots.",
+    "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+   ],
+   [
+    "body",
+    "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
+    "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
    ],
    [
@@ -1820,13 +1905,8 @@
     "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
    ],
    [
-    "body",
-    "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.",
-    "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
-   ],
-   [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
    ],
    [
@@ -1841,7 +1921,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main"
    ],
    [
@@ -1861,7 +1941,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms"
    ],
    [
@@ -1871,12 +1951,12 @@
    ],
    [
     "body",
-    "Six IPOs across the mainboard and SME segments are set to open this week, collectively aiming to raise 4,089 crore rupees. Check issue dates, sizes and price bands.",
+    "Six IPOs across the mainboard and SME segments are set to open this week, collectively aiming to raise 4,089 crore rupees.",
     "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms"
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
    ],
    [
@@ -1885,13 +1965,8 @@
     "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
    ],
    [
-    "body",
-    "A Santa Claus rally may be underway, but investors need to be thinking ahead to the companies they really need for their portfolios to perform.",
-    "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
-   ],
-   [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece"
    ],
    [
@@ -1906,7 +1981,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
    ],
    [
@@ -1915,13 +1990,8 @@
     "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
    ],
    [
-    "body",
-    "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.",
-    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
-   ],
-   [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts"
    ],
    [
@@ -1941,7 +2011,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
    ],
    [
@@ -1956,7 +2026,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html"
    ],
    [
@@ -1971,7 +2041,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece"
    ],
    [
@@ -1991,7 +2061,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital"
    ],
    [
@@ -2417,9 +2487,9 @@
   },
   "since": {
    "file": "audio/2026-12-21-since.mp3",
-   "seconds": 205,
+   "seconds": 233,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "c96e2ab54c3f",
+   "hash": "099731a4734a",
    "marks": [
     [
      0.0,
@@ -2427,62 +2497,183 @@
     ],
     [
      4.75,
+     "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection"
+    ],
+    [
+     19.37,
+     "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl"
+    ],
+    [
+     26.4,
+     "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html"
+    ],
+    [
+     35.83,
+     "https://openai.com/index/voyager"
+    ],
+    [
+     39.91,
+     "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+    ],
+    [
+     54.96,
+     "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories"
+    ],
+    [
+     65.45,
      "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
     ],
     [
-     25.87,
+     75.6,
      "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
     ],
     [
-     43.7,
+     93.43,
      "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main"
     ],
     [
-     56.04,
+     105.77,
      "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms"
     ],
     [
-     78.86,
+     125.28,
      "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
     ],
     [
-     94.94,
+     133.42,
      "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece"
     ],
     [
-     104.06,
+     142.54,
      "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
     ],
     [
-     121.9,
+     150.02,
      "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts"
     ],
     [
-     138.67,
+     166.8,
      "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
     ],
     [
-     154.9,
+     183.02,
      "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html"
     ],
     [
-     176.54,
+     204.67,
      "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece"
     ],
     [
-     191.21,
+     219.34,
      "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital"
     ],
     [
-     200.16,
+     228.29,
      null
     ]
    ]
   }
  },
- "updated": "19:00 IST",
+ "updated": "20:39 IST",
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+    "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "7m",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed…",
+    "added": "20:39"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "Moneymessage ransomware gang claims Punjab Milk Foods",
+    "url": "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl",
+    "source": "Ransomware.live (India)",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Ransomware"
+    ],
+    "summary": "[AI generated] N/A I don't have reliable, verified information about a specific company named \"Punjab Milk Foods.\" While this name suggests a dairy or food processing company likely based in Punjab, India or Punjab, Pakistan, I cannot…",
+    "added": "20:39"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Nifty PSU Bank index tumbles 4.3% as cyberattack fears add to sector woes",
+    "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html",
+    "source": "Business Standard Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach",
+     "Markets"
+    ],
+    "summary": "Cyberattack fears, potential pension-related provisioning, asset quality concerns and rising bond yields weigh on investor sentiment, with all 12 index constituents ending in the red",
+    "added": "20:39"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "added": "20:39"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+    "source": "TechCrunch AI",
+    "also": [],
+    "age": "35m",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "added": "20:39"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
+    "url": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "4m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Just because the market hasn’t panicked and capitulated entirely in the fourth quarter, don’t think a more severe drawdown won’t happen, warns Panmure Liberum strategist Joachim Klement. The same pattern was observed in 1969.",
+    "added": "20:39"
+   },
    {
     "group": "cyber",
     "sub": "Threats",

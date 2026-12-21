@@ -1801,17 +1801,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 18 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with threats.",
-    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection"
+    "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords"
+   ],
+   [
+    "head",
+    "LastPass warns of new phishing attacks targeting master passwords.",
+    "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords"
+   ],
+   [
+    "body",
+    "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications.",
+    "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information"
+   ],
+   [
+    "head",
+    "Coinbase data breach exposes customer KYC verification information.",
+    "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior"
+   ],
+   [
+    "head",
+    "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior.",
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior"
+   ],
+   [
+    "body",
+    "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27"
+   ],
+   [
+    "head",
+    "UPI Frauds Cross FY26 Tally In Eight Months Of FY27.",
+    "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27"
+   ],
+   [
+    "body",
+    "UPI-related fraud cases in India touched 19.5 Lakh during April-November 2026 or 8MFY27.",
+    "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Australias-Gas-Earnings-to-Top-Gold-Exports-as-LNG-Prices-Soar.html"
+   ],
+   [
+    "head",
+    "Australia’s Gas Earnings to Top Gold Exports as LNG Prices Soar.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Australias-Gas-Earnings-to-Top-Gold-Exports-as-LNG-Prices-Soar.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift.",
+    "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time.",
+    "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection"
    ],
    [
@@ -1831,7 +1921,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl"
    ],
    [
@@ -1846,7 +1936,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html"
    ],
    [
@@ -1856,7 +1946,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://openai.com/index/voyager"
    ],
    [
@@ -1866,7 +1956,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
    ],
    [
@@ -1881,7 +1971,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories"
    ],
    [
@@ -1896,7 +1986,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
    ],
    [
@@ -1906,7 +1996,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
    ],
    [
@@ -1921,7 +2011,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main"
    ],
    [
@@ -1941,7 +2031,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms"
    ],
    [
@@ -1956,7 +2046,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
    ],
    [
@@ -1966,7 +2056,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece"
    ],
    [
@@ -1981,7 +2071,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
    ],
    [
@@ -1991,7 +2081,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts"
    ],
    [
@@ -2003,71 +2093,6 @@
     "body",
     "A cyberattack on Konami Style, the Japanese game publisher’s online store, may have exposed customer records going back to 2003.",
     "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
-   ],
-   [
-    "head",
-    "NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own?",
-    "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
-   ],
-   [
-    "body",
-    "Multibagger stock: The NSE SME stock recently received BSE nod for mainboard listing",
-    "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html"
-   ],
-   [
-    "head",
-    "US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027.",
-    "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html"
-   ],
-   [
-    "body",
-    "Anthropic stock price today is around $155, which is around 87% higher than the Anthropic IPO price of $83 per equity share",
-    "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece"
-   ],
-   [
-    "head",
-    "AI 171 crash report to be made public after probe: Centre.",
-    "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece"
-   ],
-   [
-    "body",
-    "Earlier, the Supreme Court had ordered a sealed copy of the final investigation report and set a timeline of January for completing it",
-    "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital"
-   ],
-   [
-    "head",
-    "House Of Brands Kharesiya Raises 20 Cr From FAAD, Nandan Capital.",
-    "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital"
    ],
    [
     "close",
@@ -2487,96 +2512,204 @@
   },
   "since": {
    "file": "audio/2026-12-21-since.mp3",
-   "seconds": 233,
+   "seconds": 251,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "099731a4734a",
+   "hash": "d0f57c298eb6",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.75,
+     4.85,
+     "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords"
+    ],
+    [
+     23.66,
+     "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information"
+    ],
+    [
+     29.81,
+     "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior"
+    ],
+    [
+     43.39,
+     "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27"
+    ],
+    [
+     61.51,
+     "https://oilprice.com/Latest-Energy-News/World-News/Australias-Gas-Earnings-to-Top-Gold-Exports-as-LNG-Prices-Soar.html"
+    ],
+    [
+     67.9,
+     "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories"
+    ],
+    [
+     84.22,
      "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection"
     ],
     [
-     19.37,
+     98.83,
      "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl"
     ],
     [
-     26.4,
+     105.86,
      "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html"
     ],
     [
-     35.83,
+     115.3,
      "https://openai.com/index/voyager"
     ],
     [
-     39.91,
+     119.38,
      "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
     ],
     [
-     54.96,
+     134.42,
      "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories"
     ],
     [
-     65.45,
+     144.91,
      "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
     ],
     [
-     75.6,
+     155.06,
      "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
     ],
     [
-     93.43,
+     172.9,
      "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main"
     ],
     [
-     105.77,
+     185.23,
      "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms"
     ],
     [
-     125.28,
+     204.74,
      "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
     ],
     [
-     133.42,
+     212.88,
      "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece"
     ],
     [
-     142.54,
+     222.0,
      "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach"
     ],
     [
-     150.02,
+     229.49,
      "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts"
     ],
     [
-     166.8,
-     "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html"
-    ],
-    [
-     183.02,
-     "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html"
-    ],
-    [
-     204.67,
-     "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece"
-    ],
-    [
-     219.34,
-     "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital"
-    ],
-    [
-     228.29,
+     246.26,
      null
     ]
    ]
   }
  },
- "updated": "20:39 IST",
+ "updated": "21:31 IST",
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "1m",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications.",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Coinbase data breach exposes customer KYC verification information",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "35m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
+    "added": "21:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior",
+    "source": "NASA",
+    "also": [
+     "NASA & Artemis watch"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "UPI Frauds Cross FY26 Tally In Eight Months Of FY27",
+    "url": "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "UPI-related fraud cases in India touched 19.5 Lakh during April-November 2026 or 8MFY27. Total amount users have been defrauded soared…",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Australia’s Gas Earnings to Top Gold Exports as LNG Prices Soar",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Australias-Gas-Earnings-to-Top-Gold-Exports-as-LNG-Prices-Soar.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "31m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Australia’s LNG export earnings are set to exceed the value of gold exports in 2026-2027 as soaring LNG prices amid the Iran war are boosting gas revenues, the Australian government said in its Resources and Energy Quarterly report on…",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Anthropic’s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+    "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [
+     "Mint Markets"
+    ],
+    "age": "28m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Anthropic is back below the $2 trillion market-cap threshold, just one session after hitting that milestone for the first time.",
+    "added": "21:31"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -2808,74 +2941,6 @@
      "Breach"
     ],
     "summary": "A cyberattack on Konami Style, the Japanese game publisher’s online store, may have exposed customer records going back to 2003. Konami Digital Entertainment, maker of the Metal Gear and Silent Hill video games and the Yu-Gi-Oh! trading…",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "NSE SME stock with 1:10 stock split history jumps 5% despite weak trends on Dalal Street; do you own?",
-    "url": "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-5-despite-weak-trends-on-dalal-street-do-you-own-11797848629435.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Multibagger stock: The NSE SME stock recently received BSE nod for mainboard listing",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "US markets today: Anthropic share price up 87% against IPO price; will rally continue in AI stock? Forecast 2027",
-    "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-share-price-up-87-against-ipo-price-will-rally-continue-in-ai-stock-forecast-2027-11797843220481.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Anthropic stock price today is around $155, which is around 87% higher than the Anthropic IPO price of $83 per equity share",
-    "added": "17:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 2,
-    "title": "AI 171 crash report to be made public after probe: Centre",
-    "url": "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece",
-    "source": "The Hindu",
-    "also": [
-     "Reuters"
-    ],
-    "age": "54m",
-    "tier": 3,
-    "chips": [
-     "National"
-    ],
-    "summary": "Earlier, the Supreme Court had ordered a sealed copy of the final investigation report and set a timeline of January for completing it",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 1,
-    "title": "House Of Brands Kharesiya Raises ₹20 Cr From FAAD, Nandan Capital",
-    "url": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital",
-    "source": "Inc42",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Funding"
-    ],
-    "summary": "New Delhi-based house of brands Kharesiya Brands has raised ₹20 Cr (about $2.2 Mn) in its first institutional funding round,…",
     "added": "17:31"
    }
   ]

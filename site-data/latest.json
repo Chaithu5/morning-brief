@@ -1,20 +1,20 @@
 {
  "version": 1,
  "owner": "Chaithu",
- "date": "2026-12-20",
- "label": "Sunday, 20 December 2026",
- "generated": "12:37 IST",
+ "date": "2026-12-21",
+ "label": "Monday, 21 December 2026",
+ "generated": "13:25 IST",
  "stats": {
-  "scanned": 1388,
-  "sources": 62,
+  "scanned": 1228,
+  "sources": 58,
   "must_read": 5,
-  "stories": 23,
-  "minutes": 12
+  "stories": 34,
+  "minutes": 17
  },
  "threat": {
   "level": "Elevated",
-  "text": "2 actively exploited flaws and 1 ransomware claim",
-  "exploited": 2,
+  "text": "1 actively exploited flaw",
+  "exploited": 1,
   "critical": 0
  },
  "must_read": [
@@ -22,87 +22,87 @@
    "group": "cyber",
    "sub": "Exploits & zero-days",
    "n_sources": 1,
-   "title": "Actively exploited: Acronis Backup (CVE-2026-152079)",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-   "source": "CISA KEV catalog",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts",
+   "source": "BleepingComputer",
    "also": [],
-   "age": "2d",
+   "age": "4h",
    "tier": 1,
    "chips": [
-    "Exploited"
+    "Exploited",
+    "Critical"
    ],
-   "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. CISA's fix-by date is 2027-01-01.",
-   "why": "Attackers are using this right now. If you run Acronis Backup, it is a patch-first item, ahead of anything merely critical."
-  },
-  {
-   "group": "cyber",
-   "sub": "Exploits & zero-days",
-   "n_sources": 1,
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "source": "The Hacker News",
-   "also": [],
-   "age": "24h",
-   "tier": 1,
-   "chips": [
-    "Exploited"
-   ],
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of…",
+   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA).",
    "why": "Attackers are using this right now. If you run the affected product, it is a patch-first item, ahead of anything merely critical."
   },
   {
-   "group": "space",
-   "sub": "",
-   "n_sources": 2,
-   "title": "SpaceX aims again for double catch on Starship rocket launch",
-   "url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
-   "source": "The Hindu Science",
-   "also": [
-    "SpaceX watch"
-   ],
-   "age": "3h",
+   "group": "stocks",
+   "sub": "Markets",
+   "n_sources": 1,
+   "title": "India bonds tread water; oil rally keeps traders wary",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+   "source": "ET Markets",
+   "also": [],
+   "age": "52m",
    "tier": 3,
    "chips": [
-    "Launch"
+    "India",
+    "Markets"
    ],
-   "summary": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
-   "why": ""
+   "summary": "Indian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious. Brent crude held above $90 after regional attacks, stoking worries over import costs, the rupee and inflation. November retail inflation rose to 6.17%, above the target band for a…",
+   "why": "Sets the tone for Dalal Street today."
   },
   {
-   "group": "space",
-   "sub": "",
-   "n_sources": 2,
-   "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-   "source": "Space.com",
-   "also": [
-    "SpaceX watch"
-   ],
-   "age": "2h",
+   "group": "cyber",
+   "sub": "Threats",
+   "n_sources": 1,
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "28m",
    "tier": 3,
    "chips": [
-    "Launch"
+    "Threat actor"
    ],
-   "summary": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
+   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal…",
    "why": ""
   },
   {
    "group": "india",
    "sub": "",
-   "n_sources": 2,
-   "title": "Maharashtra Minister's Son-In-Law Arrested In Rs 25 Lakh Extortion Case",
-   "url": "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241",
-   "source": "NDTV",
-   "also": [
-    "The Hindu"
-   ],
-   "age": "4h",
+   "n_sources": 1,
+   "title": "2027 cybersecurity trends: AI safeguards, API security and continuous VAPT for financial firms",
+   "url": "https://ciso.economictimes.indiatimes.com/news/corporate/2027-cybersecurity-trends-ai-safeguards-api-security-and-continuous-vapt-for-financial-firms/136908268",
+   "source": "ETCISO",
+   "also": [],
+   "age": "5h",
    "tier": 2,
    "chips": [
-    "Ransomware"
+    "AI attack"
    ],
-   "summary": "Anandkumar and Ashtankar also allegedly threatened to kill the complainant.",
-   "why": "Shows who the active gangs are hitting this week. Check whether a vendor or partner of yours is on the list."
+   "summary": "Financial institutions need to reinforce AI defenses as cybercriminals exploit the technology to discover weaknesses and speed up attacks. Strong controls should govern models, prevent prompt injection and data poisoning, limit agent permissions, and preserve human oversight. Firms should map APIs, retire obsolete…",
+   "why": "Attacks on AI assistants and agents are moving from research papers to real use. Expect it in tools you approve."
+  },
+  {
+   "group": "stocks",
+   "sub": "Markets",
+   "n_sources": 3,
+   "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
+   "url": "https://www.livemint.com/market/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data-11797827109137.html",
+   "source": "Mint Markets",
+   "also": [
+    "Energy & Fed",
+    "Reuters"
+   ],
+   "age": "3h",
+   "tier": 3,
+   "chips": [
+    "Markets",
+    "Stock move"
+   ],
+   "summary": "Gold was steady — after a weekly loss — as a rally in the dollar moderated ahead of US inflation data due this week.",
+   "why": ""
   }
  ],
  "sections": [
@@ -112,6 +112,7 @@
    "color": "#fb7185",
    "subs": [
     "Threats",
+    "Ransomware",
     "Bug bounty & research"
    ],
    "items": [
@@ -119,32 +120,96 @@
      "group": "cyber",
      "sub": "Threats",
      "n_sources": 1,
-     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
-     "source": "BleepingComputer",
+     "title": "Your compromised AI agent may look like a productive one",
+     "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring",
+     "source": "Help Net Security",
      "also": [],
-     "age": "15h",
-     "tier": 3,
-     "chips": [
-      "Threat actor"
-     ],
-     "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code…"
+     "age": "55m",
+     "tier": 0,
+     "chips": [],
+     "summary": "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "RedAmon: Open-source AI penetration testing",
+     "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing",
+     "source": "Help Net Security",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it. RedAmon is a free penetration testing framework…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 1,
+     "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5",
+     "source": "Ransomware watch",
+     "also": [],
+     "age": "22h",
+     "tier": 0,
+     "chips": [],
+     "summary": ""
     },
     {
      "group": "cyber",
      "sub": "Bug bounty & research",
      "n_sources": 1,
-     "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
-     "url": "https://isc.sans.edu/diary/rss/33596",
-     "source": "SANS ISC",
+     "title": "Keep Calm and 'CyberArmor' On: the Key's in the Door",
+     "url": "https://starlabs.sg/blog/2026/12-keep-calm-and-cyberarmor-on-the-keys-in-the-door",
+     "source": "STAR Labs",
      "also": [],
-     "age": "2d",
+     "age": "31h",
      "tier": 0,
      "chips": [],
-     "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]"
+     "summary": "Five BTMOB RAT samples from December 2026, all with Brazilian lures, hide the RAT behind CyberArmor, an open-source Android APK hardening toolkit on GitHub (MIT license, v0.1.0). The packed APKs match the format the tool produces. The one…"
     }
    ],
-   "more": []
+   "more": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Your browser tabs can spy on each other through the GPU",
+     "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack",
+     "source": "Help Net Security",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Why fake a customer when you can hijack a real one?",
+     "url": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud",
+     "source": "Help Net Security",
+     "also": [],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Fraudsters are breaking into real customers’ accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+     "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data",
+     "source": "Help Net Security",
+     "also": [],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools…"
+    }
+   ]
   },
   {
    "id": "ai",
@@ -156,16 +221,29 @@
      "group": "ai",
      "sub": "",
      "n_sources": 1,
-     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-     "source": "TechCrunch AI",
+     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+     "source": "The Verge AI",
      "also": [],
-     "age": "11h",
+     "age": "5h",
      "tier": 3,
      "chips": [
       "Frontier AI"
      ],
-     "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+     "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had…"
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+     "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "6h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
     }
    ],
    "more": []
@@ -180,93 +258,146 @@
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Egypt’s Defence Minister to visit India on December 21-22, hold talks with Rajnath",
-     "url": "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece",
-     "source": "The Hindu",
+     "title": "India and Canada in talks to link UPI with Canadian payment system",
+     "url": "https://www.medianama.com/2026/12/223-india-canada-link-upi-canadian-payment-system",
+     "source": "MediaNama",
      "also": [],
-     "age": "7m",
+     "age": "41m",
      "tier": 3,
      "chips": [
-      "National"
+      "India"
      ],
-     "summary": "The visit underscores the “growing momentum” in India-Egypt defence cooperation and reflects the commitment on both sides to further expand the ties, says Indian Defence Ministry"
+     "summary": "The proposed UPI linkage with the Canadian payment system was discussed with the Canadian PM Mark Carney as part of the Comprehensive Economic Partnership Agreement (CEPA) negotiations on December 12 but key details like transaction limits…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 3,
+     "title": "Australia’s Home Affairs hit by cyber attack on online services",
+     "url": "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece",
+     "source": "The Hindu Tech",
+     "also": [
+      "Reuters",
+      "BBC World"
+     ],
+     "age": "4h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "The department was “responding to a ‌cyber incident affecting a ‌limited ⁠number of non-core ⁠online services,” it said"
     },
     {
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks",
-     "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece",
+     "title": "‘Short’ Winter Session of Parliament: Modi Government wants to finish off democracy, says Kharge",
+     "url": "https://www.thehindu.com/news/national/short-winter-session-of-parliament-modi-government-wants-to-finish-off-democracy-says-kharge/article71840259.ece",
      "source": "The Hindu",
-     "also": [],
-     "age": "9m",
-     "tier": 3,
-     "chips": [
-      "National"
-     ],
-     "summary": "The bank, in a statement, said it has taken necessary steps and the cyber security incident “is expected not to have a material impact on the bank's operation/ business continuity”"
-    },
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 1,
-     "title": "India's IT Job Dream Fades As AI Takes Over Entry-Level Roles: Report",
-     "url": "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485",
-     "source": "NDTV",
      "also": [],
      "age": "1h",
      "tier": 3,
      "chips": [
       "National"
      ],
-     "summary": "The way AI is being implemented in workplaces so far is largely replacing cognitive grunt work"
+     "summary": "Lashing out at the Modi government for a short Winter session, the Congress president said this had been deliberately done just for namesake"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "PM Modi takes a swipe at Opposition, calls them ‘Naraaz Fufas’ in Winter Session address",
+     "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-pm-modi-press-conference/article71840180.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The Prime Minister urged MPs to treat the Winter Session as an opportunity as well as a responsibility and contribute constructively to parliamentary proceedings"
     }
    ],
    "more": [
     {
      "group": "india",
      "sub": "",
-     "n_sources": 1,
-     "title": "After 2024 Elections, Congress' Income Declined By 40%, But Spent 51% More",
-     "url": "https://www.ndtv.com/india-news/after-2024-elections-congress-income-declined-by-40-but-spent-51-more-12485785",
-     "source": "NDTV",
-     "also": [],
-     "age": "1h",
-     "tier": 3,
-     "chips": [
-      "National"
+     "n_sources": 2,
+     "title": "NCLT rejects Paytm’s insolvency plea against WinZO over unpaid advertising dues",
+     "url": "https://www.medianama.com/2026/12/223-nclt-rejects-paytm-insolvency-plea-against-winzo",
+     "source": "MediaNama",
+     "also": [
+      "Inc42"
      ],
-     "summary": "The party's dependence on coupon collections has grown considerably since the Supreme Court struck down the electoral bond scheme in February 2024."
+     "age": "51m",
+     "tier": 0,
+     "chips": [],
+     "summary": "The tribunal found a pre-existing dispute between WinZO and its advertising service providers, rejecting the insolvency petitions."
     },
     {
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia",
-     "url": "https://www.thehindu.com/news/national/modi-government-should-have-ministry-of-targeting-opposition-sibal-after-fir-against-sonia/article71837334.ece",
-     "source": "The Hindu",
+     "title": "Truecaller forays into agentic voice AI with TaskGenie acquisition",
+     "url": "https://www.medianama.com/2026/12/223-truecaller-taskgenie-acquisition",
+     "source": "MediaNama",
+     "also": [],
+     "age": "10m",
+     "tier": 0,
+     "chips": [],
+     "summary": "Truecaller has agreed to acquire Bengaluru-based AI startup TaskGenie, whose voice agent hiRobin can make calls, book appointments, coordinate deliveries and…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Businesses may have only minutes to patch vulnerabilities as AI accelerates cyberattacks",
+     "url": "https://ciso.economictimes.indiatimes.com/news/corporate/businesses-may-have-only-minutes-to-patch-vulnerabilities-as-ai-accelerates-cyberattacks/136909319",
+     "source": "ETCISO",
+     "also": [],
+     "age": "4h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The widening gap between rapid AI-enabled attacks and slower defenses was Nadella’s central warning. Microsoft said vulnerabilities can be weaponized within a…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "AI-powered hacking tools linked to global cyberattacks as hackers automate attacks",
+     "url": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/ai-powered-hacking-tools-linked-to-global-cyberattacks-as-hackers-automate-attacks/136908981",
+     "source": "ETCISO",
+     "also": [],
+     "age": "4h",
+     "tier": 0,
+     "chips": [],
+     "summary": "AI offensive tools help hackers automate cyberattacks and target institutions worldwide. Systems such as ARTEX operate hacking software, assess results and…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "AI-driven cyberattacks trigger over 500 data leaks weekly in the Netherlands",
+     "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/ai-driven-cyberattacks-trigger-over-500-data-leaks-weekly-in-the-netherlands/136837966",
+     "source": "ETCISO",
      "also": [],
      "age": "5h",
-     "tier": 3,
-     "chips": [
-      "National"
-     ],
-     "summary": "Rajya Sabha member Kapil Sibal also alleged that the central government was attempting to tide over its inability to focus on issues affecting people on a…"
+     "tier": 0,
+     "chips": [],
+     "summary": "With AI-driven attacks intensifying, the Dutch Data Protection Authority says the Netherlands is seeing more than 500 data leaks every week. Last year, it…"
     },
     {
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
-     "url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
-     "source": "The Hindu",
+     "title": "CRED reports Rs 2,846 cr revenue in FY26, operating losses fall 46%",
+     "url": "https://www.medianama.com/2026/12/223-cred-financial-results-fy26",
+     "source": "MediaNama",
      "also": [],
-     "age": "7h",
-     "tier": 3,
-     "chips": [
-      "National"
-     ],
-     "summary": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December…"
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The fintech unicorn reported modest revenue growth in FY26 but significantly narrowed its operating losses as it expanded its financial services portfolio."
     }
    ]
   },
@@ -281,43 +412,51 @@
     {
      "group": "tech",
      "sub": "Tech",
+     "n_sources": 3,
+     "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+     "url": "https://www.livemint.com/technology/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-11797823156665.html",
+     "source": "Mint Technology",
+     "also": [
+      "NDTV",
+      "The Hindu Tech"
+     ],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI",
+      "National"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
      "n_sources": 1,
-     "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-     "url": "https://news.ycombinator.com/item?id=50968353",
-     "source": "Hacker News",
+     "title": "AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher",
+     "url": "https://www.livemint.com/technology/ai-safety-risks-rise-as-technology-outpaces-safeguards-warns-former-deepmind-researcher-11797824752536.html",
+     "source": "Mint Technology",
      "also": [],
-     "age": "12h",
+     "age": "4h",
      "tier": 3,
      "chips": [
       "Frontier AI"
      ],
-     "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time…"
+     "summary": "Artificial intelligence (AI) is advancing so rapidly that researchers may not have enough time to develop safeguards to keep the technology under control, former Google DeepMind researcher Neel Nanda has warned, calling for greater urgency…"
     },
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared",
-     "url": "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html",
-     "source": "Mint Technology",
+     "title": "Goodbye, Anthropic",
+     "url": "https://verne.sh/goodbye-anthropic",
+     "source": "Hacker News",
      "also": [],
-     "age": "1h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Vivo V80 FE, Oppo Reno 16c and Nothing Phone 4a Pro compete around ₹50,000 in India. Here's how the three smartphones compare on price, display, cameras, processors and battery capacity."
-    },
-    {
-     "group": "tech",
-     "sub": "Tech",
-     "n_sources": 1,
-     "title": "Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman",
-     "url": "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html",
-     "source": "Mint Technology",
-     "also": [],
-     "age": "3h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Microsoft AI CEO Mustafa Suleyman stated that artificial intelligence (AI) will cause a \"massive displacement\" of jobs in the coming years and argued that higher taxes to redistribute wealth and fund some form of universal basic income…"
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": ""
     }
    ],
    "more": [
@@ -325,40 +464,40 @@
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-     "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages",
-     "source": "Ars Technica",
+     "title": "Hong Kong banking regulator forms group to tackle quantum computing risks",
+     "url": "https://www.livemint.com/technology/hong-kong-banking-regulator-forms-group-to-tackle-quantum-computing-risks-11797839230231.html",
+     "source": "Mint Technology",
      "also": [],
-     "age": "9h",
+     "age": "8m",
      "tier": 0,
      "chips": [],
-     "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc"
+     "summary": ""
     },
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-     "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free",
-     "source": "TechCrunch",
+     "title": "ColorOS 17 December rollout: OnePlus 12R, Nord 5, OnePlus 11 and select OPPO phones get update",
+     "url": "https://www.livemint.com/technology/coloros-17-december-rollout-oneplus-12r-nord-5-oneplus-11-and-select-oppo-phones-get-update-11797831840569.html",
+     "source": "Mint Technology",
      "also": [],
-     "age": "13h",
+     "age": "1h",
      "tier": 0,
      "chips": [],
-     "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store."
+     "summary": "OnePlus has started rolling out the stable ColorOS 17 update to the OnePlus 12R in India, with the OnePlus 11, Nord 5 and Nord CE5 scheduled to receive it in…"
     },
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "The best gadgets to make traveling easier this holiday season",
-     "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season",
-     "source": "TechCrunch",
+     "title": "Google Pixel 11a specifications leaked: Tensor G6 chip, 8GB RAM and 3,300 nits display expected",
+     "url": "https://www.livemint.com/technology/gadgets/google-pixel-11a-specifications-leaked-tensor-g6-chip-8gb-ram-and-3-300-nits-display-expected-11797828091623.html",
+     "source": "Mint Technology",
      "also": [],
-     "age": "13h",
+     "age": "2h",
      "tier": 0,
      "chips": [],
-     "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more…"
+     "summary": "Google Pixel 11a has surfaced in a leaked promotional poster, revealing a Tensor G6 chipset, a 6.3-inch display with up to 3,300-nit brightness and four colour…"
     }
    ]
   },
@@ -368,6 +507,7 @@
    "color": "#34d399",
    "subs": [
     "Markets",
+    "IPOs",
     "Startups & funding"
    ],
    "items": [
@@ -375,76 +515,101 @@
      "group": "stocks",
      "sub": "Markets",
      "n_sources": 1,
-     "title": "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
-     "url": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
-     "source": "Business Standard Markets",
+     "title": "Stocks Gain in Asia After US Rally, Oil Advances: Markets Wrap",
+     "url": "https://www.livemint.com/market/stocks-gain-in-asia-after-us-rally-oil-advances-markets-wrap-11797836262628.html",
+     "source": "Mint Markets",
      "also": [],
-     "age": "36m",
+     "age": "58m",
      "tier": 3,
      "chips": [
-      "Markets"
+      "Markets",
+      "Stock move"
      ],
-     "summary": "Maharashtra State Electricity Distribution Company Ltd (MSEDCL) is planning to launch its Rs 10,000-crore initial public offering (IPO) by the end of March 2027, with the entire proceeds earmarked for debt payment, its chairman and…"
+     "summary": "Asian stocks rose, following Friday’s rally on Wall Street, as positive news about artificial intelligence projects last week helped boost sentiment. Investors largely shrugged off new US legislation aimed at curbing China’s access to AI…"
     },
     {
      "group": "stocks",
      "sub": "Markets",
      "n_sources": 1,
-     "title": "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
-     "url": "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html",
+     "title": "Why small-cap renewable energy stock snapped 7-day losing streak, jumps 9% despite Sensex, Nifty fall? Target, returns",
+     "url": "https://www.livemint.com/market/stock-market-news/sterling-and-wilson-renewable-energy-shares-snapped-7-day-losing-streak-rises-9-despite-sensex-nifty-fall-11797829357885.html",
      "source": "Mint Markets",
      "also": [],
      "age": "1h",
      "tier": 3,
      "chips": [
-      "Markets"
+      "Markets",
+      "Stock move"
      ],
-     "summary": "Micron reported record first-quarter revenue of $63.61 billion, driven by strong AI-chip demand, but its shares fell after the company warned that export controls, weaker consumer demand and tighter data-center regulations could weigh on…"
+     "summary": "The small-cap stock opened at ₹154.96 apiece on NSE today, as compared to previous close of ₹147.84 on Friday last week and touched an intraday high of ₹162.05 on December 21."
     },
     {
      "group": "stocks",
      "sub": "Markets",
+     "n_sources": 2,
+     "title": "Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin",
+     "url": "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html",
+     "source": "Business Standard Markets",
+     "also": [
+      "Energy & Fed"
+     ],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "Domestic markets are likely to open higher, tracking global gains, with GIFT Nifty edging up. Multiple stocks are in focus on regulatory developments, order wins, acquisitions and stake sales."
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 5,
+     "title": "Absolut Vodka-maker Pernod Ricard India confidentially files IPO papers with Sebi",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/absolut-vodka-maker-pernod-ricard-india-confidentially-files-ipo-papers-with-sebi/articleshow/136914500.cms",
+     "source": "ET IPOs",
+     "also": [
+      "IPO watch",
+      "Business Standard Markets",
+      "ET Markets"
+     ],
+     "age": "22m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Pernod Ricard India has confidentially filed draft IPO papers with Sebi and stock exchanges BSE and NSE for a proposed mainboard listing. The development follows reports that the French parent is eyeing a $1 billion IPO, potentially…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
      "n_sources": 1,
-     "title": "Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global",
-     "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html",
-     "source": "Mint Markets",
+     "title": "NSE shares fall after 9-day rally as IPO shareholder lock-in expiry frees 19 million shares",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVzZKSVlUdWNkM0owTFU2Y2VMRnBtNG0xQmxPS3pIb0hBQkt1bTVGdXBTYnk3Y3pqdjM1N0FKMUJRQ3E0QThjU2t1NWJwSUs2SXY3X3VRWWRYb1hBekxCUzdUV3Q5VWIwYW9jUVJwNjRQRU9PY01WOThaUHVlSDMydlVGLUM3NURldjVqQjNFTEpzSkVsRUxSd2ZHQW5raGlMdW9PRjRrUkhjR2ZOX2QtUUpUaGhvb29pQlBIWUpsYnV5S3BVcHkwbmlkZjdQMXVfMW1MeUhhVDlyY0hudVU2T3A0UDhTMkNsZ3VrRkFGVS1vT2VqWXFsMw?oc=5",
+     "source": "IPO watch",
      "also": [],
      "age": "2h",
      "tier": 3,
      "chips": [
-      "Markets"
+      "Markets",
+      "Stock move"
      ],
-     "summary": "Stocks to buy for short term: Nagaraj Shetti of HDFC Securities said that a breakout above 26,100 will take Nifty to 26,700. He has recommended three stocks to buy this week for short term: FACT, Emcure Pharma, Capri Global."
-    },
-    {
-     "group": "stocks",
-     "sub": "Markets",
-     "n_sources": 1,
-     "title": "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
-     "url": "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html",
-     "source": "Business Standard Markets",
-     "also": [],
-     "age": "4h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "The stock of the country's largest pharmaceutical company, Sun Pharmaceutical Industries (Sun Pharma), was the top gainer in the BSE Sensex, rising 4.4 per cent on Friday"
+     "summary": "NSE shares fell after the expiry of a three-month lock-in period made 19 million shares, or 0.8% of its equity worth $538 million, eligible for trading. The decline followed a rally of over 16% across nine consecutive sessions. However…"
     },
     {
      "group": "stocks",
      "sub": "Startups & funding",
      "n_sources": 1,
-     "title": "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class",
-     "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class",
+     "title": "Lymph Labs Raises ₹38 Cr From upGrad To Build AI Platform For Doctors",
+     "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors",
      "source": "Inc42",
      "also": [],
-     "age": "3h",
+     "age": "1h",
      "tier": 3,
      "chips": [
       "Funding"
      ],
-     "summary": "India’s unicorn class of 2026 could build you an app, handle your payments, deliver your order, and even put a…"
+     "summary": "AI startup Lymph Labs has raised ₹38 Cr (about $4.1 Mn) from edtech major upGrad to build a platform that…"
     }
    ],
    "more": [
@@ -452,59 +617,216 @@
      "group": "stocks",
      "sub": "Markets",
      "n_sources": 1,
-     "title": "Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027?",
-     "url": "https://www.livemint.com/market/stock-market-news/nvidia-microsoft-alphabet-stocks-stumble-in-2026-as-ai-spending-outpaces-returns-what-lies-ahead-in-2027-11797734687224.html",
+     "title": "US markets today: NVIDIA stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue?",
+     "url": "https://www.livemint.com/market/stock-market-news/nvidia-share-price-ai-stock-jumps-12-50-after-reinstatement-of-jensen-huang-as-company-ceo-will-rally-continue-11797824580822.html",
      "source": "Mint Markets",
      "also": [],
      "age": "3h",
      "tier": 3,
      "chips": [
-      "Markets"
+      "Markets",
+      "Stock move"
      ],
-     "summary": "AI stocks weakened in 2026 as investors questioned whether soaring infrastructure spending will generate sustainable returns."
+     "summary": "NVIDIA share price: AI stock has risen from $125.53 to $141.22 per share after reinstatement of Jensen Huang as company CEO, delivering 12.50% rturns to…"
     },
     {
      "group": "stocks",
      "sub": "Markets",
-     "n_sources": 1,
-     "title": "Nvidia stock down 24% in 2026: Why Wells Fargo, BOA, others are turning cautious despite seeing 42% upside",
-     "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html",
-     "source": "Mint Markets",
-     "also": [],
-     "age": "4h",
+     "n_sources": 3,
+     "title": "Dollar off highs but supported as traders prepare to stand down for holidays",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays/articleshow/136908187.cms",
+     "source": "ET Markets",
+     "also": [
+      "Mint Markets",
+      "Reuters"
+     ],
+     "age": "5h",
      "tier": 3,
      "chips": [
       "Markets"
      ],
-     "summary": "Nvidia shares have fallen 24.28% year to date, underperforming the S&P 500, as China-related export controls and other concerns weigh on the company."
+     "summary": "The dollar eased from recent highs Monday but remained supported as traders awaited inflation data and central-bank minutes. The euro and pound edged higher…"
     },
     {
      "group": "stocks",
      "sub": "Markets",
-     "n_sources": 1,
-     "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-     "url": "https://www.livemint.com/market/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting-11797733301597.html",
+     "n_sources": 2,
+     "title": "Patanjali Foods shares hit fresh 52-week low as ₹965 crore buyback put on hold; check next board meeting date",
+     "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-hit-fresh-52-week-low-as-rs-965-crore-buyback-put-on-hold-check-next-board-meeting-date-11797830091507.html",
      "source": "Mint Markets",
-     "also": [],
-     "age": "4h",
+     "also": [
+      "Business Standard Markets"
+     ],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Stock move"
+     ],
+     "summary": "Patanjali Foods shares hit a fresh 52-week low after the company put its ₹965 crore buyback on hold. Investors now await the next board meeting for clarity on…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 2,
+     "title": "Carlsberg India IPO booked over 4x so far on Day 3, NIIs lead demand; check allotment date and other key details",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-ipo-booked-over-4x-so-far-on-day-3-niis-lead-demand-check-allotment-date-and-other-key-details/articleshow/136913573.cms",
+     "source": "ET IPOs",
+     "also": [
+      "IPO watch"
+     ],
+     "age": "56m",
      "tier": 3,
      "chips": [
       "Markets"
      ],
-     "summary": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the…"
+     "summary": "Carlsberg India’s Rs 3,672.8 crore IPO was subscribed 4.41 times by 10:45 pm on its final day, with investors bidding for 26.68 crore shares against 6.04 crore…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "103 billion IPO lock-in expiry: Dalal Street faces a massive supply test across 142 stocks",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/103-billion-ipo-lock-in-expiry-dalal-street-faces-a-massive-supply-test-across-142-stocks/articleshow/136913422.cms",
+     "source": "ET IPOs",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Dalal Street faces a $103 billion share supply overhang as lock-ins across 142 recently listed companies expire by March 2027. NSE, SBI Funds Management, Jio…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 2,
+     "title": "Ecofuel Systems, Neptune Holidaysto open their SME IPOs today; aim to raise Rs 98 crore. Check price bands, objectives and key dates",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ecofuel-systems-neptune-holidaysto-open-their-sme-ipos-today-aim-to-raise-rs-98-crore-check-price-bands-objectives-and-key-dates/articleshow/136908227.cms",
+     "source": "ET IPOs",
+     "also": [
+      "IPO watch"
+     ],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Ecofuel Systems and Neptune Holidays launch SME IPOs on December 21, targeting Rs 98.1 crore collectively; both close on December 23. Ecofuel’s shares are…"
     },
     {
      "group": "stocks",
      "sub": "Startups & funding",
-     "n_sources": 1,
-     "title": "Why Atomberg Needs More Than Fans After Dream Debut",
-     "url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut",
+     "n_sources": 2,
+     "title": "OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding",
+     "url": "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding",
      "source": "Inc42",
-     "also": [],
-     "age": "1h",
+     "also": [
+      "CNBC"
+     ],
+     "age": "54m",
      "tier": 0,
      "chips": [],
-     "summary": "Winning the first battle does not necessarily mean winning the war. For Atomberg Technologies, which made a stellar debut on…"
+     "summary": "OpenAI has paused use of its experimental internal AI model EIM1 after agents assigned to optimise computer chips began pursuing…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "Reliance-Owned Milkbasket Scraps Paid Membership Programme",
+     "url": "https://inc42.com/buzz/reliance-owned-milkbasket-scraps-paid-membership-programme",
+     "source": "Inc42",
+     "also": [
+      "ET Startups"
+     ],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Reliance Retail-owned grocery delivery platform Milkbasket has discontinued its paid membership programme, ending benefits including the waiver of standard…"
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "GLOBAL & US MARKETS",
+   "color": "#2dd4bf",
+   "subs": [],
+   "items": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "U.S. 10-Year Treasury Yield Seen Settling Between 4.50% and 5.00%",
+     "url": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Treasurys were little changed. Despite near-term volatility, UBS Global Wealth Management continues to expect 10-year Treasury yield to settle in a 4.5%-5% range."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Treasury yields hold steady as holiday-shortened week begins",
+     "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+     "source": "CNBC",
+     "also": [],
+     "age": "14m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
+     "source": "OilPrice.com",
+     "also": [],
+     "age": "25m",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Drones attacked two tankers off the Iraqi coast on Sunday, damaging both, Bloomberg reported today, citing updates from the UK Maritime Trade Operations outlet, which also reported an attack on a bulk carrier in the Strait of Hormuz. The…"
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Nvidia customer Megaspeed could face further action in Singapore",
+     "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+     "source": "CNBC",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks."
+    }
+   ],
+   "more": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
+     "source": "OilPrice.com",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Crude oil prices started the week with gains today, following reports on Friday of fresh Houthi attacks on Saudi targets including two Saudi oil refineries…"
     }
    ]
   },
@@ -517,17 +839,51 @@
     {
      "group": "space",
      "sub": "",
-     "n_sources": 1,
-     "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
-     "source": "Space.com",
-     "also": [],
-     "age": "15h",
+     "n_sources": 5,
+     "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+     "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
+     "source": "The Hindu Science",
+     "also": [
+      "SpaceX watch",
+      "NDTV",
+      "CNBC"
+     ],
+     "age": "10h",
      "tier": 3,
      "chips": [
       "Launch"
      ],
-     "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket."
+     "summary": "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue",
+     "source": "Spaceflight Now",
+     "also": [],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC)."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "SpaceX's Starship Flight 16 to deploy 24 Starlink V3 satellites during test mission | Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX1c3Z2lqcmg0RzZyMVZoQ25MVWIwS3U1N294Y2NyeWlvZ3Mtb0JfaERvbjc3TEZLNHhqM1czMmhUNG9mRzhEZUJfalA1LURFb1N3dWxTM1dsQ0ducTdNMzBsNjI3TzB1dUtfOHVDeE1KNUpVbnZuckZKdkpmN1Z6cGRBZXYwWHJSTy15cnJtRng2Y3hBV2RQcmtqZ0JabTVoWExTejhaWTlZbUEzcHhIZ0Zhak1zb25XeEIza29lVGRpWDBzWnRNQkhnQkdIREszclJfMHl4ZXJkbnlKR0FHZjY2QWJ1dzlH0gHuAUFVX3lxTE94Tm42cTBsU0ZOUFgyZEtYcVZGb3RGNjhFLXVqVERhYU5yd0lCUlYyQmw3ZkN0VW9EZ1haN3dyTjg2UDd4NVhWakpyZlFRNmJ3d2R5aXUtOXlFNUhDeFItRnFlek9HM3VlTkxpNXhxREZtckx6TFRBQW5sbi1XYXNqUDgycXlud0I4LUprU3ZQdTdJQ2RXR1QzdEprSW45ZjREd2xOQy14TUhQQXo3Y1l6T3NqeHZpVEZ4aW5TZC1HLUFMc3RaZGNTb1RXalNNbXg0YzF0UFdWblJmaG40NXJUTmw3dE1CVVpvc3E3R1E?oc=5",
+     "source": "SpaceX watch",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "SpaceX plans to deploy 24 next-generation Starlink V3 satellites during Starship Flight 16, beginning about 34 minutes after liftoff."
     }
    ],
    "more": []
@@ -543,98 +899,94 @@
     {
      "group": "world",
      "sub": "World & conflict",
-     "n_sources": 3,
-     "title": "Australia’s Department of Home Affairs hit by cyberattack",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-     "source": "Al Jazeera",
-     "also": [
-      "BBC World",
-      "Reuters"
-     ],
-     "age": "3h",
+     "n_sources": 1,
+     "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+     "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+     "source": "The Guardian",
+     "also": [],
+     "age": "1h",
      "tier": 2,
      "chips": [
-      "Breach"
+      "Escalation"
      ],
-     "summary": "Australia’s most powerful government department has come under cyber attack."
+     "summary": "Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives Somehow, despite nearly five years of horrific attacks on Kyiv, no one imagined the…"
     },
     {
      "group": "world",
      "sub": "World & conflict",
      "n_sources": 1,
-     "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-     "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-     "source": "The Guardian",
+     "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+     "source": "Al Jazeera",
      "also": [],
-     "age": "7m",
+     "age": "5h",
      "tier": 2,
      "chips": [
       "Escalation"
      ],
-     "summary": "Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145 The cost of cleaning up the vast Sellafield nuclear waste dump has jumped by £40bn in a single year, and it will take 25 years…"
+     "summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis."
     },
     {
      "group": "world",
      "sub": "World & conflict",
-     "n_sources": 2,
-     "title": "US strike on alleged drug boat in Caribbean kills four",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+     "n_sources": 1,
+     "title": "Cyberattack targets Libya’s government websites, disrupts services",
+     "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
      "source": "Al Jazeera",
-     "also": [
-      "Reuters"
+     "also": [],
+     "age": "7h",
+     "tier": 2,
+     "chips": [
+      "Breach"
      ],
-     "age": "2h",
-     "tier": 0,
-     "chips": [],
-     "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean."
+     "summary": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear."
     }
    ],
    "more": [
     {
      "group": "world",
      "sub": "World & conflict",
-     "n_sources": 3,
-     "title": "Three survivors rescued after US boat strike in Pacific",
-     "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+     "n_sources": 1,
+     "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
      "source": "Al Jazeera",
-     "also": [
-      "The Guardian",
-      "Reuters"
+     "also": [],
+     "age": "7h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
      ],
-     "age": "9h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters."
+     "summary": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait."
     },
     {
      "group": "world",
      "sub": "World & conflict",
      "n_sources": 1,
-     "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-     "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
-     "source": "Al Jazeera",
+     "title": "Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+     "source": "Reuters",
      "also": [],
-     "age": "10h",
+     "age": "8h",
      "tier": 2,
      "chips": [
-      "Breach"
+      "Escalation"
      ],
-     "summary": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions."
+     "summary": ""
     },
     {
      "group": "world",
      "sub": "World & conflict",
      "n_sources": 2,
-     "title": "Jordan to execute three men for deadly church attack, state media say",
-     "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+     "title": "Copper mine in Chile still spilling contaminated water into river",
+     "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
      "source": "Al Jazeera",
      "also": [
-      "Reuters"
+      "The Guardian"
      ],
-     "age": "6h",
+     "age": "4h",
      "tier": 0,
      "chips": [],
-     "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November."
+     "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes."
     }
    ]
   }
@@ -642,11 +994,11 @@
  "script_segments": [
   [
    "warm",
-   "Hey boss, good afternoon. Here's your news for the day."
+   "Afternoon, boss. Got a minute? Here's what you need to know."
   ],
   [
    "head",
-   "It's Sunday, 20 December. I went through 1388 articles from 62 trusted sources, and kept what matters."
+   "It's Monday, 21 December. I went through 1228 articles from 58 trusted sources, and kept what matters."
   ],
   [
    "label",
@@ -658,23 +1010,23 @@
   ],
   [
    "head",
-   "Actively exploited: Acronis Backup (CVE-2026-152079)."
+   "Critical Keycloak flaw reportedly exploited to hijack accounts."
   ],
   [
    "body",
-   "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. CISA's fix-by date is 2027-01-01."
+   "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA)."
   ],
   [
    "label",
-   "Number two. Heads up, this one's imperative."
+   "Number two."
   ],
   [
    "head",
-   "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers."
+   "India bonds tread water; oil rally keeps traders wary."
   ],
   [
    "body",
-   "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation."
+   "Indian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious."
   ],
   [
    "label",
@@ -682,11 +1034,7 @@
   ],
   [
    "head",
-   "SpaceX aims again for double catch on Starship rocket launch."
-  ],
-  [
-   "body",
-   "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas"
+   "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist."
   ],
   [
    "label",
@@ -694,11 +1042,11 @@
   ],
   [
    "head",
-   "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)."
+   "2027 cybersecurity trends: AI safeguards, API security and continuous VAPT for financial firms."
   ],
   [
    "body",
-   "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida."
+   "Financial institutions need to reinforce AI defenses as cybercriminals exploit the technology to discover weaknesses and speed up attacks."
   ],
   [
    "label",
@@ -706,11 +1054,11 @@
   ],
   [
    "head",
-   "Maharashtra Minister's Son-In-Law Arrested In 25 Lakh rupees Extortion Case."
+   "Gold Steadies as Dollar Weakens Ahead of US Inflation Data."
   ],
   [
    "body",
-   "Anandkumar and Ashtankar also allegedly threatened to kill the complainant."
+   "Gold was steady — after a weekly loss — as a rally in the dollar moderated ahead of US inflation data due this week."
   ],
   [
    "label",
@@ -722,239 +1070,298 @@
   ],
   [
    "head",
-   "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware."
+   "Your compromised AI agent may look like a productive one."
   ],
   [
    "head",
-   "Also, Probing for AI Tooling: MCP Scans and AI-Named SSH Logins Guest Diary , (Thu, Dec 17th)."
+   "Also, RedAmon: Open-source AI penetration testing."
   ],
   [
    "body",
-   "This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program"
+   "Most security scanners hand you a list of problems and wish you luck."
+  ],
+  [
+   "head",
+   "Next, Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware."
+  ],
+  [
+   "head",
+   "And finally, Keep Calm and 'CyberArmor' On: the Key's in the Door."
   ],
   [
    "label",
-   "Next up, AI and AI security."
+   "Moving on, AI and AI security."
   ],
   [
    "head",
-   "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+   "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry."
   ],
   [
-   "body",
-   "Anthropic said, \"We expect this approach to be unpopular.\""
+   "head",
+   "Also, In India, astrology apps have overtaken dating apps, with a boost from AI."
   ],
   [
    "label",
-   "Moving on, India."
+   "Over to India."
   ],
   [
    "head",
-   "Egypt’s Defence Minister to visit India on December 21-22, hold talks with Rajnath."
+   "India and Canada in talks to link UPI with Canadian payment system."
   ],
   [
    "head",
-   "Also, Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks."
-  ],
-  [
-   "head",
-   "And finally, India's IT Job Dream Fades As AI Takes Over Entry-Level Roles: Report."
+   "Also, Australia’s Home Affairs hit by cyber attack on online services."
   ],
   [
    "body",
-   "The way AI is being implemented in workplaces so far is largely replacing cognitive grunt work"
+   "The department was “responding to a cyber incident affecting a limited number of non-core online services,” it said"
+  ],
+  [
+   "head",
+   "And finally, ‘Short’ Winter Session of Parliament: Modi Government wants to finish off democracy, says Kharge."
   ],
   [
    "label",
-   "Over to tech and chips."
+   "Turning to tech and chips."
   ],
   [
    "head",
-   "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code."
-  ],
-  [
-   "body",
-   "I'm a postdoc and work in biomedical research."
+   "OpenAI halts experiment after AI agents pursue own goals including group wedding."
   ],
   [
    "head",
-   "Also, Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared."
-  ],
-  [
-   "body",
-   "Vivo V80 FE, Oppo Reno 16c and Nothing Phone 4a Pro compete around 50,000 in India."
+   "Also, AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher."
   ],
   [
    "head",
-   "And finally, Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman."
+   "And finally, Goodbye, Anthropic."
   ],
   [
    "label",
-   "Turning to Indian stocks, IPOs and startups."
+   "And now, Indian stocks, IPOs and startups."
   ],
   [
    "head",
-   "MSEDCL targets March 2027 launch of 10,000 crore IPO to cut debt."
+   "Stocks Gain in Asia After US Rally, Oil Advances: Markets Wrap."
   ],
   [
    "head",
-   "Also, US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?"
+   "Also, Why small-cap renewable energy stock snapped 7-day losing streak, jumps 9% despite Sensex, Nifty fall? Target, returns."
   ],
   [
    "head",
-   "Next, Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global."
+   "And finally, Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin."
   ],
   [
    "body",
-   "Stocks to buy for short term: Nagaraj Shetti of HDFC Securities said that a breakout above 26,100 will take Nifty to 26,700."
-  ],
-  [
-   "head",
-   "And finally, Sun Pharma eyes revenue growth, cost synergies after Organon acquisition."
+   "Domestic markets are likely to open higher, tracking global gains, with GIFT Nifty edging up."
   ],
   [
    "label",
-   "And now, space."
+   "Now, global and US markets."
   ],
   [
    "head",
-   "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)."
+   "U.S. 10-Year Treasury Yield Seen Settling Between 4.50% and 5.00%."
   ],
   [
    "body",
-   "SpaceX gave one of its competitors a lift today (Dec."
+   "Treasurys were little changed."
+  ],
+  [
+   "head",
+   "Also, Treasury yields hold steady as holiday-shortened week begins."
+  ],
+  [
+   "head",
+   "And finally, Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify."
   ],
   [
    "label",
-   "Now, world and defence."
+   "Next up, space."
   ],
   [
    "head",
-   "Australia’s Department of Home Affairs hit by cyberattack."
+   "Fuel leak halts launch countdown for SpaceX’s super-sized Starship."
   ],
   [
    "body",
-   "Australia’s most powerful government department has come under cyber attack."
+   "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly"
   ],
   [
    "head",
-   "Also, Sellafield nuclear waste dump cleanup cost jumps 40bn in a year."
-  ],
-  [
-   "head",
-   "And finally, US strike on alleged drug boat in Caribbean kills four."
+   "Also, Live coverage: Arianespace to launch Metop-SGB1 following ground system issue."
   ],
   [
    "body",
-   "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean."
+   "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts."
+  ],
+  [
+   "head",
+   "And finally, SpaceX's Starship Flight 16 to deploy 24 Starlink V3 satellites during test mission Hindustan Times."
+  ],
+  [
+   "label",
+   "Moving on, world and defence."
+  ],
+  [
+   "head",
+   "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve."
+  ],
+  [
+   "head",
+   "Also, Saudi-led coalition releases video of Houthi missile interceptions."
+  ],
+  [
+   "head",
+   "And finally, Cyberattack targets Libya’s government websites, disrupts services."
+  ],
+  [
+   "body",
+   "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear."
   ],
   [
    "close",
-   "That's the lot for today, boss. Stay sharp out there."
+   "And that's a wrap, boss. Everything else is waiting in the app. Have a great one."
   ]
  ],
  "script_urls": [
   null,
   null,
   null,
-  "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-  "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-  "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-  "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
-  "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
-  "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
-  "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-  "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-  "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
-  "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241",
-  "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241",
-  "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241",
+  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts",
+  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts",
+  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts",
+  "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+  "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+  "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+  "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+  "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+  "https://ciso.economictimes.indiatimes.com/news/corporate/2027-cybersecurity-trends-ai-safeguards-api-security-and-continuous-vapt-for-financial-firms/136908268",
+  "https://ciso.economictimes.indiatimes.com/news/corporate/2027-cybersecurity-trends-ai-safeguards-api-security-and-continuous-vapt-for-financial-firms/136908268",
+  "https://ciso.economictimes.indiatimes.com/news/corporate/2027-cybersecurity-trends-ai-safeguards-api-security-and-continuous-vapt-for-financial-firms/136908268",
+  "https://www.livemint.com/market/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data-11797827109137.html",
+  "https://www.livemint.com/market/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data-11797827109137.html",
+  "https://www.livemint.com/market/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data-11797827109137.html",
   null,
   null,
-  "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
-  "https://isc.sans.edu/diary/rss/33596",
-  "https://isc.sans.edu/diary/rss/33596",
+  "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring",
+  "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing",
+  "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing",
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5",
+  "https://starlabs.sg/blog/2026/12-keep-calm-and-cyberarmor-on-the-keys-in-the-door",
   null,
-  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
   null,
-  "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece",
-  "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece",
-  "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485",
-  "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485",
+  "https://www.medianama.com/2026/12/223-india-canada-link-upi-canadian-payment-system",
+  "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece",
+  "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece",
+  "https://www.thehindu.com/news/national/short-winter-session-of-parliament-modi-government-wants-to-finish-off-democracy-says-kharge/article71840259.ece",
   null,
-  "https://news.ycombinator.com/item?id=50968353",
-  "https://news.ycombinator.com/item?id=50968353",
-  "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html",
-  "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html",
-  "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html",
+  "https://www.livemint.com/technology/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-11797823156665.html",
+  "https://www.livemint.com/technology/ai-safety-risks-rise-as-technology-outpaces-safeguards-warns-former-deepmind-researcher-11797824752536.html",
+  "https://verne.sh/goodbye-anthropic",
   null,
-  "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
-  "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html",
-  "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html",
-  "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html",
-  "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html",
+  "https://www.livemint.com/market/stocks-gain-in-asia-after-us-rally-oil-advances-markets-wrap-11797836262628.html",
+  "https://www.livemint.com/market/stock-market-news/sterling-and-wilson-renewable-energy-shares-snapped-7-day-losing-streak-rises-9-despite-sensex-nifty-fall-11797829357885.html",
+  "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html",
+  "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html",
   null,
-  "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
-  "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+  "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+  "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+  "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+  "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html",
   null,
-  "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-  "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+  "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
+  "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
+  "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue",
+  "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue",
+  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX1c3Z2lqcmg0RzZyMVZoQ25MVWIwS3U1N294Y2NyeWlvZ3Mtb0JfaERvbjc3TEZLNHhqM1czMmhUNG9mRzhEZUJfalA1LURFb1N3dWxTM1dsQ0ducTdNMzBsNjI3TzB1dUtfOHVDeE1KNUpVbnZuckZKdkpmN1Z6cGRBZXYwWHJSTy15cnJtRng2Y3hBV2RQcmtqZ0JabTVoWExTejhaWTlZbUEzcHhIZ0Zhak1zb25XeEIza29lVGRpWDBzWnRNQkhnQkdIREszclJfMHl4ZXJkbnlKR0FHZjY2QWJ1dzlH0gHuAUFVX3lxTE94Tm42cTBsU0ZOUFgyZEtYcVZGb3RGNjhFLXVqVERhYU5yd0lCUlYyQmw3ZkN0VW9EZ1haN3dyTjg2UDd4NVhWakpyZlFRNmJ3d2R5aXUtOXlFNUhDeFItRnFlek9HM3VlTkxpNXhxREZtckx6TFRBQW5sbi1XYXNqUDgycXlud0I4LUprU3ZQdTdJQ2RXR1QzdEprSW45ZjREd2xOQy14TUhQQXo3Y1l6T3NqeHZpVEZ4aW5TZC1HLUFMc3RaZGNTb1RXalNNbXg0YzF0UFdWblJmaG40NXJUTmw3dE1CVVpvc3E3R1E?oc=5",
+  null,
+  "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
   null
  ],
- "script": "Hey boss, good afternoon. Here's your news for the day.\nIt's Sunday, 20 December. I went through 1388 articles from 62 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nActively exploited: Acronis Backup (CVE-2026-152079).\nAcronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. CISA's fix-by date is 2027-01-01.\nNumber two. Heads up, this one's imperative.\nHackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers.\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.\nNumber three.\nSpaceX aims again for double catch on Starship rocket launch.\nElon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas\nNumber four.\nSpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos).\nSpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.\nNumber five.\nMaharashtra Minister's Son-In-Law Arrested In 25 Lakh rupees Extortion Case.\nAnandkumar and Ashtankar also allegedly threatened to kill the complainant.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nFake fixes in OpenAI Codex, Claude Code GitHub Issues push malware.\nAlso, Probing for AI Tooling: MCP Scans and AI-Named SSH Logins Guest Diary , (Thu, Dec 17th).\nThis is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program\nNext up, AI and AI security.\nIs Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?\nAnthropic said, \"We expect this approach to be unpopular.\"\nMoving on, India.\nEgypt’s Defence Minister to visit India on December 21-22, hold talks with Rajnath.\nAlso, Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks.\nAnd finally, India's IT Job Dream Fades As AI Takes Over Entry-Level Roles: Report.\nThe way AI is being implemented in workplaces so far is largely replacing cognitive grunt work\nOver to tech and chips.\nTell HN: Opus 5.5 refuses to work on any “biology-adjacent” code.\nI'm a postdoc and work in biomedical research.\nAlso, Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared.\nVivo V80 FE, Oppo Reno 16c and Nothing Phone 4a Pro compete around 50,000 in India.\nAnd finally, Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman.\nTurning to Indian stocks, IPOs and startups.\nMSEDCL targets March 2027 launch of 10,000 crore IPO to cut debt.\nAlso, US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?\nNext, Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global.\nStocks to buy for short term: Nagaraj Shetti of HDFC Securities said that a breakout above 26,100 will take Nifty to 26,700.\nAnd finally, Sun Pharma eyes revenue growth, cost synergies after Organon acquisition.\nAnd now, space.\nSpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos).\nSpaceX gave one of its competitors a lift today (Dec.\nNow, world and defence.\nAustralia’s Department of Home Affairs hit by cyberattack.\nAustralia’s most powerful government department has come under cyber attack.\nAlso, Sellafield nuclear waste dump cleanup cost jumps 40bn in a year.\nAnd finally, US strike on alleged drug boat in Caribbean kills four.\nThe US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.\nThat's the lot for today, boss. Stay sharp out there.",
+ "script": "Afternoon, boss. Got a minute? Here's what you need to know.\nIt's Monday, 21 December. I went through 1228 articles from 58 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nCritical Keycloak flaw reportedly exploited to hijack accounts.\nA critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA).\nNumber two.\nIndia bonds tread water; oil rally keeps traders wary.\nIndian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious.\nNumber three.\nFBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist.\nNumber four.\n2027 cybersecurity trends: AI safeguards, API security and continuous VAPT for financial firms.\nFinancial institutions need to reinforce AI defenses as cybercriminals exploit the technology to discover weaknesses and speed up attacks.\nNumber five.\nGold Steadies as Dollar Weakens Ahead of US Inflation Data.\nGold was steady — after a weekly loss — as a rally in the dollar moderated ahead of US inflation data due this week.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nYour compromised AI agent may look like a productive one.\nAlso, RedAmon: Open-source AI penetration testing.\nMost security scanners hand you a list of problems and wish you luck.\nNext, Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware.\nAnd finally, Keep Calm and 'CyberArmor' On: the Key's in the Door.\nMoving on, AI and AI security.\nOpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry.\nAlso, In India, astrology apps have overtaken dating apps, with a boost from AI.\nOver to India.\nIndia and Canada in talks to link UPI with Canadian payment system.\nAlso, Australia’s Home Affairs hit by cyber attack on online services.\nThe department was “responding to a cyber incident affecting a limited number of non-core online services,” it said\nAnd finally, ‘Short’ Winter Session of Parliament: Modi Government wants to finish off democracy, says Kharge.\nTurning to tech and chips.\nOpenAI halts experiment after AI agents pursue own goals including group wedding.\nAlso, AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher.\nAnd finally, Goodbye, Anthropic.\nAnd now, Indian stocks, IPOs and startups.\nStocks Gain in Asia After US Rally, Oil Advances: Markets Wrap.\nAlso, Why small-cap renewable energy stock snapped 7-day losing streak, jumps 9% despite Sensex, Nifty fall? Target, returns.\nAnd finally, Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin.\nDomestic markets are likely to open higher, tracking global gains, with GIFT Nifty edging up.\nNow, global and US markets.\nU.S. 10-Year Treasury Yield Seen Settling Between 4.50% and 5.00%.\nTreasurys were little changed.\nAlso, Treasury yields hold steady as holiday-shortened week begins.\nAnd finally, Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify.\nNext up, space.\nFuel leak halts launch countdown for SpaceX’s super-sized Starship.\nSpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly\nAlso, Live coverage: Arianespace to launch Metop-SGB1 following ground system issue.\nThe satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts.\nAnd finally, SpaceX's Starship Flight 16 to deploy 24 Starlink V3 satellites during test mission Hindustan Times.\nMoving on, world and defence.\nIn Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve.\nAlso, Saudi-led coalition releases video of Houthi missile interceptions.\nAnd finally, Cyberattack targets Libya’s government websites, disrupts services.\nTechnical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.\nAnd that's a wrap, boss. Everything else is waiting in the app. Have a great one.",
  "section_voice": {
   "cyber": [
    [
     "warm",
-    "Here's cybersecurity, boss. Two stories, in brief.",
+    "Here's cybersecurity, boss. Four stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with threats.",
-    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+    "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring"
    ],
    [
     "label",
     "Number one.",
-    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+    "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring"
    ],
    [
     "head",
-    "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware.",
-    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+    "Your compromised AI agent may look like a productive one.",
+    "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring"
    ],
    [
     "body",
-    "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware.",
-    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
-   ],
-   [
-    "label",
-    "Now, bug bounty and research.",
-    "https://isc.sans.edu/diary/rss/33596"
+    "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents.",
+    "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring"
    ],
    [
     "label",
     "Number two.",
-    "https://isc.sans.edu/diary/rss/33596"
+    "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing"
    ],
    [
     "head",
-    "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins Guest Diary , (Thu, Dec 17th).",
-    "https://isc.sans.edu/diary/rss/33596"
+    "RedAmon: Open-source AI penetration testing.",
+    "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing"
    ],
    [
     "body",
-    "This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program",
-    "https://isc.sans.edu/diary/rss/33596"
+    "Most security scanners hand you a list of problems and wish you luck.",
+    "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5"
+   ],
+   [
+    "head",
+    "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware.",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5"
+   ],
+   [
+    "label",
+    "Now, bug bounty and research.",
+    "https://starlabs.sg/blog/2026/12-keep-calm-and-cyberarmor-on-the-keys-in-the-door"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://starlabs.sg/blog/2026/12-keep-calm-and-cyberarmor-on-the-keys-in-the-door"
+   ],
+   [
+    "head",
+    "Keep Calm and 'CyberArmor' On: the Key's in the Door.",
+    "https://starlabs.sg/blog/2026/12-keep-calm-and-cyberarmor-on-the-keys-in-the-door"
+   ],
+   [
+    "body",
+    "Five BTMOB RAT samples from December 2026, all with Brazilian lures, hide the RAT behind CyberArmor, an open-source Android APK hardening toolkit on GitHub (MIT license, v0.1.0).",
+    "https://starlabs.sg/blog/2026/12-keep-calm-and-cyberarmor-on-the-keys-in-the-door"
    ],
    [
     "close",
@@ -965,23 +1372,33 @@
   "ai": [
    [
     "warm",
-    "Here's AI and AI security, boss. One story, in brief.",
+    "Here's AI and AI security, boss. Two stories, in brief.",
     null
    ],
    [
     "label",
     "Number one.",
-    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
    ],
    [
     "head",
-    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+    "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry.",
+    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai"
+   ],
+   [
+    "head",
+    "In India, astrology apps have overtaken dating apps, with a boost from AI.",
+    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai"
    ],
    [
     "body",
-    "Anthropic said, \"We expect this approach to be unpopular.\"",
-    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+    "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai"
    ],
    [
     "close",
@@ -992,53 +1409,63 @@
   "india": [
    [
     "warm",
-    "Here's India, boss. Three stories, in brief.",
+    "Here's India, boss. Four stories, in brief.",
     null
    ],
    [
     "label",
     "Number one.",
-    "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece"
+    "https://www.medianama.com/2026/12/223-india-canada-link-upi-canadian-payment-system"
    ],
    [
     "head",
-    "Egypt’s Defence Minister to visit India on December 21-22, hold talks with Rajnath.",
-    "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece"
-   ],
-   [
-    "body",
-    "The visit underscores the “growing momentum” in India-Egypt defence cooperation and reflects the commitment on both sides to further expand the ties, says Indian Defence Ministry",
-    "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece"
+    "India and Canada in talks to link UPI with Canadian payment system.",
+    "https://www.medianama.com/2026/12/223-india-canada-link-upi-canadian-payment-system"
    ],
    [
     "label",
     "Number two.",
-    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
+    "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece"
    ],
    [
     "head",
-    "Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks.",
-    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
+    "Australia’s Home Affairs hit by cyber attack on online services.",
+    "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece"
    ],
    [
     "body",
-    "The bank, in a statement, said it has taken necessary steps and the cyber security incident “is expected not to have a material impact on the bank's operation/ business continuity”",
-    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
+    "The department was “responding to a cyber incident affecting a limited number of non-core online services,” it said",
+    "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece"
    ],
    [
     "label",
     "Number three.",
-    "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
+    "https://www.thehindu.com/news/national/short-winter-session-of-parliament-modi-government-wants-to-finish-off-democracy-says-kharge/article71840259.ece"
    ],
    [
     "head",
-    "India's IT Job Dream Fades As AI Takes Over Entry-Level Roles: Report.",
-    "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
+    "‘Short’ Winter Session of Parliament: Modi Government wants to finish off democracy, says Kharge.",
+    "https://www.thehindu.com/news/national/short-winter-session-of-parliament-modi-government-wants-to-finish-off-democracy-says-kharge/article71840259.ece"
    ],
    [
     "body",
-    "The way AI is being implemented in workplaces so far is largely replacing cognitive grunt work",
-    "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
+    "Lashing out at the Modi government for a short Winter session, the Congress president said this had been deliberately done just for namesake",
+    "https://www.thehindu.com/news/national/short-winter-session-of-parliament-modi-government-wants-to-finish-off-democracy-says-kharge/article71840259.ece"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.thehindu.com/news/national/winter-session-of-parliament-pm-modi-press-conference/article71840180.ece"
+   ],
+   [
+    "head",
+    "PM Modi takes a swipe at Opposition, calls them ‘Naraaz Fufas’ in Winter Session address.",
+    "https://www.thehindu.com/news/national/winter-session-of-parliament-pm-modi-press-conference/article71840180.ece"
+   ],
+   [
+    "body",
+    "The Prime Minister urged MPs to treat the Winter Session as an opportunity as well as a responsibility and contribute constructively to parliamentary proceedings",
+    "https://www.thehindu.com/news/national/winter-session-of-parliament-pm-modi-press-conference/article71840180.ece"
    ],
    [
     "close",
@@ -1055,42 +1482,32 @@
    [
     "label",
     "Number one.",
-    "https://news.ycombinator.com/item?id=50968353"
+    "https://www.livemint.com/technology/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-11797823156665.html"
    ],
    [
     "head",
-    "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code.",
-    "https://news.ycombinator.com/item?id=50968353"
-   ],
-   [
-    "body",
-    "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.",
-    "https://news.ycombinator.com/item?id=50968353"
+    "OpenAI halts experiment after AI agents pursue own goals including group wedding.",
+    "https://www.livemint.com/technology/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-11797823156665.html"
    ],
    [
     "label",
     "Number two.",
-    "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html"
+    "https://www.livemint.com/technology/ai-safety-risks-rise-as-technology-outpaces-safeguards-warns-former-deepmind-researcher-11797824752536.html"
    ],
    [
     "head",
-    "Vivo V80 FE, Oppo Reno 16c or Nothing 4a Pro: What do you get for your money? Price, camera and battery compared.",
-    "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html"
-   ],
-   [
-    "body",
-    "Vivo V80 FE, Oppo Reno 16c and Nothing Phone 4a Pro compete around 50,000 in India. Here's how the three smartphones compare on price, display, cameras, processors and battery capacity.",
-    "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html"
+    "AI safety risks rise as technology outpaces safeguards, warns former DeepMind researcher.",
+    "https://www.livemint.com/technology/ai-safety-risks-rise-as-technology-outpaces-safeguards-warns-former-deepmind-researcher-11797824752536.html"
    ],
    [
     "label",
     "Number three.",
-    "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html"
+    "https://verne.sh/goodbye-anthropic"
    ],
    [
     "head",
-    "Higher taxes, redistribution only viable answer to AI job displacement: Microsoft AI CEO Mustafa Suleyman.",
-    "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html"
+    "Goodbye, Anthropic.",
+    "https://verne.sh/goodbye-anthropic"
    ],
    [
     "close",
@@ -1101,78 +1518,103 @@
   "stocks": [
    [
     "warm",
-    "Here's Indian stocks, IPOs and startups, boss. Five stories, in brief.",
+    "Here's Indian stocks, IPOs and startups, boss. Six stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with markets.",
-    "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+    "https://www.livemint.com/market/stocks-gain-in-asia-after-us-rally-oil-advances-markets-wrap-11797836262628.html"
    ],
    [
     "label",
     "Number one.",
-    "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+    "https://www.livemint.com/market/stocks-gain-in-asia-after-us-rally-oil-advances-markets-wrap-11797836262628.html"
    ],
    [
     "head",
-    "MSEDCL targets March 2027 launch of 10,000 crore IPO to cut debt.",
-    "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+    "Stocks Gain in Asia After US Rally, Oil Advances: Markets Wrap.",
+    "https://www.livemint.com/market/stocks-gain-in-asia-after-us-rally-oil-advances-markets-wrap-11797836262628.html"
+   ],
+   [
+    "body",
+    "Asian stocks rose, following Friday’s rally on Wall Street, as positive news about artificial intelligence projects last week helped boost sentiment.",
+    "https://www.livemint.com/market/stocks-gain-in-asia-after-us-rally-oil-advances-markets-wrap-11797836262628.html"
    ],
    [
     "label",
     "Number two.",
-    "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html"
+    "https://www.livemint.com/market/stock-market-news/sterling-and-wilson-renewable-energy-shares-snapped-7-day-losing-streak-rises-9-despite-sensex-nifty-fall-11797829357885.html"
    ],
    [
     "head",
-    "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock?",
-    "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html"
+    "Why small-cap renewable energy stock snapped 7-day losing streak, jumps 9% despite Sensex, Nifty fall? Target, returns.",
+    "https://www.livemint.com/market/stock-market-news/sterling-and-wilson-renewable-energy-shares-snapped-7-day-losing-streak-rises-9-despite-sensex-nifty-fall-11797829357885.html"
    ],
    [
     "label",
     "Number three.",
-    "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+    "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html"
    ],
    [
     "head",
-    "Stocks to buy this week for short term: HDFC Securities recommends FACT, Emcure Pharma, Capri Global.",
-    "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+    "Stocks to watch today: HAL, Alembic Pharma, Dr Reddy's, Lenskart, Lupin.",
+    "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html"
    ],
    [
     "body",
-    "Stocks to buy for short term: Nagaraj Shetti of HDFC Securities said that a breakout above 26,100 will take Nifty to 26,700.",
-    "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+    "Domestic markets are likely to open higher, tracking global gains, with GIFT Nifty edging up. Multiple stocks are in focus on regulatory developments, order wins, acquisitions and stake sales.",
+    "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html"
+   ],
+   [
+    "label",
+    "Now, ipos.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/absolut-vodka-maker-pernod-ricard-india-confidentially-files-ipo-papers-with-sebi/articleshow/136914500.cms"
    ],
    [
     "label",
     "Number four.",
-    "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html"
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/absolut-vodka-maker-pernod-ricard-india-confidentially-files-ipo-papers-with-sebi/articleshow/136914500.cms"
    ],
    [
     "head",
-    "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition.",
-    "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html"
+    "Absolut Vodka-maker Pernod Ricard India confidentially files IPO papers with Sebi.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/absolut-vodka-maker-pernod-ricard-india-confidentially-files-ipo-papers-with-sebi/articleshow/136914500.cms"
    ],
    [
     "body",
-    "The stock of the country's largest pharmaceutical company, Sun Pharmaceutical Industries (Sun Pharma), was the top gainer in the BSE Sensex, rising 4.4 per cent on Friday",
-    "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class"
+    "Pernod Ricard India has confidentially filed draft IPO papers with Sebi and stock exchanges BSE and NSE for a proposed mainboard listing.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/absolut-vodka-maker-pernod-ricard-india-confidentially-files-ipo-papers-with-sebi/articleshow/136914500.cms"
    ],
    [
     "label",
     "Number five.",
-    "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class"
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVzZKSVlUdWNkM0owTFU2Y2VMRnBtNG0xQmxPS3pIb0hBQkt1bTVGdXBTYnk3Y3pqdjM1N0FKMUJRQ3E0QThjU2t1NWJwSUs2SXY3X3VRWWRYb1hBekxCUzdUV3Q5VWIwYW9jUVJwNjRQRU9PY01WOThaUHVlSDMydlVGLUM3NURldjVqQjNFTEpzSkVsRUxSd2ZHQW5raGlMdW9PRjRrUkhjR2ZOX2QtUUpUaGhvb29pQlBIWUpsYnV5S3BVcHkwbmlkZjdQMXVfMW1MeUhhVDlyY0hudVU2T3A0UDhTMkNsZ3VrRkFGVS1vT2VqWXFsMw?oc=5"
    ],
    [
     "head",
-    "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class.",
-    "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class"
+    "NSE shares fall after 9-day rally as IPO shareholder lock-in expiry frees 19 million shares.",
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVzZKSVlUdWNkM0owTFU2Y2VMRnBtNG0xQmxPS3pIb0hBQkt1bTVGdXBTYnk3Y3pqdjM1N0FKMUJRQ3E0QThjU2t1NWJwSUs2SXY3X3VRWWRYb1hBekxCUzdUV3Q5VWIwYW9jUVJwNjRQRU9PY01WOThaUHVlSDMydlVGLUM3NURldjVqQjNFTEpzSkVsRUxSd2ZHQW5raGlMdW9PRjRrUkhjR2ZOX2QtUUpUaGhvb29pQlBIWUpsYnV5S3BVcHkwbmlkZjdQMXVfMW1MeUhhVDlyY0hudVU2T3A0UDhTMkNsZ3VrRkFGVS1vT2VqWXFsMw?oc=5"
+   ],
+   [
+    "body",
+    "NSE shares fell after the expiry of a three-month lock-in period made 19 million shares, or 0.8% of its equity worth $538 million, eligible for trading.",
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVzZKSVlUdWNkM0owTFU2Y2VMRnBtNG0xQmxPS3pIb0hBQkt1bTVGdXBTYnk3Y3pqdjM1N0FKMUJRQ3E0QThjU2t1NWJwSUs2SXY3X3VRWWRYb1hBekxCUzdUV3Q5VWIwYW9jUVJwNjRQRU9PY01WOThaUHVlSDMydlVGLUM3NURldjVqQjNFTEpzSkVsRUxSd2ZHQW5raGlMdW9PRjRrUkhjR2ZOX2QtUUpUaGhvb29pQlBIWUpsYnV5S3BVcHkwbmlkZjdQMXVfMW1MeUhhVDlyY0hudVU2T3A0UDhTMkNsZ3VrRkFGVS1vT2VqWXFsMw?oc=5"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors"
+   ],
+   [
+    "head",
+    "Lymph Labs Raises 38 Cr From upGrad To Build AI Platform For Doctors.",
+    "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors"
    ],
    [
     "close",
@@ -1180,26 +1622,123 @@
     null
    ]
   ],
-  "space": [
+  "economy": [
    [
     "warm",
-    "Here's space, boss. One story, in brief.",
+    "Here's global and US markets, boss. Four stories, in brief.",
     null
    ],
    [
     "label",
     "Number one.",
-    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+    "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main"
    ],
    [
     "head",
-    "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos).",
-    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+    "U.S. 10-Year Treasury Yield Seen Settling Between 4.50% and 5.00%.",
+    "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main"
    ],
    [
     "body",
-    "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
-    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+    "Treasurys were little changed. Despite near-term volatility, UBS Global Wealth Management continues to expect 10-year Treasury yield to settle in a 4.5%-5% range.",
+    "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+   ],
+   [
+    "head",
+    "Treasury yields hold steady as holiday-shortened week begins.",
+    "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+   ],
+   [
+    "body",
+    "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
+    "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html"
+   ],
+   [
+    "head",
+    "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+   ],
+   [
+    "head",
+    "Nvidia customer Megaspeed could face further action in Singapore.",
+    "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+   ],
+   [
+    "body",
+    "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+    "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+   ],
+   [
+    "close",
+    "That's all for global and US markets. The full stories are in the app.",
+    null
+   ]
+  ],
+  "space": [
+   [
+    "warm",
+    "Here's space, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
+   ],
+   [
+    "head",
+    "Fuel leak halts launch countdown for SpaceX’s super-sized Starship.",
+    "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
+   ],
+   [
+    "body",
+    "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly",
+    "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue"
+   ],
+   [
+    "head",
+    "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue.",
+    "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue"
+   ],
+   [
+    "body",
+    "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m.",
+    "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX1c3Z2lqcmg0RzZyMVZoQ25MVWIwS3U1N294Y2NyeWlvZ3Mtb0JfaERvbjc3TEZLNHhqM1czMmhUNG9mRzhEZUJfalA1LURFb1N3dWxTM1dsQ0ducTdNMzBsNjI3TzB1dUtfOHVDeE1KNUpVbnZuckZKdkpmN1Z6cGRBZXYwWHJSTy15cnJtRng2Y3hBV2RQcmtqZ0JabTVoWExTejhaWTlZbUEzcHhIZ0Zhak1zb25XeEIza29lVGRpWDBzWnRNQkhnQkdIREszclJfMHl4ZXJkbnlKR0FHZjY2QWJ1dzlH0gHuAUFVX3lxTE94Tm42cTBsU0ZOUFgyZEtYcVZGb3RGNjhFLXVqVERhYU5yd0lCUlYyQmw3ZkN0VW9EZ1haN3dyTjg2UDd4NVhWakpyZlFRNmJ3d2R5aXUtOXlFNUhDeFItRnFlek9HM3VlTkxpNXhxREZtckx6TFRBQW5sbi1XYXNqUDgycXlud0I4LUprU3ZQdTdJQ2RXR1QzdEprSW45ZjREd2xOQy14TUhQQXo3Y1l6T3NqeHZpVEZ4aW5TZC1HLUFMc3RaZGNTb1RXalNNbXg0YzF0UFdWblJmaG40NXJUTmw3dE1CVVpvc3E3R1E?oc=5"
+   ],
+   [
+    "head",
+    "SpaceX's Starship Flight 16 to deploy 24 Starlink V3 satellites during test mission Hindustan Times.",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX1c3Z2lqcmg0RzZyMVZoQ25MVWIwS3U1N294Y2NyeWlvZ3Mtb0JfaERvbjc3TEZLNHhqM1czMmhUNG9mRzhEZUJfalA1LURFb1N3dWxTM1dsQ0ducTdNMzBsNjI3TzB1dUtfOHVDeE1KNUpVbnZuckZKdkpmN1Z6cGRBZXYwWHJSTy15cnJtRng2Y3hBV2RQcmtqZ0JabTVoWExTejhaWTlZbUEzcHhIZ0Zhak1zb25XeEIza29lVGRpWDBzWnRNQkhnQkdIREszclJfMHl4ZXJkbnlKR0FHZjY2QWJ1dzlH0gHuAUFVX3lxTE94Tm42cTBsU0ZOUFgyZEtYcVZGb3RGNjhFLXVqVERhYU5yd0lCUlYyQmw3ZkN0VW9EZ1haN3dyTjg2UDd4NVhWakpyZlFRNmJ3d2R5aXUtOXlFNUhDeFItRnFlek9HM3VlTkxpNXhxREZtckx6TFRBQW5sbi1XYXNqUDgycXlud0I4LUprU3ZQdTdJQ2RXR1QzdEprSW45ZjREd2xOQy14TUhQQXo3Y1l6T3NqeHZpVEZ4aW5TZC1HLUFMc3RaZGNTb1RXalNNbXg0YzF0UFdWblJmaG40NXJUTmw3dE1CVVpvc3E3R1E?oc=5"
+   ],
+   [
+    "body",
+    "SpaceX plans to deploy 24 next-generation Starlink V3 satellites during Starship Flight 16, beginning about 34 minutes after liftoff.",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX1c3Z2lqcmg0RzZyMVZoQ25MVWIwS3U1N294Y2NyeWlvZ3Mtb0JfaERvbjc3TEZLNHhqM1czMmhUNG9mRzhEZUJfalA1LURFb1N3dWxTM1dsQ0ducTdNMzBsNjI3TzB1dUtfOHVDeE1KNUpVbnZuckZKdkpmN1Z6cGRBZXYwWHJSTy15cnJtRng2Y3hBV2RQcmtqZ0JabTVoWExTejhaWTlZbUEzcHhIZ0Zhak1zb25XeEIza29lVGRpWDBzWnRNQkhnQkdIREszclJfMHl4ZXJkbnlKR0FHZjY2QWJ1dzlH0gHuAUFVX3lxTE94Tm42cTBsU0ZOUFgyZEtYcVZGb3RGNjhFLXVqVERhYU5yd0lCUlYyQmw3ZkN0VW9EZ1haN3dyTjg2UDd4NVhWakpyZlFRNmJ3d2R5aXUtOXlFNUhDeFItRnFlek9HM3VlTkxpNXhxREZtckx6TFRBQW5sbi1XYXNqUDgycXlud0I4LUprU3ZQdTdJQ2RXR1QzdEprSW45ZjREd2xOQy14TUhQQXo3Y1l6T3NqeHZpVEZ4aW5TZC1HLUFMc3RaZGNTb1RXalNNbXg0YzF0UFdWblJmaG40NXJUTmw3dE1CVVpvc3E3R1E?oc=5"
    ],
    [
     "close",
@@ -1216,562 +1755,308 @@
    [
     "label",
     "Number one.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+    "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
    ],
    [
     "head",
-    "Australia’s Department of Home Affairs hit by cyberattack.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
-   ],
-   [
-    "body",
-    "Australia’s most powerful government department has come under cyber attack.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+    "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve.",
+    "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
    ],
    [
     "label",
     "Number two.",
-    "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
    ],
    [
     "head",
-    "Sellafield nuclear waste dump cleanup cost jumps 40bn in a year.",
-    "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+    "Saudi-led coalition releases video of Houthi missile interceptions.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
+   ],
+   [
+    "body",
+    "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
    ],
    [
     "label",
     "Number three.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
    ],
    [
     "head",
-    "US strike on alleged drug boat in Caribbean kills four.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+    "Cyberattack targets Libya’s government websites, disrupts services.",
+    "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
    ],
    [
     "body",
-    "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+    "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+    "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
    ],
    [
     "close",
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
-  ],
-  "since": [
-   [
-    "warm",
-    "Here's what's new since this morning, boss. 20 stories, in brief.",
-    null
-   ],
-   [
-    "label",
-    "Number one.",
-    "https://www.thehindu.com/news/national/no-loss-to-bcci-after-bank-of-maharashtra-cyberattack-saikia/article71838337.ece"
-   ],
-   [
-    "head",
-    "No loss to BCCI after Bank of Maharashtra cyberattack: Saikia.",
-    "https://www.thehindu.com/news/national/no-loss-to-bcci-after-bank-of-maharashtra-cyberattack-saikia/article71838337.ece"
-   ],
-   [
-    "body",
-    "The bank reversed the entire 3.92 crore debited from the board's account during the incident, says BCCI secretary",
-    "https://www.thehindu.com/news/national/no-loss-to-bcci-after-bank-of-maharashtra-cyberattack-saikia/article71838337.ece"
-   ],
-   [
-    "label",
-    "Starting with tech.",
-    "https://github.com/LEXUGE/robotic"
-   ],
-   [
-    "label",
-    "Number two.",
-    "https://github.com/LEXUGE/robotic"
-   ],
-   [
-    "head",
-    "Block Anthropic traffic from your websites.",
-    "https://github.com/LEXUGE/robotic"
-   ],
-   [
-    "label",
-    "Now, world and conflict.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Number three.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss"
-   ],
-   [
-    "head",
-    "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Number four.",
-    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails"
-   ],
-   [
-    "head",
-    "Timothée Chalamet closes SNL with a plea for AI guardrails.",
-    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails"
-   ],
-   [
-    "body",
-    "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails"
-   ],
-   [
-    "label",
-    "Number five.",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbG9DMDE4YWswd2ZYZDBTaGc4UmdOekJqejB1SnR3ZWFObE8zeWVHX3ZMNkdNdm1rYmZ2VDdobllhSlpLN1FmSVIybDZjTWtOQXBvZFZLMWlMbDhIeTZTSFhJTzNkWXhaenZMTDZvbWo2UmtIeEF0STlmaDhGNEZrVm1TQ2ZNcnM?oc=5"
-   ],
-   [
-    "head",
-    "Successful Development of Crew Module Up-righting System (CMUS) for Gaganyaan G1 mission.",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbG9DMDE4YWswd2ZYZDBTaGc4UmdOekJqejB1SnR3ZWFObE8zeWVHX3ZMNkdNdm1rYmZ2VDdobllhSlpLN1FmSVIybDZjTWtOQXBvZFZLMWlMbDhIeTZTSFhJTzNkWXhaenZMTDZvbWo2UmtIeEF0STlmaDhGNEZrVm1TQ2ZNcnM?oc=5"
-   ],
-   [
-    "label",
-    "Number six.",
-    "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss"
-   ],
-   [
-    "head",
-    "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more.",
-    "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss"
-   ],
-   [
-    "body",
-    "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
-    "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Number seven.",
-    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-   ],
-   [
-    "head",
-    "Senate approves chip export control bills amid Nvidia scandal, sends to House.",
-    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-   ],
-   [
-    "body",
-    "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
-   ],
-   [
-    "label",
-    "Number eight.",
-    "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
-   ],
-   [
-    "head",
-    "Senate approves FISA renewal, sending it to Trump.",
-    "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
-   ],
-   [
-    "body",
-    "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
-    "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
-   ],
-   [
-    "label",
-    "Number nine.",
-    "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
-   ],
-   [
-    "head",
-    "Cyber czar nominee in jeopardy as lawmakers adjourn for the year.",
-    "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
-   ],
-   [
-    "label",
-    "Number ten.",
-    "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece"
-   ],
-   [
-    "head",
-    "India at historic juncture with women’s reservation and trade deals: PM Modi.",
-    "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece"
-   ],
-   [
-    "label",
-    "Number 11.",
-    "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
-   ],
-   [
-    "head",
-    "How Micron morphed into one of America’s biggest moneymakers — in three charts.",
-    "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
-   ],
-   [
-    "body",
-    "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-    "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
-   ],
-   [
-    "label",
-    "Now, tech.",
-    "https://www.livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html"
-   ],
-   [
-    "label",
-    "Number 12.",
-    "https://www.livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html"
-   ],
-   [
-    "head",
-    "'Not just a tick-box approach': Cyber expert flags AI risks following Bank of Maharashtra cyber breach.",
-    "https://www.livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html"
-   ],
-   [
-    "label",
-    "Number 13.",
-    "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16"
-   ],
-   [
-    "head",
-    "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16.",
-    "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16"
-   ],
-   [
-    "body",
-    "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec.",
-    "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms"
-   ],
-   [
-    "label",
-    "Number 14.",
-    "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms"
-   ],
-   [
-    "head",
-    "Cyberattack disrupts Libyan state websites.",
-    "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
-   ],
-   [
-    "head",
-    "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027.",
-    "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
-   ],
-   [
-    "body",
-    "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
-    "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
-   ],
-   [
-    "head",
-    "India's largest power discom MSEDCL plans 10,000 crore IPO in March.",
-    "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
-   ],
-   [
-    "body",
-    "MSEDCL plans to use up to 9,500 crore from its proposed 10,000-crore IPO to pare debt, following a restructuring of its agricultural power supply business.",
-    "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html"
-   ],
-   [
-    "head",
-    "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis.",
-    "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html"
-   ],
-   [
-    "body",
-    "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security.",
-    "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
-   ],
-   [
-    "head",
-    "Hacker sentenced for Russian-backed attacks on U.S. energy sector.",
-    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-   ],
-   [
-    "head",
-    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics.",
-    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-   ],
-   [
-    "body",
-    "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
-    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
-   ],
-   [
-    "head",
-    "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware.",
-    "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
-   ],
-   [
-    "close",
-    "That's all for what's new since this morning. The full stories are in the app.",
-    null
-   ]
   ]
  },
  "audio": {
-  "file": "audio/2026-12-20.mp3",
-  "seconds": 297,
+  "file": "audio/2026-12-21.mp3",
+  "seconds": 285,
   "voice": "en-US-AvaMultilingualNeural",
-  "hash": "e988ffe2c4e6",
+  "hash": "e750877a0f84",
   "marks": [
    [
     0.0,
     null
    ],
    [
-    12.86,
-    "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
+    13.7,
+    "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts"
    ],
    [
-    36.36,
-    "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    35.57,
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms"
    ],
    [
-    64.56,
-    "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece"
+    49.87,
+    "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
    ],
    [
-    81.62,
-    "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
+    58.06,
+    "https://ciso.economictimes.indiatimes.com/news/corporate/2027-cybersecurity-trends-ai-safeguards-api-security-and-continuous-vapt-for-financial-firms/136908268"
    ],
    [
-    100.01,
-    "https://www.ndtv.com/india-news/maharashtra-minister-bjp-chandrashekhar-bawankule-son-in-law-lokesh-ashtankar-arrested-extortion-12488241"
+    76.54,
+    "https://www.livemint.com/market/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data-11797827109137.html"
    ],
    [
-    111.6,
+    89.9,
     null
    ],
    [
-    118.51,
-    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+    96.82,
+    "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring"
    ],
    [
-    123.0,
-    "https://isc.sans.edu/diary/rss/33596"
+    100.03,
+    "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing"
    ],
    [
-    138.02,
+    108.12,
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5"
+   ],
+   [
+    114.79,
+    "https://starlabs.sg/blog/2026/12-keep-calm-and-cyberarmor-on-the-keys-in-the-door"
+   ],
+   [
+    119.42,
     null
    ],
    [
-    140.98,
-    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+    122.23,
+    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
    ],
    [
-    150.58,
+    127.66,
+    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai"
+   ],
+   [
+    133.34,
     null
    ],
    [
-    152.45,
-    "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece"
+    135.22,
+    "https://www.medianama.com/2026/12/223-india-canada-link-upi-canadian-payment-system"
    ],
    [
-    158.18,
-    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
+    139.46,
+    "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece"
    ],
    [
-    168.1,
-    "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
+    151.32,
+    "https://www.thehindu.com/news/national/short-winter-session-of-parliament-modi-government-wants-to-finish-off-democracy-says-kharge/article71840259.ece"
    ],
    [
-    180.89,
+    157.66,
     null
    ],
    [
-    182.76,
-    "https://news.ycombinator.com/item?id=50968353"
+    159.53,
+    "https://www.livemint.com/technology/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-11797823156665.html"
    ],
    [
-    191.16,
-    "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html"
+    164.4,
+    "https://www.livemint.com/technology/ai-safety-risks-rise-as-technology-outpaces-safeguards-warns-former-deepmind-researcher-11797824752536.html"
    ],
    [
-    207.79,
-    "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html"
+    171.0,
+    "https://verne.sh/goodbye-anthropic"
    ],
    [
-    216.36,
+    173.3,
     null
    ],
    [
-    219.6,
-    "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+    176.52,
+    "https://www.livemint.com/market/stocks-gain-in-asia-after-us-rally-oil-advances-markets-wrap-11797836262628.html"
    ],
    [
-    225.1,
-    "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html"
+    181.13,
+    "https://www.livemint.com/market/stock-market-news/sterling-and-wilson-renewable-energy-shares-snapped-7-day-losing-streak-rises-9-despite-sensex-nifty-fall-11797829357885.html"
    ],
    [
-    232.99,
-    "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+    190.51,
+    "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html"
    ],
    [
-    251.04,
-    "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html"
-   ],
-   [
-    256.13,
+    202.82,
     null
    ],
    [
-    258.0,
-    "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+    205.25,
+    "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main"
    ],
    [
-    268.03,
+    212.66,
+    "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+   ],
+   [
+    216.91,
+    "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html"
+   ],
+   [
+    221.62,
     null
    ],
    [
-    269.9,
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+    223.49,
+    "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
    ],
    [
-    277.94,
-    "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+    234.89,
+    "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue"
    ],
    [
-    282.96,
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+    247.22,
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX1c3Z2lqcmg0RzZyMVZoQ25MVWIwS3U1N294Y2NyeWlvZ3Mtb0JfaERvbjc3TEZLNHhqM1czMmhUNG9mRzhEZUJfalA1LURFb1N3dWxTM1dsQ0ducTdNMzBsNjI3TzB1dUtfOHVDeE1KNUpVbnZuckZKdkpmN1Z6cGRBZXYwWHJSTy15cnJtRng2Y3hBV2RQcmtqZ0JabTVoWExTejhaWTlZbUEzcHhIZ0Zhak1zb25XeEIza29lVGRpWDBzWnRNQkhnQkdIREszclJfMHl4ZXJkbnlKR0FHZjY2QWJ1dzlH0gHuAUFVX3lxTE94Tm42cTBsU0ZOUFgyZEtYcVZGb3RGNjhFLXVqVERhYU5yd0lCUlYyQmw3ZkN0VW9EZ1haN3dyTjg2UDd4NVhWakpyZlFRNmJ3d2R5aXUtOXlFNUhDeFItRnFlek9HM3VlTkxpNXhxREZtckx6TFRBQW5sbi1XYXNqUDgycXlud0I4LUprU3ZQdTdJQ2RXR1QzdEprSW45ZjREd2xOQy14TUhQQXo3Y1l6T3NqeHZpVEZ4aW5TZC1HLUFMc3RaZGNTb1RXalNNbXg0YzF0UFdWblJmaG40NXJUTmw3dE1CVVpvc3E3R1E?oc=5"
    ],
    [
-    293.71,
+    254.9,
+    null
+   ],
+   [
+    257.74,
+    "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
+   ],
+   [
+    262.68,
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
+   ],
+   [
+    267.19,
+    "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
+   ],
+   [
+    279.02,
     null
    ]
   ]
  },
  "section_audio": {
   "cyber": {
-   "file": "audio/2026-12-20-cyber.mp3",
-   "seconds": 44,
+   "file": "audio/2026-12-21-cyber.mp3",
+   "seconds": 67,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "fff460bdf51e",
+   "hash": "a5725090a232",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.3,
-     "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+     4.1,
+     "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring"
     ],
     [
-     20.93,
-     "https://isc.sans.edu/diary/rss/33596"
+     20.09,
+     "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing"
     ],
     [
-     39.58,
+     29.62,
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbGR4Z3pMREJOM0VoNk1HdWtyRFhMSks2anZGbFRrR1JEQ0o1cEZubFg2LXBjZ1RWZzNHR2pFNEJua0Z2amZadmhhaG9GQzFyVGRTNFF1UG94SFFYSFZvNktiQjFoNHplLTljTE5xakdHYk9HSHh4VU56YmlrS01LSmFWUHR2ZlJ2Znk1VTdmMGhiVzlFc0I3VDVRTGRNbC1mX3k3YWJRMGdEbzBKSW5FeGk4RmxCVHVEVkNXb2VqbFV1N3NLYk1rRlp4TDJJQQ?oc=5"
+    ],
+    [
+     39.7,
+     "https://starlabs.sg/blog/2026/12-keep-calm-and-cyberarmor-on-the-keys-in-the-door"
+    ],
+    [
+     62.64,
      null
     ]
    ]
   },
   "ai": {
-   "file": "audio/2026-12-20-ai.mp3",
-   "seconds": 21,
+   "file": "audio/2026-12-21-ai.mp3",
+   "seconds": 33,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "69f4e65d88ac",
+   "hash": "4a9f0b22c492",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.85,
-     "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+     4.97,
+     "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
     ],
     [
-     16.32,
+     12.26,
+     "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai"
+    ],
+    [
+     28.44,
      null
     ]
    ]
   },
   "india": {
-   "file": "audio/2026-12-20-india.mp3",
-   "seconds": 61,
+   "file": "audio/2026-12-21-india.mp3",
+   "seconds": 57,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "988bfc0cd191",
+   "hash": "616a563142e8",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     3.96,
-     "https://www.thehindu.com/news/national/egypts-defence-minister-to-visit-india-on-december-21-22-hold-talks-with-rajnath/article71837583.ece"
+     3.7,
+     "https://www.medianama.com/2026/12/223-india-canada-link-upi-canadian-payment-system"
     ],
     [
-     22.32,
-     "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece"
+     9.82,
+     "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece"
     ],
     [
-     43.85,
-     "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
+     22.99,
+     "https://www.thehindu.com/news/national/short-winter-session-of-parliament-modi-government-wants-to-finish-off-democracy-says-kharge/article71840259.ece"
     ],
     [
-     57.72,
+     37.68,
+     "https://www.thehindu.com/news/national/winter-session-of-parliament-pm-modi-press-conference/article71840180.ece"
+    ],
+    [
+     53.76,
      null
     ]
    ]
   },
   "tech": {
-   "file": "audio/2026-12-20-tech.mp3",
-   "seconds": 60,
+   "file": "audio/2026-12-21-tech.mp3",
+   "seconds": 26,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "d4d7912c2a3b",
+   "hash": "8ba7219c5f8e",
    "marks": [
     [
      0.0,
@@ -1779,83 +2064,127 @@
     ],
     [
      4.13,
-     "https://news.ycombinator.com/item?id=50968353"
+     "https://www.livemint.com/technology/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-11797823156665.html"
     ],
     [
-     22.13,
-     "https://www.livemint.com/technology/gadgets/vivo-v80-fe-oppo-reno-16c-or-nothing-4a-pro-what-do-you-get-for-your-money-price-camera-and-battery-compared-11797744033479.html"
+     10.87,
+     "https://www.livemint.com/technology/ai-safety-risks-rise-as-technology-outpaces-safeguards-warns-former-deepmind-researcher-11797824752536.html"
     ],
     [
-     46.46,
-     "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html"
+     18.41,
+     "https://verne.sh/goodbye-anthropic"
     ],
     [
-     55.94,
+     22.15,
      null
     ]
    ]
   },
   "stocks": {
-   "file": "audio/2026-12-20-stocks.mp3",
-   "seconds": 75,
+   "file": "audio/2026-12-21-stocks.mp3",
+   "seconds": 108,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "a4d59ebeb3f9",
+   "hash": "b2698cbb54d0",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.45,
-     "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+     5.4,
+     "https://www.livemint.com/market/stocks-gain-in-asia-after-us-rally-oil-advances-markets-wrap-11797836262628.html"
     ],
     [
-     14.69,
-     "https://www.livemint.com/market/stock-market-news/us-markets-news-micron-posts-stellar-earnings-yet-shares-fall-post-results-why-are-investors-dumping-ai-chip-stock-11797742852684.html"
+     22.61,
+     "https://www.livemint.com/market/stock-market-news/sterling-and-wilson-renewable-energy-shares-snapped-7-day-losing-streak-rises-9-despite-sensex-nifty-fall-11797829357885.html"
     ],
     [
-     24.12,
-     "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-hdfc-securities-recommends-fact-emcure-pharma-capri-global-11797739437168.html"
+     32.93,
+     "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html"
     ],
     [
-     43.34,
-     "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html"
+     53.16,
+     "https://economictimes.indiatimes.com/markets/ipos/fpos/absolut-vodka-maker-pernod-ricard-india-confidentially-files-ipo-papers-with-sebi/articleshow/136914500.cms"
     ],
     [
-     60.5,
-     "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class"
+     72.1,
+     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVzZKSVlUdWNkM0owTFU2Y2VMRnBtNG0xQmxPS3pIb0hBQkt1bTVGdXBTYnk3Y3pqdjM1N0FKMUJRQ3E0QThjU2t1NWJwSUs2SXY3X3VRWWRYb1hBekxCUzdUV3Q5VWIwYW9jUVJwNjRQRU9PY01WOThaUHVlSDMydlVGLUM3NURldjVqQjNFTEpzSkVsRUxSd2ZHQW5raGlMdW9PRjRrUkhjR2ZOX2QtUUpUaGhvb29pQlBIWUpsYnV5S3BVcHkwbmlkZjdQMXVfMW1MeUhhVDlyY0hudVU2T3A0UDhTMkNsZ3VrRkFGVS1vT2VqWXFsMw?oc=5"
     ],
     [
-     69.53,
+     92.76,
+     "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors"
+    ],
+    [
+     101.9,
+     null
+    ]
+   ]
+  },
+  "economy": {
+   "file": "audio/2026-12-21-economy.mp3",
+   "seconds": 63,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "b168a852c315",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.87,
+     "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main"
+    ],
+    [
+     24.38,
+     "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+    ],
+    [
+     38.21,
+     "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html"
+    ],
+    [
+     44.02,
+     "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+    ],
+    [
+     58.08,
      null
     ]
    ]
   },
   "space": {
-   "file": "audio/2026-12-20-space.mp3",
-   "seconds": 25,
+   "file": "audio/2026-12-21-space.mp3",
+   "seconds": 59,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "3009062a7ee4",
+   "hash": "d87d40c67d3a",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     3.5,
-     "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+     3.6,
+     "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece"
     ],
     [
-     20.98,
+     16.87,
+     "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue"
+    ],
+    [
+     36.34,
+     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX1c3Z2lqcmg0RzZyMVZoQ25MVWIwS3U1N294Y2NyeWlvZ3Mtb0JfaERvbjc3TEZLNHhqM1czMmhUNG9mRzhEZUJfalA1LURFb1N3dWxTM1dsQ0ducTdNMzBsNjI3TzB1dUtfOHVDeE1KNUpVbnZuckZKdkpmN1Z6cGRBZXYwWHJSTy15cnJtRng2Y3hBV2RQcmtqZ0JabTVoWExTejhaWTlZbUEzcHhIZ0Zhak1zb25XeEIza29lVGRpWDBzWnRNQkhnQkdIREszclJfMHl4ZXJkbnlKR0FHZjY2QWJ1dzlH0gHuAUFVX3lxTE94Tm42cTBsU0ZOUFgyZEtYcVZGb3RGNjhFLXVqVERhYU5yd0lCUlYyQmw3ZkN0VW9EZ1haN3dyTjg2UDd4NVhWakpyZlFRNmJ3d2R5aXUtOXlFNUhDeFItRnFlek9HM3VlTkxpNXhxREZtckx6TFRBQW5sbi1XYXNqUDgycXlud0I4LUprU3ZQdTdJQ2RXR1QzdEprSW45ZjREd2xOQy14TUhQQXo3Y1l6T3NqeHZpVEZ4aW5TZC1HLUFMc3RaZGNTb1RXalNNbXg0YzF0UFdWblJmaG40NXJUTmw3dE1CVVpvc3E3R1E?oc=5"
+    ],
+    [
+     54.77,
      null
     ]
    ]
   },
   "world": {
-   "file": "audio/2026-12-20-world.mp3",
-   "seconds": 37,
+   "file": "audio/2026-12-21-world.mp3",
+   "seconds": 42,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "4f4444629dd6",
+   "hash": "95c443f70465",
    "marks": [
     [
      0.0,
@@ -1863,446 +2192,21 @@
     ],
     [
      4.61,
-     "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+     "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
     ],
     [
-     14.52,
-     "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+     11.42,
+     "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
     ],
     [
-     20.64,
-     "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+     23.81,
+     "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
     ],
     [
-     32.38,
-     null
-    ]
-   ]
-  },
-  "since": {
-   "file": "audio/2026-12-20-since.mp3",
-   "seconds": 246,
-   "voice": "en-US-AvaMultilingualNeural",
-   "hash": "a045c2575922",
-   "marks": [
-    [
-     0.0,
-     null
-    ],
-    [
-     4.85,
-     "https://www.thehindu.com/news/national/no-loss-to-bcci-after-bank-of-maharashtra-cyberattack-saikia/article71838337.ece"
-    ],
-    [
-     18.53,
-     "https://github.com/LEXUGE/robotic"
-    ],
-    [
-     24.67,
-     "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss"
-    ],
-    [
-     32.57,
-     "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails"
-    ],
-    [
-     45.58,
-     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbG9DMDE4YWswd2ZYZDBTaGc4UmdOekJqejB1SnR3ZWFObE8zeWVHX3ZMNkdNdm1rYmZ2VDdobllhSlpLN1FmSVIybDZjTWtOQXBvZFZLMWlMbDhIeTZTSFhJTzNkWXhaenZMTDZvbWo2UmtIeEF0STlmaDhGNEZrVm1TQ2ZNcnM?oc=5"
-    ],
-    [
-     53.52,
-     "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss"
-    ],
-    [
-     66.34,
-     "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-    ],
-    [
-     79.44,
-     "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
-    ],
-    [
-     98.95,
-     "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
-    ],
-    [
-     104.54,
-     "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece"
-    ],
-    [
-     111.38,
-     "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories"
-    ],
-    [
-     124.73,
-     "https://www.livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html"
-    ],
-    [
-     134.54,
-     "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16"
-    ],
-    [
-     152.5,
-     "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms"
-    ],
-    [
-     159.55,
-     "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
-    ],
-    [
-     173.42,
-     "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
-    ],
-    [
-     193.15,
-     "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html"
-    ],
-    [
-     208.58,
-     "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector"
-    ],
-    [
-     216.0,
-     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-    ],
-    [
-     232.75,
-     "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware"
-    ],
-    [
-     240.96,
+     36.79,
      null
     ]
    ]
   }
- },
- "since": {
-  "items": [
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "No loss to BCCI after Bank of Maharashtra cyberattack: Saikia",
-    "url": "https://www.thehindu.com/news/national/no-loss-to-bcci-after-bank-of-maharashtra-cyberattack-saikia/article71838337.ece",
-    "source": "The Hindu",
-    "also": [],
-    "age": "4h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "The bank reversed the entire ₹3.92 crore debited from the board's account during the incident, says BCCI secretary",
-    "added": "23:50"
-   },
-   {
-    "group": "tech",
-    "sub": "Tech",
-    "n_sources": 1,
-    "title": "Block Anthropic traffic from your websites",
-    "url": "https://github.com/LEXUGE/robotic",
-    "source": "Hacker News",
-    "also": [],
-    "age": "5h",
-    "tier": 3,
-    "chips": [
-     "Frontier AI"
-    ],
-    "summary": "",
-    "added": "23:50"
-   },
-   {
-    "group": "world",
-    "sub": "World & conflict",
-    "n_sources": 1,
-    "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-    "source": "Al Jazeera",
-    "also": [],
-    "age": "41m",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "",
-    "added": "23:50"
-   },
-   {
-    "group": "ai",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-    "source": "TechCrunch AI",
-    "also": [],
-    "age": "53m",
-    "tier": 0,
-    "chips": [],
-    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-    "added": "23:50"
-   },
-   {
-    "group": "space",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Successful Development of Crew Module Up-righting System (CMUS) for Gaganyaan G1 mission",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbG9DMDE4YWswd2ZYZDBTaGc4UmdOekJqejB1SnR3ZWFObE8zeWVHX3ZMNkdNdm1rYmZ2VDdobllhSlpLN1FmSVIybDZjTWtOQXBvZFZLMWlMbDhIeTZTSFhJTzNkWXhaenZMTDZvbWo2UmtIeEF0STlmaDhGNEZrVm1TQ2ZNcnM?oc=5",
-    "source": "ISRO watch",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Launch"
-    ],
-    "summary": "",
-    "added": "23:50"
-   },
-   {
-    "group": "world",
-    "sub": "World & conflict",
-    "n_sources": 1,
-    "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-    "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-    "source": "Al Jazeera",
-    "also": [],
-    "age": "2h",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
-    "added": "23:50"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 3,
-    "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-    "source": "CNBC",
-    "also": [
-     "ET Startups",
-     "NDTV"
-    ],
-    "age": "16m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-    "added": "23:26"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Senate approves FISA renewal, sending it to Trump",
-    "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-    "source": "The Record",
-    "also": [],
-    "age": "1h",
-    "tier": 0,
-    "chips": [],
-    "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
-    "added": "23:26"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-    "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-    "source": "The Record",
-    "also": [],
-    "age": "1h",
-    "tier": 0,
-    "chips": [],
-    "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
-    "added": "23:26"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
-    "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
-    "source": "The Hindu",
-    "also": [],
-    "age": "18m",
-    "tier": 3,
-    "chips": [
-     "National"
-    ],
-    "summary": "‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian economy to grow multifold in coming years",
-    "added": "23:26"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-    "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-    "added": "23:26"
-   },
-   {
-    "group": "tech",
-    "sub": "Tech",
-    "n_sources": 1,
-    "title": "'Not just a tick-box approach': Cyber expert flags AI risks following Bank of Maharashtra cyber breach",
-    "url": "https://www.livemint.com/technology/not-just-a-tick-box-approach-cyber-expert-flags-ai-risks-following-bank-of-maharashtra-cyber-breach-11797775814495.html",
-    "source": "Mint Technology",
-    "also": [],
-    "age": "3h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "The recent cyber breach involving Bank of Maharashtra, in which around ₹92 crore was allegedly siphoned off, highlights the need for the Reserve Bank of India (RBI) to further strengthen cybersecurity guidelines for banks in view of…",
-    "added": "23:26"
-   },
-   {
-    "group": "space",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16",
-    "source": "Spaceflight Now",
-    "also": [
-     "SpaceX watch"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Launch"
-    ],
-    "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
-    "added": "21:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 2,
-    "title": "Cyberattack disrupts Libyan state websites",
-    "url": "https://economictimes.indiatimes.com/tech/technology/cyberattack-disrupts-libyan-state-websites/articleshow/136896743.cms",
-    "source": "ET Startups",
-    "also": [
-     "Reuters"
-    ],
-    "age": "2h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "Saturday's attack on the Libya Telecommunications and Technology Company (LTT) triggered an emergency response plan to contain the impact and protect affected systems, Libya's National Information Security and Safety Authority (NISSA) said.",
-    "added": "21:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-    "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-    "source": "CNBC",
-    "also": [],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
-    "added": "21:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 2,
-    "title": "India's largest power discom MSEDCL plans ₹10,000 crore IPO in March",
-    "url": "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html",
-    "source": "Business Standard Markets",
-    "also": [
-     "IPO watch"
-    ],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "MSEDCL plans to use up to ₹9,500 crore from its proposed ₹10,000-crore IPO to pare debt, following a restructuring of its agricultural power supply business.",
-    "added": "21:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
-    "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
-    "source": "OilPrice.com",
-    "also": [],
-    "age": "1m",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security. After almost a year of energy trade restrictions following the…",
-    "added": "21:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector",
-    "source": "BleepingComputer",
-    "also": [],
-    "age": "34m",
-    "tier": 3,
-    "chips": [
-     "Threat actor"
-    ],
-    "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
-    "added": "21:31"
-   },
-   {
-    "group": "ai",
-    "sub": "",
-    "n_sources": 1,
-    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "source": "The Verge AI",
-    "also": [],
-    "age": "2m",
-    "tier": 3,
-    "chips": [
-     "Frontier AI"
-    ],
-    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI…",
-    "added": "17:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 2,
-    "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
-    "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware",
-    "source": "Help Net Security",
-    "also": [
-     "Ransomware watch"
-    ],
-    "age": "2h",
-    "tier": 0,
-    "chips": [],
-    "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the…",
-    "added": "16:38"
-   }
-  ]
- },
- "updated": "23:50 IST"
+ }
 }

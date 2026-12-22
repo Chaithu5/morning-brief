@@ -2483,6 +2483,33 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. One story, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
+   ],
+   [
+    "head",
+    "Dividend, distribution record date: Last chance to buy Bambino, Digital Fibre, Intelligent Supply Chain Trust for payout.",
+    "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
+   ],
+   [
+    "body",
+    "Bambino Agro Industries, Digital Fibre Infrastructure Trust and Intelligent Supply Chain Infrastructure Trust have set December 23, 2026, as the record date for dividends or income distributions.",
+    "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2933,6 +2960,48 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-22-since.mp3",
+   "seconds": 32,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "f1c71015d72a",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.85,
+     "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
+    ],
+    [
+     27.17,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Dividend, distribution record date: Last chance to buy Bambino, Digital Fibre, Intelligent Supply Chain Trust for payout",
+    "url": "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "4m",
+    "tier": 2,
+    "chips": [
+     "Supply chain",
+     "Stock move"
+    ],
+    "summary": "Bambino Agro Industries, Digital Fibre Infrastructure Trust and Intelligent Supply Chain Infrastructure Trust have set December 23, 2026, as the record date for dividends or income distributions.",
+    "added": "13:33"
+   }
+  ]
+ },
+ "updated": "13:33 IST"
 }

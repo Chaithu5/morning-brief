@@ -2487,17 +2487,122 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 13 stories, in brief.",
+    "Here's what's new since this morning, boss. 19 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with exploits and zero-days.",
-    "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+    "Starting with threats.",
+    "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed"
    ],
    [
     "label",
     "Number one.",
+    "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed"
+   ],
+   [
+    "head",
+    "Attackers breach Yodeck cloud, push malware to devices running customers’ screens.",
+    "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed"
+   ],
+   [
+    "body",
+    "Attackers got into the cloud infrastructure of digital signage provider Yodeck and used that access to send a malicious widget to customers’ screens.",
+    "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
+   ],
+   [
+    "head",
+    "US charges ShinyHunters members of operating BreachForums hacker forum.",
+    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
+   ],
+   [
+    "body",
+    "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.",
+    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown"
+   ],
+   [
+    "head",
+    "Centre Summons Meta Officials Over Content Takedown.",
+    "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown"
+   ],
+   [
+    "body",
+    "Meta is once again in hot water with the Centre.",
+    "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms"
+   ],
+   [
+    "head",
+    "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs.",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.ndtv.com/india-news/meta-faces-antitrust-scrutiny-in-india-over-whatsapp-ban-on-rival-ai-agents-12498657"
+   ],
+   [
+    "head",
+    "Meta Faces Antitrust Scrutiny In India Over WhatsApp Ban On Rival AI Agents.",
+    "https://www.ndtv.com/india-news/meta-faces-antitrust-scrutiny-in-india-over-whatsapp-ban-on-rival-ai-agents-12498657"
+   ],
+   [
+    "body",
+    "The US tech giant is under pressure on several fronts in India.",
+    "https://www.ndtv.com/india-news/meta-faces-antitrust-scrutiny-in-india-over-whatsapp-ban-on-rival-ai-agents-12498657"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo"
+   ],
+   [
+    "head",
+    "Acko Faces 8.24 Cr Claim From Coverfox Ahead Of IPO.",
+    "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
    ],
    [
@@ -2517,7 +2622,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"
    ],
    [
@@ -2532,7 +2637,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026"
    ],
    [
@@ -2552,7 +2657,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing"
    ],
    [
@@ -2562,7 +2667,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFNvTDRrTU1ORXJ2cDBJOEdVMWNzQU16enhjTTR4bzdKM1c1Y0ZTSXVhWnA3NXR0S3ZqNjhkSExOckNWM3BXNGFFQXVFcVRZRENkdFk5cXJlcmRhdlZpNUxYVHNtWkFmR1BRMmpfMngwemxzTFJzUTh0eTMyQnFmNU5LTHN3UnppbEduVHJkQXNqSEQ0a2FxOWdwX1gteTBsY3dKT3hkTEpNRnMwaFFSN2ZOal9NQlQxNWF1ODZHcVlCeHRhMHB4SVkzblF4NUlwRDgtMFZB0gHcAUFVX3lxTFBwLVNxNFZyVlhVa1NsamlmQTFvUVRFTEx5b0hka2UydGJoQUwwNTRYTXlSUXZqYXhiLUF2WmJIbmtlRG9ZMkNIaVJ4b2JhZjRJaGFiVHpxdVYyYkE2SmllZ1ZKX3hUeHhZN2JwWUhtTlFTbEE4R2MwYnhJQkRTV3RTT0NQLTVYc1dqSUZWVTZreEZrNVQ1OVBfeFREYWNSY3VIVGFpNTEzVUR6TURza3dMZEtORjM5WU1hNTFqRWF2Qkd2bTl5Y1dST0Vwa3NFb1RuV2tLRExqdVRnNEU?oc=5"
    ],
    [
@@ -2577,7 +2682,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEM1eUtjbjNBeWduRnVLT2NxTHoxU19sQlFoX0tWMTRkUVZMXzl0MVNRR1lpNklzZGU1YTlqUU1DNjNBRF9JaUEtdU9zOWg3bDAzbTZ6RmJCcFJjemlhQWZmR0xEOUszejRYQWcxRi1sRnJ5Qk1TZGVHTG0tVGJaTXdiR0xMU2lmMTFwZkdXejFuZVYweEVGNWZ6dUpFdnl0c1I4VEw4enhEVkRvVzRwZ2VxZENoazRPNDhNRmVR0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5"
    ],
    [
@@ -2592,7 +2697,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
    ],
    [
@@ -2612,7 +2717,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
    ],
    [
@@ -2622,7 +2727,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5"
    ],
    [
@@ -2637,7 +2742,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
    ],
    [
@@ -2647,7 +2752,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
    ],
    [
@@ -2662,7 +2767,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
    ],
    [
@@ -2677,7 +2782,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
    ],
    [
@@ -3148,9 +3253,9 @@
   },
   "since": {
    "file": "audio/2026-12-22-since.mp3",
-   "seconds": 189,
+   "seconds": 266,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "321aaf3ad96f",
+   "hash": "1982e5fff919",
    "marks": [
     [
      0.0,
@@ -3158,58 +3263,82 @@
     ],
     [
      5.02,
+     "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed"
+    ],
+    [
+     22.32,
+     "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
+    ],
+    [
+     40.63,
+     "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown"
+    ],
+    [
+     51.24,
+     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms"
+    ],
+    [
+     62.5,
+     "https://www.ndtv.com/india-news/meta-faces-antitrust-scrutiny-in-india-over-whatsapp-ban-on-rival-ai-agents-12498657"
+    ],
+    [
+     73.82,
+     "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo"
+    ],
+    [
+     82.3,
      "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
     ],
     [
-     22.42,
+     99.77,
      "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"
     ],
     [
-     42.58,
+     119.93,
      "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026"
     ],
     [
-     66.58,
+     143.93,
      "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing"
     ],
     [
-     75.22,
+     152.57,
      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFNvTDRrTU1ORXJ2cDBJOEdVMWNzQU16enhjTTR4bzdKM1c1Y0ZTSXVhWnA3NXR0S3ZqNjhkSExOckNWM3BXNGFFQXVFcVRZRENkdFk5cXJlcmRhdlZpNUxYVHNtWkFmR1BRMmpfMngwemxzTFJzUTh0eTMyQnFmNU5LTHN3UnppbEduVHJkQXNqSEQ0a2FxOWdwX1gteTBsY3dKT3hkTEpNRnMwaFFSN2ZOal9NQlQxNWF1ODZHcVlCeHRhMHB4SVkzblF4NUlwRDgtMFZB0gHcAUFVX3lxTFBwLVNxNFZyVlhVa1NsamlmQTFvUVRFTEx5b0hka2UydGJoQUwwNTRYTXlSUXZqYXhiLUF2WmJIbmtlRG9ZMkNIaVJ4b2JhZjRJaGFiVHpxdVYyYkE2SmllZ1ZKX3hUeHhZN2JwWUhtTlFTbEE4R2MwYnhJQkRTV3RTT0NQLTVYc1dqSUZWVTZreEZrNVQ1OVBfeFREYWNSY3VIVGFpNTEzVUR6TURza3dMZEtORjM5WU1hNTFqRWF2Qkd2bTl5Y1dST0Vwa3NFb1RuV2tLRExqdVRnNEU?oc=5"
     ],
     [
-     84.29,
+     161.64,
      "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEM1eUtjbjNBeWduRnVLT2NxTHoxU19sQlFoX0tWMTRkUVZMXzl0MVNRR1lpNklzZGU1YTlqUU1DNjNBRF9JaUEtdU9zOWg3bDAzbTZ6RmJCcFJjemlhQWZmR0xEOUszejRYQWcxRi1sRnJ5Qk1TZGVHTG0tVGJaTXdiR0xMU2lmMTFwZkdXejFuZVYweEVGNWZ6dUpFdnl0c1I4VEw4enhEVkRvVzRwZ2VxZENoazRPNDhNRmVR0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5"
     ],
     [
-     95.71,
+     173.06,
      "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
     ],
     [
-     113.57,
+     190.92,
      "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
     ],
     [
-     122.95,
+     200.3,
      "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5"
     ],
     [
-     128.69,
+     206.04,
      "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
     ],
     [
-     136.61,
+     213.96,
      "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
     ],
     [
-     153.98,
+     231.34,
      "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
     ],
     [
-     160.03,
+     237.38,
      "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
     ],
     [
-     184.22,
+     261.58,
      null
     ]
    ]
@@ -3217,6 +3346,108 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+    "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed",
+    "source": "Help Net Security",
+    "also": [],
+    "age": "8m",
+    "tier": 2,
+    "chips": [
+     "Breach",
+     "Threat actor"
+    ],
+    "summary": "Attackers got into the cloud infrastructure of digital signage provider Yodeck and used that access to send a malicious widget to customers’ screens. “On Saturday, December 19, an unauthorized party gained access to Yodeck’s cloud…",
+    "added": "19:26"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+    "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "4h",
+    "tier": 2,
+    "chips": [
+     "Ransomware"
+    ],
+    "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.",
+    "added": "19:26"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Centre Summons Meta Officials Over Content Takedown",
+    "url": "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "Meta is once again in hot water with the Centre. Now, MeitY has summoned the tech giant’s executives over takedowns…",
+    "added": "19:26"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs",
+    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms",
+    "source": "ET Markets",
+    "also": [
+     "Energy & Fed"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Pressure from global markets, a firmer dollar and rising oil prices pushed the rupee down 39 paise to 92.79 against the dollar on Tuesday, extending its losing streak to five sessions. After opening at 92.42, it reached 92.80 before…",
+    "added": "19:26"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 3,
+    "title": "Meta Faces Antitrust Scrutiny In India Over WhatsApp Ban On Rival AI Agents",
+    "url": "https://www.ndtv.com/india-news/meta-faces-antitrust-scrutiny-in-india-over-whatsapp-ban-on-rival-ai-agents-12498657",
+    "source": "NDTV",
+    "also": [
+     "ET Startups",
+     "Reuters"
+    ],
+    "age": "4h",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "The US tech giant is under pressure on several fronts in India.",
+    "added": "19:26"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Acko Faces ₹8.24 Cr Claim From Coverfox Ahead Of IPO",
+    "url": "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo",
+    "source": "Inc42",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Acko’s dispute with insurance broking startup Coverfox has escalated, with the latter demanding ₹8.24 Cr in alleged unpaid renewal commissions…",
+    "added": "19:26"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3445,5 +3676,5 @@
    }
   ]
  },
- "updated": "18:27 IST"
+ "updated": "19:26 IST"
 }

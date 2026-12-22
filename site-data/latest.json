@@ -2487,17 +2487,117 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 19 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with threats.",
-    "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed"
+    "Starting with ransomware.",
+    "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft"
+   ],
+   [
+    "head",
+    "USPS confirms cyberattack after 'The Cabal' claims data theft.",
+    "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+   ],
+   [
+    "head",
+    "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials.",
+    "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+   ],
+   [
+    "body",
+    "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.",
+    "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh"
+   ],
+   [
+    "head",
+    "SEBI Halves Minimum SME IPO Application Size To 1 Lakh.",
+    "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html"
+   ],
+   [
+    "head",
+    "US Markets Today: Nvidia falls 5%, AMD drops 8% as chip export curbs trigger AI stock selloff; Nasdaq 100 sinks 2%.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html"
+   ],
+   [
+    "body",
+    "Major chip stocks fell on December 22 after the US House approved legislation to tighten controls on advanced semiconductor exports to China.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+   ],
+   [
+    "head",
+    "Bringing real-time security oversight to AI agents.",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+   ],
+   [
+    "body",
+    "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.business-standard.com/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html"
+   ],
+   [
+    "head",
+    "Oswal Cables to launch 435-crore IPO on December 28, sets price band.",
+    "https://www.business-standard.com/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html"
+   ],
+   [
+    "body",
+    "Oswal Cables Ltd, a manufacturer of high-voltage conductors and cables, will launch its 435 rupees-crore Initial Public Offering (IPO) on December 28, to fund a new project and pare debt.",
+    "https://www.business-standard.com/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed"
    ],
    [
@@ -2517,7 +2617,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
    ],
    [
@@ -2537,7 +2637,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown"
    ],
    [
@@ -2557,7 +2657,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms"
    ],
    [
@@ -2567,7 +2667,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.ndtv.com/india-news/meta-faces-antitrust-scrutiny-in-india-over-whatsapp-ban-on-rival-ai-agents-12498657"
    ],
    [
@@ -2587,7 +2687,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo"
    ],
    [
@@ -2602,7 +2702,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
    ],
    [
@@ -2622,7 +2722,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"
    ],
    [
@@ -2637,7 +2737,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026"
    ],
    [
@@ -2657,7 +2757,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing"
    ],
    [
@@ -2667,7 +2767,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFNvTDRrTU1ORXJ2cDBJOEdVMWNzQU16enhjTTR4bzdKM1c1Y0ZTSXVhWnA3NXR0S3ZqNjhkSExOckNWM3BXNGFFQXVFcVRZRENkdFk5cXJlcmRhdlZpNUxYVHNtWkFmR1BRMmpfMngwemxzTFJzUTh0eTMyQnFmNU5LTHN3UnppbEduVHJkQXNqSEQ0a2FxOWdwX1gteTBsY3dKT3hkTEpNRnMwaFFSN2ZOal9NQlQxNWF1ODZHcVlCeHRhMHB4SVkzblF4NUlwRDgtMFZB0gHcAUFVX3lxTFBwLVNxNFZyVlhVa1NsamlmQTFvUVRFTEx5b0hka2UydGJoQUwwNTRYTXlSUXZqYXhiLUF2WmJIbmtlRG9ZMkNIaVJ4b2JhZjRJaGFiVHpxdVYyYkE2SmllZ1ZKX3hUeHhZN2JwWUhtTlFTbEE4R2MwYnhJQkRTV3RTT0NQLTVYc1dqSUZWVTZreEZrNVQ1OVBfeFREYWNSY3VIVGFpNTEzVUR6TURza3dMZEtORjM5WU1hNTFqRWF2Qkd2bTl5Y1dST0Vwa3NFb1RuV2tLRExqdVRnNEU?oc=5"
    ],
    [
@@ -2682,7 +2782,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEM1eUtjbjNBeWduRnVLT2NxTHoxU19sQlFoX0tWMTRkUVZMXzl0MVNRR1lpNklzZGU1YTlqUU1DNjNBRF9JaUEtdU9zOWg3bDAzbTZ6RmJCcFJjemlhQWZmR0xEOUszejRYQWcxRi1sRnJ5Qk1TZGVHTG0tVGJaTXdiR0xMU2lmMTFwZkdXejFuZVYweEVGNWZ6dUpFdnl0c1I4VEw4enhEVkRvVzRwZ2VxZENoazRPNDhNRmVR0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5"
    ],
    [
@@ -2697,7 +2797,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
    ],
    [
@@ -2717,83 +2817,13 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
    ],
    [
     "head",
     "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access.",
     "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5"
-   ],
-   [
-    "head",
-    "CERT-In Flags High-Severity Vulnerabilities Across Apple Devices.",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
-   ],
-   [
-    "head",
-    "BlueGreen Ventures Makes First Fund Investment In Battery Smart.",
-    "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
-   ],
-   [
-    "head",
-    "PhonePe and Google Pay’s combined UPI app share falls to 77% in November 2026.",
-    "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
-   ],
-   [
-    "body",
-    "PhonePe and Google Pay accounted for 77% of the transaction volume across NPCI-listed UPI apps in November 2026.",
-    "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
-   ],
-   [
-    "head",
-    "Nasdaq Futures Fall as Congress Moves to Restrict Chip Exports.",
-    "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
-   ],
-   [
-    "head",
-    "Dividend, distribution record date: Last chance to buy Bambino, Digital Fibre, Intelligent Supply Chain Trust for payout.",
-    "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
-   ],
-   [
-    "body",
-    "Bambino Agro Industries, Digital Fibre Infrastructure Trust and Intelligent Supply Chain Infrastructure Trust have set December 23, 2026, as the record date for dividends or income distributions.",
-    "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
    ],
    [
     "close",
@@ -3253,92 +3283,96 @@
   },
   "since": {
    "file": "audio/2026-12-22-since.mp3",
-   "seconds": 266,
+   "seconds": 295,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "1982e5fff919",
+   "hash": "44d8a4a463d6",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.02,
+     4.85,
+     "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft"
+    ],
+    [
+     12.58,
+     "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    ],
+    [
+     32.06,
+     "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh"
+    ],
+    [
+     40.13,
+     "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html"
+    ],
+    [
+     62.93,
+     "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+    ],
+    [
+     72.89,
+     "https://www.business-standard.com/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html"
+    ],
+    [
+     95.04,
      "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed"
     ],
     [
-     22.32,
+     112.34,
      "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation"
     ],
     [
-     40.63,
+     130.66,
      "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown"
     ],
     [
-     51.24,
+     141.26,
      "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms"
     ],
     [
-     62.5,
+     152.52,
      "https://www.ndtv.com/india-news/meta-faces-antitrust-scrutiny-in-india-over-whatsapp-ban-on-rival-ai-agents-12498657"
     ],
     [
-     73.82,
+     163.85,
      "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo"
     ],
     [
-     82.3,
+     172.32,
      "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
     ],
     [
-     99.77,
+     189.79,
      "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"
     ],
     [
-     119.93,
+     209.95,
      "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026"
     ],
     [
-     143.93,
+     233.95,
      "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing"
     ],
     [
-     152.57,
+     242.59,
      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFNvTDRrTU1ORXJ2cDBJOEdVMWNzQU16enhjTTR4bzdKM1c1Y0ZTSXVhWnA3NXR0S3ZqNjhkSExOckNWM3BXNGFFQXVFcVRZRENkdFk5cXJlcmRhdlZpNUxYVHNtWkFmR1BRMmpfMngwemxzTFJzUTh0eTMyQnFmNU5LTHN3UnppbEduVHJkQXNqSEQ0a2FxOWdwX1gteTBsY3dKT3hkTEpNRnMwaFFSN2ZOal9NQlQxNWF1ODZHcVlCeHRhMHB4SVkzblF4NUlwRDgtMFZB0gHcAUFVX3lxTFBwLVNxNFZyVlhVa1NsamlmQTFvUVRFTEx5b0hka2UydGJoQUwwNTRYTXlSUXZqYXhiLUF2WmJIbmtlRG9ZMkNIaVJ4b2JhZjRJaGFiVHpxdVYyYkE2SmllZ1ZKX3hUeHhZN2JwWUhtTlFTbEE4R2MwYnhJQkRTV3RTT0NQLTVYc1dqSUZWVTZreEZrNVQ1OVBfeFREYWNSY3VIVGFpNTEzVUR6TURza3dMZEtORjM5WU1hNTFqRWF2Qkd2bTl5Y1dST0Vwa3NFb1RuV2tLRExqdVRnNEU?oc=5"
     ],
     [
-     161.64,
+     251.66,
      "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEM1eUtjbjNBeWduRnVLT2NxTHoxU19sQlFoX0tWMTRkUVZMXzl0MVNRR1lpNklzZGU1YTlqUU1DNjNBRF9JaUEtdU9zOWg3bDAzbTZ6RmJCcFJjemlhQWZmR0xEOUszejRYQWcxRi1sRnJ5Qk1TZGVHTG0tVGJaTXdiR0xMU2lmMTFwZkdXejFuZVYweEVGNWZ6dUpFdnl0c1I4VEw4enhEVkRvVzRwZ2VxZENoazRPNDhNRmVR0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5"
     ],
     [
-     173.06,
+     263.09,
      "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
     ],
     [
-     190.92,
+     280.94,
      "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
     ],
     [
-     200.3,
-     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5"
-    ],
-    [
-     206.04,
-     "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
-    ],
-    [
-     213.96,
-     "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
-    ],
-    [
-     231.34,
-     "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
-    ],
-    [
-     237.38,
-     "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
-    ],
-    [
-     261.58,
+     290.33,
      null
     ]
    ]
@@ -3346,6 +3380,110 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "24m",
+    "tier": 2,
+    "chips": [
+     "Ransomware",
+     "Breach"
+    ],
+    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency.",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Supply chain"
+    ],
+    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and…",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 3,
+    "title": "SEBI Halves Minimum SME IPO Application Size To ₹1 Lakh",
+    "url": "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh",
+    "source": "Inc42",
+    "also": [
+     "Mint Markets",
+     "Business Standard Markets"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding",
+     "Markets"
+    ],
+    "summary": "The Securities and Exchange Board of India (SEBI) has reduced the minimum application size for bidding of SME IPOs to…",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "US Markets Today: Nvidia falls 5%, AMD drops 8% as chip export curbs trigger AI stock selloff; Nasdaq 100 sinks 2%",
+    "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "5m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Major chip stocks fell on December 22 after the US House approved legislation to tighten controls on advanced semiconductor exports to China. Nvidia dropped 5.3%, while AMD, Broadcom, Intel, and others also slid. The Nasdaq 100 declined 2%…",
+    "added": "21:31"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "source": "Google DeepMind",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Oswal Cables to launch ₹435-crore IPO on December 28, sets price band",
+    "url": "https://www.business-standard.com/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html",
+    "source": "Business Standard Markets",
+    "also": [
+     "ET IPOs"
+    ],
+    "age": "58m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Oswal Cables Ltd, a manufacturer of high-voltage conductors and cables, will launch its Rs 435-crore Initial Public Offering (IPO) on December 28, to fund a new project and pare debt. The company has fixed the IPO price band at Rs 100-106…",
+    "added": "21:31"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3583,98 +3721,8 @@
     ],
     "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default…",
     "added": "17:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 2,
-    "title": "CERT-In Flags High-Severity Vulnerabilities Across Apple Devices",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5",
-    "source": "CERT-In watch",
-    "also": [
-     "Inc42"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 2,
-    "title": "BlueGreen Ventures Makes First Fund Investment In Battery Smart",
-    "url": "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart",
-    "source": "Inc42",
-    "also": [
-     "IPO watch"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Funding",
-     "Markets"
-    ],
-    "summary": "Venture capital firm BlueGreen Ventures has backed IPO-bound Battery Smart in the first investment from its maiden fund, BGV Fund…",
-    "added": "17:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "PhonePe and Google Pay’s combined UPI app share falls to 77% in November 2026",
-    "url": "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026",
-    "source": "MediaNama",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "PhonePe and Google Pay accounted for 77% of the transaction volume across NPCI-listed UPI apps in November 2026.",
-    "added": "17:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 3,
-    "title": "Nasdaq Futures Fall as Congress Moves to Restrict Chip Exports",
-    "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
-    "source": "WSJ Markets",
-    "also": [
-     "Mint Markets",
-     "Energy & Fed"
-    ],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Nasdaq futures fell as the AI trade looked set to break a four-day rally after Congress voted to pass a suite of measures restricting the export of computing chips and manufacturing equipment.",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Dividend, distribution record date: Last chance to buy Bambino, Digital Fibre, Intelligent Supply Chain Trust for payout",
-    "url": "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "4m",
-    "tier": 2,
-    "chips": [
-     "Supply chain",
-     "Stock move"
-    ],
-    "summary": "Bambino Agro Industries, Digital Fibre Infrastructure Trust and Intelligent Supply Chain Infrastructure Trust have set December 23, 2026, as the record date for dividends or income distributions.",
-    "added": "13:33"
    }
   ]
  },
- "updated": "19:26 IST"
+ "updated": "21:31 IST"
 }

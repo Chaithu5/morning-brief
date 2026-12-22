@@ -2487,17 +2487,112 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Seven stories, in brief.",
+    "Here's what's new since this morning, boss. 13 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with exploits and zero-days.",
-    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+    "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
    ],
    [
     "label",
     "Number one.",
+    "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+   ],
+   [
+    "head",
+    "Apple wraps up another iPhone zero-day just in time for Christmas.",
+    "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+   ],
+   [
+    "body",
+    "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+    "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"
+   ],
+   [
+    "head",
+    "Ivanti shuts down ITSM cloud services after AI-driven cyberattack.",
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"
+   ],
+   [
+    "body",
+    "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region.",
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026"
+   ],
+   [
+    "head",
+    "UPI frauds cross 1,700 crore rupees in eight months; government revises historical data without explanation.",
+    "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026"
+   ],
+   [
+    "body",
+    "UPI frauds involving 1,701.29 crore rupees across 19.45 lakh incidents were reported between April and November 2026, exceeding the full-year figures for 2025-26.",
+    "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing"
+   ],
+   [
+    "head",
+    "Metafin Nets 150 Cr From Lightrock To Expand Rural Solar Financing.",
+    "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFNvTDRrTU1ORXJ2cDBJOEdVMWNzQU16enhjTTR4bzdKM1c1Y0ZTSXVhWnA3NXR0S3ZqNjhkSExOckNWM3BXNGFFQXVFcVRZRENkdFk5cXJlcmRhdlZpNUxYVHNtWkFmR1BRMmpfMngwemxzTFJzUTh0eTMyQnFmNU5LTHN3UnppbEduVHJkQXNqSEQ0a2FxOWdwX1gteTBsY3dKT3hkTEpNRnMwaFFSN2ZOal9NQlQxNWF1ODZHcVlCeHRhMHB4SVkzblF4NUlwRDgtMFZB0gHcAUFVX3lxTFBwLVNxNFZyVlhVa1NsamlmQTFvUVRFTEx5b0hka2UydGJoQUwwNTRYTXlSUXZqYXhiLUF2WmJIbmtlRG9ZMkNIaVJ4b2JhZjRJaGFiVHpxdVYyYkE2SmllZ1ZKX3hUeHhZN2JwWUhtTlFTbEE4R2MwYnhJQkRTV3RTT0NQLTVYc1dqSUZWVTZreEZrNVQ1OVBfeFREYWNSY3VIVGFpNTEzVUR6TURza3dMZEtORjM5WU1hNTFqRWF2Qkd2bTl5Y1dST0Vwa3NFb1RuV2tLRExqdVRnNEU?oc=5"
+   ],
+   [
+    "head",
+    "When AI agents go rogue: Inside OpenAI’s sandbox escapes, Korea’s 68k leak & CERT-In’s warning.",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFNvTDRrTU1ORXJ2cDBJOEdVMWNzQU16enhjTTR4bzdKM1c1Y0ZTSXVhWnA3NXR0S3ZqNjhkSExOckNWM3BXNGFFQXVFcVRZRENkdFk5cXJlcmRhdlZpNUxYVHNtWkFmR1BRMmpfMngwemxzTFJzUTh0eTMyQnFmNU5LTHN3UnppbEduVHJkQXNqSEQ0a2FxOWdwX1gteTBsY3dKT3hkTEpNRnMwaFFSN2ZOal9NQlQxNWF1ODZHcVlCeHRhMHB4SVkzblF4NUlwRDgtMFZB0gHcAUFVX3lxTFBwLVNxNFZyVlhVa1NsamlmQTFvUVRFTEx5b0hka2UydGJoQUwwNTRYTXlSUXZqYXhiLUF2WmJIbmtlRG9ZMkNIaVJ4b2JhZjRJaGFiVHpxdVYyYkE2SmllZ1ZKX3hUeHhZN2JwWUhtTlFTbEE4R2MwYnhJQkRTV3RTT0NQLTVYc1dqSUZWVTZreEZrNVQ1OVBfeFREYWNSY3VIVGFpNTEzVUR6TURza3dMZEtORjM5WU1hNTFqRWF2Qkd2bTl5Y1dST0Vwa3NFb1RuV2tLRExqdVRnNEU?oc=5"
+   ],
+   [
+    "label",
+    "Now, privacy and law.",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEM1eUtjbjNBeWduRnVLT2NxTHoxU19sQlFoX0tWMTRkUVZMXzl0MVNRR1lpNklzZGU1YTlqUU1DNjNBRF9JaUEtdU9zOWg3bDAzbTZ6RmJCcFJjemlhQWZmR0xEOUszejRYQWcxRi1sRnJ5Qk1TZGVHTG0tVGJaTXdiR0xMU2lmMTFwZkdXejFuZVYweEVGNWZ6dUpFdnl0c1I4VEw4enhEVkRvVzRwZ2VxZENoazRPNDhNRmVR0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEM1eUtjbjNBeWduRnVLT2NxTHoxU19sQlFoX0tWMTRkUVZMXzl0MVNRR1lpNklzZGU1YTlqUU1DNjNBRF9JaUEtdU9zOWg3bDAzbTZ6RmJCcFJjemlhQWZmR0xEOUszejRYQWcxRi1sRnJ5Qk1TZGVHTG0tVGJaTXdiR0xMU2lmMTFwZkdXejFuZVYweEVGNWZ6dUpFdnl0c1I4VEw4enhEVkRvVzRwZ2VxZENoazRPNDhNRmVR0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5"
+   ],
+   [
+    "head",
+    "CNBC-TV18 Exclusive: No extension of May 2027 DPDP compliance deadline, sources say.",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEM1eUtjbjNBeWduRnVLT2NxTHoxU19sQlFoX0tWMTRkUVZMXzl0MVNRR1lpNklzZGU1YTlqUU1DNjNBRF9JaUEtdU9zOWg3bDAzbTZ6RmJCcFJjemlhQWZmR0xEOUszejRYQWcxRi1sRnJ5Qk1TZGVHTG0tVGJaTXdiR0xMU2lmMTFwZkdXejFuZVYweEVGNWZ6dUpFdnl0c1I4VEw4enhEVkRvVzRwZ2VxZENoazRPNDhNRmVR0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
    ],
    [
@@ -2517,7 +2612,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
    ],
    [
@@ -2527,7 +2622,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5"
    ],
    [
@@ -2542,7 +2637,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
    ],
    [
@@ -2552,7 +2647,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
    ],
    [
@@ -2567,7 +2662,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
    ],
    [
@@ -2582,7 +2677,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
    ],
    [
@@ -3053,44 +3148,68 @@
   },
   "since": {
    "file": "audio/2026-12-22-since.mp3",
-   "seconds": 98,
+   "seconds": 189,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "ef49e8b9765f",
+   "hash": "321aaf3ad96f",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.04,
+     5.02,
+     "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+    ],
+    [
+     22.42,
+     "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack"
+    ],
+    [
+     42.58,
+     "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026"
+    ],
+    [
+     66.58,
+     "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing"
+    ],
+    [
+     75.22,
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFNvTDRrTU1ORXJ2cDBJOEdVMWNzQU16enhjTTR4bzdKM1c1Y0ZTSXVhWnA3NXR0S3ZqNjhkSExOckNWM3BXNGFFQXVFcVRZRENkdFk5cXJlcmRhdlZpNUxYVHNtWkFmR1BRMmpfMngwemxzTFJzUTh0eTMyQnFmNU5LTHN3UnppbEduVHJkQXNqSEQ0a2FxOWdwX1gteTBsY3dKT3hkTEpNRnMwaFFSN2ZOal9NQlQxNWF1ODZHcVlCeHRhMHB4SVkzblF4NUlwRDgtMFZB0gHcAUFVX3lxTFBwLVNxNFZyVlhVa1NsamlmQTFvUVRFTEx5b0hka2UydGJoQUwwNTRYTXlSUXZqYXhiLUF2WmJIbmtlRG9ZMkNIaVJ4b2JhZjRJaGFiVHpxdVYyYkE2SmllZ1ZKX3hUeHhZN2JwWUhtTlFTbEE4R2MwYnhJQkRTV3RTT0NQLTVYc1dqSUZWVTZreEZrNVQ1OVBfeFREYWNSY3VIVGFpNTEzVUR6TURza3dMZEtORjM5WU1hNTFqRWF2Qkd2bTl5Y1dST0Vwa3NFb1RuV2tLRExqdVRnNEU?oc=5"
+    ],
+    [
+     84.29,
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEM1eUtjbjNBeWduRnVLT2NxTHoxU19sQlFoX0tWMTRkUVZMXzl0MVNRR1lpNklzZGU1YTlqUU1DNjNBRF9JaUEtdU9zOWg3bDAzbTZ6RmJCcFJjemlhQWZmR0xEOUszejRYQWcxRi1sRnJ5Qk1TZGVHTG0tVGJaTXdiR0xMU2lmMTFwZkdXejFuZVYweEVGNWZ6dUpFdnl0c1I4VEw4enhEVkRvVzRwZ2VxZENoazRPNDhNRmVR0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5"
+    ],
+    [
+     95.71,
      "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
     ],
     [
-     22.82,
+     113.57,
      "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
     ],
     [
-     32.21,
+     122.95,
      "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5"
     ],
     [
-     37.94,
+     128.69,
      "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
     ],
     [
-     45.86,
+     136.61,
      "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
     ],
     [
-     63.24,
+     153.98,
      "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
     ],
     [
-     69.29,
+     160.03,
      "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
     ],
     [
-     93.48,
+     184.22,
      null
     ]
    ]
@@ -3098,6 +3217,108 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 2,
+    "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+    "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+    "source": "The Register Security",
+    "also": [
+     "The Hacker News"
+    ],
+    "age": "39m",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+    "added": "18:27"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack",
+    "source": "BleepingComputer",
+    "also": [
+     "SecurityWeek"
+    ],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region.",
+    "added": "18:27"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "UPI frauds cross Rs 1,700 crore in eight months; government revises historical data without explanation",
+    "url": "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026",
+    "source": "MediaNama",
+    "also": [],
+    "age": "35m",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "UPI frauds involving Rs 1,701.29 crore across 19.45 lakh incidents were reported between April and November 2026, exceeding the full-year figures for 2025-26.",
+    "added": "18:27"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 2,
+    "title": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing",
+    "url": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing",
+    "source": "Inc42",
+    "also": [
+     "YourStory"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Cleantech-focused non-banking finance company (NBFC) Metafin has raised ₹150 Cr ($16.2 Mn) in its Series B funding round led by…",
+    "added": "18:27"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "When AI agents go rogue: Inside OpenAI’s sandbox escapes, Korea’s 68k leak & CERT-In’s warning",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFNvTDRrTU1ORXJ2cDBJOEdVMWNzQU16enhjTTR4bzdKM1c1Y0ZTSXVhWnA3NXR0S3ZqNjhkSExOckNWM3BXNGFFQXVFcVRZRENkdFk5cXJlcmRhdlZpNUxYVHNtWkFmR1BRMmpfMngwemxzTFJzUTh0eTMyQnFmNU5LTHN3UnppbEduVHJkQXNqSEQ0a2FxOWdwX1gteTBsY3dKT3hkTEpNRnMwaFFSN2ZOal9NQlQxNWF1ODZHcVlCeHRhMHB4SVkzblF4NUlwRDgtMFZB0gHcAUFVX3lxTFBwLVNxNFZyVlhVa1NsamlmQTFvUVRFTEx5b0hka2UydGJoQUwwNTRYTXlSUXZqYXhiLUF2WmJIbmtlRG9ZMkNIaVJ4b2JhZjRJaGFiVHpxdVYyYkE2SmllZ1ZKX3hUeHhZN2JwWUhtTlFTbEE4R2MwYnhJQkRTV3RTT0NQLTVYc1dqSUZWVTZreEZrNVQ1OVBfeFREYWNSY3VIVGFpNTEzVUR6TURza3dMZEtORjM5WU1hNTFqRWF2Qkd2bTl5Y1dST0Vwa3NFb1RuV2tLRExqdVRnNEU?oc=5",
+    "source": "CERT-In watch",
+    "also": [],
+    "age": "4h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "",
+    "added": "18:27"
+   },
+   {
+    "group": "cyber",
+    "sub": "Privacy & law",
+    "n_sources": 1,
+    "title": "CNBC-TV18 Exclusive: No extension of May 2027 DPDP compliance deadline, sources say",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTEM1eUtjbjNBeWduRnVLT2NxTHoxU19sQlFoX0tWMTRkUVZMXzl0MVNRR1lpNklzZGU1YTlqUU1DNjNBRF9JaUEtdU9zOWg3bDAzbTZ6RmJCcFJjemlhQWZmR0xEOUszejRYQWcxRi1sRnJ5Qk1TZGVHTG0tVGJaTXdiR0xMU2lmMTFwZkdXejFuZVYweEVGNWZ6dUpFdnl0c1I4VEw4enhEVkRvVzRwZ2VxZENoazRPNDhNRmVR0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5",
+    "source": "DPDP & data protection",
+    "also": [],
+    "age": "4h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "",
+    "added": "18:27"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3224,5 +3445,5 @@
    }
   ]
  },
- "updated": "17:31 IST"
+ "updated": "18:27 IST"
 }

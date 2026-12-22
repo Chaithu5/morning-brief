@@ -2487,12 +2487,102 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. One story, in brief.",
+    "Here's what's new since this morning, boss. Seven stories, in brief.",
     null
    ],
    [
     "label",
+    "Starting with exploits and zero-days.",
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+   ],
+   [
+    "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+   ],
+   [
+    "head",
+    "Apple patches MobileBackup zero-day flaw exploited in attacks.",
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+   ],
+   [
+    "body",
+    "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+   ],
+   [
+    "head",
+    "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access.",
+    "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5"
+   ],
+   [
+    "head",
+    "CERT-In Flags High-Severity Vulnerabilities Across Apple Devices.",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
+   ],
+   [
+    "head",
+    "BlueGreen Ventures Makes First Fund Investment In Battery Smart.",
+    "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
+   ],
+   [
+    "head",
+    "PhonePe and Google Pay’s combined UPI app share falls to 77% in November 2026.",
+    "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
+   ],
+   [
+    "body",
+    "PhonePe and Google Pay accounted for 77% of the transaction volume across NPCI-listed UPI apps in November 2026.",
+    "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Nasdaq Futures Fall as Congress Moves to Restrict Chip Exports.",
+    "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
    ],
    [
@@ -2963,20 +3053,44 @@
   },
   "since": {
    "file": "audio/2026-12-22-since.mp3",
-   "seconds": 32,
+   "seconds": 98,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "f1c71015d72a",
+   "hash": "ef49e8b9765f",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.85,
+     5.04,
+     "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks"
+    ],
+    [
+     22.82,
+     "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    ],
+    [
+     32.21,
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5"
+    ],
+    [
+     37.94,
+     "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart"
+    ],
+    [
+     45.86,
+     "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026"
+    ],
+    [
+     63.24,
+     "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main"
+    ],
+    [
+     69.29,
      "https://www.livemint.com/market/stock-market-news/dividend-distribution-record-date-last-chance-to-buy-bambino-digital-fibre-intelligent-supply-chain-trust-for-payout-11797924060505.html"
     ],
     [
-     27.17,
+     93.48,
      null
     ]
    ]
@@ -2984,6 +3098,113 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 2,
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks",
+    "source": "BleepingComputer",
+    "also": [
+     "The Hacker News"
+    ],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "3h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default…",
+    "added": "17:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "CERT-In Flags High-Severity Vulnerabilities Across Apple Devices",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVzdKOXZna0VuRXRPaS1PTUxHQjViZ3R3SkEwbVJBRTRLMWNUQ1ZINUQwX2lqeWZTTE9wZmFBZm5MT3ZaWFJtcTlwSU52YXA5Q3dyak1udmx4aVBva2FRT0ppeklwc3g0NmQzcWZXUHdlTXFVYmZLdHR5RGF6LVluSVgtclhVUnJlbWJRSThncDlsdw?oc=5",
+    "source": "CERT-In watch",
+    "also": [
+     "Inc42"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 2,
+    "title": "BlueGreen Ventures Makes First Fund Investment In Battery Smart",
+    "url": "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart",
+    "source": "Inc42",
+    "also": [
+     "IPO watch"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding",
+     "Markets"
+    ],
+    "summary": "Venture capital firm BlueGreen Ventures has backed IPO-bound Battery Smart in the first investment from its maiden fund, BGV Fund…",
+    "added": "17:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "PhonePe and Google Pay’s combined UPI app share falls to 77% in November 2026",
+    "url": "https://www.medianama.com/2026/12/223-phonepe-google-pay-upi-share-november-2026",
+    "source": "MediaNama",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "PhonePe and Google Pay accounted for 77% of the transaction volume across NPCI-listed UPI apps in November 2026.",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 3,
+    "title": "Nasdaq Futures Fall as Congress Moves to Restrict Chip Exports",
+    "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [
+     "Mint Markets",
+     "Energy & Fed"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Nasdaq futures fell as the AI trade looked set to break a four-day rally after Congress voted to pass a suite of measures restricting the export of computing chips and manufacturing equipment.",
+    "added": "17:31"
+   },
    {
     "group": "stocks",
     "sub": "Markets",
@@ -3003,5 +3224,5 @@
    }
   ]
  },
- "updated": "13:33 IST"
+ "updated": "17:31 IST"
 }

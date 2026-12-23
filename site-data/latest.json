@@ -2505,6 +2505,33 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. One story, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
+   ],
+   [
+    "head",
+    "US Markets: With massive 730% returns, Moderna shares emerge as 2026’s biggest S&P 500 winner - What drove Bull Run?",
+    "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
+   ],
+   [
+    "body",
+    "Moderna is on track to lead the S&P 500 in 2026, rising more than 730% on positive cancer-treatment trial results.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2574,107 +2601,107 @@
     "https://openai.com/index/chatgpt-financial-services-updates"
    ],
    [
-    147.26,
+    147.29,
     "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
    ],
    [
-    157.13,
+    157.15,
     null
    ],
    [
-    159.0,
+    159.02,
     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ransomware-attacks-surge-in-india-245-victims-recorded-in-2026/136967584"
    ],
    [
-    173.81,
+    173.83,
     "https://www.medianama.com/2026/12/223-meity-summons-meta-content-takedowns-instagram-facebook"
    ],
    [
-    182.09,
+    182.11,
     "https://www.thehindu.com/sci-tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/article71847604.ece"
    ],
    [
-    188.11,
+    188.14,
     null
    ],
    [
-    189.98,
+    190.01,
     "https://www.livemint.com/technology/ai-agents-challenge-online-travel-platforms-with-stronger-trip-planning-execution-jefferies-11798007286346.html"
    ],
    [
-    195.79,
+    195.82,
     "https://www.livemint.com/technology/tech-news/oppo-rolls-out-coloros-17-december-update-in-india-with-ai-scam-protection-and-manus-integration-11798002511974.html"
    ],
    [
-    203.4,
+    203.42,
     "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety"
    ],
    [
-    208.37,
+    208.39,
     null
    ],
    [
-    211.75,
+    211.78,
     "https://www.livemint.com/market/stock-market-news/dividend-record-date-alert-for-bambino-agro-digital-fibre-intelligent-supply-chain-shares-check-amount-11797997956498.html"
    ],
    [
-    217.73,
+    217.75,
     "https://www.livemint.com/market/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-11797992646409.html"
    ],
    [
-    229.66,
+    229.68,
     "https://www.business-standard.com/markets/news/allied-blenders-share-price-rises-for-2nd-day-up-4-on-9-cr-investment-in-subsidiary-126122300466_1.html"
    ],
    [
-    236.4,
+    236.42,
     null
    ],
    [
-    239.09,
+    239.11,
     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
    ],
    [
-    243.0,
+    243.02,
     "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
    ],
    [
-    254.45,
+    254.47,
     "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main"
    ],
    [
-    259.34,
+    259.37,
     null
    ],
    [
-    261.22,
+    261.24,
     "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher"
    ],
    [
-    266.42,
+    266.45,
     "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control"
    ],
    [
-    272.88,
+    272.9,
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0t2ZnpDcHpncDVQdlVJbmhiMjU2NXRHRk5SbXlBTWQxUDV3SVJHbUYwdDlRWFVxT3BQNHRvZ0JxVmNmV29BNVB6cU5WX3dhYk45UGhNTElpRUNJMjlibjI2QVQ5QUtsRy1vTTczSno3Qm1pNnhEVmdEdmVDRlh6X1ZCOFdwMVJWU2pwTi12dGNNX3BsdXFuS1pPcHRyS3BWU0ZTaNIBqgFBVV95cUxOZ1MtbGVTSkhiQUNXdlRnQXcyZXU3ZGxQaWVoMjk4Vm9ZWll0RXJWTHh2alAxN1N6TllFNmMwaDRCTVJfVXg4dERIM3NDYlRrMTlIdE1tbUw4TnpuUmxLbkdHX3VvYnljVUFGWHZQWXFmSHZsNU5iMWdheG03c19wMDZRLW40VjQ1dlZ1bE9VbWZuT1g0UGtBYnBaTnk2c2xKclJvMkJtczBDQQ?oc=5"
    ],
    [
-    284.06,
+    284.09,
     null
    ],
    [
-    286.3,
+    286.32,
     "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
    ],
    [
-    290.76,
+    290.78,
     "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
    ],
    [
-    295.37,
+    295.39,
     "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk"
    ],
    [
-    300.26,
+    300.29,
     null
    ]
   ]
@@ -2967,6 +2994,47 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-23-since.mp3",
+   "seconds": 31,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "41159689d960",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.85,
+     "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
+    ],
+    [
+     26.09,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "US Markets: With massive 730% returns, Moderna shares emerge as 2026’s biggest S&P 500 winner - What drove Bull Run?",
+    "url": "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "7m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Moderna is on track to lead the S&P 500 in 2026, rising more than 730% on positive cancer-treatment trial results. The stock’s sharp swings have kept options premiums elevated, with implied volatility above recent realised volatility.",
+    "added": "13:31"
+   }
+  ]
+ },
+ "updated": "13:31 IST"
 }

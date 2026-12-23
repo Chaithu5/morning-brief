@@ -2509,17 +2509,102 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 19 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with threats.",
-    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
    ],
    [
     "label",
     "Number one.",
+    "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+   ],
+   [
+    "head",
+    "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code.",
+    "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+   ],
+   [
+    "head",
+    "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware.",
+    "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms"
+   ],
+   [
+    "head",
+    "US stocks open subdued after inflation data; AI worries linger.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms"
+   ],
+   [
+    "body",
+    "Wall Street opened on a muted note on Wednesday as investors assessed the latest US inflation data and its implications for Federal Reserve policy.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+   ],
+   [
+    "head",
+    "Claude is refusing to do a ton of math now.",
+    "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+   ],
+   [
+    "body",
+    "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
+    "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms"
+   ],
+   [
+    "head",
+    "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know.",
+    "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms"
+   ],
+   [
+    "body",
+    "Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms, while introducing changes to market infrastructure institutions, AIF regulations and monitoring of fund utilisation.",
+    "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html"
+   ],
+   [
+    "head",
+    "Iran's Oil Blockade Could Reignite the War, DBS Warns.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
    ],
    [
@@ -2534,12 +2619,17 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials"
    ],
    [
     "head",
     "AI-driven attack forces Ivanti to shut down its cloud ITSM platform.",
+    "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials"
+   ],
+   [
+    "body",
+    "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials.",
     "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials"
    ],
    [
@@ -2549,7 +2639,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor"
    ],
    [
@@ -2559,7 +2649,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027"
    ],
    [
@@ -2569,7 +2659,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
    ],
    [
@@ -2584,7 +2674,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories"
    ],
    [
@@ -2599,7 +2689,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
    ],
    [
@@ -2608,8 +2698,13 @@
     "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
    ],
    [
+    "body",
+    "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.",
+    "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+   ],
+   [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
    ],
    [
@@ -2619,7 +2714,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
    ],
    [
@@ -2628,8 +2723,13 @@
     "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
    ],
    [
+    "body",
+    "Plus, how China could respond to U.S. chip curbs, three undervalued dividend stocks and what’s next for Moderna after its stock saw a 745% rise in 2026 so far.",
+    "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
+   ],
+   [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
    ],
    [
@@ -2638,8 +2738,13 @@
     "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
    ],
    [
+    "body",
+    "With exports to Asia of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the California-headquartered chip designer.",
+    "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
+   ],
+   [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y?oc=5"
    ],
    [
@@ -2654,7 +2759,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html"
    ],
    [
@@ -2674,7 +2779,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
    ],
    [
@@ -2694,7 +2799,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
    ],
    [
@@ -2703,79 +2808,9 @@
     "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
    ],
    [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
-   ],
-   [
-    "head",
-    "Nifty 50 prediction December 2027: Bull case target 32500; Emkay overweight on financials, consumer discretionary.",
-    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
-   ],
-   [
-    "head",
-    "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history.",
-    "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
-   ],
-   [
-    "label",
-    "Now, ipos.",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
-   ],
-   [
-    "head",
-    "Sagar Defence Engineering IPO booked 21% so far on Day 2. Check price band, objectives and brokerage views.",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
-   ],
-   [
-    "head",
-    "Tech, Media & Telecom Roundup: Market Talk.",
-    "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
-   ],
-   [
     "body",
-    "Find insight on KPN, Nvidia and more in the latest Market Talks covering Technology, Media and Telecom.",
-    "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
-   ],
-   [
-    "head",
-    "US Markets: With massive 730% returns, Moderna shares emerge as 2026’s biggest S&P 500 winner - What drove Bull Run?",
-    "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
-   ],
-   [
-    "body",
-    "Moderna is on track to lead the S&P 500 in 2026, rising more than 730% on positive cancer-treatment trial results.",
-    "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
+    "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.",
+    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
    ],
    [
     "close",
@@ -2799,159 +2834,159 @@
     "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks"
    ],
    [
-    28.37,
+    28.18,
     "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
    ],
    [
-    43.8,
+    43.61,
     "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
    ],
    [
-    53.88,
+    53.69,
     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/cert-in-flags-high-severity-vulnerability-in-apple-devices/136967704"
    ],
    [
-    74.14,
+    73.94,
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms"
    ],
    [
-    86.52,
+    86.33,
     null
    ],
    [
-    93.43,
+    93.24,
     "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video"
    ],
    [
-    104.81,
+    104.62,
     "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records"
    ],
    [
-    110.74,
+    110.54,
     "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data"
    ],
    [
-    115.2,
+    115.01,
     "https://www.ransomware.live/id/YXNjZW5kbGFib3JhdG9yaWVzLmNvbUBCcmFpbkNpcGhlcg"
    ],
    [
-    119.74,
+    119.54,
     "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
    ],
    [
-    124.56,
+    124.37,
     null
    ],
    [
-    127.1,
+    126.91,
     "https://simonwillison.net/2026/Dec/22/datasette-export-database"
    ],
    [
-    140.81,
+    140.62,
     "https://openai.com/index/chatgpt-financial-services-updates"
    ],
    [
-    147.29,
+    147.0,
     "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
    ],
    [
-    157.15,
+    156.86,
     null
    ],
    [
-    159.02,
+    158.74,
     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ransomware-attacks-surge-in-india-245-victims-recorded-in-2026/136967584"
    ],
    [
-    173.83,
+    173.54,
     "https://www.medianama.com/2026/12/223-meity-summons-meta-content-takedowns-instagram-facebook"
    ],
    [
-    182.11,
+    181.82,
     "https://www.thehindu.com/sci-tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/article71847604.ece"
    ],
    [
-    188.14,
+    187.85,
     null
    ],
    [
-    190.01,
+    189.72,
     "https://www.livemint.com/technology/ai-agents-challenge-online-travel-platforms-with-stronger-trip-planning-execution-jefferies-11798007286346.html"
    ],
    [
-    195.82,
+    195.53,
     "https://www.livemint.com/technology/tech-news/oppo-rolls-out-coloros-17-december-update-in-india-with-ai-scam-protection-and-manus-integration-11798002511974.html"
    ],
    [
-    203.42,
+    203.14,
     "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety"
    ],
    [
-    208.39,
+    208.1,
     null
    ],
    [
-    211.78,
+    211.49,
     "https://www.livemint.com/market/stock-market-news/dividend-record-date-alert-for-bambino-agro-digital-fibre-intelligent-supply-chain-shares-check-amount-11797997956498.html"
    ],
    [
-    217.75,
+    217.46,
     "https://www.livemint.com/market/indian-shares-seen-opening-flat-oil-surge-dents-sentiment-11797992646409.html"
    ],
    [
-    229.68,
+    229.39,
     "https://www.business-standard.com/markets/news/allied-blenders-share-price-rises-for-2nd-day-up-4-on-9-cr-investment-in-subsidiary-126122300466_1.html"
    ],
    [
-    236.42,
+    236.14,
     null
    ],
    [
-    239.11,
+    238.82,
     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
    ],
    [
-    243.02,
+    242.74,
     "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
    ],
    [
-    254.47,
+    254.18,
     "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main"
    ],
    [
-    259.37,
+    259.08,
     null
    ],
    [
-    261.24,
+    260.95,
     "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher"
    ],
    [
-    266.45,
+    266.16,
     "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control"
    ],
    [
-    272.9,
+    272.62,
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0t2ZnpDcHpncDVQdlVJbmhiMjU2NXRHRk5SbXlBTWQxUDV3SVJHbUYwdDlRWFVxT3BQNHRvZ0JxVmNmV29BNVB6cU5WX3dhYk45UGhNTElpRUNJMjlibjI2QVQ5QUtsRy1vTTczSno3Qm1pNnhEVmdEdmVDRlh6X1ZCOFdwMVJWU2pwTi12dGNNX3BsdXFuS1pPcHRyS3BWU0ZTaNIBqgFBVV95cUxOZ1MtbGVTSkhiQUNXdlRnQXcyZXU3ZGxQaWVoMjk4Vm9ZWll0RXJWTHh2alAxN1N6TllFNmMwaDRCTVJfVXg4dERIM3NDYlRrMTlIdE1tbUw4TnpuUmxLbkdHX3VvYnljVUFGWHZQWXFmSHZsNU5iMWdheG03c19wMDZRLW40VjQ1dlZ1bE9VbWZuT1g0UGtBYnBaTnk2c2xKclJvMkJtczBDQQ?oc=5"
    ],
    [
-    284.09,
+    283.8,
     null
    ],
    [
-    286.32,
+    286.03,
     "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
    ],
    [
-    290.78,
+    290.5,
     "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
    ],
    [
-    295.39,
+    295.1,
     "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk"
    ],
    [
-    300.29,
+    300.0,
     null
    ]
   ]
@@ -2959,7 +2994,7 @@
  "section_audio": {
   "cyber": {
    "file": "audio/2026-12-23-cyber.mp3",
-   "seconds": 196,
+   "seconds": 195,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "0a32f9c4a142",
    "marks": [
@@ -2972,47 +3007,47 @@
      "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video"
     ],
     [
-     19.18,
+     18.94,
      "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records"
     ],
     [
-     36.07,
+     35.83,
      "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data"
     ],
     [
-     54.31,
+     54.07,
      "https://www.ransomware.live/id/YXNjZW5kbGFib3JhdG9yaWVzLmNvbUBCcmFpbkNpcGhlcg"
     ],
     [
-     61.99,
+     61.75,
      "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
     ],
     [
-     77.16,
+     76.92,
      "https://security.paloaltonetworks.com/CVE-2026-111497"
     ],
     [
-     119.64,
+     119.4,
      "https://portswigger.net/research/xss-golfing-with-ai"
     ],
     [
-     134.93,
+     134.69,
      "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox"
     ],
     [
-     149.69,
+     149.45,
      "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js"
     ],
     [
-     173.93,
+     173.69,
      "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream"
     ],
     [
-     182.88,
+     182.64,
      "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement"
     ],
     [
-     191.42,
+     191.18,
      null
     ]
    ]
@@ -3247,92 +3282,96 @@
   },
   "since": {
    "file": "audio/2026-12-23-since.mp3",
-   "seconds": 231,
+   "seconds": 295,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "776994a6c10f",
+   "hash": "028e68b2ad22",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.02,
+     4.85,
+     "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+    ],
+    [
+     13.85,
+     "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+    ],
+    [
+     21.43,
+     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms"
+    ],
+    [
+     38.45,
+     "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+    ],
+    [
+     53.86,
+     "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms"
+    ],
+    [
+     75.72,
+     "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html"
+    ],
+    [
+     81.5,
      "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
     ],
     [
-     22.15,
+     98.64,
      "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials"
     ],
     [
-     28.94,
+     117.26,
      "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor"
     ],
     [
-     39.17,
+     127.49,
      "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027"
     ],
     [
-     45.74,
+     134.06,
      "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
     ],
     [
-     63.55,
+     151.87,
      "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories"
     ],
     [
-     70.56,
+     158.88,
      "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
     ],
     [
-     80.09,
+     178.94,
      "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
     ],
     [
-     87.46,
+     186.31,
      "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
     ],
     [
-     95.23,
+     206.26,
      "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
     ],
     [
-     104.5,
+     226.66,
      "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y?oc=5"
     ],
     [
-     111.89,
+     234.05,
      "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html"
     ],
     [
-     132.41,
+     254.57,
      "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
     ],
     [
-     148.61,
+     270.77,
      "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
     ],
     [
-     156.58,
-     "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
-    ],
-    [
-     169.44,
-     "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
-    ],
-    [
-     178.78,
-     "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
-    ],
-    [
-     190.27,
-     "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
-    ],
-    [
-     202.99,
-     "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
-    ],
-    [
-     226.1,
+     289.66,
      null
     ]
    ]
@@ -3340,6 +3379,103 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "18m",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday…",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "32m",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace…",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "US stocks open subdued after inflation data; AI worries linger",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
+    "source": "ET Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Wall Street opened on a muted note on Wednesday as investors assessed the latest US inflation data and its implications for Federal Reserve policy. Expectations of further monetary tightening next year weighed on sentiment, while investors…",
+    "added": "21:31"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Claude is refusing to do a ton of math now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "source": "The Verge AI",
+    "also": [],
+    "age": "48m",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic…",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
+    "source": "ET Stocks",
+    "also": [],
+    "age": "39m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Sebi has approved scrapping additional disclosure requirements for FPIs and eased SME IPO norms, while introducing changes to market infrastructure institutions, AIF regulations and monitoring of fund utilisation.",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "2h",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "The current stalemate of “no peace, no war” in the Middle East could escalate if Iran’s oil exports continue to be severely restricted due to the U.S. blockade, according to DBS. Iran has been sneaking oil through unofficial channels not…",
+    "added": "21:31"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3573,89 +3709,8 @@
     ],
     "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.",
     "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Nifty 50 prediction December 2027: Bull case target 32500; Emkay overweight on financials, consumer discretionary",
-    "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Nifty 50 prediction December 2027: Emkay Global sees up to 27 per cent upside in the Nifty 50 by December 2027 in its bull case. The brokerage favours financials, consumer discretionary and industrials",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history",
-    "url": "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "ICICI Bank Q3 Results Date: ICICI Bank will announce its Q3 results on January 16, 2027, as the private lender’s shares have rallied nearly 22% so far this year. The bank’s board will also review the financial results for the nine months…",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "IPOs",
-    "n_sources": 1,
-    "title": "Sagar Defence Engineering IPO booked 21% so far on Day 2. Check price band, objectives and brokerage views",
-    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms",
-    "source": "ET IPOs",
-    "also": [],
-    "age": "56m",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Sagar Defence Engineering's IPO was subscribed 21% by 2:40 pm on Day 2, with retail investors bidding 0.82 times their quota and NIIs 0.23 times. While Anand Rathi recommends subscribing for the long term, Swastika Investmart has a Neutral…",
-    "added": "17:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Tech, Media & Telecom Roundup: Market Talk",
-    "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main",
-    "source": "WSJ Markets",
-    "also": [],
-    "age": "27m",
-    "tier": 0,
-    "chips": [],
-    "summary": "Find insight on KPN, Nvidia and more in the latest Market Talks covering Technology, Media and Telecom.",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "US Markets: With massive 730% returns, Moderna shares emerge as 2026’s biggest S&P 500 winner - What drove Bull Run?",
-    "url": "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "7m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Moderna is on track to lead the S&P 500 in 2026, rising more than 730% on positive cancer-treatment trial results. The stock’s sharp swings have kept options premiums elevated, with implied volatility above recent realised volatility.",
-    "added": "13:31"
    }
   ]
  },
- "updated": "19:12 IST"
+ "updated": "21:31 IST"
 }

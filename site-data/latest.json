@@ -2509,17 +2509,97 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 13 stories, in brief.",
+    "Here's what's new since this morning, boss. 19 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with threats.",
-    "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
    ],
    [
     "label",
     "Number one.",
+    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+   ],
+   [
+    "head",
+    "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach.",
+    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+   ],
+   [
+    "body",
+    "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.",
+    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials"
+   ],
+   [
+    "head",
+    "AI-driven attack forces Ivanti to shut down its cloud ITSM platform.",
+    "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor"
+   ],
+   [
+    "head",
+    "Bounce Raises $27 million Led By Sofina, Eicher Motors Joins As Strategic Investor.",
+    "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027"
+   ],
+   [
+    "head",
+    "After Record Funding, What’s Next For Indian AI Startups In 2027?",
+    "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+   ],
+   [
+    "head",
+    "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed.",
+    "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+   ],
+   [
+    "body",
+    "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+    "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy.",
+    "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
    ],
    [
@@ -2528,13 +2608,8 @@
     "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
    ],
    [
-    "body",
-    "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.",
-    "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
-   ],
-   [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
    ],
    [
@@ -2544,7 +2619,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
    ],
    [
@@ -2553,13 +2628,8 @@
     "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
    ],
    [
-    "body",
-    "Plus, how China could respond to U.S. chip curbs, three undervalued dividend stocks and what’s next for Moderna after its stock saw a 745% rise in 2026 so far.",
-    "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
-   ],
-   [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
    ],
    [
@@ -2568,13 +2638,8 @@
     "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
    ],
    [
-    "body",
-    "With exports to Asia of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the California-headquartered chip designer.",
-    "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
-   ],
-   [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y?oc=5"
    ],
    [
@@ -2589,7 +2654,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html"
    ],
    [
@@ -2609,7 +2674,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
    ],
    [
@@ -2629,17 +2694,12 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
    ],
    [
     "head",
     "Financial services giant Voya discloses data breach affecting advisors.",
-    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
-   ],
-   [
-    "body",
-    "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.",
     "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
    ],
    [
@@ -2649,7 +2709,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
    ],
    [
@@ -2658,23 +2718,13 @@
     "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
    ],
    [
-    "body",
-    "Nifty 50 prediction December 2027: Emkay Global sees up to 27 per cent upside in the Nifty 50 by December 2027 in its bull case.",
-    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
-   ],
-   [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
    ],
    [
     "head",
     "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history.",
-    "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
-   ],
-   [
-    "body",
-    "ICICI Bank Q3 Results Date: ICICI Bank will announce its Q3 results on January 16, 2027, as the private lender’s shares have rallied nearly 22% so far this year.",
     "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
    ],
    [
@@ -2684,7 +2734,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
    ],
    [
@@ -2693,13 +2743,8 @@
     "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
    ],
    [
-    "body",
-    "Sagar Defence Engineering's IPO was subscribed 21% by 2:40 pm on Day 2, with retail investors bidding 0.82 times their quota and NIIs 0.23 times.",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
-   ],
-   [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
    ],
    [
@@ -2719,7 +2764,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
    ],
    [
@@ -3202,9 +3247,9 @@
   },
   "since": {
    "file": "audio/2026-12-23-since.mp3",
-   "seconds": 247,
+   "seconds": 231,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "e631e53f44fc",
+   "hash": "776994a6c10f",
    "marks": [
     [
      0.0,
@@ -3212,58 +3257,82 @@
     ],
     [
      5.02,
+     "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    ],
+    [
+     22.15,
+     "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials"
+    ],
+    [
+     28.94,
+     "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor"
+    ],
+    [
+     39.17,
+     "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027"
+    ],
+    [
+     45.74,
+     "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+    ],
+    [
+     63.55,
+     "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories"
+    ],
+    [
+     70.56,
      "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
     ],
     [
-     25.08,
+     80.09,
      "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
     ],
     [
-     32.45,
+     87.46,
      "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
     ],
     [
-     52.39,
+     95.23,
      "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
     ],
     [
-     72.79,
+     104.5,
      "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y?oc=5"
     ],
     [
-     80.18,
+     111.89,
      "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html"
     ],
     [
-     100.7,
+     132.41,
      "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
     ],
     [
-     116.9,
+     148.61,
      "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
     ],
     [
-     135.79,
+     156.58,
      "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
     ],
     [
-     158.86,
+     169.44,
      "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
     ],
     [
-     181.27,
+     178.78,
      "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
     ],
     [
-     205.97,
+     190.27,
      "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
     ],
     [
-     218.69,
+     202.99,
      "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
     ],
     [
-     241.8,
+     226.1,
      null
     ]
    ]
@@ -3271,6 +3340,102 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed…",
+    "added": "19:12"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+    "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials",
+    "source": "Help Net Security",
+    "also": [],
+    "age": "4h",
+    "tier": 2,
+    "chips": [
+     "Patch day"
+    ],
+    "summary": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and…",
+    "added": "19:12"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
+    "url": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor",
+    "source": "Inc42",
+    "also": [],
+    "age": "48m",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Electric two-wheeler startup Bounce has raised $27 Mn (around ₹243 Cr) in an equity funding round led by Belgium-based investment…",
+    "added": "19:12"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "After Record Funding, What’s Next For Indian AI Startups In 2027?",
+    "url": "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Indian AI startup funding touched a new-high in the first nine months of 2026, as the ecosystem is on its…",
+    "added": "19:12"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
+    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+    "source": "CNBC",
+    "also": [],
+    "age": "5m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+    "added": "19:12"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+    "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "6m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with the highest inflation rate in four years.",
+    "added": "19:12"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3492,5 +3657,5 @@
    }
   ]
  },
- "updated": "18:10 IST"
+ "updated": "19:12 IST"
 }

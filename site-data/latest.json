@@ -2509,17 +2509,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Seven stories, in brief.",
+    "Here's what's new since this morning, boss. 13 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with exploits and zero-days.",
-    "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
+    "Starting with threats.",
+    "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
    ],
    [
     "label",
     "Number one.",
+    "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+   ],
+   [
+    "head",
+    "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets.",
+    "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+   ],
+   [
+    "body",
+    "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.",
+    "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+   ],
+   [
+    "head",
+    "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins.",
+    "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
+    "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Plus, how China could respond to U.S. chip curbs, three undervalued dividend stocks and what’s next for Moderna after its stock saw a 745% rise in 2026 so far.",
+    "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+    "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "With exports to Asia of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the California-headquartered chip designer.",
+    "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y?oc=5"
+   ],
+   [
+    "head",
+    "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know.",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y?oc=5"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html"
+   ],
+   [
+    "head",
+    "Sebi's revised SME IPO norms to reshape listing choices, improve access.",
+    "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html"
+   ],
+   [
+    "body",
+    "Sebi's revised SME IPO framework offers mid-sized issuers greater flexibility in choosing listing platforms, while easing trading norms to improve liquidity and investor participation",
+    "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
    ],
    [
@@ -2539,7 +2629,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
    ],
    [
@@ -2559,7 +2649,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
    ],
    [
@@ -2574,7 +2664,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
    ],
    [
@@ -2594,7 +2684,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
    ],
    [
@@ -2609,7 +2699,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
    ],
    [
@@ -2629,7 +2719,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
    ],
    [
@@ -3112,44 +3202,68 @@
   },
   "since": {
    "file": "audio/2026-12-23-since.mp3",
-   "seconds": 151,
+   "seconds": 247,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "1fa763e613e8",
+   "hash": "e631e53f44fc",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.04,
+     5.02,
+     "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+    ],
+    [
+     25.08,
+     "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    ],
+    [
+     32.45,
+     "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
+    ],
+    [
+     52.39,
+     "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
+    ],
+    [
+     72.79,
+     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y?oc=5"
+    ],
+    [
+     80.18,
+     "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html"
+    ],
+    [
+     100.7,
      "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
     ],
     [
-     21.17,
+     116.9,
      "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
     ],
     [
-     40.06,
+     135.79,
      "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
     ],
     [
-     63.12,
+     158.86,
      "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
     ],
     [
-     85.54,
+     181.27,
      "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
     ],
     [
-     110.23,
+     205.97,
      "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
     ],
     [
-     122.95,
+     218.69,
      "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
     ],
     [
-     146.06,
+     241.8,
      null
     ]
    ]
@@ -3157,6 +3271,107 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "59m",
+    "tier": 2,
+    "chips": [
+     "Supply chain"
+    ],
+    "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the…",
+    "added": "18:10"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+    "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company…",
+    "added": "18:10"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
+    "url": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "35m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Plus, how China could respond to U.S. chip curbs, three undervalued dividend stocks and what’s next for Moderna after its stock saw a 745% rise in 2026 so far.",
+    "added": "18:10"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+    "url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [
+     "SpaceX watch"
+    ],
+    "age": "20m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Launch"
+    ],
+    "summary": "With exports to Asia of Nvidia’s industry-leading chips under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the California-headquartered chip designer.",
+    "added": "18:10"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 3,
+    "title": "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnVuQ1ZRTm13dVd2akJkVFh6alRyUmhtY2cxMFRWdkl4WlV3dmpzc280dC1RQ0VfNXVXMTNDaGRxMWZlUHJIZkxWQTNNSnItWTMzZU83cjZYd3JvcXFJM3liYmpQNmc4NzViU3ljZmRNVFRKZFJoalIyVkxrMWQtUkNudWJtemxQQzZwZzRNVExUNnVYZk5zaWxneng0UVVtNXBrc3V2WUo1T083ZWlpLTFJYkdaU3U4cTBvVXBSYTVudktCSTRBSkRJcmVZdHFoUWdOT0M5NHhodC0y?oc=5",
+    "source": "CERT-In watch",
+    "also": [
+     "The Hindu Tech",
+     "NDTV"
+    ],
+    "age": "33m",
+    "tier": 0,
+    "chips": [],
+    "summary": "",
+    "added": "18:10"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Sebi's revised SME IPO norms to reshape listing choices, improve access",
+    "url": "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html",
+    "source": "Business Standard Markets",
+    "also": [],
+    "age": "21m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Sebi's revised SME IPO framework offers mid-sized issuers greater flexibility in choosing listing platforms, while easing trading norms to improve liquidity and investor participation",
+    "added": "18:10"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3277,5 +3492,5 @@
    }
   ]
  },
- "updated": "17:31 IST"
+ "updated": "18:10 IST"
 }

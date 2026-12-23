@@ -2509,12 +2509,127 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. One story, in brief.",
+    "Here's what's new since this morning, boss. Seven stories, in brief.",
     null
    ],
    [
     "label",
+    "Starting with exploits and zero-days.",
+    "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
+   ],
+   [
+    "label",
     "Number one.",
+    "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
+   ],
+   [
+    "head",
+    "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day.",
+    "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
+   ],
+   [
+    "body",
+    "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.",
+    "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
+   ],
+   [
+    "head",
+    "Financial services giant Voya discloses data breach affecting advisors.",
+    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
+   ],
+   [
+    "body",
+    "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.",
+    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
+   ],
+   [
+    "head",
+    "Nifty 50 prediction December 2027: Bull case target 32500; Emkay overweight on financials, consumer discretionary.",
+    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
+   ],
+   [
+    "body",
+    "Nifty 50 prediction December 2027: Emkay Global sees up to 27 per cent upside in the Nifty 50 by December 2027 in its bull case.",
+    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
+   ],
+   [
+    "head",
+    "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history.",
+    "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
+   ],
+   [
+    "body",
+    "ICICI Bank Q3 Results Date: ICICI Bank will announce its Q3 results on January 16, 2027, as the private lender’s shares have rallied nearly 22% so far this year.",
+    "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
+   ],
+   [
+    "label",
+    "Now, ipos.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
+   ],
+   [
+    "head",
+    "Sagar Defence Engineering IPO booked 21% so far on Day 2. Check price band, objectives and brokerage views.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
+   ],
+   [
+    "body",
+    "Sagar Defence Engineering's IPO was subscribed 21% by 2:40 pm on Day 2, with retail investors bidding 0.82 times their quota and NIIs 0.23 times.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Tech, Media & Telecom Roundup: Market Talk.",
+    "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Find insight on KPN, Nvidia and more in the latest Market Talks covering Technology, Media and Telecom.",
+    "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
    ],
    [
@@ -2997,20 +3112,44 @@
   },
   "since": {
    "file": "audio/2026-12-23-since.mp3",
-   "seconds": 31,
+   "seconds": 151,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "41159689d960",
+   "hash": "1fa763e613e8",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.85,
+     5.04,
+     "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day"
+    ],
+    [
+     21.17,
+     "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info"
+    ],
+    [
+     40.06,
+     "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html"
+    ],
+    [
+     63.12,
+     "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
+    ],
+    [
+     85.54,
+     "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
+    ],
+    [
+     110.23,
+     "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main"
+    ],
+    [
+     122.95,
      "https://www.livemint.com/market/stock-market-news/us-markets-with-massive-730-returns-moderna-shares-emerge-as-2026-s-biggest-s-p-500-winner-what-drove-bull-run-11798009375652.html"
     ],
     [
-     26.09,
+     146.06,
      null
     ]
    ]
@@ -3018,6 +3157,108 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 2,
+    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+    "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day",
+    "source": "SecurityWeek",
+    "also": [
+     "BleepingComputer"
+    ],
+    "age": "2h",
+    "tier": 1,
+    "chips": [
+     "Exploited",
+     "Critical"
+    ],
+    "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Financial services giant Voya discloses data breach affecting advisors",
+    "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info",
+    "source": "BleepingComputer",
+    "also": [
+     "SecurityWeek"
+    ],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Nifty 50 prediction December 2027: Bull case target 32500; Emkay overweight on financials, consumer discretionary",
+    "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-december-2027-bull-case-target-32500-emkay-overweight-on-financials-consumer-discretionary-11798021396198.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Nifty 50 prediction December 2027: Emkay Global sees up to 27 per cent upside in the Nifty 50 by December 2027 in its bull case. The brokerage favours financials, consumer discretionary and industrials",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "ICICI Bank Q3 Results Date: When will the board meet? Check key details on dividend, earnings, share price history",
+    "url": "https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "ICICI Bank Q3 Results Date: ICICI Bank will announce its Q3 results on January 16, 2027, as the private lender’s shares have rallied nearly 22% so far this year. The bank’s board will also review the financial results for the nine months…",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "IPOs",
+    "n_sources": 1,
+    "title": "Sagar Defence Engineering IPO booked 21% so far on Day 2. Check price band, objectives and brokerage views",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms",
+    "source": "ET IPOs",
+    "also": [],
+    "age": "56m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Sagar Defence Engineering's IPO was subscribed 21% by 2:40 pm on Day 2, with retail investors bidding 0.82 times their quota and NIIs 0.23 times. While Anand Rathi recommends subscribing for the long term, Swastika Investmart has a Neutral…",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Tech, Media & Telecom Roundup: Market Talk",
+    "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "27m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Find insight on KPN, Nvidia and more in the latest Market Talks covering Technology, Media and Telecom.",
+    "added": "17:31"
+   },
    {
     "group": "stocks",
     "sub": "Markets",
@@ -3036,5 +3277,5 @@
    }
   ]
  },
- "updated": "13:31 IST"
+ "updated": "17:31 IST"
 }

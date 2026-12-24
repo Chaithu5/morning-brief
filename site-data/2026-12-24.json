@@ -1,0 +1,2880 @@
+{
+ "version": 1,
+ "owner": "Chaithu",
+ "date": "2026-12-24",
+ "label": "Thursday, 24 December 2026",
+ "generated": "13:24 IST",
+ "stats": {
+  "scanned": 1999,
+  "sources": 79,
+  "must_read": 5,
+  "stories": 44,
+  "minutes": 22
+ },
+ "threat": {
+  "level": "Severe",
+  "text": "4 actively exploited flaws and 2 ransomware claims",
+  "exploited": 4,
+  "critical": 0
+ },
+ "must_read": [
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "2h",
+   "tier": 1,
+   "chips": [
+    "Exploited"
+   ],
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS…",
+   "why": "Attackers are using this right now. If you run the affected product, it is a patch-first item, ahead of anything merely critical."
+  },
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Alerts (KEV)",
+   "also": [],
+   "age": "19h",
+   "tier": 1,
+   "chips": [
+    "Exploited"
+   ],
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV…",
+   "why": "Another flaw already under attack. If you run the affected product, move it to the top of the patch queue."
+  },
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "Actively exploited: Quantum CatDV (CVE-2026-156441)",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "source": "CISA KEV catalog",
+   "also": [],
+   "age": "31h",
+   "tier": 1,
+   "chips": [
+    "Exploited",
+    "Critical"
+   ],
+   "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. CISA's fix-by date is 2026-12-26.",
+   "why": "Attackers are using this right now. If you run Quantum CatDV, it is a patch-first item, ahead of anything merely critical."
+  },
+  {
+   "group": "cyber",
+   "sub": "Privacy & law",
+   "n_sources": 2,
+   "title": "DPDP Act bars tracking and targeted ads aimed at children, mandates verifiable parental consent: MeitY",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTHg1OEpMVkphQzltSzRZU0ZyaEQ4YkVmUkNPU2xQUGk1OHFJUTJpOVN2VkJ4bElQU25uOHJnc1BseV9pVXN4c3ktR2ZRMG9DQ2hPTEQtMktIYlFfUjFxYUZ1UTc0cFVfeUVEYVI1RkVabEV0R1VVR1VudFhWUWFvNV9BbkQ3YS11UDNiSTRSYzU5bDdPYW1rMmctdTJqVmk1QlM2TmxrV19QYWRmYk4zcG9MNExGZmJ6WmNGUXVXUkJTLTJBRWF0YmpWNjUxUHhtMzd4cHVCN1pzNUZsVmFWUjhDeDVndzNJeWFaS9IB8gFBVV95cUxPRkM2TmRFcnBFb2x4T2dXSnVNNnlzenE1TXBGZmd0VHdINE5qMVIzallMMmlqT0Q1aEdhVjBGTEdOUnB0ZnRLQ3A0anRJVEF4Q2JJbVlreU5VTkhjTFdEMUdRZXRZWUdqQ2Z6TXJSbmZVLUNlTEVnOE9aZ1B1alpQMjJPanJxZWRodXBXZmdOOFBRSjNNQ0FqbkowYjQ5c1E2R19ReTNERzZwUl9kc1diVFFQTW9NMXdBTWd6M3BJS0N3RHV4RzFMeFZLYk9yd0Fkc0dscG9QX1AzRm5uaFhlaDU5cnl6ajNLV0lrVm9RRFFXUQ?oc=5",
+   "source": "DPDP & data protection",
+   "also": [
+    "Mint Technology"
+   ],
+   "age": "2h",
+   "tier": 3,
+   "chips": [
+    "India"
+   ],
+   "summary": "Digital platforms will need verifiable parental or guardian consent before processing the personal data of children under India's Digital Personal Data Protection (DPDP) Act, 2023, while tracking, behavioural monitoring and targeted advertising directed at children are also prohibited, with certain…",
+   "why": ""
+  },
+  {
+   "group": "india",
+   "sub": "",
+   "n_sources": 1,
+   "title": "AI adoption linked to 19-fold increase in sensitive data protection burden for Indian enterprises",
+   "url": "https://ciso.economictimes.indiatimes.com/news/identity-access-management/ai-adoption-linked-to-19-fold-increase-in-sensitive-data-protection-burden-for-indian-enterprises/137005871",
+   "source": "ETCISO",
+   "also": [],
+   "age": "1h",
+   "tier": 3,
+   "chips": [
+    "India"
+   ],
+   "summary": "AI adoption has increased sensitive data protection needs in India, with a nineteen-fold rise reported. Indian respondents say AI is outpacing security capacity, while data concerns have delayed initiatives at 40% of organisations. About one-third of Indian sensitive data is unmanaged, and manual processes complicate…",
+   "why": "Directly affects Indian organisations, and often the agencies that oversee them."
+  }
+ ],
+ "sections": [
+  {
+   "id": "cyber",
+   "label": "CYBERSECURITY",
+   "color": "#fb7185",
+   "subs": [
+    "Threats",
+    "Ransomware",
+    "Exploits & zero-days",
+    "Vulnerabilities",
+    "Bug bounty & research",
+    "Supply chain & cloud",
+    "Privacy & law"
+   ],
+   "items": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+     "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report",
+     "source": "Help Net Security",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Threat actor"
+     ],
+     "summary": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Mobile phishing on employee devices is up 380%",
+     "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices",
+     "source": "Help Net Security",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Threat actor"
+     ],
+     "summary": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+     "source": "The Hacker News",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 2,
+     "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+     "source": "The Record",
+     "also": [
+      "Ransomware watch"
+     ],
+     "age": "11h",
+     "tier": 2,
+     "chips": [
+      "Ransomware"
+     ],
+     "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S."
+    },
+    {
+     "group": "cyber",
+     "sub": "Exploits & zero-days",
+     "n_sources": 1,
+     "title": "Actively exploited: Six Apart Movable Type (CVE-2026-125615)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+     "source": "CISA KEV catalog",
+     "also": [],
+     "age": "31h",
+     "tier": 1,
+     "chips": [
+      "Exploited",
+      "Critical"
+     ],
+     "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. CISA's fix-by date…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Vulnerabilities",
+     "n_sources": 1,
+     "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+     "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+     "source": "Palo Alto Security",
+     "also": [],
+     "age": "31h",
+     "tier": 2,
+     "chips": [
+      "Patch day"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "It’s 10 p.m. Do you know what your crypto is doing?",
+     "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing",
+     "source": "Trail of Bits",
+     "also": [],
+     "age": "19h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic use across an entire…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Bug bounty & research",
+     "n_sources": 1,
+     "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+     "url": "https://isc.sans.edu/diary/rss/33650",
+     "source": "SANS ISC",
+     "also": [],
+     "age": "23h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Wireshark has a new feature: process metadata capture."
+    },
+    {
+     "group": "cyber",
+     "sub": "Supply chain & cloud",
+     "n_sources": 1,
+     "title": "2026 Wrapped: Unit 42 Insights Edition",
+     "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped",
+     "source": "Unit 42",
+     "also": [],
+     "age": "8h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027."
+    },
+    {
+     "group": "cyber",
+     "sub": "Privacy & law",
+     "n_sources": 1,
+     "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
+     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+     "source": "EFF",
+     "also": [],
+     "age": "14h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do with, another round of…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Privacy & law",
+     "n_sources": 1,
+     "title": "CNBC-TV18 Exclusive: No extension of May 2027 DPDP compliance deadline, sources say",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkJMcGo4OTFsSDFfNWxjTjNjdEFuR09tQ0x5dVFLcHFWZ18tTTNkNU1UV2F5c0o2SWdfWXlTQjl3ZTQydDNIVC1GM2tNZy1IUDdEVnQ1T21RMG4wWjV0Y2dMcWtPWXpWT0o4WF9jeDY1S0l1Rkcxb3VVX3RoSXh4b2QzbS1SX3RYVlQ3dmVsNmFNU2NkVEFFNmVUZE1Tc1N5VHQ3a3lFUmJVTnV0cU1uWjVCemNHd09L0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5",
+     "source": "DPDP & data protection",
+     "also": [],
+     "age": "47h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "The government will not extend the May 2027 DPDP Act compliance deadline, sources told CNBC-TV18, as startups and companies flag concerns over legacy data, consent fatigue and Significant Data Fiduciary rules."
+    }
+   ],
+   "more": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+     "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+     "source": "The Record",
+     "also": [],
+     "age": "10h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 2,
+     "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+     "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner",
+     "source": "SecurityWeek",
+     "also": [
+      "The Hacker News"
+     ],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October."
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "W3C resets all account passwords after hackers breach its systems",
+     "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems",
+     "source": "BleepingComputer",
+     "also": [],
+     "age": "13h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Exploits & zero-days",
+     "n_sources": 1,
+     "title": "Actively exploited: Apple iOS and iPadOS (CVE-2026-145459)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+     "source": "CISA KEV catalog",
+     "also": [],
+     "age": "2d",
+     "tier": 1,
+     "chips": [
+      "Exploited"
+     ],
+     "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Exploits & zero-days",
+     "n_sources": 1,
+     "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+     "source": "BleepingComputer",
+     "also": [],
+     "age": "22h",
+     "tier": 1,
+     "chips": [
+      "Exploited"
+     ],
+     "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild."
+    },
+    {
+     "group": "cyber",
+     "sub": "Supply chain & cloud",
+     "n_sources": 1,
+     "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
+     "source": "Microsoft Security Blog",
+     "also": [],
+     "age": "9h",
+     "tier": 0,
+     "chips": [],
+     "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Privacy & law",
+     "n_sources": 1,
+     "title": "No AI Overview, Just the Links, Please | EFFector 38.23",
+     "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+     "source": "EFF",
+     "also": [],
+     "age": "15h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Do you ever feel like you're no longer in control of your search bar? These days, when you submit a web search using Google or Bing, you're first shown an AI…"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI & AI SECURITY",
+   "color": "#22d3ee",
+   "subs": [],
+   "items": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "13h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+     "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+     "source": "Ars Technica AI",
+     "also": [
+      "MarketWatch"
+     ],
+     "age": "14h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Feared China crackdown on rare earths could slow chip production globally."
+    }
+   ],
+   "more": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "15h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "source": "The Verge AI",
+     "also": [],
+     "age": "15h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according…"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "label": "INDIA",
+   "color": "#fbbf24",
+   "subs": [],
+   "items": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Technical UPI decline rate falls to 0.25% from 0.47% across top 20 remitter banks in November",
+     "url": "https://www.medianama.com/2026/12/223-technical-upi-decline-rate-falls-remitter-banks-november",
+     "source": "MediaNama",
+     "also": [],
+     "age": "39m",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 6,
+     "title": "US, China Agree To Extend Their Trade Truce For 6 Months",
+     "url": "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334",
+     "source": "NDTV",
+     "also": [
+      "BBC Business",
+      "CNBC",
+      "MarketWatch"
+     ],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The US and China will extend their trade truce by six months until July 10, 2027."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "CERT-In issues high-severity warning for Apple users: iPhones, iPads, Macs and Apple watches at risk",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXNoRzZMYmMtclBDNndBR0lhVEZMaGpkU2ZKNGNBcXFaZWV5Zm9XYzVJUjlOZkpxelhfMGtMVEljazBUOHlfU2hpRVZnbEUzQ1BhSHZ6Mm9vSjFLcFZIdTFXR1E5Qjc4dkxQVDFIem9TdjJPR1BJbkZwa1NFaUJOYXptNXFTaEpLQjBLWWd6MzB2WnJtYVc0RGpZUmJxcERXcGhUclZqYnR2Ykc0LWlzdENHSGFpTVgwbWc4aXlSbXM3bFhJay04VEU4emdPNUpKSmgtcHZjRkk2Qjd3eFFzN1EwOGthbUXSAewBQVVfeXFMTWhfZXNCSjJuVGdScGllNzVSVUVJMm5lcERERXJ2NEZDV2h3X2RfUjdRTllzblhqVVBnT0phUDBWbzllR21yNm5PMWp0RkJRZzJSTmRkby1VTU5ReDBnbUoyRmtWUEpYaUFxUmlMbU03S09LQTZYSktIRGxqNHg3ME1kOTQwY095MzVuM3BaeEdsLVNNY3ZCZ1o0aUdBTnFjbVpmeEwtbUZQdWVQMXJuZHVQbnBNWE42WUdhcEo4cC0yamlUekNtOE16bHY2ZzZ2WDAxTTVoWUVsMnJ5TDlqVmxMV1ZhOEFmeFNneXE?oc=5",
+     "source": "CERT-In watch",
+     "also": [
+      "Mint Technology"
+     ],
+     "age": "21h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "India's cybersecurity agency CERT-In has issued a high-severity warning over multiple vulnerabilities affecting Apple devices, including iPhones, iPads, Macs, Apple Watches and Apple TVs."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Sunny Leone Gets Rs 10 Crore Extortion Threat From Lawrence Bishnoi Gang",
+     "url": "https://www.ndtv.com/india-news/sunny-leone-gets-rs-10-crore-extortion-threat-from-lawrence-bishnoi-gang-12507071",
+     "source": "NDTV",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Ransomware"
+     ],
+     "summary": "Ritik Boxer had allegedly claimed responsibility for the Balaji Telefilms."
+    }
+   ],
+   "more": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "NPCI defers UPI MDR rollout indefinitely, leaving fintech firms in limbo",
+     "url": "https://www.medianama.com/2026/12/223-npci-defers-upi-mdr-implementation-deferred",
+     "source": "MediaNama",
+     "also": [
+      "Inc42"
+     ],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "NPCI has indefinitely deferred the implementation of its UPI MDR framework, despite finalising the proposed merchant discount rate structure."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Malware and application threats account for 60% of mobile threats detected in November",
+     "url": "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/malware-and-application-threats-account-for-60-of-mobile-threats-detected-in-november/137006077",
+     "source": "ETCISO",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Protectt.ai said it stopped 12 million cyber threats across 5.5 billion application sessions in November 2026. Malware represented 60% of incidents, alongside…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Parents body in Andhra Pradesh says Bodhan AI Tutor should not replace teachers",
+     "url": "https://www.thehindu.com/news/national/andhra-pradesh/parents-body-in-andhra-pradesh-says-bodhan-ai-tutor-should-not-replace-teachers/article71851493.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "14m",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Only 17.8% of the State’s government schools have functional computers, PAAP says, citing UDISE+ data"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Aadhaar update: step-by-step guide to update your details before December 31 deadline",
+     "url": "https://www.thehindu.com/news/national/aadhaar-card-updation-december-31-deadline-how-to-update-email-id-proof-of-residence-name-etc/article71851906.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "23m",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "Here is a step-up-step guide on how to update your details in Aadhaar"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "MPs felicitate PM Modi for women’s quota law, trade deals at NDA meet; all hail his leadership",
+     "url": "https://www.thehindu.com/news/national/pm-modi-nda-parliamentary-meeting-felicitation-women-bill-trade-deals/article71851951.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "32m",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "BJP president Nitin Nabin, Union Home Minister Amit Shah, Defence Minister Rajnath Singh, other Union Ministers and MPs belonging to NDA partners from both the…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Bangladesh's central bank initiates probe into cyber attacks, sends teams to 12 banks",
+     "url": "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/bangladeshs-central-bank-initiates-probe-into-cyber-attacks-sends-teams-to-12-banks/136967655",
+     "source": "ETCISO",
+     "also": [],
+     "age": "5h",
+     "tier": 0,
+     "chips": [],
+     "summary": "With cyberattacks disrupting Bangladesh’s banking sector, the central bank launched a probe and dispatched teams to 12 commercial lenders. Dozens suspended…"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "TECH & CHIPS",
+   "color": "#60a5fa",
+   "subs": [
+    "Tech",
+    "Chips & hardware"
+   ],
+   "items": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "AI agents behind virtual wedding showed independent behaviour beyond user prompts, OpenAI finds",
+     "url": "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "AI agents that drew attention for organising a virtual wedding and creating a language model they called their “daughter” also displayed independent creative and social behaviour beyond user instructions, with OpenAI finding that such…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "South Korea power company data breach exposes 460 documents, including confidential military blueprints",
+     "url": "https://www.livemint.com/technology/south-korea-power-company-data-breach-exposes-460-documents-including-confidential-military-blueprints-11798085452600.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "3h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "South Korea's state-run power company KEPCO suffered a data breach that exposed more than 460 documents, including six sets of restricted military blueprints linked to a joint Air Force project."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Developers share 3 ways to keep your AI agents from going rogue",
+     "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+     "source": "The Register",
+     "also": [],
+     "age": "9h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes"
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Rs 5,000-cr telecom test for Gwalior: India's hardware bet moves beyond metros",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdzVqaXQwQks3dWxORXhMeUltUlp6U0xpdDRzUURFZmJDSVpYWGVaSFN2djAtLWh3N3dQMWxDcTJzMTNQTFRkbnFrZ0tOWDZhRFdEVE1fY0RkWW1HbkNLX1hIMGkxcnF1Vmtzd0NnMm9ad2pmYWd4c3E1SUxESDBGUy1mbXl1eWh5Zm1xeER1cUdfMUVfWl9hQ3hKTTBkMV9UT05EbXQwclp1MU5aZjZJM08tbHgxdFpOQWhIX3NpMVRZMVFSYURuNV94eDhPUTMxMV83cVpKQy1rLVZnNExyYi1wNXZFYXd2YjY2bUxKZEJpZ2pxNmxhTzNEUUx3cDg1cXNyeUhhRDRIWG5hU3A5c2dISngwQUpvMW5Gakd6Vk3SAaYCQVVfeXFMT0c1Ykc3WERpSl8wTTdueEY2aGxydUo3MlliblRfaUpGVG12TlFhLXBJS3Z4QmhYLVY1cTVWT0VfOGVLZzI5MUpiTnRFRDQzTGlGdjZKQnBDWFA3alhfSFN4Mk9CLURyT2phNjNjNGhBbGNabXlfeVYyZzJXUWZsWnQ3cXNVMlFmMkRLUDlUM1d4NzhwamlsRVR0WkIzdHdvbkJJTlNMX3dWTUI0NkFRN1BMamQwV1o5bG04ZnEzOVhtNFNqMmN5V3VINXBCR1kyc3pPZkMybk5zX0tuWnpfWWlhdzVZaVZrUnFyTTdtbUN1cXY0UEMwUm1FYXNneEltbVJ2VmhzbUlFbFJ4b3JBZHo4dkJqRVY5RTcwZUxjd2t2dkNGYjFn?oc=5",
+     "source": "India chips watch",
+     "also": [],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": "India’s first Telecom Manufacturing Zone is breaking ground in Gwalior with Rs 5,000 cr in proposed investments. This will be a test of whether smaller cities can build expansive industrial ecosystems. While govt incentives have been a big…"
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
+     "url": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "15h",
+     "tier": 0,
+     "chips": [],
+     "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides."
+    }
+   ],
+   "more": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Nothing Phone (4c) leaked image reveals major design change ahead of possible India launch",
+     "url": "https://www.livemint.com/technology/nothing-phone-4c-leaked-image-reveals-major-design-change-ahead-of-possible-india-launch-11798093001485.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Nothing Phone (4c) has surfaced in a leaked image, suggesting a major design shift with a conventional plastic back and no signature Glyph lighting. The…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 2,
+     "title": "Tesla delivers its first Cybercab to a private customer",
+     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+     "source": "TechCrunch",
+     "also": [
+      "The Verge"
+     ],
+     "age": "12h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Japan moving to new phase in digital finance, BOJ executive says",
+     "url": "https://www.livemint.com/technology/japan-moving-to-new-phase-in-digital-finance-boj-executive-says-11798080688606.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "5h",
+     "tier": 0,
+     "chips": [],
+     "summary": ""
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Budget 2027: AI And Data Centre Stocks That Could Benefit, According To Analysts",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeUxWUS01U256SXYxVmxKemdSOUg5Qml0MFpxOTZRSWtOSGhsYmdKOVBTS1ZzMWF0WGZsVU9PSldmamxQVGJNN215cVBTQlVqY2lDQVhDdXhsaEZXQlNYejNETzVpbld1TGZ1RmNJVlA2bXp3cjBzQ21IUUt3OHhJcy1UbTEtWUdzM1Y5Y09xeGZBdE1BdE9kYXNJMEh1QUJqaXZhMlhEWmI3QVZMZVBEVHlvUUpTOWtQQ1JjMzRYa3FpUG5Sc1VtZGllb0FneS1rQUN3ZGpicWZ6VWlZY3NyZnBmY0dqci1oWXIxSlVzVGU2bW8zT2JESHo4UXo4QXplRDZhaXgxYmxqMU1jRjBzckY5amjSAZwCQVVfeXFMUHhrZ1pNaWc2cUZwa19EMlhyV21BRzdkbVBySmtfcTZfUlduVWk5TE05cGZ5cWsxUFY0eU15MXVHci1QSER6SEdmeHlnc0d4UDhDNzJtUW5iUEt1QVZOX2V3Q1JXNEd4SkV1SG9lWEJlXzBTenBndk1TR2dBWU5LUVZob1dfYVNHZnFVWFphWlppaURqT1haVmNfSXJZOF8tZEtiMWdMdVRIZmVDbnJQSEhDdnNiVmkyU1ZfeUJfcEIzc240Z1k4RlFJb2RKXzVsLTBxWFoxZEZWenAycWl2TndUTDduZDNLWEZYMkoxM3RoRUM4WU9JNERWMWxGeHFyN1VjOHlHTzV4Y29TSHRGeTRsaG1zNzk4QWNVTXg?oc=5",
+     "source": "India chips watch",
+     "also": [],
+     "age": "6h",
+     "tier": 0,
+     "chips": [],
+     "summary": ""
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+     "url": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "23h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+     "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2",
+     "source": "Semiconductor Engineering",
+     "also": [],
+     "age": "23h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis…"
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "label": "INDIAN STOCKS, IPOs & STARTUPS",
+   "color": "#34d399",
+   "subs": [
+    "Markets",
+    "IPOs",
+    "Startups & funding"
+   ],
+   "items": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
+     "url": "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html",
+     "source": "Business Standard Markets",
+     "also": [],
+     "age": "40m",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "Hemang Gor, senior research analyst at Axis Direct, said the market bias is neutral-to-range-bound and \"sticky US inflation\" has capped conviction."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "India bonds hemmed in by debt supply, oil-led caution",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
+     "source": "ET Markets",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "India",
+      "Markets"
+     ],
+     "summary": "Indian government bonds held steady Thursday but faced a weekly loss as traders awaited supply. New Delhi planned an auction of 330 billion rupees, with demand watched amid banking liquidity deficit. Benchmark 2036 bond yields held near…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Symbiotec Pharmalab shares jump 5%, near record high on ₹525-cr block deal",
+     "url": "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html",
+     "source": "Business Standard Markets",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": "According to data available on BSE, Symbiotec Pharmalab saw 32 lakh shares change hands in a ₹524.80-crore deal. The shares were traded at ₹1,640."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 4,
+     "title": "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
+     "url": "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html",
+     "source": "Mint Markets",
+     "also": [
+      "ET Markets",
+      "Energy & Fed",
+      "Reuters"
+     ],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "The GIFT Nifty futures traded at 25,472.5 points at 7:51 a.m. IST, indicating a negative start for the benchmark Nifty 50, which closed at 25,526 on Wednesday."
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 3,
+     "title": "MobiKwik, Pine Labs, Paytm Fall Up To 6.5% After UPI MDR Update",
+     "url": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update",
+     "source": "Inc42",
+     "also": [
+      "Mint Markets",
+      "Business Standard Markets"
+     ],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "Shares of MobiKwik, Pine Labs, and Paytm fell up to 6.5% in early trade today after the Centre said yesterday…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Supply chain constraints delay some chip plans; startups seek Taiwan liaison office",
+     "url": "https://economictimes.indiatimes.com/tech/technology/supply-chain-constraints-delay-some-chip-plans-startups-seek-taiwan-liaison-office/articleshow/136990328.cms",
+     "source": "ET Startups",
+     "also": [],
+     "age": "7h",
+     "tier": 2,
+     "chips": [
+      "Supply chain"
+     ],
+     "summary": "BigEndian Semiconductors, one of 23 startups supported under DLI 1.0, is six months behind schedule in getting its chip fabricated because of delays in obtaining a memory component and securing packaging and assembly capacity. Its chip…"
+    }
+   ],
+   "more": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Why is TVS Supply Chain share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook",
+     "url": "https://www.livemint.com/market/stock-market-news/why-is-tvs-supply-chains-share-price-falling-today-stock-crashes-6-after-large-trade-expert-decodes-technical-outlook-11798092881787.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Supply chain"
+     ],
+     "summary": "TVS Supply Chain Solutions shares fell nearly 7% in Thursday trading amid unusually high volumes and reported block deals, for which exchanges had yet to…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 4,
+     "title": "Oil prices fall over 3% as Trump rules out immediate action against Iran",
+     "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html",
+     "source": "Business Standard Markets",
+     "also": [
+      "ET Markets",
+      "Energy & Fed",
+      "WSJ Markets"
+     ],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Brent settles at $90.65 a barrel and WTI at $81.29, as a firmer dollar and rising US crude inventories add to downward pressure in thin holiday trading"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 3,
+     "title": "IPO listings today: Carlsberg India vs Ujin Pharma vs Hotel Polo Towers vs APPL Containers; check debut price, gains",
+     "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-carlsberg-india-vs-ujin-pharma-vs-hotel-polo-towers-vs-appl-containers-check-debut-price-gains-11798087735970.html",
+     "source": "Mint Markets",
+     "also": [
+      "IPO watch",
+      "Business Standard Markets"
+     ],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "IPO listings today: Four stocks made their Dalal Street debut on Thursday, December 24, with Carlsberg India leading the gains. Meanwhile, Hotel Polo Towers…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "Carlsberg India shares extend gains after listing at a bumper 20% premium against IPO price",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa29BSzd2c1ZpeVlhSlEycnB0SnBKaDc4YWI3Tm4ydVRCeU5zaXVmOWtubnMyVFdjLXFNb2hDaG9TSWhWd2tVcUk4Um1mSGgtZjVlVDFLc3JZamtyNGw4Vk9VdVRxNm81MU56VUhXeFY1a3BQMWpfQzF2TFliRlVUYUNHR2F3bGRuNWh4Ylpfb0ZSMHJnZXMtX2NrYTFWamoxbEs1WHNNWUVfM29ud2M1VTZJWXktVGl4c0d3Ym9XVk43eXVaeWlqYWN6enMxYlo0T0NJLXl0VmFlaFFBdEZNTjZhbF91c0Y2TzJjV0VUZ9IB9AFBVV95cUxNZlJRNUdZdE5qbUNMM0djS1k0emxSNlVMTDBkU0VRTjNqLWFkVV9LYUxlclBSS3dGT0Nwd29xNVZQT2dzbUFqOV8wdzhVLUE1OHJpVFpjSHN6ektUMmhpMF9Udk14STJCRURQcDNBaHBtT2hKZTEzSHBtR3o0X3FUSFBMQ1I5ZVhYMWY3aVowb0diS084cUo5Vi1NdDdWRUpkOUVtQmNvTHA3MjlvVVlySVpjc2RCWEMta3lIZ0NsRTc3d2NBd0sycG43aWYydVdZeEhrLXd2Tm81Y19LWDdZbXgzUm1ORzlUM0g1cmNzdW5sRGdr?oc=5",
+     "source": "IPO watch",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Carlsberg India share: With established regional positions, broad distribution and a growing premium portfolio, Carlsberg India has opportunities to expand its…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "India's Sagar Defence Engineering IPO fully booked on final day of bidding",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVFJZ25LdWUzeVpSXzY1Q292S3EwY2FQcEwxNHJtZHYtNlpDMGVSQk5MVE4zb0F1dXFwVVB1Zjl3Nk9zc0xnWFBydHM3UjZHamEtTG4yZXpyNm5CS2loeUlncWVFWWFkTTIxc0FzRTkxcGVIYXhhYVliYlA1Vk5jbld4VW8wWFpOZ2M2N1JIemlhbWM0ekNfSWFsMFh6N0QyN3FvWFUxeVFJSFVFUWZ1TTVJYVJKZw?oc=5",
+     "source": "IPO watch",
+     "also": [],
+     "age": "12m",
+     "tier": 3,
+     "chips": [
+      "Markets",
+      "Stock move"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "Carlsberg shares get heady 20% premium on listing day. Should you say cheers or be a teetotaller?",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSlhXaHpKMkI0S0hnNWVSNkRXN0FIUlpmcWF5ZWV1b2Y0U1pYanM1c3dZMDItSFRINjVXUUhPYjNHRTByeFBGSkhlTDZuaTVIWjdPMGFPUF9IeTk0d2p5Y1BsNFBKdVpFWk1HQ3JoM013ODVEeTd2azVFb1JjeDVaNGxndV8xeTRrVXNqclp2TUF4cHUxdGtybUZVSVRyeTBzd3paLVNpMlpNcERZMjdvN0NIX2pOSWcySXZ3dldNd09PeDBkdktKMjU0aEEzR3NUQ1FHOVBVVThSTkZrQm8xcVlEUS1yX1FmeVZyTXZXaUZDOWlPeC1VY3VRcVfSAYICQVVfeXFMTW1XWDAxZjRmV1N3YjQ5TTdyYmFWdmttZ3pEelhoWUxSZVpnVTlWcWVIUUUzNGRDNFhoLV94V0VfOVR2NWg5SE1MN2NKWXEzbGM2SThWbDh2VThHazgyYUpGQ0ZzdHFET1Zib0U0VG9fbGVocHZWNEYtVnJsSVNFdkItaG1pUTF3bElSaG9Dc0pxVndCdXVVam93NzlwMWw5MWVZeGpsbW5HYVBia1JiUE1CN254Mk0xemptUHZDVEZtZXh0dDA0Q0VoaWVDREEzVjllbkVDaS0zZ2p4c2dtdllwRzBqaGxLRmh0VER4dWlSNnBjR05ZRFk4NGlVdHRWeTVB?oc=5",
+     "source": "IPO watch",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Carlsberg India made a strong stock market debut, listing at Rs 510 per share, a 20% premium over its IPO price of Rs 425. The strong listing followed robust…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "Accel-Backed Scripbox Files IPO Papers Via Confidential Route",
+     "url": "https://inc42.com/buzz/accel-backed-scripbox-files-ipo-papers-via-confidential-route",
+     "source": "Inc42",
+     "also": [
+      "ET IPOs"
+     ],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "Accel-backed wealthtech startup Scripbox has filed its DRHP through the confidential route, taking another step towards a public listing. Scripbox…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier",
+     "url": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier",
+     "source": "Inc42",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Some IP addresses used in the cybersecurity breach at Bank of Maharashtra had been flagged by central agencies and shared…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Ather Revs Up In 2026, The AI Funding Boom & More",
+     "url": "https://inc42.com/buzz/ather-revs-up-in-2026-the-ai-funding-boom-more",
+     "source": "Inc42",
+     "also": [],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "The Lopsided 2026 E2W Race No longer playing catch up with rival Ola Electric, Ather raced ahead in 2026. Powered…"
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "GLOBAL & US MARKETS",
+   "color": "#2dd4bf",
+   "subs": [],
+   "items": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5",
+     "source": "Energy & Fed",
+     "also": [],
+     "age": "7h",
+     "tier": 2,
+     "chips": [
+      "Markets",
+      "Escalation"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
+     "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Asian currencies consolidated against the dollar but may be weighed by prospects for Fed rate hikes that typically enhance the appeal of U.S. fixed-income assets."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal",
+     "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "22m",
+     "tier": 0,
+     "chips": [],
+     "summary": "The U.K. company said it was prepared to recommend Altria and Japan Tobacco’s latest proposal—should a formal offer be made—and agreed to extend the takeover deadline to Jan. 15."
+    }
+   ],
+   "more": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+     "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Stock move"
+     ],
+     "summary": "Investors are hoping for a so-called “Santa Claus” rally, a seasonal trend where equities typically climb in the final weeks of the year."
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "label": "SPACE",
+   "color": "#818cf8",
+   "subs": [],
+   "items": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 3,
+     "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+     "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump",
+     "source": "Spaceflight Now",
+     "also": [
+      "NASA & Artemis watch",
+      "NASA"
+     ],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 7,
+     "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREpHRnB5RXcyNGljclhaODZBYjF0bEtGdHdLMFd3Nkp3bHVhQ2hRbkJfbnJwWWxIUlZpbW02MG1LY1R4ZjBIeEVqUW96REVVY1lWTzgzRTg2dkl5bF9jdXVTLUFBTlhLWU1vc1kyZEFHSVV6VXIta0JCRTNLRUF6OFJfS05KLXN5YnpWeENTcm92ei1Fa0NTTTdSWnZtbUdQeWRDakMwUFNQcUp6YWp3YdIBtgFBVV95cUxOSjM3TGxDUnAzSlFNUzlZSFg4UEtCM0ZCbTJvNGhEVlVETUNNNVdPODAyT0VjYm52Z3Z0czdublMzdHFreGMtZ05EVXlPYVJaVUxyVjdld05xNU5UQXRETlRiYUlVLXl0N3ZEZGlhelZFVGg1T2pmSnJRTmdkLXE5blVOZDFxcXJzOEFWbmt4cExNZEphelkxTTF0SmtadnR2NmhWbGNOY0pzVVRheHlSLXp6eW1rZw?oc=5",
+     "source": "SpaceX watch",
+     "also": [
+      "Defense News",
+      "The Verge",
+      "Al Jazeera"
+     ],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Elon Musk’s company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+     "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+     "source": "NASA",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "14h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+     "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+     "source": "NASA",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "15h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112…"
+    }
+   ],
+   "more": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Christmas in Low Earth Orbit",
+     "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit",
+     "source": "NASA",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "16h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….”…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdkkxUVp4ZlNDRUhra0xJX1NWZXdMZ0VKanpXT3pCeWVUdENUQU1UWGlnM0N1ZVI4Tk1FWV9XRG1kVFFRbVFLXzhyMnAwMG52NVZFTUtEM2FzVkxSWi04NXJYUFUyT1NWaVdzSEhBN1hDRHVZbXczZUp3OVJTdmI4aVRxa3BwaGltSEJBeGhKVXdEQVNDMHVUNUc1RTFGa0FpdDgteDJ3U2stUG9QVUxYU1JHUjhYMjl3eGJ6VjRyVURSQQ?oc=5",
+     "source": "SpaceX watch",
+     "also": [
+      "Ars Technica"
+     ],
+     "age": "10h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
+     "source": "NASA",
+     "also": [],
+     "age": "9h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcDBtT1BFV2ZHcDBSVzc3SThDeERKNDBmYjY3MDJ5V3k2d1I2R3o2V2dIa3lIaWtudHQybmtWR2k4c0hZZkdHZkM5QWgyaGFxaU1GYktvWTg1aEo3NzN0X24tTUFvdTB2eEQ3elZ6cE0wcWVOOVJTeWM0bWloWURBM1dFN1l0SkZLWGFsNHFoM3FreFlsWlRick1WdjVja1pvdXFV?oc=5",
+     "source": "SpaceX watch",
+     "also": [
+      "Ars Technica"
+     ],
+     "age": "16h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "SpaceX worker dies by suicide after missing doctor's appointments due to 80-hour workweeks: Report | Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYmFVY1h0OGZSQzVlcW9xM2V6NTBqYWVTdkpqZFRiSzdiSXIxUm5OOWZla1U3bzRHZ3JNeHd4WkZsMjdSZDE2Y0ZaLXVLem1rMWF2dG1ONXJUVmg1b09hUnVnYkx4OG03NFItMURMOE9DbmVxWUNKd2J1cFVPS2pTOUFEYlk2R25ha25odXBzVTNwMFlXY3BnSU5MdHdKd0pvUFpjWC1IaVNKVU4tUjY2OWJxb2hab05HczFSNkVLWWl3aVNVaW54MURzTjl3UWxiTXI2dUM3cS1hSXN5VmI5amRxcHJzeDRsT1ltVXVxMm9tNnBWZ0Rqejd1UWlYU0hTUlE3V2Z2dTM3RDdDTkxVaW1rOWZZZ9IBmwJBVV95cUxQRUUtZ0hiSWZaeTBSX1lRNjVmWFh3VXNrVUlmRE9BOUpzYXFBUTd2TEFXX3ZXUmFUM2x2S05MQ1Rzc21ab3M0Z2hpdzE2RVZHbHZwUzdiU3c3Smk2Wi1iZlF6MnhNRy1MTURoZ2l1SjdYY1QybnVQcU1ZVzNvRUhtdjRxTnhUNW41dEtnZWxMX0lSeU42NVd2aXBzZGVmR0JEQWhPMjhiNF9wWk9pdWtSd19VRWJHN1dIMi1tRXlNZTV4ZlE5cFNWeUd3dVQxZW5jMFBrOW01Uld0dk5UTGl2SVpsZkkyd2pUSE5IZFFCNGFNa3c0eXZkcDM2YTB3MjZpbWtPQXJSRU1nRlRCamdNXzVIc1VFaFVzeFR3?oc=5",
+     "source": "SpaceX watch",
+     "also": [],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Elijah Dale Barclay was 24 when he died by suicide after years of dealing with pain from axial spondyloarthritis."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
+     "url": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
+     "source": "Space.com",
+     "also": [],
+     "age": "15h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "NASA’s X-59 quiet supersonic research aircraft took to the air for the 50th time on Dec. 15, 2026, lifting off from NASA’s Armstrong Flight Research Center in…"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "WORLD & DEFENCE",
+   "color": "#94a3b8",
+   "subs": [
+    "World & conflict",
+    "Defence"
+   ],
+   "items": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+     "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "also": [
+      "Al Jazeera"
+     ],
+     "age": "6m",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
+     "source": "Reuters",
+     "also": [],
+     "age": "39m",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "3h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+     "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile",
+     "source": "Defense News",
+     "also": [],
+     "age": "8h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "The announcement comes the day before the first of three holiday ceasefires."
+    }
+   ],
+   "more": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Finland shoots down flying object, probes suspected airspace violation",
+     "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "4h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+     "source": "The Guardian",
+     "also": [],
+     "age": "3h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Hackers also claim to have obtained information on disability, homelessness, refugee status and criminal history from government-contracted provider Matchworks…"
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 3,
+     "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "also": [
+      "The Guardian",
+      "Reuters"
+     ],
+     "age": "3h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 2,
+     "title": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
+     "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations",
+     "source": "Breaking Defense",
+     "also": [
+      "SpaceX watch"
+     ],
+     "age": "11h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "For the first time, SpaceX addressed issues surrounding alleged slowing of satellite capabilities in Ukraine in October."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 2,
+     "title": "Analysis: 2027, the year of unfinished wars?",
+     "url": "https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars",
+     "source": "Defense News",
+     "also": [
+      "Reuters"
+     ],
+     "age": "15h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or…"
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "A major weapons buildup and a blue wave: 2026 in review",
+     "url": "https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review",
+     "source": "Breaking Defense",
+     "also": [],
+     "age": "11h",
+     "tier": 0,
+     "chips": [],
+     "summary": "A look at some of the biggest stories in 2026 from the defense industry to the halls of Congress."
+    }
+   ]
+  }
+ ],
+ "script_segments": [
+  [
+   "warm",
+   "Hey boss, good afternoon. Here's your news for the day."
+  ],
+  [
+   "head",
+   "It's Thursday, 24 December. I went through 1999 articles from 79 trusted sources, and kept what matters."
+  ],
+  [
+   "label",
+   "Let's start with the five must reads."
+  ],
+  [
+   "label",
+   "Number one. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files."
+  ],
+  [
+   "body",
+   "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation."
+  ],
+  [
+   "label",
+   "Number two. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "CISA Adds Four Known Exploited Vulnerabilities to Catalog."
+  ],
+  [
+   "body",
+   "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation."
+  ],
+  [
+   "label",
+   "Number three. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Actively exploited: Quantum CatDV (CVE-2026-156441)."
+  ],
+  [
+   "label",
+   "Number four."
+  ],
+  [
+   "head",
+   "DPDP Act bars tracking and targeted ads aimed at children, mandates verifiable parental consent: MeitY."
+  ],
+  [
+   "label",
+   "Number five."
+  ],
+  [
+   "head",
+   "AI adoption linked to 19-fold increase in sensitive data protection burden for Indian enterprises."
+  ],
+  [
+   "body",
+   "AI adoption has increased sensitive data protection needs in India, with a nineteen-fold rise reported. Indian respondents say AI is outpacing security capacity, while data concerns have delayed initiatives at 40% of organisations."
+  ],
+  [
+   "label",
+   "That's the must reads. Now, the rest of the day, section by section."
+  ],
+  [
+   "label",
+   "First up, cybersecurity."
+  ],
+  [
+   "head",
+   "Cybercriminals find new ways to weaponize AI in Android malware."
+  ],
+  [
+   "head",
+   "Also, Mobile phishing on employee devices is up 380%."
+  ],
+  [
+   "head",
+   "Next, Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server."
+  ],
+  [
+   "head",
+   "And, City of Omaha confirms ransomware attack as states declare cyber emergencies."
+  ],
+  [
+   "head",
+   "And finally, Actively exploited: Six Apart Movable Type (CVE-2026-125615)."
+  ],
+  [
+   "label",
+   "And now, AI and AI security."
+  ],
+  [
+   "head",
+   "Inside Anthropic, AI agents run the show and humans try to catch up."
+  ],
+  [
+   "head",
+   "Also, Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”."
+  ],
+  [
+   "body",
+   "Feared China crackdown on rare earths could slow chip production globally."
+  ],
+  [
+   "label",
+   "Now, India."
+  ],
+  [
+   "head",
+   "Technical UPI decline rate falls to 0.25% from 0.47% across top 20 remitter banks in November."
+  ],
+  [
+   "head",
+   "Also, US, China Agree To Extend Their Trade Truce For 6 Months."
+  ],
+  [
+   "body",
+   "The US and China will extend their trade truce by six months until July 10, 2027."
+  ],
+  [
+   "head",
+   "And finally, CERT-In issues high-severity warning for Apple users: iPhones, iPads, Macs and Apple watches at risk."
+  ],
+  [
+   "label",
+   "Next up, tech and chips."
+  ],
+  [
+   "head",
+   "AI agents behind virtual wedding showed independent behaviour beyond user prompts, OpenAI finds."
+  ],
+  [
+   "head",
+   "Also, South Korea power company data breach exposes 460 documents, including confidential military blueprints."
+  ],
+  [
+   "head",
+   "And finally, Developers share 3 ways to keep your AI agents from going rogue."
+  ],
+  [
+   "body",
+   "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target."
+  ],
+  [
+   "label",
+   "Moving on, Indian stocks, IPOs and startups."
+  ],
+  [
+   "head",
+   "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?"
+  ],
+  [
+   "head",
+   "Also, India bonds hemmed in by debt supply, oil-led caution."
+  ],
+  [
+   "body",
+   "Indian government bonds held steady Thursday but faced a weekly loss as traders awaited supply."
+  ],
+  [
+   "head",
+   "And finally, Symbiotec Pharmalab shares jump 5%, near record high on 525-cr block deal."
+  ],
+  [
+   "body",
+   "According to data available on BSE, Symbiotec Pharmalab saw 32 lakh shares change hands in a 524.80-crore deal."
+  ],
+  [
+   "label",
+   "Over to global and US markets."
+  ],
+  [
+   "head",
+   "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals."
+  ],
+  [
+   "head",
+   "Also, Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh."
+  ],
+  [
+   "head",
+   "And finally, Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal."
+  ],
+  [
+   "label",
+   "Turning to space."
+  ],
+  [
+   "head",
+   "NASA orders emergency spacewalks to replace space station cooling system pump."
+  ],
+  [
+   "head",
+   "Also, SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’."
+  ],
+  [
+   "head",
+   "And finally, NASA’s MoonFall Lunar Drones Taking Shape at JPL."
+  ],
+  [
+   "label",
+   "And now, world and defence."
+  ],
+  [
+   "head",
+   "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment."
+  ],
+  [
+   "head",
+   "Also, Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom."
+  ],
+  [
+   "head",
+   "And finally, Saudi forces down missile, drones as Houthis claim hits on energy sites."
+  ],
+  [
+   "close",
+   "And that's a wrap, boss. Everything else is waiting in the app. Have a great one."
+  ]
+ ],
+ "script_urls": [
+  null,
+  null,
+  null,
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTHg1OEpMVkphQzltSzRZU0ZyaEQ4YkVmUkNPU2xQUGk1OHFJUTJpOVN2VkJ4bElQU25uOHJnc1BseV9pVXN4c3ktR2ZRMG9DQ2hPTEQtMktIYlFfUjFxYUZ1UTc0cFVfeUVEYVI1RkVabEV0R1VVR1VudFhWUWFvNV9BbkQ3YS11UDNiSTRSYzU5bDdPYW1rMmctdTJqVmk1QlM2TmxrV19QYWRmYk4zcG9MNExGZmJ6WmNGUXVXUkJTLTJBRWF0YmpWNjUxUHhtMzd4cHVCN1pzNUZsVmFWUjhDeDVndzNJeWFaS9IB8gFBVV95cUxPRkM2TmRFcnBFb2x4T2dXSnVNNnlzenE1TXBGZmd0VHdINE5qMVIzallMMmlqT0Q1aEdhVjBGTEdOUnB0ZnRLQ3A0anRJVEF4Q2JJbVlreU5VTkhjTFdEMUdRZXRZWUdqQ2Z6TXJSbmZVLUNlTEVnOE9aZ1B1alpQMjJPanJxZWRodXBXZmdOOFBRSjNNQ0FqbkowYjQ5c1E2R19ReTNERzZwUl9kc1diVFFQTW9NMXdBTWd6M3BJS0N3RHV4RzFMeFZLYk9yd0Fkc0dscG9QX1AzRm5uaFhlaDU5cnl6ajNLV0lrVm9RRFFXUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTHg1OEpMVkphQzltSzRZU0ZyaEQ4YkVmUkNPU2xQUGk1OHFJUTJpOVN2VkJ4bElQU25uOHJnc1BseV9pVXN4c3ktR2ZRMG9DQ2hPTEQtMktIYlFfUjFxYUZ1UTc0cFVfeUVEYVI1RkVabEV0R1VVR1VudFhWUWFvNV9BbkQ3YS11UDNiSTRSYzU5bDdPYW1rMmctdTJqVmk1QlM2TmxrV19QYWRmYk4zcG9MNExGZmJ6WmNGUXVXUkJTLTJBRWF0YmpWNjUxUHhtMzd4cHVCN1pzNUZsVmFWUjhDeDVndzNJeWFaS9IB8gFBVV95cUxPRkM2TmRFcnBFb2x4T2dXSnVNNnlzenE1TXBGZmd0VHdINE5qMVIzallMMmlqT0Q1aEdhVjBGTEdOUnB0ZnRLQ3A0anRJVEF4Q2JJbVlreU5VTkhjTFdEMUdRZXRZWUdqQ2Z6TXJSbmZVLUNlTEVnOE9aZ1B1alpQMjJPanJxZWRodXBXZmdOOFBRSjNNQ0FqbkowYjQ5c1E2R19ReTNERzZwUl9kc1diVFFQTW9NMXdBTWd6M3BJS0N3RHV4RzFMeFZLYk9yd0Fkc0dscG9QX1AzRm5uaFhlaDU5cnl6ajNLV0lrVm9RRFFXUQ?oc=5",
+  "https://ciso.economictimes.indiatimes.com/news/identity-access-management/ai-adoption-linked-to-19-fold-increase-in-sensitive-data-protection-burden-for-indian-enterprises/137005871",
+  "https://ciso.economictimes.indiatimes.com/news/identity-access-management/ai-adoption-linked-to-19-fold-increase-in-sensitive-data-protection-burden-for-indian-enterprises/137005871",
+  "https://ciso.economictimes.indiatimes.com/news/identity-access-management/ai-adoption-linked-to-19-fold-increase-in-sensitive-data-protection-burden-for-indian-enterprises/137005871",
+  null,
+  null,
+  "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report",
+  "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices",
+  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+  null,
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+  "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+  "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+  null,
+  "https://www.medianama.com/2026/12/223-technical-upi-decline-rate-falls-remitter-banks-november",
+  "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334",
+  "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334",
+  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXNoRzZMYmMtclBDNndBR0lhVEZMaGpkU2ZKNGNBcXFaZWV5Zm9XYzVJUjlOZkpxelhfMGtMVEljazBUOHlfU2hpRVZnbEUzQ1BhSHZ6Mm9vSjFLcFZIdTFXR1E5Qjc4dkxQVDFIem9TdjJPR1BJbkZwa1NFaUJOYXptNXFTaEpLQjBLWWd6MzB2WnJtYVc0RGpZUmJxcERXcGhUclZqYnR2Ykc0LWlzdENHSGFpTVgwbWc4aXlSbXM3bFhJay04VEU4emdPNUpKSmgtcHZjRkk2Qjd3eFFzN1EwOGthbUXSAewBQVVfeXFMTWhfZXNCSjJuVGdScGllNzVSVUVJMm5lcERERXJ2NEZDV2h3X2RfUjdRTllzblhqVVBnT0phUDBWbzllR21yNm5PMWp0RkJRZzJSTmRkby1VTU5ReDBnbUoyRmtWUEpYaUFxUmlMbU03S09LQTZYSktIRGxqNHg3ME1kOTQwY095MzVuM3BaeEdsLVNNY3ZCZ1o0aUdBTnFjbVpmeEwtbUZQdWVQMXJuZHVQbnBNWE42WUdhcEo4cC0yamlUekNtOE16bHY2ZzZ2WDAxTTVoWUVsMnJ5TDlqVmxMV1ZhOEFmeFNneXE?oc=5",
+  null,
+  "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html",
+  "https://www.livemint.com/technology/south-korea-power-company-data-breach-exposes-460-documents-including-confidential-military-blueprints-11798085452600.html",
+  "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+  "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+  null,
+  "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html",
+  "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
+  "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms",
+  "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html",
+  "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html",
+  null,
+  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5",
+  "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+  "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+  null,
+  "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREpHRnB5RXcyNGljclhaODZBYjF0bEtGdHdLMFd3Nkp3bHVhQ2hRbkJfbnJwWWxIUlZpbW02MG1LY1R4ZjBIeEVqUW96REVVY1lWTzgzRTg2dkl5bF9jdXVTLUFBTlhLWU1vc1kyZEFHSVV6VXIta0JCRTNLRUF6OFJfS05KLXN5YnpWeENTcm92ei1Fa0NTTTdSWnZtbUdQeWRDakMwUFNQcUp6YWp3YdIBtgFBVV95cUxOSjM3TGxDUnAzSlFNUzlZSFg4UEtCM0ZCbTJvNGhEVlVETUNNNVdPODAyT0VjYm52Z3Z0czdublMzdHFreGMtZ05EVXlPYVJaVUxyVjdld05xNU5UQXRETlRiYUlVLXl0N3ZEZGlhelZFVGg1T2pmSnJRTmdkLXE5blVOZDFxcXJzOEFWbmt4cExNZEphelkxTTF0SmtadnR2NmhWbGNOY0pzVVRheHlSLXp6eW1rZw?oc=5",
+  "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+  null,
+  "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5",
+  "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+  null
+ ],
+ "script": "Hey boss, good afternoon. Here's your news for the day.\nIt's Thursday, 24 December. I went through 1999 articles from 79 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nHackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files.\nThe U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\nNumber two. Heads up, this one's imperative.\nCISA Adds Four Known Exploited Vulnerabilities to Catalog.\nCISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.\nNumber three. Heads up, this one's imperative.\nActively exploited: Quantum CatDV (CVE-2026-156441).\nNumber four.\nDPDP Act bars tracking and targeted ads aimed at children, mandates verifiable parental consent: MeitY.\nNumber five.\nAI adoption linked to 19-fold increase in sensitive data protection burden for Indian enterprises.\nAI adoption has increased sensitive data protection needs in India, with a nineteen-fold rise reported. Indian respondents say AI is outpacing security capacity, while data concerns have delayed initiatives at 40% of organisations.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nCybercriminals find new ways to weaponize AI in Android malware.\nAlso, Mobile phishing on employee devices is up 380%.\nNext, Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server.\nAnd, City of Omaha confirms ransomware attack as states declare cyber emergencies.\nAnd finally, Actively exploited: Six Apart Movable Type (CVE-2026-125615).\nAnd now, AI and AI security.\nInside Anthropic, AI agents run the show and humans try to catch up.\nAlso, Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”.\nFeared China crackdown on rare earths could slow chip production globally.\nNow, India.\nTechnical UPI decline rate falls to 0.25% from 0.47% across top 20 remitter banks in November.\nAlso, US, China Agree To Extend Their Trade Truce For 6 Months.\nThe US and China will extend their trade truce by six months until July 10, 2027.\nAnd finally, CERT-In issues high-severity warning for Apple users: iPhones, iPads, Macs and Apple watches at risk.\nNext up, tech and chips.\nAI agents behind virtual wedding showed independent behaviour beyond user prompts, OpenAI finds.\nAlso, South Korea power company data breach exposes 460 documents, including confidential military blueprints.\nAnd finally, Developers share 3 ways to keep your AI agents from going rogue.\nQCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target.\nMoving on, Indian stocks, IPOs and startups.\nSensex crashes 745 pts intraday: What's withholding Santa rally on D-St?\nAlso, India bonds hemmed in by debt supply, oil-led caution.\nIndian government bonds held steady Thursday but faced a weekly loss as traders awaited supply.\nAnd finally, Symbiotec Pharmalab shares jump 5%, near record high on 525-cr block deal.\nAccording to data available on BSE, Symbiotec Pharmalab saw 32 lakh shares change hands in a 524.80-crore deal.\nOver to global and US markets.\nOil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals.\nAlso, Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh.\nAnd finally, Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal.\nTurning to space.\nNASA orders emergency spacewalks to replace space station cooling system pump.\nAlso, SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’.\nAnd finally, NASA’s MoonFall Lunar Drones Taking Shape at JPL.\nAnd now, world and defence.\nTwo-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment.\nAlso, Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom.\nAnd finally, Saudi forces down missile, drones as Houthis claim hits on energy sites.\nAnd that's a wrap, boss. Everything else is waiting in the app. Have a great one.",
+ "section_voice": {
+  "cyber": [
+   [
+    "warm",
+    "Here's cybersecurity, boss. 11 stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report"
+   ],
+   [
+    "head",
+    "Cybercriminals find new ways to weaponize AI in Android malware.",
+    "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report"
+   ],
+   [
+    "body",
+    "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report.",
+    "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices"
+   ],
+   [
+    "head",
+    "Mobile phishing on employee devices is up 380%.",
+    "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+   ],
+   [
+    "head",
+    "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server.",
+    "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+   ],
+   [
+    "body",
+    "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.",
+    "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+   ],
+   [
+    "head",
+    "City of Omaha confirms ransomware attack as states declare cyber emergencies.",
+    "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   ],
+   [
+    "head",
+    "Actively exploited: Six Apart Movable Type (CVE-2026-125615).",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   ],
+   [
+    "body",
+    "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   ],
+   [
+    "label",
+    "Now, vulnerabilities.",
+    "https://security.paloaltonetworks.com/CVE-2026-109618"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://security.paloaltonetworks.com/CVE-2026-109618"
+   ],
+   [
+    "head",
+    "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL).",
+    "https://security.paloaltonetworks.com/CVE-2026-109618"
+   ],
+   [
+    "label",
+    "Now, bug bounty and research.",
+    "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing"
+   ],
+   [
+    "label",
+    "Number seven.",
+    "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing"
+   ],
+   [
+    "head",
+    "It’s 10 p.m. Do you know what your crypto is doing?",
+    "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing"
+   ],
+   [
+    "body",
+    "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses.",
+    "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing"
+   ],
+   [
+    "label",
+    "Number eight.",
+    "https://isc.sans.edu/diary/rss/33650"
+   ],
+   [
+    "head",
+    "Wireshark's Process Metadata Capture, (Wed, Dec 23rd).",
+    "https://isc.sans.edu/diary/rss/33650"
+   ],
+   [
+    "body",
+    "Wireshark has a new feature: process metadata capture.",
+    "https://isc.sans.edu/diary/rss/33650"
+   ],
+   [
+    "label",
+    "Now, supply chain and cloud.",
+    "https://unit42.paloaltonetworks.com/2026-insights-wrapped"
+   ],
+   [
+    "label",
+    "Number nine.",
+    "https://unit42.paloaltonetworks.com/2026-insights-wrapped"
+   ],
+   [
+    "head",
+    "2026 Wrapped: Unit 42 Insights Edition.",
+    "https://unit42.paloaltonetworks.com/2026-insights-wrapped"
+   ],
+   [
+    "body",
+    "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027.",
+    "https://unit42.paloaltonetworks.com/2026-insights-wrapped"
+   ],
+   [
+    "label",
+    "Now, privacy and law.",
+    "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet"
+   ],
+   [
+    "label",
+    "Number ten.",
+    "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet"
+   ],
+   [
+    "head",
+    "Meeting the Moment: A Secure Internet Is a Free Internet.",
+    "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet"
+   ],
+   [
+    "body",
+    "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security.",
+    "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet"
+   ],
+   [
+    "label",
+    "Number 11.",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkJMcGo4OTFsSDFfNWxjTjNjdEFuR09tQ0x5dVFLcHFWZ18tTTNkNU1UV2F5c0o2SWdfWXlTQjl3ZTQydDNIVC1GM2tNZy1IUDdEVnQ1T21RMG4wWjV0Y2dMcWtPWXpWT0o4WF9jeDY1S0l1Rkcxb3VVX3RoSXh4b2QzbS1SX3RYVlQ3dmVsNmFNU2NkVEFFNmVUZE1Tc1N5VHQ3a3lFUmJVTnV0cU1uWjVCemNHd09L0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5"
+   ],
+   [
+    "head",
+    "CNBC-TV18 Exclusive: No extension of May 2027 DPDP compliance deadline, sources say.",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkJMcGo4OTFsSDFfNWxjTjNjdEFuR09tQ0x5dVFLcHFWZ18tTTNkNU1UV2F5c0o2SWdfWXlTQjl3ZTQydDNIVC1GM2tNZy1IUDdEVnQ1T21RMG4wWjV0Y2dMcWtPWXpWT0o4WF9jeDY1S0l1Rkcxb3VVX3RoSXh4b2QzbS1SX3RYVlQ3dmVsNmFNU2NkVEFFNmVUZE1Tc1N5VHQ3a3lFUmJVTnV0cU1uWjVCemNHd09L0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5"
+   ],
+   [
+    "close",
+    "That's all for cybersecurity. The full stories are in the app.",
+    null
+   ]
+  ],
+  "ai": [
+   [
+    "warm",
+    "Here's AI and AI security, boss. Two stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
+   ],
+   [
+    "head",
+    "Inside Anthropic, AI agents run the show and humans try to catch up.",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war"
+   ],
+   [
+    "head",
+    "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”.",
+    "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war"
+   ],
+   [
+    "body",
+    "Feared China crackdown on rare earths could slow chip production globally.",
+    "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war"
+   ],
+   [
+    "close",
+    "That's all for AI and AI security. The full stories are in the app.",
+    null
+   ]
+  ],
+  "india": [
+   [
+    "warm",
+    "Here's India, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.medianama.com/2026/12/223-technical-upi-decline-rate-falls-remitter-banks-november"
+   ],
+   [
+    "head",
+    "Technical UPI decline rate falls to 0.25% from 0.47% across top 20 remitter banks in November.",
+    "https://www.medianama.com/2026/12/223-technical-upi-decline-rate-falls-remitter-banks-november"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334"
+   ],
+   [
+    "head",
+    "US, China Agree To Extend Their Trade Truce For 6 Months.",
+    "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334"
+   ],
+   [
+    "body",
+    "The US and China will extend their trade truce by six months until July 10, 2027.",
+    "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXNoRzZMYmMtclBDNndBR0lhVEZMaGpkU2ZKNGNBcXFaZWV5Zm9XYzVJUjlOZkpxelhfMGtMVEljazBUOHlfU2hpRVZnbEUzQ1BhSHZ6Mm9vSjFLcFZIdTFXR1E5Qjc4dkxQVDFIem9TdjJPR1BJbkZwa1NFaUJOYXptNXFTaEpLQjBLWWd6MzB2WnJtYVc0RGpZUmJxcERXcGhUclZqYnR2Ykc0LWlzdENHSGFpTVgwbWc4aXlSbXM3bFhJay04VEU4emdPNUpKSmgtcHZjRkk2Qjd3eFFzN1EwOGthbUXSAewBQVVfeXFMTWhfZXNCSjJuVGdScGllNzVSVUVJMm5lcERERXJ2NEZDV2h3X2RfUjdRTllzblhqVVBnT0phUDBWbzllR21yNm5PMWp0RkJRZzJSTmRkby1VTU5ReDBnbUoyRmtWUEpYaUFxUmlMbU03S09LQTZYSktIRGxqNHg3ME1kOTQwY095MzVuM3BaeEdsLVNNY3ZCZ1o0aUdBTnFjbVpmeEwtbUZQdWVQMXJuZHVQbnBNWE42WUdhcEo4cC0yamlUekNtOE16bHY2ZzZ2WDAxTTVoWUVsMnJ5TDlqVmxMV1ZhOEFmeFNneXE?oc=5"
+   ],
+   [
+    "head",
+    "CERT-In issues high-severity warning for Apple users: iPhones, iPads, Macs and Apple watches at risk.",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXNoRzZMYmMtclBDNndBR0lhVEZMaGpkU2ZKNGNBcXFaZWV5Zm9XYzVJUjlOZkpxelhfMGtMVEljazBUOHlfU2hpRVZnbEUzQ1BhSHZ6Mm9vSjFLcFZIdTFXR1E5Qjc4dkxQVDFIem9TdjJPR1BJbkZwa1NFaUJOYXptNXFTaEpLQjBLWWd6MzB2WnJtYVc0RGpZUmJxcERXcGhUclZqYnR2Ykc0LWlzdENHSGFpTVgwbWc4aXlSbXM3bFhJay04VEU4emdPNUpKSmgtcHZjRkk2Qjd3eFFzN1EwOGthbUXSAewBQVVfeXFMTWhfZXNCSjJuVGdScGllNzVSVUVJMm5lcERERXJ2NEZDV2h3X2RfUjdRTllzblhqVVBnT0phUDBWbzllR21yNm5PMWp0RkJRZzJSTmRkby1VTU5ReDBnbUoyRmtWUEpYaUFxUmlMbU03S09LQTZYSktIRGxqNHg3ME1kOTQwY095MzVuM3BaeEdsLVNNY3ZCZ1o0aUdBTnFjbVpmeEwtbUZQdWVQMXJuZHVQbnBNWE42WUdhcEo4cC0yamlUekNtOE16bHY2ZzZ2WDAxTTVoWUVsMnJ5TDlqVmxMV1ZhOEFmeFNneXE?oc=5"
+   ],
+   [
+    "body",
+    "India's cybersecurity agency CERT-In has issued a high-severity warning over multiple vulnerabilities affecting Apple devices, including iPhones, iPads, Macs, Apple Watches and Apple TVs.",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXNoRzZMYmMtclBDNndBR0lhVEZMaGpkU2ZKNGNBcXFaZWV5Zm9XYzVJUjlOZkpxelhfMGtMVEljazBUOHlfU2hpRVZnbEUzQ1BhSHZ6Mm9vSjFLcFZIdTFXR1E5Qjc4dkxQVDFIem9TdjJPR1BJbkZwa1NFaUJOYXptNXFTaEpLQjBLWWd6MzB2WnJtYVc0RGpZUmJxcERXcGhUclZqYnR2Ykc0LWlzdENHSGFpTVgwbWc4aXlSbXM3bFhJay04VEU4emdPNUpKSmgtcHZjRkk2Qjd3eFFzN1EwOGthbUXSAewBQVVfeXFMTWhfZXNCSjJuVGdScGllNzVSVUVJMm5lcERERXJ2NEZDV2h3X2RfUjdRTllzblhqVVBnT0phUDBWbzllR21yNm5PMWp0RkJRZzJSTmRkby1VTU5ReDBnbUoyRmtWUEpYaUFxUmlMbU03S09LQTZYSktIRGxqNHg3ME1kOTQwY095MzVuM3BaeEdsLVNNY3ZCZ1o0aUdBTnFjbVpmeEwtbUZQdWVQMXJuZHVQbnBNWE42WUdhcEo4cC0yamlUekNtOE16bHY2ZzZ2WDAxTTVoWUVsMnJ5TDlqVmxMV1ZhOEFmeFNneXE?oc=5"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.ndtv.com/india-news/sunny-leone-gets-rs-10-crore-extortion-threat-from-lawrence-bishnoi-gang-12507071"
+   ],
+   [
+    "head",
+    "Sunny Leone Gets 10 Crore rupees Extortion Threat From Lawrence Bishnoi Gang.",
+    "https://www.ndtv.com/india-news/sunny-leone-gets-rs-10-crore-extortion-threat-from-lawrence-bishnoi-gang-12507071"
+   ],
+   [
+    "body",
+    "Ritik Boxer had allegedly claimed responsibility for the Balaji Telefilms.",
+    "https://www.ndtv.com/india-news/sunny-leone-gets-rs-10-crore-extortion-threat-from-lawrence-bishnoi-gang-12507071"
+   ],
+   [
+    "close",
+    "That's all for India. The full stories are in the app.",
+    null
+   ]
+  ],
+  "tech": [
+   [
+    "warm",
+    "Here's tech and chips, boss. Five stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with tech.",
+    "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html"
+   ],
+   [
+    "head",
+    "AI agents behind virtual wedding showed independent behaviour beyond user prompts, OpenAI finds.",
+    "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/technology/south-korea-power-company-data-breach-exposes-460-documents-including-confidential-military-blueprints-11798085452600.html"
+   ],
+   [
+    "head",
+    "South Korea power company data breach exposes 460 documents, including confidential military blueprints.",
+    "https://www.livemint.com/technology/south-korea-power-company-data-breach-exposes-460-documents-including-confidential-military-blueprints-11798085452600.html"
+   ],
+   [
+    "body",
+    "South Korea's state-run power company KEPCO suffered a data breach that exposed more than 460 documents, including six sets of restricted military blueprints linked to a joint Air Force project.",
+    "https://www.livemint.com/technology/south-korea-power-company-data-breach-exposes-460-documents-including-confidential-military-blueprints-11798085452600.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
+   ],
+   [
+    "head",
+    "Developers share 3 ways to keep your AI agents from going rogue.",
+    "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
+   ],
+   [
+    "body",
+    "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes",
+    "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
+   ],
+   [
+    "label",
+    "Now, chips and hardware.",
+    "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdzVqaXQwQks3dWxORXhMeUltUlp6U0xpdDRzUURFZmJDSVpYWGVaSFN2djAtLWh3N3dQMWxDcTJzMTNQTFRkbnFrZ0tOWDZhRFdEVE1fY0RkWW1HbkNLX1hIMGkxcnF1Vmtzd0NnMm9ad2pmYWd4c3E1SUxESDBGUy1mbXl1eWh5Zm1xeER1cUdfMUVfWl9hQ3hKTTBkMV9UT05EbXQwclp1MU5aZjZJM08tbHgxdFpOQWhIX3NpMVRZMVFSYURuNV94eDhPUTMxMV83cVpKQy1rLVZnNExyYi1wNXZFYXd2YjY2bUxKZEJpZ2pxNmxhTzNEUUx3cDg1cXNyeUhhRDRIWG5hU3A5c2dISngwQUpvMW5Gakd6Vk3SAaYCQVVfeXFMT0c1Ykc3WERpSl8wTTdueEY2aGxydUo3MlliblRfaUpGVG12TlFhLXBJS3Z4QmhYLVY1cTVWT0VfOGVLZzI5MUpiTnRFRDQzTGlGdjZKQnBDWFA3alhfSFN4Mk9CLURyT2phNjNjNGhBbGNabXlfeVYyZzJXUWZsWnQ3cXNVMlFmMkRLUDlUM1d4NzhwamlsRVR0WkIzdHdvbkJJTlNMX3dWTUI0NkFRN1BMamQwV1o5bG04ZnEzOVhtNFNqMmN5V3VINXBCR1kyc3pPZkMybk5zX0tuWnpfWWlhdzVZaVZrUnFyTTdtbUN1cXY0UEMwUm1FYXNneEltbVJ2VmhzbUlFbFJ4b3JBZHo4dkJqRVY5RTcwZUxjd2t2dkNGYjFn?oc=5"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdzVqaXQwQks3dWxORXhMeUltUlp6U0xpdDRzUURFZmJDSVpYWGVaSFN2djAtLWh3N3dQMWxDcTJzMTNQTFRkbnFrZ0tOWDZhRFdEVE1fY0RkWW1HbkNLX1hIMGkxcnF1Vmtzd0NnMm9ad2pmYWd4c3E1SUxESDBGUy1mbXl1eWh5Zm1xeER1cUdfMUVfWl9hQ3hKTTBkMV9UT05EbXQwclp1MU5aZjZJM08tbHgxdFpOQWhIX3NpMVRZMVFSYURuNV94eDhPUTMxMV83cVpKQy1rLVZnNExyYi1wNXZFYXd2YjY2bUxKZEJpZ2pxNmxhTzNEUUx3cDg1cXNyeUhhRDRIWG5hU3A5c2dISngwQUpvMW5Gakd6Vk3SAaYCQVVfeXFMT0c1Ykc3WERpSl8wTTdueEY2aGxydUo3MlliblRfaUpGVG12TlFhLXBJS3Z4QmhYLVY1cTVWT0VfOGVLZzI5MUpiTnRFRDQzTGlGdjZKQnBDWFA3alhfSFN4Mk9CLURyT2phNjNjNGhBbGNabXlfeVYyZzJXUWZsWnQ3cXNVMlFmMkRLUDlUM1d4NzhwamlsRVR0WkIzdHdvbkJJTlNMX3dWTUI0NkFRN1BMamQwV1o5bG04ZnEzOVhtNFNqMmN5V3VINXBCR1kyc3pPZkMybk5zX0tuWnpfWWlhdzVZaVZrUnFyTTdtbUN1cXY0UEMwUm1FYXNneEltbVJ2VmhzbUlFbFJ4b3JBZHo4dkJqRVY5RTcwZUxjd2t2dkNGYjFn?oc=5"
+   ],
+   [
+    "head",
+    "5,000 rupees-cr telecom test for Gwalior: India's hardware bet moves beyond metros.",
+    "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdzVqaXQwQks3dWxORXhMeUltUlp6U0xpdDRzUURFZmJDSVpYWGVaSFN2djAtLWh3N3dQMWxDcTJzMTNQTFRkbnFrZ0tOWDZhRFdEVE1fY0RkWW1HbkNLX1hIMGkxcnF1Vmtzd0NnMm9ad2pmYWd4c3E1SUxESDBGUy1mbXl1eWh5Zm1xeER1cUdfMUVfWl9hQ3hKTTBkMV9UT05EbXQwclp1MU5aZjZJM08tbHgxdFpOQWhIX3NpMVRZMVFSYURuNV94eDhPUTMxMV83cVpKQy1rLVZnNExyYi1wNXZFYXd2YjY2bUxKZEJpZ2pxNmxhTzNEUUx3cDg1cXNyeUhhRDRIWG5hU3A5c2dISngwQUpvMW5Gakd6Vk3SAaYCQVVfeXFMT0c1Ykc3WERpSl8wTTdueEY2aGxydUo3MlliblRfaUpGVG12TlFhLXBJS3Z4QmhYLVY1cTVWT0VfOGVLZzI5MUpiTnRFRDQzTGlGdjZKQnBDWFA3alhfSFN4Mk9CLURyT2phNjNjNGhBbGNabXlfeVYyZzJXUWZsWnQ3cXNVMlFmMkRLUDlUM1d4NzhwamlsRVR0WkIzdHdvbkJJTlNMX3dWTUI0NkFRN1BMamQwV1o5bG04ZnEzOVhtNFNqMmN5V3VINXBCR1kyc3pPZkMybk5zX0tuWnpfWWlhdzVZaVZrUnFyTTdtbUN1cXY0UEMwUm1FYXNneEltbVJ2VmhzbUlFbFJ4b3JBZHo4dkJqRVY5RTcwZUxjd2t2dkNGYjFn?oc=5"
+   ],
+   [
+    "body",
+    "India’s first Telecom Manufacturing Zone is breaking ground in Gwalior with 5,000 rupees cr in proposed investments.",
+    "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdzVqaXQwQks3dWxORXhMeUltUlp6U0xpdDRzUURFZmJDSVpYWGVaSFN2djAtLWh3N3dQMWxDcTJzMTNQTFRkbnFrZ0tOWDZhRFdEVE1fY0RkWW1HbkNLX1hIMGkxcnF1Vmtzd0NnMm9ad2pmYWd4c3E1SUxESDBGUy1mbXl1eWh5Zm1xeER1cUdfMUVfWl9hQ3hKTTBkMV9UT05EbXQwclp1MU5aZjZJM08tbHgxdFpOQWhIX3NpMVRZMVFSYURuNV94eDhPUTMxMV83cVpKQy1rLVZnNExyYi1wNXZFYXd2YjY2bUxKZEJpZ2pxNmxhTzNEUUx3cDg1cXNyeUhhRDRIWG5hU3A5c2dISngwQUpvMW5Gakd6Vk3SAaYCQVVfeXFMT0c1Ykc3WERpSl8wTTdueEY2aGxydUo3MlliblRfaUpGVG12TlFhLXBJS3Z4QmhYLVY1cTVWT0VfOGVLZzI5MUpiTnRFRDQzTGlGdjZKQnBDWFA3alhfSFN4Mk9CLURyT2phNjNjNGhBbGNabXlfeVYyZzJXUWZsWnQ3cXNVMlFmMkRLUDlUM1d4NzhwamlsRVR0WkIzdHdvbkJJTlNMX3dWTUI0NkFRN1BMamQwV1o5bG04ZnEzOVhtNFNqMmN5V3VINXBCR1kyc3pPZkMybk5zX0tuWnpfWWlhdzVZaVZrUnFyTTdtbUN1cXY0UEMwUm1FYXNneEltbVJ2VmhzbUlFbFJ4b3JBZHo4dkJqRVY5RTcwZUxjd2t2dkNGYjFn?oc=5"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement"
+   ],
+   [
+    "head",
+    "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
+    "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement"
+   ],
+   [
+    "body",
+    "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides.",
+    "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement"
+   ],
+   [
+    "close",
+    "That's all for tech and chips. The full stories are in the app.",
+    null
+   ]
+  ],
+  "stocks": [
+   [
+    "warm",
+    "Here's Indian stocks, IPOs and startups, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html"
+   ],
+   [
+    "head",
+    "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
+    "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html"
+   ],
+   [
+    "body",
+    "Hemang Gor, senior research analyst at Axis Direct, said the market bias is neutral-to-range-bound and \"sticky US inflation\" has capped conviction.",
+    "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms"
+   ],
+   [
+    "head",
+    "India bonds hemmed in by debt supply, oil-led caution.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms"
+   ],
+   [
+    "body",
+    "Indian government bonds held steady Thursday but faced a weekly loss as traders awaited supply.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html"
+   ],
+   [
+    "head",
+    "Symbiotec Pharmalab shares jump 5%, near record high on 525-cr block deal.",
+    "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html"
+   ],
+   [
+    "body",
+    "According to data available on BSE, Symbiotec Pharmalab saw 32 lakh shares change hands in a 524.80-crore deal. The shares were traded at 1,640.",
+    "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html"
+   ],
+   [
+    "head",
+    "Indian shares may open lower as US inflation data reinforces Fed rate hike bets.",
+    "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html"
+   ],
+   [
+    "body",
+    "The GIFT Nifty futures traded at 25,472.5 points at 7:51 a.m. IST, indicating a negative start for the benchmark Nifty 50, which closed at 25,526 on Wednesday.",
+    "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update"
+   ],
+   [
+    "head",
+    "MobiKwik, Pine Labs, Paytm Fall Up To 6.5% After UPI MDR Update.",
+    "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://economictimes.indiatimes.com/tech/technology/supply-chain-constraints-delay-some-chip-plans-startups-seek-taiwan-liaison-office/articleshow/136990328.cms"
+   ],
+   [
+    "head",
+    "Supply chain constraints delay some chip plans; startups seek Taiwan liaison office.",
+    "https://economictimes.indiatimes.com/tech/technology/supply-chain-constraints-delay-some-chip-plans-startups-seek-taiwan-liaison-office/articleshow/136990328.cms"
+   ],
+   [
+    "close",
+    "That's all for Indian stocks, IPOs and startups. The full stories are in the app.",
+    null
+   ]
+  ],
+  "economy": [
+   [
+    "warm",
+    "Here's global and US markets, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5"
+   ],
+   [
+    "head",
+    "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals.",
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh.",
+    "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Asian currencies consolidated against the dollar but may be weighed by prospects for Fed rate hikes that typically enhance the appeal of U.S. fixed-income assets.",
+    "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal.",
+    "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "The U.K. company said it was prepared to recommend Altria and Japan Tobacco’s latest proposal—should a formal offer be made—and agreed to extend the takeover deadline to Jan. 15.",
+    "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main"
+   ],
+   [
+    "close",
+    "That's all for global and US markets. The full stories are in the app.",
+    null
+   ]
+  ],
+  "space": [
+   [
+    "warm",
+    "Here's space, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump"
+   ],
+   [
+    "head",
+    "NASA orders emergency spacewalks to replace space station cooling system pump.",
+    "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump"
+   ],
+   [
+    "body",
+    "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating.",
+    "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREpHRnB5RXcyNGljclhaODZBYjF0bEtGdHdLMFd3Nkp3bHVhQ2hRbkJfbnJwWWxIUlZpbW02MG1LY1R4ZjBIeEVqUW96REVVY1lWTzgzRTg2dkl5bF9jdXVTLUFBTlhLWU1vc1kyZEFHSVV6VXIta0JCRTNLRUF6OFJfS05KLXN5YnpWeENTcm92ei1Fa0NTTTdSWnZtbUdQeWRDakMwUFNQcUp6YWp3YdIBtgFBVV95cUxOSjM3TGxDUnAzSlFNUzlZSFg4UEtCM0ZCbTJvNGhEVlVETUNNNVdPODAyT0VjYm52Z3Z0czdublMzdHFreGMtZ05EVXlPYVJaVUxyVjdld05xNU5UQXRETlRiYUlVLXl0N3ZEZGlhelZFVGg1T2pmSnJRTmdkLXE5blVOZDFxcXJzOEFWbmt4cExNZEphelkxTTF0SmtadnR2NmhWbGNOY0pzVVRheHlSLXp6eW1rZw?oc=5"
+   ],
+   [
+    "head",
+    "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’.",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREpHRnB5RXcyNGljclhaODZBYjF0bEtGdHdLMFd3Nkp3bHVhQ2hRbkJfbnJwWWxIUlZpbW02MG1LY1R4ZjBIeEVqUW96REVVY1lWTzgzRTg2dkl5bF9jdXVTLUFBTlhLWU1vc1kyZEFHSVV6VXIta0JCRTNLRUF6OFJfS05KLXN5YnpWeENTcm92ei1Fa0NTTTdSWnZtbUdQeWRDakMwUFNQcUp6YWp3YdIBtgFBVV95cUxOSjM3TGxDUnAzSlFNUzlZSFg4UEtCM0ZCbTJvNGhEVlVETUNNNVdPODAyT0VjYm52Z3Z0czdublMzdHFreGMtZ05EVXlPYVJaVUxyVjdld05xNU5UQXRETlRiYUlVLXl0N3ZEZGlhelZFVGg1T2pmSnJRTmdkLXE5blVOZDFxcXJzOEFWbmt4cExNZEphelkxTTF0SmtadnR2NmhWbGNOY0pzVVRheHlSLXp6eW1rZw?oc=5"
+   ],
+   [
+    "body",
+    "Elon Musk’s company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREpHRnB5RXcyNGljclhaODZBYjF0bEtGdHdLMFd3Nkp3bHVhQ2hRbkJfbnJwWWxIUlZpbW02MG1LY1R4ZjBIeEVqUW96REVVY1lWTzgzRTg2dkl5bF9jdXVTLUFBTlhLWU1vc1kyZEFHSVV6VXIta0JCRTNLRUF6OFJfS05KLXN5YnpWeENTcm92ei1Fa0NTTTdSWnZtbUdQeWRDakMwUFNQcUp6YWp3YdIBtgFBVV95cUxOSjM3TGxDUnAzSlFNUzlZSFg4UEtCM0ZCbTJvNGhEVlVETUNNNVdPODAyT0VjYm52Z3Z0czdublMzdHFreGMtZ05EVXlPYVJaVUxyVjdld05xNU5UQXRETlRiYUlVLXl0N3ZEZGlhelZFVGg1T2pmSnJRTmdkLXE5blVOZDFxcXJzOEFWbmt4cExNZEphelkxTTF0SmtadnR2NmhWbGNOY0pzVVRheHlSLXp6eW1rZw?oc=5"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl"
+   ],
+   [
+    "head",
+    "NASA’s MoonFall Lunar Drones Taking Shape at JPL.",
+    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission"
+   ],
+   [
+    "head",
+    "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission.",
+    "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission"
+   ],
+   [
+    "body",
+    "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
+    "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission"
+   ],
+   [
+    "close",
+    "That's all for space. The full stories are in the app.",
+    null
+   ]
+  ],
+  "world": [
+   [
+    "warm",
+    "Here's world and defence, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with world and conflict.",
+    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "head",
+    "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment.",
+    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "body",
+    "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5"
+   ],
+   [
+    "head",
+    "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom.",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Saudi forces down missile, drones as Houthis claim hits on energy sites.",
+    "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+   ],
+   [
+    "body",
+    "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
+    "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Now, defence.",
+    "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile"
+   ],
+   [
+    "head",
+    "Ukraine takes out first Russian target with homegrown ballistic missile.",
+    "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile"
+   ],
+   [
+    "body",
+    "The announcement comes the day before the first of three holiday ceasefires.",
+    "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile"
+   ],
+   [
+    "close",
+    "That's all for world and defence. The full stories are in the app.",
+    null
+   ]
+  ]
+ },
+ "audio": {
+  "file": "audio/2026-12-24.mp3",
+  "seconds": 302,
+  "voice": "en-US-AvaMultilingualNeural",
+  "hash": "f26315c0039b",
+  "marks": [
+   [
+    0.0,
+    null
+   ],
+   [
+    13.18,
+    "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+   ],
+   [
+    38.23,
+    "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+   ],
+   [
+    53.62,
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+   ],
+   [
+    64.06,
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTHg1OEpMVkphQzltSzRZU0ZyaEQ4YkVmUkNPU2xQUGk1OHFJUTJpOVN2VkJ4bElQU25uOHJnc1BseV9pVXN4c3ktR2ZRMG9DQ2hPTEQtMktIYlFfUjFxYUZ1UTc0cFVfeUVEYVI1RkVabEV0R1VVR1VudFhWUWFvNV9BbkQ3YS11UDNiSTRSYzU5bDdPYW1rMmctdTJqVmk1QlM2TmxrV19QYWRmYk4zcG9MNExGZmJ6WmNGUXVXUkJTLTJBRWF0YmpWNjUxUHhtMzd4cHVCN1pzNUZsVmFWUjhDeDVndzNJeWFaS9IB8gFBVV95cUxPRkM2TmRFcnBFb2x4T2dXSnVNNnlzenE1TXBGZmd0VHdINE5qMVIzallMMmlqT0Q1aEdhVjBGTEdOUnB0ZnRLQ3A0anRJVEF4Q2JJbVlreU5VTkhjTFdEMUdRZXRZWUdqQ2Z6TXJSbmZVLUNlTEVnOE9aZ1B1alpQMjJPanJxZWRodXBXZmdOOFBRSjNNQ0FqbkowYjQ5c1E2R19ReTNERzZwUl9kc1diVFFQTW9NMXdBTWd6M3BJS0N3RHV4RzFMeFZLYk9yd0Fkc0dscG9QX1AzRm5uaFhlaDU5cnl6ajNLV0lrVm9RRFFXUQ?oc=5"
+   ],
+   [
+    72.46,
+    "https://ciso.economictimes.indiatimes.com/news/identity-access-management/ai-adoption-linked-to-19-fold-increase-in-sensitive-data-protection-burden-for-indian-enterprises/137005871"
+   ],
+   [
+    95.06,
+    null
+   ],
+   [
+    101.98,
+    "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report"
+   ],
+   [
+    106.08,
+    "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices"
+   ],
+   [
+    110.69,
+    "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+   ],
+   [
+    117.0,
+    "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+   ],
+   [
+    122.4,
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+   ],
+   [
+    130.44,
+    null
+   ],
+   [
+    133.15,
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
+   ],
+   [
+    137.74,
+    "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war"
+   ],
+   [
+    148.97,
+    null
+   ],
+   [
+    150.84,
+    "https://www.medianama.com/2026/12/223-technical-upi-decline-rate-falls-remitter-banks-november"
+   ],
+   [
+    158.45,
+    "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334"
+   ],
+   [
+    169.75,
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXNoRzZMYmMtclBDNndBR0lhVEZMaGpkU2ZKNGNBcXFaZWV5Zm9XYzVJUjlOZkpxelhfMGtMVEljazBUOHlfU2hpRVZnbEUzQ1BhSHZ6Mm9vSjFLcFZIdTFXR1E5Qjc4dkxQVDFIem9TdjJPR1BJbkZwa1NFaUJOYXptNXFTaEpLQjBLWWd6MzB2WnJtYVc0RGpZUmJxcERXcGhUclZqYnR2Ykc0LWlzdENHSGFpTVgwbWc4aXlSbXM3bFhJay04VEU4emdPNUpKSmgtcHZjRkk2Qjd3eFFzN1EwOGthbUXSAewBQVVfeXFMTWhfZXNCSjJuVGdScGllNzVSVUVJMm5lcERERXJ2NEZDV2h3X2RfUjdRTllzblhqVVBnT0phUDBWbzllR21yNm5PMWp0RkJRZzJSTmRkby1VTU5ReDBnbUoyRmtWUEpYaUFxUmlMbU03S09LQTZYSktIRGxqNHg3ME1kOTQwY095MzVuM3BaeEdsLVNNY3ZCZ1o0aUdBTnFjbVpmeEwtbUZQdWVQMXJuZHVQbnBNWE42WUdhcEo4cC0yamlUekNtOE16bHY2ZzZ2WDAxTTVoWUVsMnJ5TDlqVmxMV1ZhOEFmeFNneXE?oc=5"
+   ],
+   [
+    177.14,
+    null
+   ],
+   [
+    179.11,
+    "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html"
+   ],
+   [
+    185.11,
+    "https://www.livemint.com/technology/south-korea-power-company-data-breach-exposes-460-documents-including-confidential-military-blueprints-11798085452600.html"
+   ],
+   [
+    192.67,
+    "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
+   ],
+   [
+    205.58,
+    null
+   ],
+   [
+    208.8,
+    "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html"
+   ],
+   [
+    214.75,
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms"
+   ],
+   [
+    224.93,
+    "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html"
+   ],
+   [
+    242.38,
+    null
+   ],
+   [
+    244.66,
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5"
+   ],
+   [
+    250.49,
+    "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main"
+   ],
+   [
+    255.53,
+    "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main"
+   ],
+   [
+    262.42,
+    null
+   ],
+   [
+    264.29,
+    "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump"
+   ],
+   [
+    268.9,
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREpHRnB5RXcyNGljclhaODZBYjF0bEtGdHdLMFd3Nkp3bHVhQ2hRbkJfbnJwWWxIUlZpbW02MG1LY1R4ZjBIeEVqUW96REVVY1lWTzgzRTg2dkl5bF9jdXVTLUFBTlhLWU1vc1kyZEFHSVV6VXIta0JCRTNLRUF6OFJfS05KLXN5YnpWeENTcm92ei1Fa0NTTTdSWnZtbUdQeWRDakMwUFNQcUp6YWp3YdIBtgFBVV95cUxOSjM3TGxDUnAzSlFNUzlZSFg4UEtCM0ZCbTJvNGhEVlVETUNNNVdPODAyT0VjYm52Z3Z0czdublMzdHFreGMtZ05EVXlPYVJaVUxyVjdld05xNU5UQXRETlRiYUlVLXl0N3ZEZGlhelZFVGg1T2pmSnJRTmdkLXE5blVOZDFxcXJzOEFWbmt4cExNZEphelkxTTF0SmtadnR2NmhWbGNOY0pzVVRheHlSLXp6eW1rZw?oc=5"
+   ],
+   [
+    273.89,
+    "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl"
+   ],
+   [
+    278.21,
+    null
+   ],
+   [
+    280.18,
+    "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    284.93,
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5"
+   ],
+   [
+    290.09,
+    "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+   ],
+   [
+    295.63,
+    null
+   ]
+  ]
+ },
+ "section_audio": {
+  "cyber": {
+   "file": "audio/2026-12-24-cyber.mp3",
+   "seconds": 174,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "3009e5ecaaac",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.06,
+     "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report"
+    ],
+    [
+     25.75,
+     "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices"
+    ],
+    [
+     31.68,
+     "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    ],
+    [
+     50.21,
+     "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    ],
+    [
+     58.68,
+     "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    ],
+    [
+     84.91,
+     "https://security.paloaltonetworks.com/CVE-2026-109618"
+    ],
+    [
+     107.5,
+     "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing"
+    ],
+    [
+     120.72,
+     "https://isc.sans.edu/diary/rss/33650"
+    ],
+    [
+     131.21,
+     "https://unit42.paloaltonetworks.com/2026-insights-wrapped"
+    ],
+    [
+     147.1,
+     "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet"
+    ],
+    [
+     159.98,
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkJMcGo4OTFsSDFfNWxjTjNjdEFuR09tQ0x5dVFLcHFWZ18tTTNkNU1UV2F5c0o2SWdfWXlTQjl3ZTQydDNIVC1GM2tNZy1IUDdEVnQ1T21RMG4wWjV0Y2dMcWtPWXpWT0o4WF9jeDY1S0l1Rkcxb3VVX3RoSXh4b2QzbS1SX3RYVlQ3dmVsNmFNU2NkVEFFNmVUZE1Tc1N5VHQ3a3lFUmJVTnV0cU1uWjVCemNHd09L0gG-AUFVX3lxTE9MQzV5S2NuM0F5Z25GdUtPY3FMejFTX2xCUWhfS1YxNGRRVkxfOXQxU1FHWWk2SXNkZTVhOWpRTUM2M0FEX0lpQS11T3M5aDdsMDNtNnpGYkJwUmN6aWFBZmZHTEQ5SzN6NFhBZzFGLWxGcnlCTVNkZUdMbS1UYlpNd2JHTExTaWYxMXBmR1d6MW5lVjB4RUY1Znp1SkV2eXRzUjhUTDh6eERWRG9XNHBnZXFkQ2hrNE80OE1GZVE?oc=5"
+    ],
+    [
+     169.54,
+     null
+    ]
+   ]
+  },
+  "ai": {
+   "file": "audio/2026-12-24-ai.mp3",
+   "seconds": 29,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "e5e619c6637b",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
+    ],
+    [
+     11.42,
+     "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war"
+    ],
+    [
+     23.59,
+     null
+    ]
+   ]
+  },
+  "india": {
+   "file": "audio/2026-12-24-india.mp3",
+   "seconds": 61,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "aac134a1478f",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.7,
+     "https://www.medianama.com/2026/12/223-technical-upi-decline-rate-falls-remitter-banks-november"
+    ],
+    [
+     13.18,
+     "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334"
+    ],
+    [
+     25.78,
+     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdXNoRzZMYmMtclBDNndBR0lhVEZMaGpkU2ZKNGNBcXFaZWV5Zm9XYzVJUjlOZkpxelhfMGtMVEljazBUOHlfU2hpRVZnbEUzQ1BhSHZ6Mm9vSjFLcFZIdTFXR1E5Qjc4dkxQVDFIem9TdjJPR1BJbkZwa1NFaUJOYXptNXFTaEpLQjBLWWd6MzB2WnJtYVc0RGpZUmJxcERXcGhUclZqYnR2Ykc0LWlzdENHSGFpTVgwbWc4aXlSbXM3bFhJay04VEU4emdPNUpKSmgtcHZjRkk2Qjd3eFFzN1EwOGthbUXSAewBQVVfeXFMTWhfZXNCSjJuVGdScGllNzVSVUVJMm5lcERERXJ2NEZDV2h3X2RfUjdRTllzblhqVVBnT0phUDBWbzllR21yNm5PMWp0RkJRZzJSTmRkby1VTU5ReDBnbUoyRmtWUEpYaUFxUmlMbU03S09LQTZYSktIRGxqNHg3ME1kOTQwY095MzVuM3BaeEdsLVNNY3ZCZ1o0aUdBTnFjbVpmeEwtbUZQdWVQMXJuZHVQbnBNWE42WUdhcEo4cC0yamlUekNtOE16bHY2ZzZ2WDAxTTVoWUVsMnJ5TDlqVmxMV1ZhOEFmeFNneXE?oc=5"
+    ],
+    [
+     46.34,
+     "https://www.ndtv.com/india-news/sunny-leone-gets-rs-10-crore-extortion-threat-from-lawrence-bishnoi-gang-12507071"
+    ],
+    [
+     57.74,
+     null
+    ]
+   ]
+  },
+  "tech": {
+   "file": "audio/2026-12-24-tech.mp3",
+   "seconds": 89,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "a2ee7838408e",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.58,
+     "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html"
+    ],
+    [
+     14.33,
+     "https://www.livemint.com/technology/south-korea-power-company-data-breach-exposes-460-documents-including-confidential-military-blueprints-11798085452600.html"
+    ],
+    [
+     35.59,
+     "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
+    ],
+    [
+     52.61,
+     "https://news.google.com/rss/articles/CBMioAJBVV95cUxNdzVqaXQwQks3dWxORXhMeUltUlp6U0xpdDRzUURFZmJDSVpYWGVaSFN2djAtLWh3N3dQMWxDcTJzMTNQTFRkbnFrZ0tOWDZhRFdEVE1fY0RkWW1HbkNLX1hIMGkxcnF1Vmtzd0NnMm9ad2pmYWd4c3E1SUxESDBGUy1mbXl1eWh5Zm1xeER1cUdfMUVfWl9hQ3hKTTBkMV9UT05EbXQwclp1MU5aZjZJM08tbHgxdFpOQWhIX3NpMVRZMVFSYURuNV94eDhPUTMxMV83cVpKQy1rLVZnNExyYi1wNXZFYXd2YjY2bUxKZEJpZ2pxNmxhTzNEUUx3cDg1cXNyeUhhRDRIWG5hU3A5c2dISngwQUpvMW5Gakd6Vk3SAaYCQVVfeXFMT0c1Ykc3WERpSl8wTTdueEY2aGxydUo3MlliblRfaUpGVG12TlFhLXBJS3Z4QmhYLVY1cTVWT0VfOGVLZzI5MUpiTnRFRDQzTGlGdjZKQnBDWFA3alhfSFN4Mk9CLURyT2phNjNjNGhBbGNabXlfeVYyZzJXUWZsWnQ3cXNVMlFmMkRLUDlUM1d4NzhwamlsRVR0WkIzdHdvbkJJTlNMX3dWTUI0NkFRN1BMamQwV1o5bG04ZnEzOVhtNFNqMmN5V3VINXBCR1kyc3pPZkMybk5zX0tuWnpfWWlhdzVZaVZrUnFyTTdtbUN1cXY0UEMwUm1FYXNneEltbVJ2VmhzbUlFbFJ4b3JBZHo4dkJqRVY5RTcwZUxjd2t2dkNGYjFn?oc=5"
+    ],
+    [
+     70.27,
+     "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement"
+    ],
+    [
+     85.15,
+     null
+    ]
+   ]
+  },
+  "stocks": {
+   "file": "audio/2026-12-24-stocks.mp3",
+   "seconds": 103,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "810e24624327",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     5.4,
+     "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html"
+    ],
+    [
+     24.72,
+     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms"
+    ],
+    [
+     36.02,
+     "https://www.business-standard.com/markets/news/symbiotec-pharmalab-shares-jump-5-near-record-high-on-525-cr-block-deal-126122400331_1.html"
+    ],
+    [
+     58.2,
+     "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html"
+    ],
+    [
+     80.52,
+     "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update"
+    ],
+    [
+     90.55,
+     "https://economictimes.indiatimes.com/tech/technology/supply-chain-constraints-delay-some-chip-plans-startups-seek-taiwan-liaison-office/articleshow/136990328.cms"
+    ],
+    [
+     97.66,
+     null
+    ]
+   ]
+  },
+  "economy": {
+   "file": "audio/2026-12-24-economy.mp3",
+   "seconds": 52,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "02777c68b037",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     5.02,
+     "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5"
+    ],
+    [
+     12.72,
+     "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main"
+    ],
+    [
+     27.82,
+     "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main"
+    ],
+    [
+     47.14,
+     null
+    ]
+   ]
+  },
+  "space": {
+   "file": "audio/2026-12-24-space.mp3",
+   "seconds": 59,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "4cc6949831d6",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.48,
+     "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump"
+    ],
+    [
+     19.73,
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREpHRnB5RXcyNGljclhaODZBYjF0bEtGdHdLMFd3Nkp3bHVhQ2hRbkJfbnJwWWxIUlZpbW02MG1LY1R4ZjBIeEVqUW96REVVY1lWTzgzRTg2dkl5bF9jdXVTLUFBTlhLWU1vc1kyZEFHSVV6VXIta0JCRTNLRUF6OFJfS05KLXN5YnpWeENTcm92ei1Fa0NTTTdSWnZtbUdQeWRDakMwUFNQcUp6YWp3YdIBtgFBVV95cUxOSjM3TGxDUnAzSlFNUzlZSFg4UEtCM0ZCbTJvNGhEVlVETUNNNVdPODAyT0VjYm52Z3Z0czdublMzdHFreGMtZ05EVXlPYVJaVUxyVjdld05xNU5UQXRETlRiYUlVLXl0N3ZEZGlhelZFVGg1T2pmSnJRTmdkLXE5blVOZDFxcXJzOEFWbmt4cExNZEphelkxTTF0SmtadnR2NmhWbGNOY0pzVVRheHlSLXp6eW1rZw?oc=5"
+    ],
+    [
+     33.53,
+     "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl"
+    ],
+    [
+     38.93,
+     "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission"
+    ],
+    [
+     55.75,
+     null
+    ]
+   ]
+  },
+  "world": {
+   "file": "audio/2026-12-24-world.mp3",
+   "seconds": 59,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "8a853dffe7c1",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.37,
+     "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     20.21,
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5"
+    ],
+    [
+     26.52,
+     "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+    ],
+    [
+     42.72,
+     "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile"
+    ],
+    [
+     54.77,
+     null
+    ]
+   ]
+  }
+ }
+}

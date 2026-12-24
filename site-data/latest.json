@@ -2421,6 +2421,118 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
+   ],
+   [
+    "head",
+    "MongoDB warns of critical flaw enabling admin password resets.",
+    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
+   ],
+   [
+    "body",
+    "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
+    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+   ],
+   [
+    "head",
+    "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw.",
+    "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+   ],
+   [
+    "body",
+    "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.",
+    "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november"
+   ],
+   [
+    "head",
+    "Aadhaar-enabled payments rise 4.3% to 105.2 million in November, cash withdrawals account for 98.3%.",
+    "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november"
+   ],
+   [
+    "body",
+    "NPCI data shows Aadhaar-enabled payments increased in November, although total financial transactions remained 1.6% below November 2025.",
+    "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Stock Futures Edge Higher After U.S., China Extend Trade Truce.",
+    "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "U.S. stock futures rose as investors continued to digest Wednesday’s hotter-than-expected inflation data and the extension of a U.S.-China trade truce ahead of the holiday break.",
+    "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
+   ],
+   [
+    "head",
+    "AI is giving people an extreme case of future shock.",
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
+   ],
+   [
+    "body",
+    "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
+   ],
+   [
+    "head",
+    "How IPO-bound PhonePe became a profitable fintech firm in H1FY27: Check expected timeline, issue size, dividend policy.",
+    "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
+   ],
+   [
+    "body",
+    "PhonePe reported a net profit of 201 crore in the first half of FY27, compared with a loss of 1,684 crore a year earlier.",
+    "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2875,7 +2987,152 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-24-since.mp3",
+   "seconds": 121,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "9ca4a5d4754d",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
+    ],
+    [
+     22.27,
+     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    ],
+    [
+     40.82,
+     "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november"
+    ],
+    [
+     60.58,
+     "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
+    ],
+    [
+     77.71,
+     "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
+    ],
+    [
+     92.04,
+     "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
+    ],
+    [
+     115.7,
+     null
+    ]
+   ]
   }
  },
- "updated": "13:31 IST"
+ "updated": "17:31 IST",
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords",
+    "source": "BleepingComputer",
+    "also": [
+     "The Hacker News"
+    ],
+    "age": "2h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "2h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score…",
+    "added": "17:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Aadhaar-enabled payments rise 4.3% to 105.2 million in November, cash withdrawals account for 98.3%",
+    "url": "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november",
+    "source": "MediaNama",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "NPCI data shows Aadhaar-enabled payments increased in November, although total financial transactions remained 1.6% below November 2025.",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
+    "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [
+     "Reuters"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "U.S. stock futures rose as investors continued to digest Wednesday’s hotter-than-expected inflation data and the extension of a U.S.-China trade truce ahead of the holiday break.",
+    "added": "17:31"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "AI is giving people an extreme case of future shock",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+    "source": "MIT Technology Review AI",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling…",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "How IPO-bound PhonePe became a profitable fintech firm in H1FY27: Check expected timeline, issue size, dividend policy",
+    "url": "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "PhonePe reported a net profit of ₹201 crore in the first half of FY27, compared with a loss of ₹1,684 crore a year earlier. Revenue rose 24.9% to ₹4,889 crore, while the company reportedly prepared a revised IPO filing ahead of a planned…",
+    "added": "17:31"
+   }
+  ]
+ }
 }

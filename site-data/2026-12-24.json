@@ -2425,17 +2425,112 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with threats.",
-    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
+    "Starting with exploits and zero-days.",
+    "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code"
    ],
    [
     "label",
     "Number one.",
+    "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code"
+   ],
+   [
+    "head",
+    "ScyllaDB Cloud Breach Exposes Customer Data and Source Code.",
+    "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code"
+   ],
+   [
+    "body",
+    "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.",
+    "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms"
+   ],
+   [
+    "head",
+    "India bonds post first weekly loss in three on oil spike.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms"
+   ],
+   [
+    "body",
+    "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms"
+   ],
+   [
+    "head",
+    "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks.",
+    "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms"
+   ],
+   [
+    "body",
+    "Fears of AI-powered cyberattacks are reviving investor interest in traditional paper records and microfilm.",
+    "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+    "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+   ],
+   [
+    "head",
+    "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure.",
+    "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+   ],
+   [
+    "body",
+    "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.",
+    "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+   ],
+   [
+    "head",
+    "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere.",
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+   ],
+   [
+    "body",
+    "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
    ],
    [
@@ -2450,7 +2545,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
    ],
    [
@@ -2465,7 +2560,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november"
    ],
    [
@@ -2480,7 +2575,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
    ],
    [
@@ -2495,7 +2590,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
    ],
    [
@@ -2515,7 +2610,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
    ],
    [
@@ -2990,48 +3085,174 @@
   },
   "since": {
    "file": "audio/2026-12-24-since.mp3",
-   "seconds": 121,
+   "seconds": 214,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "9ca4a5d4754d",
+   "hash": "035cdea674af",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.97,
+     4.75,
+     "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code"
+    ],
+    [
+     22.08,
+     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms"
+    ],
+    [
+     44.26,
+     "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms"
+    ],
+    [
+     57.6,
+     "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories"
+    ],
+    [
+     65.83,
+     "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    ],
+    [
+     87.26,
+     "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
+    ],
+    [
+     100.63,
      "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
     ],
     [
-     22.27,
+     116.06,
      "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
     ],
     [
-     40.82,
+     134.62,
      "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november"
     ],
     [
-     60.58,
+     154.37,
      "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
     ],
     [
-     77.71,
+     171.5,
      "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
     ],
     [
-     92.04,
+     185.83,
      "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
     ],
     [
-     115.7,
+     209.5,
      null
     ]
    ]
   }
  },
- "updated": "17:31 IST",
+ "updated": "18:16 IST",
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+    "source": "SecurityWeek",
+    "also": [],
+    "age": "27m",
+    "tier": 1,
+    "chips": [
+     "Exploited",
+     "Breach"
+    ],
+    "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.",
+    "added": "18:16"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "India bonds post first weekly loss in three on oil spike",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
+    "source": "ET Markets",
+    "also": [],
+    "age": "21m",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Markets"
+    ],
+    "summary": "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading. Investors weighed crude above $90, record…",
+    "added": "18:16"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
+    "source": "ET Stocks",
+    "also": [],
+    "age": "37m",
+    "tier": 2,
+    "chips": [
+     "Breach",
+     "Markets"
+    ],
+    "summary": "Fears of AI-powered cyberattacks are reviving investor interest in traditional paper records and microfilm. Xerox shares have more than doubled in four sessions, while Kodak has gained around 43% in two weeks. The optimism has spilled over…",
+    "added": "18:16"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+    "url": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "40m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Plus, check out who tops Citi’s list of internet stocks for 2027, how retailers could use your data to set prices and why December may be the best time to book your spring-break flight.",
+    "added": "18:16"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign…",
+    "added": "18:16"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+    "source": "NASA",
+    "also": [
+     "NASA & Artemis watch"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+    "added": "18:16"
+   },
    {
     "group": "cyber",
     "sub": "Threats",

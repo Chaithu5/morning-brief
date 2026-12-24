@@ -2425,17 +2425,102 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 18 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with exploits and zero-days.",
-    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks"
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers"
+   ],
+   [
+    "head",
+    "KFC Japan warns of data breach affecting up to 17.45 million customers.",
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers"
+   ],
+   [
+    "body",
+    "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+   ],
+   [
+    "head",
+    "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories.",
+    "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+   ],
+   [
+    "body",
+    "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.",
+    "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWRMZDFIZjBYaVhhSVl0Y2JRd2dDTHFxWkswS2g5Vk0zS3luMzVqSG8tR1Y5TnIwZks5WC1zbU95Ull1NHU2UXhWaWh5ZHNHX0dFTFU4bXhuNzNCVDZGOFFzc3lqU09reXR4X0Q5bjJyNHZFWEtoeURZZ3BUcjNvazBQcFpNelIzNW9BNEhQY1FPNmlzZGtQSC03V2ItX1o3TjlYb0xHYmJpR2ZfcDZZcE1EQdIBuAFBVV95cUxNeDd3NWtHUTFzOHphSTB4NDM1RWFPZG14aGppdzJfODVLX3R4d3JjYkMxZ2hKcXo5UUJ4X1FLLVBqVHNiQkV6djIzSGN6aldvN0FFUWd6MVRSNmU2YXdXZk94cVZJZWhsOFh5aGdBSFNGZkkwU1VzV244Rl9OSW1QQ2E5Mjk2NFFKc1hsSUtIWDlvOGh4LWo3SU5jMjhvMTFaYkx5cEtCclRXOG0takphRzV2YWNHVkhG?oc=5"
+   ],
+   [
+    "head",
+    "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWRMZDFIZjBYaVhhSVl0Y2JRd2dDTHFxWkswS2g5Vk0zS3luMzVqSG8tR1Y5TnIwZks5WC1zbU95Ull1NHU2UXhWaWh5ZHNHX0dFTFU4bXhuNzNCVDZGOFFzc3lqU09reXR4X0Q5bjJyNHZFWEtoeURZZ3BUcjNvazBQcFpNelIzNW9BNEhQY1FPNmlzZGtQSC03V2ItX1o3TjlYb0xHYmJpR2ZfcDZZcE1EQdIBuAFBVV95cUxNeDd3NWtHUTFzOHphSTB4NDM1RWFPZG14aGppdzJfODVLX3R4d3JjYkMxZ2hKcXo5UUJ4X1FLLVBqVHNiQkV6djIzSGN6aldvN0FFUWd6MVRSNmU2YXdXZk94cVZJZWhsOFh5aGdBSFNGZkkwU1VzV244Rl9OSW1QQ2E5Mjk2NFFKc1hsSUtIWDlvOGh4LWo3SU5jMjhvMTFaYkx5cEtCclRXOG0takphRzV2YWNHVkhG?oc=5"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+   ],
+   [
+    "head",
+    "Popular to-do app Things now works with ChatGPT and Claude.",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+   ],
+   [
+    "body",
+    "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html"
+   ],
+   [
+    "head",
+    "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What’s behind cautious stance?",
+    "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms"
+   ],
+   [
+    "head",
+    "Sebi proposes extending automated trading restrictions to all UPSI events.",
+    "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks"
    ],
    [
@@ -2455,7 +2540,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms"
    ],
    [
@@ -2470,7 +2555,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/cloudsek-cyberattack-claims-highlight-five-security-lessons-for-enterprise-cisos/137017753"
    ],
    [
@@ -2480,12 +2565,12 @@
    ],
    [
     "body",
-    "WhiteArmor claimed to have stolen 18 GB of data from CloudSEK, but the allegation remains unverified. Files reportedly included passwords, internal documents, customer records and training academy materials.",
+    "WhiteArmor claimed to have stolen 18 GB of data from CloudSEK, but the allegation remains unverified.",
     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/cloudsek-cyberattack-claims-highlight-five-security-lessons-for-enterprise-cisos/137017753"
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.medianama.com/2026/12/223-meity-platforms-online-harms-complaints-first"
    ],
    [
@@ -2495,7 +2580,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html"
    ],
    [
@@ -2504,13 +2589,8 @@
     "https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html"
    ],
    [
-    "body",
-    "The shares opened at 509 rupees against the IPO price of 425 rupees and closed at 503.8 rupees while HDFC Securities initiated coverage with a 'Buy' rating",
-    "https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html"
-   ],
-   [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories"
    ],
    [
@@ -2530,7 +2610,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code"
    ],
    [
@@ -2550,7 +2630,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms"
    ],
    [
@@ -2560,12 +2640,12 @@
    ],
    [
     "body",
-    "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns. The benchmark 2036 yield rose five basis points to 7.2706% during holiday-shortened trading.",
+    "Indian government bonds declined this week, ending a two-week rally amid oil prices and fiscal concerns.",
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms"
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms"
    ],
    [
@@ -2580,7 +2660,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories"
    ],
    [
@@ -2595,7 +2675,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
    ],
    [
@@ -2604,13 +2684,8 @@
     "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
    ],
    [
-    "body",
-    "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.",
-    "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
-   ],
-   [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
    ],
    [
@@ -2625,7 +2700,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
    ],
    [
@@ -2640,7 +2715,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
    ],
    [
@@ -2652,71 +2727,6 @@
     "body",
     "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.",
     "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november"
-   ],
-   [
-    "head",
-    "Aadhaar-enabled payments rise 4.3% to 105.2 million in November, cash withdrawals account for 98.3%.",
-    "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november"
-   ],
-   [
-    "body",
-    "NPCI data shows Aadhaar-enabled payments increased in November, although total financial transactions remained 1.6% below November 2025.",
-    "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
-   ],
-   [
-    "head",
-    "Stock Futures Edge Higher After U.S., China Extend Trade Truce.",
-    "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
-   ],
-   [
-    "body",
-    "U.S. stock futures rose as investors continued to digest Wednesday’s hotter-than-expected inflation data and the extension of a U.S.-China trade truce ahead of the holiday break.",
-    "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
-   ],
-   [
-    "head",
-    "AI is giving people an extreme case of future shock.",
-    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
-   ],
-   [
-    "body",
-    "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
-    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
-   ],
-   [
-    "head",
-    "How IPO-bound PhonePe became a profitable fintech firm in H1FY27: Check expected timeline, issue size, dividend policy.",
-    "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
-   ],
-   [
-    "body",
-    "PhonePe reported a net profit of 201 crore in the first half of FY27, compared with a loss of 1,684 crore a year earlier.",
-    "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
    ],
    [
     "close",
@@ -3169,107 +3179,216 @@
      "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
     ],
     [
-     42.72,
+     42.65,
      "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile"
     ],
     [
-     54.77,
+     54.7,
      null
     ]
    ]
   },
   "since": {
    "file": "audio/2026-12-24-since.mp3",
-   "seconds": 313,
+   "seconds": 275,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "3b859973d840",
+   "hash": "bd59091cf8a6",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.75,
+     4.85,
+     "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers"
+    ],
+    [
+     24.31,
+     "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+    ],
+    [
+     40.97,
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWRMZDFIZjBYaVhhSVl0Y2JRd2dDTHFxWkswS2g5Vk0zS3luMzVqSG8tR1Y5TnIwZks5WC1zbU95Ull1NHU2UXhWaWh5ZHNHX0dFTFU4bXhuNzNCVDZGOFFzc3lqU09reXR4X0Q5bjJyNHZFWEtoeURZZ3BUcjNvazBQcFpNelIzNW9BNEhQY1FPNmlzZGtQSC03V2ItX1o3TjlYb0xHYmJpR2ZfcDZZcE1EQdIBuAFBVV95cUxNeDd3NWtHUTFzOHphSTB4NDM1RWFPZG14aGppdzJfODVLX3R4d3JjYkMxZ2hKcXo5UUJ4X1FLLVBqVHNiQkV6djIzSGN6aldvN0FFUWd6MVRSNmU2YXdXZk94cVZJZWhsOFh5aGdBSFNGZkkwU1VzV244Rl9OSW1QQ2E5Mjk2NFFKc1hsSUtIWDlvOGh4LWo3SU5jMjhvMTFaYkx5cEtCclRXOG0takphRzV2YWNHVkhG?oc=5"
+    ],
+    [
+     47.71,
+     "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+    ],
+    [
+     60.58,
+     "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html"
+    ],
+    [
+     74.78,
+     "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms"
+    ],
+    [
+     81.24,
      "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks"
     ],
     [
-     23.83,
+     100.39,
      "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms"
     ],
     [
-     41.21,
+     117.77,
      "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/cloudsek-cyberattack-claims-highlight-five-security-lessons-for-enterprise-cisos/137017753"
     ],
     [
-     62.47,
+     132.0,
      "https://www.medianama.com/2026/12/223-meity-platforms-online-harms-complaints-first"
     ],
     [
-     70.22,
+     139.75,
      "https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html"
     ],
     [
-     91.06,
+     147.77,
      "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories"
     ],
     [
-     103.42,
+     160.13,
      "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code"
     ],
     [
-     120.82,
+     177.53,
      "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms"
     ],
     [
-     142.99,
+     191.62,
      "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms"
     ],
     [
-     156.34,
+     204.96,
      "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories"
     ],
     [
-     164.57,
+     213.19,
      "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
     ],
     [
-     186.0,
+     222.7,
      "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere"
     ],
     [
-     199.37,
+     236.06,
      "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords"
     ],
     [
-     214.8,
+     251.5,
      "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
     ],
     [
-     233.35,
-     "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november"
-    ],
-    [
-     253.1,
-     "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
-    ],
-    [
-     270.24,
-     "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
-    ],
-    [
-     284.57,
-     "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html"
-    ],
-    [
-     308.23,
+     270.05,
      null
     ]
    ]
   }
  },
- "updated": "19:17 IST",
+ "updated": "21:31 IST",
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "2h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For…",
+    "added": "21:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWRMZDFIZjBYaVhhSVl0Y2JRd2dDTHFxWkswS2g5Vk0zS3luMzVqSG8tR1Y5TnIwZks5WC1zbU95Ull1NHU2UXhWaWh5ZHNHX0dFTFU4bXhuNzNCVDZGOFFzc3lqU09reXR4X0Q5bjJyNHZFWEtoeURZZ3BUcjNvazBQcFpNelIzNW9BNEhQY1FPNmlzZGtQSC03V2ItX1o3TjlYb0xHYmJpR2ZfcDZZcE1EQdIBuAFBVV95cUxNeDd3NWtHUTFzOHphSTB4NDM1RWFPZG14aGppdzJfODVLX3R4d3JjYkMxZ2hKcXo5UUJ4X1FLLVBqVHNiQkV6djIzSGN6aldvN0FFUWd6MVRSNmU2YXdXZk94cVZJZWhsOFh5aGdBSFNGZkkwU1VzV244Rl9OSW1QQ2E5Mjk2NFFKc1hsSUtIWDlvOGh4LWo3SU5jMjhvMTFaYkx5cEtCclRXOG0takphRzV2YWNHVkhG?oc=5",
+    "source": "SpaceX watch",
+    "also": [
+     "Al Jazeera"
+    ],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach",
+     "Launch"
+    ],
+    "summary": "",
+    "added": "21:31"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+    "source": "TechCrunch AI",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What’s behind cautious stance?",
+    "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Supply chain"
+    ],
+    "summary": "Cyient DLM lowered its FY27 revenue growth forecast to 20–25% from 25–30% and EBITDA margin guidance to 7.5–8% from 9–10%, citing raw material shortages and supply chain disruptions. It expects performance to recover in Q4 FY27, supported…",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+    "source": "ET Stocks",
+    "also": [
+     "Business Standard Markets"
+    ],
+    "age": "53m",
+    "tier": 3,
+    "chips": [
+     "Stock move"
+    ],
+    "summary": "The Securities and Exchange Board of India (Sebi) has proposed expanding automatic trading restrictions on designated persons of listed companies and their immediate relatives to cover all unpublished price-sensitive information, including…",
+    "added": "21:31"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3505,73 +3624,6 @@
      "Critical"
     ],
     "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score…",
-    "added": "17:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Aadhaar-enabled payments rise 4.3% to 105.2 million in November, cash withdrawals account for 98.3%",
-    "url": "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november",
-    "source": "MediaNama",
-    "also": [],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "NPCI data shows Aadhaar-enabled payments increased in November, although total financial transactions remained 1.6% below November 2025.",
-    "added": "17:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
-    "url": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
-    "source": "WSJ Markets",
-    "also": [
-     "Reuters"
-    ],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "U.S. stock futures rose as investors continued to digest Wednesday’s hotter-than-expected inflation data and the extension of a U.S.-China trade truce ahead of the holiday break.",
-    "added": "17:31"
-   },
-   {
-    "group": "ai",
-    "sub": "",
-    "n_sources": 1,
-    "title": "AI is giving people an extreme case of future shock",
-    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
-    "source": "MIT Technology Review AI",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Frontier AI"
-    ],
-    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling…",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "How IPO-bound PhonePe became a profitable fintech firm in H1FY27: Check expected timeline, issue size, dividend policy",
-    "url": "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "PhonePe reported a net profit of ₹201 crore in the first half of FY27, compared with a loss of ₹1,684 crore a year earlier. Revenue rose 24.9% to ₹4,889 crore, while the company reportedly prepared a revised IPO filing ahead of a planned…",
     "added": "17:31"
    }
   ]

@@ -1728,6 +1728,108 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+   ],
+   [
+    "head",
+    "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords.",
+    "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.ndtv.com/business-news/upi-money-deducted-but-payment-failed-rbi-has-new-rules-12512044"
+   ],
+   [
+    "head",
+    "UPI Money Deducted, But Payment Failed? RBI Has New Rules.",
+    "https://www.ndtv.com/business-news/upi-money-deducted-but-payment-failed-rbi-has-new-rules-12512044"
+   ],
+   [
+    "body",
+    "The RBI has set different refund deadlines depending on the type of transaction.",
+    "https://www.ndtv.com/business-news/upi-money-deducted-but-payment-failed-rbi-has-new-rules-12512044"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.ndtv.com/business-news/indias-banks-under-cyberattack-how-hackers-are-targeting-your-money-12511945"
+   ],
+   [
+    "head",
+    "India's Banks Under Cyberattack: How Hackers Are Targeting Your Money.",
+    "https://www.ndtv.com/business-news/indias-banks-under-cyberattack-how-hackers-are-targeting-your-money-12511945"
+   ],
+   [
+    "body",
+    "Banks increasingly depend on mobile applications, UPI, internet banking and digital payment systems.",
+    "https://www.ndtv.com/business-news/indias-banks-under-cyberattack-how-hackers-are-targeting-your-money-12511945"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html"
+   ],
+   [
+    "head",
+    "KKR-backed Vertis InvIT files draft papers for public offer.",
+    "https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.livemint.com/market/mint-explainer-inside-the-c2c-sebi-corruption-case-11798187475192.html"
+   ],
+   [
+    "head",
+    "Mint Explainer Inside CBI’s investigation involving a Sebi official.",
+    "https://www.livemint.com/market/mint-explainer-inside-the-c2c-sebi-corruption-case-11798187475192.html"
+   ],
+   [
+    "label",
+    "Now, ipos.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms"
+   ],
+   [
+    "head",
+    "The year companies kept 97,000 crore rupees: How India Inc's IPO fresh issues matched OFS after a decade.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms"
+   ],
+   [
+    "body",
+    "India’s IPO market is witnessing a shift as companies raise more fresh capital instead of relying primarily on offers for sale.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2082,6 +2184,153 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-25-since.mp3",
+   "seconds": 76,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "8761c58d5a9c",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    ],
+    [
+     14.88,
+     "https://www.ndtv.com/business-news/upi-money-deducted-but-payment-failed-rbi-has-new-rules-12512044"
+    ],
+    [
+     25.54,
+     "https://www.ndtv.com/business-news/indias-banks-under-cyberattack-how-hackers-are-targeting-your-money-12511945"
+    ],
+    [
+     38.04,
+     "https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html"
+    ],
+    [
+     46.03,
+     "https://www.livemint.com/market/mint-explainer-inside-the-c2c-sebi-corruption-case-11798187475192.html"
+    ],
+    [
+     52.18,
+     "https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms"
+    ],
+    [
+     71.23,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the…",
+    "added": "17:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "UPI Money Deducted, But Payment Failed? RBI Has New Rules",
+    "url": "https://www.ndtv.com/business-news/upi-money-deducted-but-payment-failed-rbi-has-new-rules-12512044",
+    "source": "NDTV",
+    "also": [],
+    "age": "52m",
+    "tier": 3,
+    "chips": [
+     "India",
+     "National"
+    ],
+    "summary": "The RBI has set different refund deadlines depending on the type of transaction.",
+    "added": "17:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "India's Banks Under Cyberattack: How Hackers Are Targeting Your Money",
+    "url": "https://www.ndtv.com/business-news/indias-banks-under-cyberattack-how-hackers-are-targeting-your-money-12511945",
+    "source": "NDTV",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach",
+     "India"
+    ],
+    "summary": "Banks increasingly depend on mobile applications, UPI, internet banking and digital payment systems.",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "KKR-backed Vertis InvIT files draft papers for public offer",
+    "url": "https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html",
+    "source": "Mint Markets",
+    "also": [
+     "IPO watch"
+    ],
+    "age": "59m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The ₹2,000 crore-plus IPO will see KKR and Ontario Teachers' Pension Plan affiliates sell 14% of their holdings through an offer for sale, with no fresh capital flowing to the trust.",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Mint Explainer | Inside CBI’s investigation involving a Sebi official",
+    "url": "https://www.livemint.com/market/mint-explainer-inside-the-c2c-sebi-corruption-case-11798187475192.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "A CBI investigation into an alleged conspiracy to influence Sebi's examination of C2C Advanced Systems' IPO audit report centres on cash payments, a proposed success fee and an off-market share transfer.",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "IPOs",
+    "n_sources": 2,
+    "title": "The year companies kept Rs 97,000 crore: How India Inc's IPO fresh issues matched OFS after a decade",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms",
+    "source": "ET IPOs",
+    "also": [
+     "IPO watch"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "India’s IPO market is witnessing a shift as companies raise more fresh capital instead of relying primarily on offers for sale. Fresh equity issuance surged 50.5% to a record Rs 96,944 crore in 2026, accounting for 49% of total IPO…",
+    "added": "17:31"
+   }
+  ]
+ },
+ "updated": "17:31 IST"
 }

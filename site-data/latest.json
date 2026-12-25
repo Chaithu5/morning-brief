@@ -1732,17 +1732,77 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 12 stories, in brief.",
+    "Here's what's new since this morning, boss. 16 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with threats.",
+    "Number one.",
+    "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece"
+   ],
+   [
+    "head",
+    "DRDO successfully completes deep-dive trials of indigenous autonomous underwater vehicle in Arabian Sea.",
+    "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece"
+   ],
+   [
+    "label",
+    "Starting with chips and hardware.",
+    "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"
+   ],
+   [
+    "head",
+    "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’.",
+    "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"
+   ],
+   [
+    "body",
+    "President Trump said that the bill would hurt the U.S. economy.",
+    "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"
+   ],
+   [
+    "label",
+    "Now, world and conflict.",
+    "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
+   ],
+   [
+    "head",
+    "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+    "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
+   ],
+   [
+    "body",
+    "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+    "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+   ],
+   [
+    "head",
+    "Russian attacks kill two in Ukraine amid claims of Christmas truce violations.",
+    "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+   ],
+   [
+    "label",
+    "Now, threats.",
     "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw"
    ],
    [
     "label",
-    "Number one.",
+    "Number five.",
     "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw"
    ],
    [
@@ -1762,7 +1822,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number six.",
     "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html"
    ],
    [
@@ -1782,7 +1842,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number seven.",
     "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
    ],
    [
@@ -1797,7 +1857,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number eight.",
     "https://www.thehindu.com/news/national/tamil-nadu/man-hacked-to-death-near-theroor-in-kanniyakumari/article71855972.ece"
    ],
    [
@@ -1817,7 +1877,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number nine.",
     "https://isc.sans.edu/diary/rss/33654"
    ],
    [
@@ -1837,7 +1897,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number ten.",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZy1yOTJIZGJORXZ5T2lBcEU0U3hPQ1Vrc0t4VkFkRmtLY1BFOE1ERTFzaE9vWGgtSzRhUlhJNS1RbndQdGF3dUI0UUJXaEhIQ2tYcFAwcWJyZE9rdXU3SXRJV1N1SG5uMDZXRFJNUVNLYkQwZXAxWXVOeGdiS0h4Vmk3bklRb0RCN3RYaFJTSHYwMURVSUY1c3BvOUZtcGRoN2k2NUgtWDFsT3RQTUtac0E1LXNRYkNpODNPd0JmeDFlTVdBOWZfcy1TS2tES0Ny0gHWAUFVX3lxTE1PeEpPUkdUNUxzNnpDQlpqVEFrOVlYT1VlZU0xZmhOM1k4QVlOem1mUFpzdktveG4xRUVpV2xVZHhvZXdQUFpldTlTcmxNbzlnVG8zWUc0aGZqUnRKR2lwSi1DMVdfaVVTODBBOEdBVkRpaVV0eXhfNWtBZjdxTGswWWMwWnd5bDhIdFllV0lvZThBcnlUY21ybTFCemJxVXFBWlNiWUNIdUVoU0F0VjZOcm1HU1ByRlRLeEJYeDNzNTVXbktpTER1N1RUZ2RUU25tbmdRT3c?oc=5"
    ],
    [
@@ -1852,7 +1912,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 11.",
     "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
    ],
    [
@@ -1862,7 +1922,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 12.",
     "https://www.ndtv.com/business-news/upi-money-deducted-but-payment-failed-rbi-has-new-rules-12512044"
    ],
    [
@@ -1877,7 +1937,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 13.",
     "https://www.ndtv.com/business-news/indias-banks-under-cyberattack-how-hackers-are-targeting-your-money-12511945"
    ],
    [
@@ -1897,7 +1957,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 14.",
     "https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html"
    ],
    [
@@ -1907,7 +1967,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 15.",
     "https://www.livemint.com/market/mint-explainer-inside-the-c2c-sebi-corruption-case-11798187475192.html"
    ],
    [
@@ -1922,7 +1982,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 16.",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms"
    ],
    [
@@ -2297,64 +2357,80 @@
   },
   "since": {
    "file": "audio/2026-12-25-since.mp3",
-   "seconds": 171,
+   "seconds": 220,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "af562868b309",
+   "hash": "5838cc58b2ff",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.75,
+     5.04,
+     "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece"
+    ],
+    [
+     13.03,
+     "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"
+    ],
+    [
+     28.94,
+     "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
+    ],
+    [
+     46.85,
+     "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+    ],
+    [
+     53.02,
      "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw"
     ],
     [
-     26.28,
+     74.54,
      "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html"
     ],
     [
-     47.28,
+     95.54,
      "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
     ],
     [
-     67.37,
+     115.63,
      "https://www.thehindu.com/news/national/tamil-nadu/man-hacked-to-death-near-theroor-in-kanniyakumari/article71855972.ece"
     ],
     [
-     77.78,
+     126.05,
      "https://isc.sans.edu/diary/rss/33654"
     ],
     [
-     90.77,
+     139.03,
      "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZy1yOTJIZGJORXZ5T2lBcEU0U3hPQ1Vrc0t4VkFkRmtLY1BFOE1ERTFzaE9vWGgtSzRhUlhJNS1RbndQdGF3dUI0UUJXaEhIQ2tYcFAwcWJyZE9rdXU3SXRJV1N1SG5uMDZXRFJNUVNLYkQwZXAxWXVOeGdiS0h4Vmk3bklRb0RCN3RYaFJTSHYwMURVSUY1c3BvOUZtcGRoN2k2NUgtWDFsT3RQTUtac0E1LXNRYkNpODNPd0JmeDFlTVdBOWZfcy1TS2tES0Ny0gHWAUFVX3lxTE1PeEpPUkdUNUxzNnpDQlpqVEFrOVlYT1VlZU0xZmhOM1k4QVlOem1mUFpzdktveG4xRUVpV2xVZHhvZXdQUFpldTlTcmxNbzlnVG8zWUc0aGZqUnRKR2lwSi1DMVdfaVVTODBBOEdBVkRpaVV0eXhfNWtBZjdxTGswWWMwWnd5bDhIdFllV0lvZThBcnlUY21ybTFCemJxVXFBWlNiWUNIdUVoU0F0VjZOcm1HU1ByRlRLeEJYeDNzNTVXbktpTER1N1RUZ2RUU25tbmdRT3c?oc=5"
     ],
     [
-     100.18,
+     148.44,
      "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
     ],
     [
-     110.09,
+     158.35,
      "https://www.ndtv.com/business-news/upi-money-deducted-but-payment-failed-rbi-has-new-rules-12512044"
     ],
     [
-     120.74,
+     169.01,
      "https://www.ndtv.com/business-news/indias-banks-under-cyberattack-how-hackers-are-targeting-your-money-12511945"
     ],
     [
-     133.25,
+     181.51,
      "https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html"
     ],
     [
-     141.24,
+     189.5,
      "https://www.livemint.com/market/mint-explainer-inside-the-c2c-sebi-corruption-case-11798187475192.html"
     ],
     [
-     147.38,
+     195.65,
      "https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms"
     ],
     [
-     166.44,
+     214.7,
      null
     ]
    ]
@@ -2362,6 +2438,73 @@
  },
  "since": {
   "items": [
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "DRDO successfully completes deep-dive trials of indigenous autonomous underwater vehicle in Arabian Sea",
+    "url": "https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece",
+    "source": "The Hindu",
+    "also": [
+     "India defence watch"
+    ],
+    "age": "36m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "According to the Ministry of Defence, the three-day trials, conducted in December 2026, saw the HEAUV undertake multiple dives, demonstrating its autonomous navigation, guidance and control systems, along with an indigenously developed…",
+    "added": "19:11"
+   },
+   {
+    "group": "tech",
+    "sub": "Chips & hardware",
+    "n_sources": 3,
+    "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’",
+    "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+    "source": "Tom's Hardware",
+    "also": [
+     "Al Jazeera",
+     "Reuters"
+    ],
+    "age": "1h",
+    "tier": 0,
+    "chips": [],
+    "summary": "President Trump said that the bill would hurt the U.S. economy.",
+    "added": "19:11"
+   },
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 1,
+    "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+    "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+    "source": "Al Jazeera",
+    "also": [],
+    "age": "2h",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+    "added": "19:11"
+   },
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 1,
+    "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+    "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+    "source": "The Guardian",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of…",
+    "added": "19:11"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -2558,5 +2701,5 @@
    }
   ]
  },
- "updated": "18:05 IST"
+ "updated": "19:11 IST"
 }

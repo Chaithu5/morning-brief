@@ -1732,17 +1732,127 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with threats.",
-    "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw"
    ],
    [
     "label",
     "Number one.",
+    "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw"
+   ],
+   [
+    "head",
+    "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw.",
+    "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw"
+   ],
+   [
+    "body",
+    "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
+    "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html"
+   ],
+   [
+    "head",
+    "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday.",
+    "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html"
+   ],
+   [
+    "body",
+    "Banking cyber attack: Banking stocks are expected to feel the heat of serial cyber attacks, which began last week from the Bank of Maharashtra",
+    "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+   ],
+   [
+    "head",
+    "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track.",
+    "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+   ],
+   [
+    "body",
+    "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.",
+    "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.thehindu.com/news/national/tamil-nadu/man-hacked-to-death-near-theroor-in-kanniyakumari/article71855972.ece"
+   ],
+   [
+    "head",
+    "Man hacked to death near Theroor in Kanniyakumari.",
+    "https://www.thehindu.com/news/national/tamil-nadu/man-hacked-to-death-near-theroor-in-kanniyakumari/article71855972.ece"
+   ],
+   [
+    "body",
+    "The 42-year-old deceased was involved in lotus picking in nearby waterbodies.",
+    "https://www.thehindu.com/news/national/tamil-nadu/man-hacked-to-death-near-theroor-in-kanniyakumari/article71855972.ece"
+   ],
+   [
+    "label",
+    "Now, bug bounty and research.",
+    "https://isc.sans.edu/diary/rss/33654"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://isc.sans.edu/diary/rss/33654"
+   ],
+   [
+    "head",
+    "Wireshark's Distribution Feature, (Fri, Dec 25th).",
+    "https://isc.sans.edu/diary/rss/33654"
+   ],
+   [
+    "body",
+    "Wireshark has a new, nifty feature: distribution statistics.",
+    "https://isc.sans.edu/diary/rss/33654"
+   ],
+   [
+    "label",
+    "Now, privacy and law.",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZy1yOTJIZGJORXZ5T2lBcEU0U3hPQ1Vrc0t4VkFkRmtLY1BFOE1ERTFzaE9vWGgtSzRhUlhJNS1RbndQdGF3dUI0UUJXaEhIQ2tYcFAwcWJyZE9rdXU3SXRJV1N1SG5uMDZXRFJNUVNLYkQwZXAxWXVOeGdiS0h4Vmk3bklRb0RCN3RYaFJTSHYwMURVSUY1c3BvOUZtcGRoN2k2NUgtWDFsT3RQTUtac0E1LXNRYkNpODNPd0JmeDFlTVdBOWZfcy1TS2tES0Ny0gHWAUFVX3lxTE1PeEpPUkdUNUxzNnpDQlpqVEFrOVlYT1VlZU0xZmhOM1k4QVlOem1mUFpzdktveG4xRUVpV2xVZHhvZXdQUFpldTlTcmxNbzlnVG8zWUc0aGZqUnRKR2lwSi1DMVdfaVVTODBBOEdBVkRpaVV0eXhfNWtBZjdxTGswWWMwWnd5bDhIdFllV0lvZThBcnlUY21ybTFCemJxVXFBWlNiWUNIdUVoU0F0VjZOcm1HU1ByRlRLeEJYeDNzNTVXbktpTER1N1RUZ2RUU25tbmdRT3c?oc=5"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZy1yOTJIZGJORXZ5T2lBcEU0U3hPQ1Vrc0t4VkFkRmtLY1BFOE1ERTFzaE9vWGgtSzRhUlhJNS1RbndQdGF3dUI0UUJXaEhIQ2tYcFAwcWJyZE9rdXU3SXRJV1N1SG5uMDZXRFJNUVNLYkQwZXAxWXVOeGdiS0h4Vmk3bklRb0RCN3RYaFJTSHYwMURVSUY1c3BvOUZtcGRoN2k2NUgtWDFsT3RQTUtac0E1LXNRYkNpODNPd0JmeDFlTVdBOWZfcy1TS2tES0Ny0gHWAUFVX3lxTE1PeEpPUkdUNUxzNnpDQlpqVEFrOVlYT1VlZU0xZmhOM1k4QVlOem1mUFpzdktveG4xRUVpV2xVZHhvZXdQUFpldTlTcmxNbzlnVG8zWUc0aGZqUnRKR2lwSi1DMVdfaVVTODBBOEdBVkRpaVV0eXhfNWtBZjdxTGswWWMwWnd5bDhIdFllV0lvZThBcnlUY21ybTFCemJxVXFBWlNiWUNIdUVoU0F0VjZOcm1HU1ByRlRLeEJYeDNzNTVXbktpTER1N1RUZ2RUU25tbmdRT3c?oc=5"
+   ],
+   [
+    "head",
+    "Bank stays answerable if an AI agent opens KYC file it doesn't need, says blockchain CEO.",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZy1yOTJIZGJORXZ5T2lBcEU0U3hPQ1Vrc0t4VkFkRmtLY1BFOE1ERTFzaE9vWGgtSzRhUlhJNS1RbndQdGF3dUI0UUJXaEhIQ2tYcFAwcWJyZE9rdXU3SXRJV1N1SG5uMDZXRFJNUVNLYkQwZXAxWXVOeGdiS0h4Vmk3bklRb0RCN3RYaFJTSHYwMURVSUY1c3BvOUZtcGRoN2k2NUgtWDFsT3RQTUtac0E1LXNRYkNpODNPd0JmeDFlTVdBOWZfcy1TS2tES0Ny0gHWAUFVX3lxTE1PeEpPUkdUNUxzNnpDQlpqVEFrOVlYT1VlZU0xZmhOM1k4QVlOem1mUFpzdktveG4xRUVpV2xVZHhvZXdQUFpldTlTcmxNbzlnVG8zWUc0aGZqUnRKR2lwSi1DMVdfaVVTODBBOEdBVkRpaVV0eXhfNWtBZjdxTGswWWMwWnd5bDhIdFllV0lvZThBcnlUY21ybTFCemJxVXFBWlNiWUNIdUVoU0F0VjZOcm1HU1ByRlRLeEJYeDNzNTVXbktpTER1N1RUZ2RUU25tbmdRT3c?oc=5"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
    ],
    [
@@ -1752,7 +1862,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.ndtv.com/business-news/upi-money-deducted-but-payment-failed-rbi-has-new-rules-12512044"
    ],
    [
@@ -1767,7 +1877,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.ndtv.com/business-news/indias-banks-under-cyberattack-how-hackers-are-targeting-your-money-12511945"
    ],
    [
@@ -1787,7 +1897,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html"
    ],
    [
@@ -1797,7 +1907,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.livemint.com/market/mint-explainer-inside-the-c2c-sebi-corruption-case-11798187475192.html"
    ],
    [
@@ -1812,7 +1922,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms"
    ],
    [
@@ -2187,40 +2297,64 @@
   },
   "since": {
    "file": "audio/2026-12-25-since.mp3",
-   "seconds": 76,
+   "seconds": 171,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "8761c58d5a9c",
+   "hash": "af562868b309",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.97,
+     4.75,
+     "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw"
+    ],
+    [
+     26.28,
+     "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html"
+    ],
+    [
+     47.28,
+     "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    ],
+    [
+     67.37,
+     "https://www.thehindu.com/news/national/tamil-nadu/man-hacked-to-death-near-theroor-in-kanniyakumari/article71855972.ece"
+    ],
+    [
+     77.78,
+     "https://isc.sans.edu/diary/rss/33654"
+    ],
+    [
+     90.77,
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZy1yOTJIZGJORXZ5T2lBcEU0U3hPQ1Vrc0t4VkFkRmtLY1BFOE1ERTFzaE9vWGgtSzRhUlhJNS1RbndQdGF3dUI0UUJXaEhIQ2tYcFAwcWJyZE9rdXU3SXRJV1N1SG5uMDZXRFJNUVNLYkQwZXAxWXVOeGdiS0h4Vmk3bklRb0RCN3RYaFJTSHYwMURVSUY1c3BvOUZtcGRoN2k2NUgtWDFsT3RQTUtac0E1LXNRYkNpODNPd0JmeDFlTVdBOWZfcy1TS2tES0Ny0gHWAUFVX3lxTE1PeEpPUkdUNUxzNnpDQlpqVEFrOVlYT1VlZU0xZmhOM1k4QVlOem1mUFpzdktveG4xRUVpV2xVZHhvZXdQUFpldTlTcmxNbzlnVG8zWUc0aGZqUnRKR2lwSi1DMVdfaVVTODBBOEdBVkRpaVV0eXhfNWtBZjdxTGswWWMwWnd5bDhIdFllV0lvZThBcnlUY21ybTFCemJxVXFBWlNiWUNIdUVoU0F0VjZOcm1HU1ByRlRLeEJYeDNzNTVXbktpTER1N1RUZ2RUU25tbmdRT3c?oc=5"
+    ],
+    [
+     100.18,
      "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
     ],
     [
-     14.88,
+     110.09,
      "https://www.ndtv.com/business-news/upi-money-deducted-but-payment-failed-rbi-has-new-rules-12512044"
     ],
     [
-     25.54,
+     120.74,
      "https://www.ndtv.com/business-news/indias-banks-under-cyberattack-how-hackers-are-targeting-your-money-12511945"
     ],
     [
-     38.04,
+     133.25,
      "https://www.livemint.com/market/ipo/kkrbacked-vertis-invit-files-draft-papers-for-public-offer-11798191125122.html"
     ],
     [
-     46.03,
+     141.24,
      "https://www.livemint.com/market/mint-explainer-inside-the-c2c-sebi-corruption-case-11798187475192.html"
     ],
     [
-     52.18,
+     147.38,
      "https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms"
     ],
     [
-     71.23,
+     166.44,
      null
     ]
    ]
@@ -2228,6 +2362,98 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+    "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw",
+    "source": "SecurityWeek",
+    "also": [],
+    "age": "2m",
+    "tier": 2,
+    "chips": [
+     "Breach",
+     "Threat actor"
+    ],
+    "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.",
+    "added": "18:05"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
+    "url": "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "15m",
+    "tier": 2,
+    "chips": [
+     "Breach",
+     "Stock move"
+    ],
+    "summary": "Banking cyber attack: Banking stocks are expected to feel the heat of serial cyber attacks, which began last week from the Bank of Maharashtra",
+    "added": "18:05"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "3h",
+    "tier": 0,
+    "chips": [],
+    "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security…",
+    "added": "18:05"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Man hacked to death near Theroor in Kanniyakumari",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/man-hacked-to-death-near-theroor-in-kanniyakumari/article71855972.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "2h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "The 42-year-old deceased was involved in lotus picking in nearby waterbodies. Police found that there had been previous disputes over lotus picking in the area, which may have led to his murder",
+    "added": "18:05"
+   },
+   {
+    "group": "cyber",
+    "sub": "Bug bounty & research",
+    "n_sources": 1,
+    "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+    "url": "https://isc.sans.edu/diary/rss/33654",
+    "source": "SANS ISC",
+    "also": [],
+    "age": "2h",
+    "tier": 0,
+    "chips": [],
+    "summary": "Wireshark has a new, nifty feature: distribution statistics.",
+    "added": "18:05"
+   },
+   {
+    "group": "cyber",
+    "sub": "Privacy & law",
+    "n_sources": 1,
+    "title": "Bank stays answerable if an AI agent opens KYC file it doesn't need, says blockchain CEO",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZy1yOTJIZGJORXZ5T2lBcEU0U3hPQ1Vrc0t4VkFkRmtLY1BFOE1ERTFzaE9vWGgtSzRhUlhJNS1RbndQdGF3dUI0UUJXaEhIQ2tYcFAwcWJyZE9rdXU3SXRJV1N1SG5uMDZXRFJNUVNLYkQwZXAxWXVOeGdiS0h4Vmk3bklRb0RCN3RYaFJTSHYwMURVSUY1c3BvOUZtcGRoN2k2NUgtWDFsT3RQTUtac0E1LXNRYkNpODNPd0JmeDFlTVdBOWZfcy1TS2tES0Ny0gHWAUFVX3lxTE1PeEpPUkdUNUxzNnpDQlpqVEFrOVlYT1VlZU0xZmhOM1k4QVlOem1mUFpzdktveG4xRUVpV2xVZHhvZXdQUFpldTlTcmxNbzlnVG8zWUc0aGZqUnRKR2lwSi1DMVdfaVVTODBBOEdBVkRpaVV0eXhfNWtBZjdxTGswWWMwWnd5bDhIdFllV0lvZThBcnlUY21ybTFCemJxVXFBWlNiWUNIdUVoU0F0VjZOcm1HU1ByRlRLeEJYeDNzNTVXbktpTER1N1RUZ2RUU25tbmdRT3c?oc=5",
+    "source": "DPDP & data protection",
+    "also": [],
+    "age": "3h",
+    "tier": 0,
+    "chips": [],
+    "summary": "",
+    "added": "18:05"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -2332,5 +2558,5 @@
    }
   ]
  },
- "updated": "17:31 IST"
+ "updated": "18:05 IST"
 }

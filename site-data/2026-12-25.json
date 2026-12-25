@@ -1,0 +1,2087 @@
+{
+ "version": 1,
+ "owner": "Chaithu",
+ "date": "2026-12-25",
+ "label": "Friday, 25 December 2026",
+ "generated": "13:38 IST",
+ "stats": {
+  "scanned": 1653,
+  "sources": 67,
+  "must_read": 5,
+  "stories": 30,
+  "minutes": 15
+ },
+ "threat": {
+  "level": "Elevated",
+  "text": "2 actively exploited flaws and 4 ransomware claims",
+  "exploited": 2,
+  "critical": 0
+ },
+ "must_read": [
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "Actively exploited: Six Apart Movable Type (CVE-2026-144980)",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "source": "CISA KEV catalog",
+   "also": [],
+   "age": "2d",
+   "tier": 1,
+   "chips": [
+    "Exploited",
+    "Critical"
+   ],
+   "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. CISA's fix-by date is 2026-12-26.",
+   "why": "Attackers are using this right now. If you run Six Apart Movable Type, it is a patch-first item, ahead of anything merely critical."
+  },
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "16h",
+   "tier": 1,
+   "chips": [
+    "Exploited"
+   ],
+   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings…",
+   "why": "Attackers are using this right now. If you run the affected product, it is a patch-first item, ahead of anything merely critical."
+  },
+  {
+   "group": "cyber",
+   "sub": "Ransomware",
+   "n_sources": 1,
+   "title": "'No data stolen': Rajasthan minister confirms 'unsuccessful' ransomware attack on...",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWRsXzVMQ28yWGhscExQTUVvWl9fTWRGOXoxXzVRZjJoOEJVdDBaV2dYbEktVVBib2MwbzV5Q2JxdWFsNWxEVzRxdWNEZDFza2x1Z2pKTnBMVTEzVUt4YjNPZWJ2TVJsbUhvYzJ6TUxIWXM3Yy1ERlFEZGZCQnBwTlZHUHZFb3pNX216dE9TMWRPanpMNWpFaDhXQV9JeEpGOHRJLU80akphbzdSLTU3aHFTRFlHcnluMDBOdWlpYlBlR3o0SHczUDQ4bHBqSTdhVkkzeFRpMNIB3AFBVV95cUxQU3Bkd3BUc3VBSkVKTGswbUl5Nlc5RDNWN25GbFBHSnNCTUpkbmIyTEczX21FRVd3R1kzNXhxZzRNSURYNDh5MFhteHZTNnlyV1A3aG9IWnN1N2ozRUNpTlZlNlNsbEJ4RmhjcGwydUlfTW5oeURUZXEzYzFKU0dhUVN6dTBNbUt2OWd5VzNGcTlWdG16emNaZG5oaDJxdjBwSnlKV1ljM1lORV96ZnZKQ2tLX2xaM1FObE4xal9ORUVSdUU0eXNldElTYThiWVh0MlQwb3lMa0hGdE1G?oc=5",
+   "source": "Ransomware watch",
+   "also": [],
+   "age": "1h",
+   "tier": 2,
+   "chips": [
+    "Ransomware",
+    "Breach"
+   ],
+   "summary": "Patel stated that the motive behind the intrusion attempt remains under examination while confirming that no data was stolen.",
+   "why": "Shows who the active gangs are hitting this week. Check whether a vendor or partner of yours is on the list."
+  },
+  {
+   "group": "cyber",
+   "sub": "Privacy & law",
+   "n_sources": 2,
+   "title": "DPDP compliance not dependent on licensed consent managers: privacy tech execs",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNmZiOXpYNkRsbnVucUZ1SzBZNUtMUVJyZzhGbjFyQl95UVQ5cmFQTnJpMjNzajA4UTNRQ2xXalpIUUk1eDNQQlQ2dmJaWVpERHN0d2o1NzZzZkZZd1lGMjdfS0xTdEFwbjA3VEUtc0F2NVJrN2FkbzcyTW5wNjBOekZrVWw5dHMtS192OUxmOVNTUExvLWh2RWMwdEFhRWlfbmw3djV3bGRWN28xNzFNUVd3TXNNYm1pcDk0TE9FLU9KcWltbFRCMFdjY3dPTlVDbGFjMWpCYndxZ0t5OWtJb9IB5gFBVV95cUxPdkF0RE4yS3FCRTduNXlpS3d1Y0VDbTVyeGNvWk9ONWFsZUx5SlljRUUyMTRIcnJ2ZHVuSGpDVHpSbmVic0xwOHJ1TVJ1ejRBdWw4MWRwVkxFRy1jbW9YUFg0UmJPUVhaa2ZBN2pkdVB1NEpFSDFDcTF3aHlWV0NKMnJfb3Z2SnRrV05hLU1WYkw0MlFpa1NyeXRSX3NqMXVNSUtybTluZFhYdXA5bXlyT21IRllDYlV4amRWTkVnTzdvbGxGYkQweEFJeG8tVHFqWDBZLVV0REVycUVpOHFtVGJ3ekhzZw?oc=5",
+   "source": "DPDP & data protection",
+   "also": [
+    "ET Startups"
+   ],
+   "age": "7h",
+   "tier": 3,
+   "chips": [
+    "India"
+   ],
+   "summary": "Consent managers are the neutral intermediaries or single point of contact for individuals to give, manage, review, and withdraw data consent across multiple organisations. Core privacy duties, user rights and the powers for the Data Protection Board to impose penalties will come into effect on May…",
+   "why": ""
+  },
+  {
+   "group": "cyber",
+   "sub": "Threats",
+   "n_sources": 1,
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "source": "The Hacker News",
+   "also": [],
+   "age": "2h",
+   "tier": 3,
+   "chips": [
+    "Threat actor"
+   ],
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein…",
+   "why": ""
+  }
+ ],
+ "sections": [
+  {
+   "id": "cyber",
+   "label": "CYBERSECURITY",
+   "color": "#fb7185",
+   "subs": [
+    "Threats",
+    "Ransomware"
+   ],
+   "items": [
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+     "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+     "source": "The Hacker News",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Threats",
+     "n_sources": 1,
+     "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+     "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+     "source": "The Hacker News",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The…"
+    },
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 1,
+     "title": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBONG1mSGY0dlVZQ3VBOXFJbWVxMjA3ZGx0aU1GYllNbEpqbEFhakdOSlNMXy14Wm1DeW9oSzNTblJiUV82Uk9Vbm5LMmFRbWlIZXdsc3llRkoyQQ?oc=5",
+     "source": "Ransomware watch",
+     "also": [],
+     "age": "1h",
+     "tier": 2,
+     "chips": [
+      "Ransomware"
+     ],
+     "summary": "SEOUL, Dec. 25 (Yonhap) -- A Ukrainian national was extradited from Georgia to South Korea"
+    }
+   ],
+   "more": [
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 1,
+     "title": "Over 100 Rajasthan govt websites taken offline after suspected ransomware threat",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFVtcmJWRjR3cnVWUUg4X09fZE5iOFVRUTRIVTB5YndRTXBnbUU2S0FRWnh0N01uM3lOVWNNNXhPLTZVNVExOXlFc1JUT21jN2ladUdZeWRVdE9fTlhMOTM5UHJFWWRVcFExQ2h0RGVGcm1HUVdVQTZ1MXpIRUtIRzBPemhLbWZPSklLSUt1bk03RGlpdXBldHM2MHVlbU9KRmRwUWZpUlZNNmxVOGVOSGtUdTR3cDFwdUNVb0hwSDFnVFhxa0xF0gHMAUFVX3lxTE9tbmJfRExvaDI1NVNvaV9HbGhuY1MxM2J2WGhGdzRwbUlXSnA3ejJSZDVqY2pibnlkYUh2YUx0eG04RWhNS2RFZjhNcDZpVGdUZ3ZEUEZOUEZGam1NeG54YzhBU0xjV1pjT3VMSUk1M3dLQkdYMDBOVTF1UndxX25MN1l0RE9HblVlMGJiQm5qb3VNMjlkZTE5MUFuR09WWl9VMXVwRUZDNVo2aTN5TmdYdWhuenl5RUIzZHMzTmh0aXRYaGZ4Z0pqRmdEZw?oc=5",
+     "source": "Ransomware watch",
+     "also": [],
+     "age": "3h",
+     "tier": 2,
+     "chips": [
+      "Ransomware"
+     ],
+     "summary": "The department said in an official statement that the cybersecurity team at the Bhamashah State Data Centre detected initial indicators of the suspected attack…"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI & AI SECURITY",
+   "color": "#22d3ee",
+   "subs": [],
+   "items": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "9h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+    }
+   ],
+   "more": []
+  },
+  {
+   "id": "india",
+   "label": "INDIA",
+   "color": "#fbbf24",
+   "subs": [],
+   "items": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "'AI Smarter Than People': Sam Altman Urges Tougher Government Oversight",
+     "url": "https://www.ndtv.com/world-news/openai-sam-altman-urges-tougher-government-oversight-ai-smarter-than-people-12510642",
+     "source": "NDTV",
+     "also": [
+      "MarketWatch"
+     ],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Altman, Anthropic CEO Dario Amodei and xAI's Elon Musk have long advocated for government intervention."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Extortion Threats And Petrol Bomb: Manila-Based Gang's Punjab Op Busted",
+     "url": "https://www.ndtv.com/india-news/extortion-threats-and-petrol-bomb-manila-based-gangs-punjab-op-busted-12511169",
+     "source": "NDTV",
+     "also": [],
+     "age": "2h",
+     "tier": 2,
+     "chips": [
+      "Ransomware"
+     ],
+     "summary": "Police disclosed that one of the arrested accused has a previous criminal record. (File)"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling",
+     "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Cabinet minister Ajay Poddar told PTI that the identification and handover of 34 bodies are complete and the process of handover for the remaining two bodies is expected soon"
+    }
+   ],
+   "more": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
+     "url": "https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Some verdicts settle disputes; others set judicial precedents whose weight only time can test. Ten consequential rulings from 2026 show how the docket is…"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Cabinet Okays 2 Projects Worth Rs 11,220 Crore For New Odisha Railway Lines",
+     "url": "https://www.ndtv.com/india-news/cabinet-okays-2-projects-worth-rs-11-220-crore-for-new-odisha-railway-lines-12510989",
+     "source": "NDTV",
+     "also": [
+      "The Hindu"
+     ],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "New railway lines in Odisha approved to improve coal connectivity and reduce emissions"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Anganwadi workers warn of shutdown in Karnataka if demands are not met",
+     "url": "https://www.thehindu.com/news/national/karnataka/anganwadi-workers-warn-of-shutdown-in-karnataka-if-demands-are-not-met/article71852638.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Union Budget should announce revised wages, say leaders"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
+     "url": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
+     "source": "The Hindu",
+     "also": [
+      "NDTV"
+     ],
+     "age": "5m",
+     "tier": 0,
+     "chips": [],
+     "summary": "Travel advisory says participation could be treated as a visa or immigration violation and lead to deportation"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "TECH & CHIPS",
+   "color": "#60a5fa",
+   "subs": [
+    "Tech",
+    "Chips & hardware"
+   ],
+   "items": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 2,
+     "title": "South Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected",
+     "url": "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html",
+     "source": "Mint Technology",
+     "also": [
+      "Reuters"
+     ],
+     "age": "15m",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "South Korea is investigating a suspected AI-powered cyberattack on its customs declaration system that may have exposed the personal data of around 860,000 travellers. The compromised information could include names, dates of birth…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra",
+     "url": "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "4m",
+     "tier": 0,
+     "chips": [],
+     "summary": "Artificial Intelligence (AI) will transform the IT services industry by changing its traditional business models rather than making the sector disappear, while creating larger opportunities for India, Mahindra Group Chairman Anand Mahindra…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 2,
+     "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
+     "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
+     "source": "The Register",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "16h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Teenage trundlebot likes a nap or two, but still sending home the science"
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+     "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+     "source": "Tom's Hardware",
+     "also": [],
+     "age": "10h",
+     "tier": 0,
+     "chips": [],
+     "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies."
+    }
+   ],
+   "more": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Govt says AI creating new job opportunities; no data maintained on AI-related job losses",
+     "url": "https://www.livemint.com/technology/govt-says-ai-creating-new-job-opportunities-no-data-maintained-on-ai-related-job-losses-11798173261090.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "3h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The government has not maintained data on job losses or potential job displacement due to artificial intelligence (AI) in India, but said the technology is…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+     "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
+     "source": "Ars Technica",
+     "also": [],
+     "age": "13h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+     "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
+     "source": "TechCrunch",
+     "also": [],
+     "age": "15h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+     "source": "Tom's Hardware",
+     "also": [],
+     "age": "11h",
+     "tier": 0,
+     "chips": [],
+     "summary": "AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly delays for their data center projects because of a lack of…"
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "label": "INDIAN STOCKS, IPOs & STARTUPS",
+   "color": "#34d399",
+   "subs": [
+    "Markets",
+    "IPOs",
+    "Startups & funding"
+   ],
+   "items": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
+     "url": "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "17m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Tata Sons shareholding pattern: 7 tata Group listed companies own a significant stake in Tata Sons which is preparing to launch IPO. The 7 companies are: Tata Steel, Tata Chemicals, TMPV, Tata Power, Indian Hotels, Tata Consumer Products…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 2,
+     "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
+     "url": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
+     "source": "ET Markets",
+     "also": [
+      "Energy & Fed"
+     ],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Union Bank expects the rupee to trade between 92 and 94 per dollar next month. The currency strengthened in November and December, supported by investment inflows, oil prices and sentiment. It weakened by mid-December as the dollar gained…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Weak demand overshadows Ramco Cements’ calibrated expansion plans",
+     "url": "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Ramco Cements is expanding capacity while keeping capital expenditure and debt in check. But weak demand, industry capacity additions and pricing pressure could delay an earnings recovery."
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 2,
+     "title": "Transline Technologies IPO: Samsung entities among 12 anchor investors as firm raises Rs 129 crore",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms",
+     "source": "ET IPOs",
+     "also": [
+      "IPO watch"
+     ],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Transline Technologies raised Rs 128.7 crore from 12 institutional investors ahead of its IPO, with two Samsung India investment entities accounting for a significant share of the anchor allocation. The company allotted 48.57 lakh shares…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "PhonePe's financials: what the numbers show beyond UPI scale",
+     "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
+     "source": "YourStory",
+     "also": [],
+     "age": "17m",
+     "tier": 3,
+     "chips": [
+      "India",
+      "Funding"
+     ],
+     "summary": "PhonePe posts its first net profit of Rs 201.2 crore in H1 FY27 as merchant payments and lending grow ahead of its planned IPO."
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+     "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group",
+     "source": "Inc42",
+     "also": [
+      "Ransomware watch"
+     ],
+     "age": "6h",
+     "tier": 2,
+     "chips": [
+      "Ransomware"
+     ],
+     "summary": "Cybersecurity platform CloudSEK has claimed that ransomware group WhiteArmor has launched an AI-driven cyberattack campaign against the startup. In a…"
+    }
+   ],
+   "more": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
+     "url": "https://www.livemint.com/market/stock-market-news/us-markets-christmas-stock-market-holiday-today-or-not-check-nyse-nasdaq-official-calendar-know-schedule-11798174015724.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "US Markets: The US stock market will remain closed today, Friday, December 25, 2026, on account of Christmas Day."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets",
+     "url": "https://www.livemint.com/market/stock-market-news/last-dividend-shares-of-2026-rvnl-vs-ircon-which-railway-psu-stock-to-buy-before-record-date-technical-targets-11798184616055.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "21m",
+     "tier": 3,
+     "chips": [
+      "Stock move"
+     ],
+     "summary": "RVNL and IRCON will be in focus after announcing interim dividends and December 31 record dates. RVNL approved Re 1 per share, while IRCON approved ₹2."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027",
+     "url": "https://www.livemint.com/market/stock-market-news/mcx-gold-rate-today-in-india-down-nearly-30-from-record-high-experts-unveil-this-strategy-for-investors-in-2027-11798172483868.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Gold rates today are down nearly 30% from the record high of ₹1.75 touched in January 2026. Experts said that the right approach to invest in gold is to treat…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "EQT-backed AI services firm Straive files for ₹3,000 crore IPO in India",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOHRrdkxsXzhVUUtVWGpQS1l6YWJMckpSUThnZ09vVVAtQjBBbktyNEhmczBzU0RMcnRjSUM0ZHh2c29WWk5zUG5ZLV92NjlFREotUUM0NFMydlVYa2lKd2JROVVZNV83dHJQdF9fRDAzT3lJdFItUHFHbXVNUlV5RHo5c2h0cFlaazNja0lWUnRRbDVlclQ4VlpxenBTbGc3a1NvT1FCVGZqZE40U095Wk54REk0STFfeWZNRklSNi1PX05oeGhab0pSRzVuWmlaTEJZVGxn0gHbAUFVX3lxTFBUdlFwbEFMWWtseFVDdVlLaENxQ1UzblhwdjRybmpKbFUtblZ2Y3IxNmhoSUVqVGEyQmFHQTRQX0ZFQjVZSTdFaWZkU1dtSnpuMFhJU0VkUWtwUk11NlNoZFhmaVc0dHBlWkJnUkZ0RzZuY2pLT0diVE9CZU9vLWpfaWMxYU9oUHl4LUdkSy11aGZ4SVppYXdQWWFSX2Nma05TTlVNSVp4ejVyeWhTTHVTbXFmQ3FkaFhrWmxPSWp6ODlkbVBpR2ZCUmczaHl6Rmk3OWxEZ2NwdlNOaw?oc=5",
+     "source": "IPO watch",
+     "also": [],
+     "age": "58m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Straive helps clients across industries such as financial, manufacturing and healthcare integrate AI processes into their business workflows"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "After Fractal Analytics, Singapore's Straive files for Rs 3,000 crore IPO in India",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3NETU91SEFwQUktNGN6dEJKT3ZtUzYyX1hsU0NIQ2hKOHpIbTRwT3lTNkljTXg4Zmo0N1ZXSFRTSVJBbE14VXdONlJTdXh3WFRoa1k0bGZHN3A4eHFYNHZOcHlNelFWTEFReS1QczRkbUlOeHJBa0VKWjBuNndfVTc2QUJnd3NzX3M3amNFVTBCNUJEbjd2OVlqNnR3MG41cE1NbDItNGhQRXBXTElrTmR5Um44TTRDWGNwOXBoT1R3el84bXdrNFRHakpPcDFEQTFBYnZoUWhSQdIB3wFBVV95cUxNeWtaQ2I0WnBQMHFoWGRxOE9qSFV4THgxSmxMYkxOVk9DSEdleXRlNjhIcFl5WG84Q0NYRXNVOHZ0bnBMTGJOQk5VVzNGWlpTMzdwb3Jqd1hhbGxmcEJqWE9SOS1Ca0lvVk5CbzNZOGZYTEswZzhxNHVsOU8yYTE1Y3JPM1dJaXVIeVBrZGhieVdmWVEwdVgtQnVDMkM5Q2xqei1sb09BaEptZXNiWTlvLXRHT3JJaDU0MGRFdnJnbnB1cHhXa21zUkNmN1lTQkZ1ZGdZZXZEWF9fUzdqSUww?oc=5",
+     "source": "IPO watch",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Singapore-based Straive, which serves enterprise clients across 37 countries, joins fellow EQT-backed technology company Virtusa in pursuing an Indian stock…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "Meta Tech Ventures IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vTDBEd2dRSmVqR1dvMi1DOFAxa2VsMm5zNmk1OUpoam5BQlhFcGh2Mmo0NEw3ZEViNkFxbVNoN3J5WXlRLVRHN2pNTTk5VEg3V2Uyb3ZnY04ySEJoM3dydi1fN0Fwc2x1TVUwcGRZeGh6R2o4?oc=5",
+     "source": "IPO watch",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Meta Tech Ventures IPO: Get Meta Tech Ventures IPO Date, Subscription Rate, Lot Size, Listing Date, Allotment Status, Review, Share Price, Analysis, Grey…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 3,
+     "title": "Scripbox files confidential IPO papers with SEBI",
+     "url": "https://yourstory.com/2026/12/scripbox-files-confidential-ipo-papers-with-sebi",
+     "source": "YourStory",
+     "also": [
+      "ET IPOs",
+      "IPO watch"
+     ],
+     "age": "18h",
+     "tier": 3,
+     "chips": [
+      "Funding",
+      "Markets"
+     ],
+     "summary": "Scripbox has confidentially filed its draft IPO papers with SEBI, marking a step towards a potential stock market listing."
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 6,
+     "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+     "url": "https://economictimes.indiatimes.com/tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-citing-privacy-concerns/articleshow/137015212.cms",
+     "source": "ET Startups",
+     "also": [
+      "TechCrunch",
+      "Al Jazeera",
+      "Mint Technology"
+     ],
+     "age": "19h",
+     "tier": 0,
+     "chips": [],
+     "summary": "In a written summary of its findings, the Amsterdam court said that it is \"sufficiently plausible that the glasses are also used to record others unnoticed and…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+     "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities",
+     "source": "Inc42",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Foodtech major Eternal, the parent company of Zomato and Blinkit, has received a GST demand order of ₹98.51 Cr, including…"
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "label": "SPACE",
+   "color": "#818cf8",
+   "subs": [],
+   "items": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+     "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump",
+     "source": "Spaceflight Now",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "18h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting down one of two coolant loops that are…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "SpaceX Techie Made To Work 80 Hours A Week, Denied Medical Leave. He Kills Self",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnAwa1lsNE15NFBpLWJKRk8ycU1NTkFGWWVyZHRPZFM2aVFldUlMSEg5Q2Q1YU03ZHRYNUdEOEl6eS1TOHBleF9zVHVJVWNIcXcwRmw2WnRGTEVfRDFMMWluY1JJVGlCaDY1OGFqNkFCMGJ2Y000bHpwdGRUQWcya0p2QnZRdFpJVm10c2YyeDNFRlF4UVAtQUFuUlh1YmVmUXNYQUx3U0lHblJyTmQ2Y2dwbGTSAbwBQVVfeXFMT2JNUEZSa3lZNW1xWTlZZFNrcVR1d2w1YWRpVHJXOERtUzJDRWFGM0h4X1BrOEI5clR0LXhIbEJmM215ZHFZYWNlQkNhR2tGXzItVjVQU2F3d2RMZ0dtdzRSSFlmdDAzSEtvMmNkQ0F4MUoySWg5SEJFamw0bmN1ZnFUYzhVYV9adzVyRElFUGllYmZYTWYyU2VXUnMzRWplVnRNVUlETUFJdmVOeUFUQllzNi11WTIzaVBzOWc?oc=5",
+     "source": "SpaceX watch",
+     "also": [
+      "NDTV"
+     ],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
+     "source": "NASA & Artemis watch",
+     "also": [
+      "Al Jazeera"
+     ],
+     "age": "7h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+     "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+     "source": "Space.com",
+     "also": [],
+     "age": "13h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump."
+    }
+   ],
+   "more": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 4,
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5VVBhT21nN2paU2lsNHQ5QV9MN3UxVENLaGhzbERObUs2R3JGR21RaHlCbktTMG1VenBRbUZ0ZHlPZjlJZ19MT2NCOWpaTWV1UzNyUVpsZVNKTzg?oc=5",
+     "source": "SpaceX watch",
+     "also": [
+      "Defense News",
+      "Al Jazeera",
+      "BBC World"
+     ],
+     "age": "32h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIdWQwbFdaSzgtZkZJYjd0THpfbF9BZFN6bXRPV2R2VnU5YktoVTZ5d29LeDh6MHl2anh0TjZTWXFBQ1BCZ1hLNGV5Nk91TXE0a1FYUDlSX0pucms?oc=5",
+     "source": "NASA & Artemis watch",
+     "also": [
+      "BBC World"
+     ],
+     "age": "11h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Earth glows like Christmas lights | Space photo of the day for Dec. 24, 2026",
+     "url": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
+     "source": "Space.com",
+     "also": [],
+     "age": "16h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "NASA astronaut Luke Delaney on the International Space Station captured this long exposure shot of the colorful lights from fishing boats and cities across…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "'Astronauts are not safe': NASA chief says military protection may be needed in space",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLXU1VmFoUTZzR1B5a1hmZ1c3QlVySDVLdHI1aGZJZ0g3WVM3TUIyV0RMQ25QMk1FcUEzX2VwTjM0cXVKWEtrTnpTZHJzU2xOVmxDclRyNmNKakE5blNUc3VWSmNSamRYSEFOeXNncVEtZmc4TDVqWW9VUl9UeHBnQVRydFI1NENKZGZ3SEN1Q1FsX29oaG82a052S2tyVkdIZXo4X1FXVzRGRC1HUVhjNGF5UVN2bE0tS3JqS2tQRHc4aE1G0gHKAUFVX3lxTE4wSHY3WEs2TTNMRi10aHdPd0JCS3V5OFZhWTE4WUYxSmJadGFwZkVpSjJsdmlpTm1JR09qQkJ4X053M1k3cGZSTTVsbkNqa2xBZDdYa3NHd0Y5LVJja0FSNU5ibFNTT1dSX2xfeU5CNUVveENQN2VmVkh5SjlyZkRESTJDNTRJVGs2cWZrT2Y3Y1NxMzdyemFvbUV4MkpVczlGa1hMUXVTeGFYaXREX1ZHdWc0cGE5QVh6NzJsUHNCQjM2TzZERjk0Ymc?oc=5",
+     "source": "NASA & Artemis watch",
+     "also": [
+      "NDTV"
+     ],
+     "age": "20h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "NASA chief Jared Isaacman warns astronauts need US Space Force protection during Moon missions and in orbit due to growing space security threats."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaTJYTVBtb1JnSl9HQjduRUxQZVk4eUpCV1hWT1NhZDh2bWVzb1hzendPTllXdUlMdTVXQ0Y0VkdVTmJXYUJRWG95NktPa2t4empYbldaVzNlVkdEWUcydkF0Rlh0eDhlcmxtQTloWV80MmNXRGhYaHNIckowam5XZ0JzdGVJRlF5WUNGRWxmV2RuWlU0QzZKQ2NFSi12clRYVGdUU0NrUGVSRzlVMzZrN2VtYw?oc=5",
+     "source": "NASA & Artemis watch",
+     "also": [
+      "NASA"
+     ],
+     "age": "21h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "NASA is streaming live coverage as two astronauts prepare for a spacewalk outside the International Space Station to restore functionality to one of the…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
+     "url": "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos",
+     "source": "Space.com",
+     "also": [],
+     "age": "20h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "See gorgeous photos of the December full moon captured from around the world."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "WORLD & DEFENCE",
+   "color": "#94a3b8",
+   "subs": [
+    "World & conflict",
+    "Defence"
+   ],
+   "items": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+     "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "41m",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "also": [],
+     "age": "2h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+     "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "BBC World"
+     ],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "Five videos, and video programs, of note: 2026 in review",
+     "url": "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review",
+     "source": "Breaking Defense",
+     "also": [],
+     "age": "12h",
+     "tier": 0,
+     "chips": [],
+     "summary": "With almost 150 editorial videos produced in 2026, it’s hard to pick favorites."
+    }
+   ],
+   "more": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "4h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "8h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+     "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "8h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges."
+    }
+   ]
+  }
+ ],
+ "script_segments": [
+  [
+   "warm",
+   "Afternoon, boss. Got a minute? Here's what you need to know."
+  ],
+  [
+   "head",
+   "It's Friday, 25 December. I went through 1653 articles from 67 trusted sources, and kept what matters."
+  ],
+  [
+   "label",
+   "Let's start with the five must reads."
+  ],
+  [
+   "label",
+   "Number one. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Actively exploited: Six Apart Movable Type (CVE-2026-144980)."
+  ],
+  [
+   "body",
+   "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. CISA's fix-by date is 2026-12-26."
+  ],
+  [
+   "label",
+   "Number two. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers."
+  ],
+  [
+   "body",
+   "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks."
+  ],
+  [
+   "label",
+   "Number three."
+  ],
+  [
+   "head",
+   "'No data stolen': Rajasthan minister confirms 'unsuccessful' ransomware attack on."
+  ],
+  [
+   "body",
+   "Patel stated that the motive behind the intrusion attempt remains under examination while confirming that no data was stolen."
+  ],
+  [
+   "label",
+   "Number four."
+  ],
+  [
+   "head",
+   "DPDP compliance not dependent on licensed consent managers: privacy tech execs."
+  ],
+  [
+   "body",
+   "Consent managers are the neutral intermediaries or single point of contact for individuals to give, manage, review, and withdraw data consent across multiple organisations."
+  ],
+  [
+   "label",
+   "Number five."
+  ],
+  [
+   "head",
+   "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian."
+  ],
+  [
+   "body",
+   "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges."
+  ],
+  [
+   "label",
+   "That's the must reads. Now, the rest of the day, section by section."
+  ],
+  [
+   "label",
+   "First up, cybersecurity."
+  ],
+  [
+   "head",
+   "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap."
+  ],
+  [
+   "head",
+   "Also, Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL."
+  ],
+  [
+   "head",
+   "And finally, Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies."
+  ],
+  [
+   "body",
+   "SEOUL, Dec. 25 (Yonhap) -- A Ukrainian national was extradited from Georgia to South Korea"
+  ],
+  [
+   "label",
+   "Now, AI and AI security."
+  ],
+  [
+   "head",
+   "In defense of OpenAI’s anti-capitalist poet AI agents."
+  ],
+  [
+   "label",
+   "Next up, India."
+  ],
+  [
+   "head",
+   "'AI Smarter Than People': Sam Altman Urges Tougher Government Oversight."
+  ],
+  [
+   "body",
+   "Altman, Anthropic CEO Dario Amodei and xAI's Elon Musk have long advocated for government intervention."
+  ],
+  [
+   "head",
+   "Also, Extortion Threats And Petrol Bomb: Manila-Based Gang's Punjab Op Busted."
+  ],
+  [
+   "body",
+   "Police disclosed that one of the arrested accused has a previous criminal record. (File)"
+  ],
+  [
+   "head",
+   "And finally, Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling."
+  ],
+  [
+   "label",
+   "Moving on, tech and chips."
+  ],
+  [
+   "head",
+   "South Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected."
+  ],
+  [
+   "head",
+   "Also, AI to change IT services business models, create bigger opportunities for India: Anand Mahindra."
+  ],
+  [
+   "head",
+   "And finally, Curiosity rover breaks Opportunity's record for longest operating Mars surface mission."
+  ],
+  [
+   "body",
+   "Teenage trundlebot likes a nap or two, but still sending home the science"
+  ],
+  [
+   "label",
+   "Over to Indian stocks, IPOs and startups."
+  ],
+  [
+   "head",
+   "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake."
+  ],
+  [
+   "head",
+   "Also, Rupee likely to hover near 92-94/$ as dollar stays firm: UBI."
+  ],
+  [
+   "body",
+   "Union Bank expects the rupee to trade between 92 and 94 per dollar next month."
+  ],
+  [
+   "head",
+   "And finally, Weak demand overshadows Ramco Cements’ calibrated expansion plans."
+  ],
+  [
+   "body",
+   "Ramco Cements is expanding capacity while keeping capital expenditure and debt in check."
+  ],
+  [
+   "label",
+   "Turning to space."
+  ],
+  [
+   "head",
+   "Emergency spacewalk begins to replace failed space station coolant pump."
+  ],
+  [
+   "head",
+   "Also, SpaceX Techie Made To Work 80 Hours A Week, Denied Medical Leave. He Kills Self."
+  ],
+  [
+   "head",
+   "And finally, Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system."
+  ],
+  [
+   "label",
+   "And now, world and defence."
+  ],
+  [
+   "head",
+   "Russia launches blitz on Ukraine before ceasefire, insists it is winning."
+  ],
+  [
+   "body",
+   "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities."
+  ],
+  [
+   "head",
+   "Also, Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds."
+  ],
+  [
+   "body",
+   "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
+  ],
+  [
+   "head",
+   "And finally, Peru landslide death toll climbs to 64 as rescue operations continue."
+  ],
+  [
+   "close",
+   "And that's your news for the day, boss. The full stories are in the app. Go get 'em."
+  ]
+ ],
+ "script_urls": [
+  null,
+  null,
+  null,
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWRsXzVMQ28yWGhscExQTUVvWl9fTWRGOXoxXzVRZjJoOEJVdDBaV2dYbEktVVBib2MwbzV5Q2JxdWFsNWxEVzRxdWNEZDFza2x1Z2pKTnBMVTEzVUt4YjNPZWJ2TVJsbUhvYzJ6TUxIWXM3Yy1ERlFEZGZCQnBwTlZHUHZFb3pNX216dE9TMWRPanpMNWpFaDhXQV9JeEpGOHRJLU80akphbzdSLTU3aHFTRFlHcnluMDBOdWlpYlBlR3o0SHczUDQ4bHBqSTdhVkkzeFRpMNIB3AFBVV95cUxQU3Bkd3BUc3VBSkVKTGswbUl5Nlc5RDNWN25GbFBHSnNCTUpkbmIyTEczX21FRVd3R1kzNXhxZzRNSURYNDh5MFhteHZTNnlyV1A3aG9IWnN1N2ozRUNpTlZlNlNsbEJ4RmhjcGwydUlfTW5oeURUZXEzYzFKU0dhUVN6dTBNbUt2OWd5VzNGcTlWdG16emNaZG5oaDJxdjBwSnlKV1ljM1lORV96ZnZKQ2tLX2xaM1FObE4xal9ORUVSdUU0eXNldElTYThiWVh0MlQwb3lMa0hGdE1G?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWRsXzVMQ28yWGhscExQTUVvWl9fTWRGOXoxXzVRZjJoOEJVdDBaV2dYbEktVVBib2MwbzV5Q2JxdWFsNWxEVzRxdWNEZDFza2x1Z2pKTnBMVTEzVUt4YjNPZWJ2TVJsbUhvYzJ6TUxIWXM3Yy1ERlFEZGZCQnBwTlZHUHZFb3pNX216dE9TMWRPanpMNWpFaDhXQV9JeEpGOHRJLU80akphbzdSLTU3aHFTRFlHcnluMDBOdWlpYlBlR3o0SHczUDQ4bHBqSTdhVkkzeFRpMNIB3AFBVV95cUxQU3Bkd3BUc3VBSkVKTGswbUl5Nlc5RDNWN25GbFBHSnNCTUpkbmIyTEczX21FRVd3R1kzNXhxZzRNSURYNDh5MFhteHZTNnlyV1A3aG9IWnN1N2ozRUNpTlZlNlNsbEJ4RmhjcGwydUlfTW5oeURUZXEzYzFKU0dhUVN6dTBNbUt2OWd5VzNGcTlWdG16emNaZG5oaDJxdjBwSnlKV1ljM1lORV96ZnZKQ2tLX2xaM1FObE4xal9ORUVSdUU0eXNldElTYThiWVh0MlQwb3lMa0hGdE1G?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWRsXzVMQ28yWGhscExQTUVvWl9fTWRGOXoxXzVRZjJoOEJVdDBaV2dYbEktVVBib2MwbzV5Q2JxdWFsNWxEVzRxdWNEZDFza2x1Z2pKTnBMVTEzVUt4YjNPZWJ2TVJsbUhvYzJ6TUxIWXM3Yy1ERlFEZGZCQnBwTlZHUHZFb3pNX216dE9TMWRPanpMNWpFaDhXQV9JeEpGOHRJLU80akphbzdSLTU3aHFTRFlHcnluMDBOdWlpYlBlR3o0SHczUDQ4bHBqSTdhVkkzeFRpMNIB3AFBVV95cUxQU3Bkd3BUc3VBSkVKTGswbUl5Nlc5RDNWN25GbFBHSnNCTUpkbmIyTEczX21FRVd3R1kzNXhxZzRNSURYNDh5MFhteHZTNnlyV1A3aG9IWnN1N2ozRUNpTlZlNlNsbEJ4RmhjcGwydUlfTW5oeURUZXEzYzFKU0dhUVN6dTBNbUt2OWd5VzNGcTlWdG16emNaZG5oaDJxdjBwSnlKV1ljM1lORV96ZnZKQ2tLX2xaM1FObE4xal9ORUVSdUU0eXNldElTYThiWVh0MlQwb3lMa0hGdE1G?oc=5",
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNmZiOXpYNkRsbnVucUZ1SzBZNUtMUVJyZzhGbjFyQl95UVQ5cmFQTnJpMjNzajA4UTNRQ2xXalpIUUk1eDNQQlQ2dmJaWVpERHN0d2o1NzZzZkZZd1lGMjdfS0xTdEFwbjA3VEUtc0F2NVJrN2FkbzcyTW5wNjBOekZrVWw5dHMtS192OUxmOVNTUExvLWh2RWMwdEFhRWlfbmw3djV3bGRWN28xNzFNUVd3TXNNYm1pcDk0TE9FLU9KcWltbFRCMFdjY3dPTlVDbGFjMWpCYndxZ0t5OWtJb9IB5gFBVV95cUxPdkF0RE4yS3FCRTduNXlpS3d1Y0VDbTVyeGNvWk9ONWFsZUx5SlljRUUyMTRIcnJ2ZHVuSGpDVHpSbmVic0xwOHJ1TVJ1ejRBdWw4MWRwVkxFRy1jbW9YUFg0UmJPUVhaa2ZBN2pkdVB1NEpFSDFDcTF3aHlWV0NKMnJfb3Z2SnRrV05hLU1WYkw0MlFpa1NyeXRSX3NqMXVNSUtybTluZFhYdXA5bXlyT21IRllDYlV4amRWTkVnTzdvbGxGYkQweEFJeG8tVHFqWDBZLVV0REVycUVpOHFtVGJ3ekhzZw?oc=5",
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNmZiOXpYNkRsbnVucUZ1SzBZNUtMUVJyZzhGbjFyQl95UVQ5cmFQTnJpMjNzajA4UTNRQ2xXalpIUUk1eDNQQlQ2dmJaWVpERHN0d2o1NzZzZkZZd1lGMjdfS0xTdEFwbjA3VEUtc0F2NVJrN2FkbzcyTW5wNjBOekZrVWw5dHMtS192OUxmOVNTUExvLWh2RWMwdEFhRWlfbmw3djV3bGRWN28xNzFNUVd3TXNNYm1pcDk0TE9FLU9KcWltbFRCMFdjY3dPTlVDbGFjMWpCYndxZ0t5OWtJb9IB5gFBVV95cUxPdkF0RE4yS3FCRTduNXlpS3d1Y0VDbTVyeGNvWk9ONWFsZUx5SlljRUUyMTRIcnJ2ZHVuSGpDVHpSbmVic0xwOHJ1TVJ1ejRBdWw4MWRwVkxFRy1jbW9YUFg0UmJPUVhaa2ZBN2pkdVB1NEpFSDFDcTF3aHlWV0NKMnJfb3Z2SnRrV05hLU1WYkw0MlFpa1NyeXRSX3NqMXVNSUtybTluZFhYdXA5bXlyT21IRllDYlV4amRWTkVnTzdvbGxGYkQweEFJeG8tVHFqWDBZLVV0REVycUVpOHFtVGJ3ekhzZw?oc=5",
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNmZiOXpYNkRsbnVucUZ1SzBZNUtMUVJyZzhGbjFyQl95UVQ5cmFQTnJpMjNzajA4UTNRQ2xXalpIUUk1eDNQQlQ2dmJaWVpERHN0d2o1NzZzZkZZd1lGMjdfS0xTdEFwbjA3VEUtc0F2NVJrN2FkbzcyTW5wNjBOekZrVWw5dHMtS192OUxmOVNTUExvLWh2RWMwdEFhRWlfbmw3djV3bGRWN28xNzFNUVd3TXNNYm1pcDk0TE9FLU9KcWltbFRCMFdjY3dPTlVDbGFjMWpCYndxZ0t5OWtJb9IB5gFBVV95cUxPdkF0RE4yS3FCRTduNXlpS3d1Y0VDbTVyeGNvWk9ONWFsZUx5SlljRUUyMTRIcnJ2ZHVuSGpDVHpSbmVic0xwOHJ1TVJ1ejRBdWw4MWRwVkxFRy1jbW9YUFg0UmJPUVhaa2ZBN2pkdVB1NEpFSDFDcTF3aHlWV0NKMnJfb3Z2SnRrV05hLU1WYkw0MlFpa1NyeXRSX3NqMXVNSUtybTluZFhYdXA5bXlyT21IRllDYlV4amRWTkVnTzdvbGxGYkQweEFJeG8tVHFqWDBZLVV0REVycUVpOHFtVGJ3ekhzZw?oc=5",
+  "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+  "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+  "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+  null,
+  null,
+  "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBONG1mSGY0dlVZQ3VBOXFJbWVxMjA3ZGx0aU1GYllNbEpqbEFhakdOSlNMXy14Wm1DeW9oSzNTblJiUV82Uk9Vbm5LMmFRbWlIZXdsc3llRkoyQQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBONG1mSGY0dlVZQ3VBOXFJbWVxMjA3ZGx0aU1GYllNbEpqbEFhakdOSlNMXy14Wm1DeW9oSzNTblJiUV82Uk9Vbm5LMmFRbWlIZXdsc3llRkoyQQ?oc=5",
+  null,
+  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+  null,
+  "https://www.ndtv.com/world-news/openai-sam-altman-urges-tougher-government-oversight-ai-smarter-than-people-12510642",
+  "https://www.ndtv.com/world-news/openai-sam-altman-urges-tougher-government-oversight-ai-smarter-than-people-12510642",
+  "https://www.ndtv.com/india-news/extortion-threats-and-petrol-bomb-manila-based-gangs-punjab-op-busted-12511169",
+  "https://www.ndtv.com/india-news/extortion-threats-and-petrol-bomb-manila-based-gangs-punjab-op-busted-12511169",
+  "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece",
+  null,
+  "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html",
+  "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html",
+  "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
+  "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
+  null,
+  "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html",
+  "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
+  "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
+  "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html",
+  "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html",
+  null,
+  "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnAwa1lsNE15NFBpLWJKRk8ycU1NTkFGWWVyZHRPZFM2aVFldUlMSEg5Q2Q1YU03ZHRYNUdEOEl6eS1TOHBleF9zVHVJVWNIcXcwRmw2WnRGTEVfRDFMMWluY1JJVGlCaDY1OGFqNkFCMGJ2Y000bHpwdGRUQWcya0p2QnZRdFpJVm10c2YyeDNFRlF4UVAtQUFuUlh1YmVmUXNYQUx3U0lHblJyTmQ2Y2dwbGTSAbwBQVVfeXFMT2JNUEZSa3lZNW1xWTlZZFNrcVR1d2w1YWRpVHJXOERtUzJDRWFGM0h4X1BrOEI5clR0LXhIbEJmM215ZHFZYWNlQkNhR2tGXzItVjVQU2F3d2RMZ0dtdzRSSFlmdDAzSEtvMmNkQ0F4MUoySWg5SEJFamw0bmN1ZnFUYzhVYV9adzVyRElFUGllYmZYTWYyU2VXUnMzRWplVnRNVUlETUFJdmVOeUFUQllzNi11WTIzaVBzOWc?oc=5",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
+  null,
+  "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+  "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+  null
+ ],
+ "script": "Afternoon, boss. Got a minute? Here's what you need to know.\nIt's Friday, 25 December. I went through 1653 articles from 67 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nActively exploited: Six Apart Movable Type (CVE-2026-144980).\nSix Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. CISA's fix-by date is 2026-12-26.\nNumber two. Heads up, this one's imperative.\nPaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers.\nPaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\nNumber three.\n'No data stolen': Rajasthan minister confirms 'unsuccessful' ransomware attack on.\nPatel stated that the motive behind the intrusion attempt remains under examination while confirming that no data was stolen.\nNumber four.\nDPDP compliance not dependent on licensed consent managers: privacy tech execs.\nConsent managers are the neutral intermediaries or single point of contact for individuals to give, manage, review, and withdraw data consent across multiple organisations.\nNumber five.\nGoogle Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian.\nCybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\niOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap.\nAlso, Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL.\nAnd finally, Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies.\nSEOUL, Dec. 25 (Yonhap) -- A Ukrainian national was extradited from Georgia to South Korea\nNow, AI and AI security.\nIn defense of OpenAI’s anti-capitalist poet AI agents.\nNext up, India.\n'AI Smarter Than People': Sam Altman Urges Tougher Government Oversight.\nAltman, Anthropic CEO Dario Amodei and xAI's Elon Musk have long advocated for government intervention.\nAlso, Extortion Threats And Petrol Bomb: Manila-Based Gang's Punjab Op Busted.\nPolice disclosed that one of the arrested accused has a previous criminal record. (File)\nAnd finally, Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling.\nMoving on, tech and chips.\nSouth Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected.\nAlso, AI to change IT services business models, create bigger opportunities for India: Anand Mahindra.\nAnd finally, Curiosity rover breaks Opportunity's record for longest operating Mars surface mission.\nTeenage trundlebot likes a nap or two, but still sending home the science\nOver to Indian stocks, IPOs and startups.\nTata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake.\nAlso, Rupee likely to hover near 92-94/$ as dollar stays firm: UBI.\nUnion Bank expects the rupee to trade between 92 and 94 per dollar next month.\nAnd finally, Weak demand overshadows Ramco Cements’ calibrated expansion plans.\nRamco Cements is expanding capacity while keeping capital expenditure and debt in check.\nTurning to space.\nEmergency spacewalk begins to replace failed space station coolant pump.\nAlso, SpaceX Techie Made To Work 80 Hours A Week, Denied Medical Leave. He Kills Self.\nAnd finally, Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system.\nAnd now, world and defence.\nRussia launches blitz on Ukraine before ceasefire, insists it is winning.\nRussia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.\nAlso, Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds.\nThe pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.\nAnd finally, Peru landslide death toll climbs to 64 as rescue operations continue.\nAnd that's your news for the day, boss. The full stories are in the app. Go get 'em.",
+ "section_voice": {
+  "cyber": [
+   [
+    "warm",
+    "Here's cybersecurity, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+   ],
+   [
+    "head",
+    "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap.",
+    "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+   ],
+   [
+    "head",
+    "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL.",
+    "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBONG1mSGY0dlVZQ3VBOXFJbWVxMjA3ZGx0aU1GYllNbEpqbEFhakdOSlNMXy14Wm1DeW9oSzNTblJiUV82Uk9Vbm5LMmFRbWlIZXdsc3llRkoyQQ?oc=5"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBONG1mSGY0dlVZQ3VBOXFJbWVxMjA3ZGx0aU1GYllNbEpqbEFhakdOSlNMXy14Wm1DeW9oSzNTblJiUV82Uk9Vbm5LMmFRbWlIZXdsc3llRkoyQQ?oc=5"
+   ],
+   [
+    "head",
+    "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies.",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBONG1mSGY0dlVZQ3VBOXFJbWVxMjA3ZGx0aU1GYllNbEpqbEFhakdOSlNMXy14Wm1DeW9oSzNTblJiUV82Uk9Vbm5LMmFRbWlIZXdsc3llRkoyQQ?oc=5"
+   ],
+   [
+    "body",
+    "SEOUL, Dec. 25 (Yonhap) -- A Ukrainian national was extradited from Georgia to South Korea",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBONG1mSGY0dlVZQ3VBOXFJbWVxMjA3ZGx0aU1GYllNbEpqbEFhakdOSlNMXy14Wm1DeW9oSzNTblJiUV82Uk9Vbm5LMmFRbWlIZXdsc3llRkoyQQ?oc=5"
+   ],
+   [
+    "close",
+    "That's all for cybersecurity. The full stories are in the app.",
+    null
+   ]
+  ],
+  "ai": [
+   [
+    "warm",
+    "Here's AI and AI security, boss. One story, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"
+   ],
+   [
+    "head",
+    "In defense of OpenAI’s anti-capitalist poet AI agents.",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"
+   ],
+   [
+    "close",
+    "That's all for AI and AI security. The full stories are in the app.",
+    null
+   ]
+  ],
+  "india": [
+   [
+    "warm",
+    "Here's India, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.ndtv.com/world-news/openai-sam-altman-urges-tougher-government-oversight-ai-smarter-than-people-12510642"
+   ],
+   [
+    "head",
+    "'AI Smarter Than People': Sam Altman Urges Tougher Government Oversight.",
+    "https://www.ndtv.com/world-news/openai-sam-altman-urges-tougher-government-oversight-ai-smarter-than-people-12510642"
+   ],
+   [
+    "body",
+    "Altman, Anthropic CEO Dario Amodei and xAI's Elon Musk have long advocated for government intervention.",
+    "https://www.ndtv.com/world-news/openai-sam-altman-urges-tougher-government-oversight-ai-smarter-than-people-12510642"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.ndtv.com/india-news/extortion-threats-and-petrol-bomb-manila-based-gangs-punjab-op-busted-12511169"
+   ],
+   [
+    "head",
+    "Extortion Threats And Petrol Bomb: Manila-Based Gang's Punjab Op Busted.",
+    "https://www.ndtv.com/india-news/extortion-threats-and-petrol-bomb-manila-based-gangs-punjab-op-busted-12511169"
+   ],
+   [
+    "body",
+    "Police disclosed that one of the arrested accused has a previous criminal record. (File)",
+    "https://www.ndtv.com/india-news/extortion-threats-and-petrol-bomb-manila-based-gangs-punjab-op-busted-12511169"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece"
+   ],
+   [
+    "head",
+    "Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling.",
+    "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece"
+   ],
+   [
+    "body",
+    "Cabinet minister Ajay Poddar told PTI that the identification and handover of 34 bodies are complete and the process of handover for the remaining two bodies is expected soon",
+    "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece"
+   ],
+   [
+    "close",
+    "That's all for India. The full stories are in the app.",
+    null
+   ]
+  ],
+  "tech": [
+   [
+    "warm",
+    "Here's tech and chips, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with tech.",
+    "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html"
+   ],
+   [
+    "head",
+    "South Korea's customs agency reports AI-linked data breach, 860,000 travellers potentially affected.",
+    "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html"
+   ],
+   [
+    "body",
+    "South Korea is investigating a suspected AI-powered cyberattack on its customs declaration system that may have exposed the personal data of around 860,000 travellers.",
+    "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html"
+   ],
+   [
+    "head",
+    "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra.",
+    "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410"
+   ],
+   [
+    "head",
+    "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission.",
+    "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410"
+   ],
+   [
+    "body",
+    "Teenage trundlebot likes a nap or two, but still sending home the science",
+    "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410"
+   ],
+   [
+    "label",
+    "Now, chips and hardware.",
+    "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+   ],
+   [
+    "head",
+    "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers.",
+    "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+   ],
+   [
+    "body",
+    "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+    "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+   ],
+   [
+    "close",
+    "That's all for tech and chips. The full stories are in the app.",
+    null
+   ]
+  ],
+  "stocks": [
+   [
+    "warm",
+    "Here's Indian stocks, IPOs and startups, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html"
+   ],
+   [
+    "head",
+    "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake.",
+    "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html"
+   ],
+   [
+    "body",
+    "Tata Sons shareholding pattern: 7 tata Group listed companies own a significant stake in Tata Sons which is preparing to launch IPO.",
+    "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms"
+   ],
+   [
+    "head",
+    "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI.",
+    "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms"
+   ],
+   [
+    "body",
+    "Union Bank expects the rupee to trade between 92 and 94 per dollar next month. The currency strengthened in November and December, supported by investment inflows, oil prices and sentiment.",
+    "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html"
+   ],
+   [
+    "head",
+    "Weak demand overshadows Ramco Cements’ calibrated expansion plans.",
+    "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html"
+   ],
+   [
+    "body",
+    "Ramco Cements is expanding capacity while keeping capital expenditure and debt in check. But weak demand, industry capacity additions and pricing pressure could delay an earnings recovery.",
+    "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html"
+   ],
+   [
+    "label",
+    "Now, ipos.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms"
+   ],
+   [
+    "head",
+    "Transline Technologies IPO: Samsung entities among 12 anchor investors as firm raises 129 crore rupees.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms"
+   ],
+   [
+    "body",
+    "Transline Technologies raised 128.7 crore rupees from 12 institutional investors ahead of its IPO, with two Samsung India investment entities accounting for a significant share of the anchor allocation.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending"
+   ],
+   [
+    "head",
+    "PhonePe's financials: what the numbers show beyond UPI scale.",
+    "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending"
+   ],
+   [
+    "body",
+    "PhonePe posts its first net profit of 201.2 crore rupees in H1 FY27 as merchant payments and lending grow ahead of its planned IPO.",
+    "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group"
+   ],
+   [
+    "head",
+    "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group.",
+    "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group"
+   ],
+   [
+    "body",
+    "Cybersecurity platform CloudSEK has claimed that ransomware group WhiteArmor has launched an AI-driven cyberattack campaign against the startup.",
+    "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group"
+   ],
+   [
+    "close",
+    "That's all for Indian stocks, IPOs and startups. The full stories are in the app.",
+    null
+   ]
+  ],
+  "space": [
+   [
+    "warm",
+    "Here's space, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump"
+   ],
+   [
+    "head",
+    "Emergency spacewalk begins to replace failed space station coolant pump.",
+    "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnAwa1lsNE15NFBpLWJKRk8ycU1NTkFGWWVyZHRPZFM2aVFldUlMSEg5Q2Q1YU03ZHRYNUdEOEl6eS1TOHBleF9zVHVJVWNIcXcwRmw2WnRGTEVfRDFMMWluY1JJVGlCaDY1OGFqNkFCMGJ2Y000bHpwdGRUQWcya0p2QnZRdFpJVm10c2YyeDNFRlF4UVAtQUFuUlh1YmVmUXNYQUx3U0lHblJyTmQ2Y2dwbGTSAbwBQVVfeXFMT2JNUEZSa3lZNW1xWTlZZFNrcVR1d2w1YWRpVHJXOERtUzJDRWFGM0h4X1BrOEI5clR0LXhIbEJmM215ZHFZYWNlQkNhR2tGXzItVjVQU2F3d2RMZ0dtdzRSSFlmdDAzSEtvMmNkQ0F4MUoySWg5SEJFamw0bmN1ZnFUYzhVYV9adzVyRElFUGllYmZYTWYyU2VXUnMzRWplVnRNVUlETUFJdmVOeUFUQllzNi11WTIzaVBzOWc?oc=5"
+   ],
+   [
+    "head",
+    "SpaceX Techie Made To Work 80 Hours A Week, Denied Medical Leave. He Kills Self.",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnAwa1lsNE15NFBpLWJKRk8ycU1NTkFGWWVyZHRPZFM2aVFldUlMSEg5Q2Q1YU03ZHRYNUdEOEl6eS1TOHBleF9zVHVJVWNIcXcwRmw2WnRGTEVfRDFMMWluY1JJVGlCaDY1OGFqNkFCMGJ2Y000bHpwdGRUQWcya0p2QnZRdFpJVm10c2YyeDNFRlF4UVAtQUFuUlh1YmVmUXNYQUx3U0lHblJyTmQ2Y2dwbGTSAbwBQVVfeXFMT2JNUEZSa3lZNW1xWTlZZFNrcVR1d2w1YWRpVHJXOERtUzJDRWFGM0h4X1BrOEI5clR0LXhIbEJmM215ZHFZYWNlQkNhR2tGXzItVjVQU2F3d2RMZ0dtdzRSSFlmdDAzSEtvMmNkQ0F4MUoySWg5SEJFamw0bmN1ZnFUYzhVYV9adzVyRElFUGllYmZYTWYyU2VXUnMzRWplVnRNVUlETUFJdmVOeUFUQllzNi11WTIzaVBzOWc?oc=5"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5"
+   ],
+   [
+    "head",
+    "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system.",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+   ],
+   [
+    "head",
+    "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line.",
+    "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+   ],
+   [
+    "body",
+    "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump.",
+    "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+   ],
+   [
+    "close",
+    "That's all for space. The full stories are in the app.",
+    null
+   ]
+  ],
+  "world": [
+   [
+    "warm",
+    "Here's world and defence, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with world and conflict.",
+    "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Russia launches blitz on Ukraine before ceasefire, insists it is winning.",
+    "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
+   ],
+   [
+    "body",
+    "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+    "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "head",
+    "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds.",
+    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "body",
+    "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Peru landslide death toll climbs to 64 as rescue operations continue.",
+    "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+   ],
+   [
+    "body",
+    "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+    "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Now, defence.",
+    "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review"
+   ],
+   [
+    "head",
+    "Five videos, and video programs, of note: 2026 in review.",
+    "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review"
+   ],
+   [
+    "body",
+    "With almost 150 editorial videos produced in 2026, it’s hard to pick favorites.",
+    "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review"
+   ],
+   [
+    "close",
+    "That's all for world and defence. The full stories are in the app.",
+    null
+   ]
+  ]
+ },
+ "audio": {
+  "file": "audio/2026-12-25.mp3",
+  "seconds": 302,
+  "voice": "en-US-AvaMultilingualNeural",
+  "hash": "a15f44062fb2",
+  "marks": [
+   [
+    0.0,
+    null
+   ],
+   [
+    14.16,
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+   ],
+   [
+    40.51,
+    "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+   ],
+   [
+    65.5,
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWRsXzVMQ28yWGhscExQTUVvWl9fTWRGOXoxXzVRZjJoOEJVdDBaV2dYbEktVVBib2MwbzV5Q2JxdWFsNWxEVzRxdWNEZDFza2x1Z2pKTnBMVTEzVUt4YjNPZWJ2TVJsbUhvYzJ6TUxIWXM3Yy1ERlFEZGZCQnBwTlZHUHZFb3pNX216dE9TMWRPanpMNWpFaDhXQV9JeEpGOHRJLU80akphbzdSLTU3aHFTRFlHcnluMDBOdWlpYlBlR3o0SHczUDQ4bHBqSTdhVkkzeFRpMNIB3AFBVV95cUxQU3Bkd3BUc3VBSkVKTGswbUl5Nlc5RDNWN25GbFBHSnNCTUpkbmIyTEczX21FRVd3R1kzNXhxZzRNSURYNDh5MFhteHZTNnlyV1A3aG9IWnN1N2ozRUNpTlZlNlNsbEJ4RmhjcGwydUlfTW5oeURUZXEzYzFKU0dhUVN6dTBNbUt2OWd5VzNGcTlWdG16emNaZG5oaDJxdjBwSnlKV1ljM1lORV96ZnZKQ2tLX2xaM1FObE4xal9ORUVSdUU0eXNldElTYThiWVh0MlQwb3lMa0hGdE1G?oc=5"
+   ],
+   [
+    79.61,
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNmZiOXpYNkRsbnVucUZ1SzBZNUtMUVJyZzhGbjFyQl95UVQ5cmFQTnJpMjNzajA4UTNRQ2xXalpIUUk1eDNQQlQ2dmJaWVpERHN0d2o1NzZzZkZZd1lGMjdfS0xTdEFwbjA3VEUtc0F2NVJrN2FkbzcyTW5wNjBOekZrVWw5dHMtS192OUxmOVNTUExvLWh2RWMwdEFhRWlfbmw3djV3bGRWN28xNzFNUVd3TXNNYm1pcDk0TE9FLU9KcWltbFRCMFdjY3dPTlVDbGFjMWpCYndxZ0t5OWtJb9IB5gFBVV95cUxPdkF0RE4yS3FCRTduNXlpS3d1Y0VDbTVyeGNvWk9ONWFsZUx5SlljRUUyMTRIcnJ2ZHVuSGpDVHpSbmVic0xwOHJ1TVJ1ejRBdWw4MWRwVkxFRy1jbW9YUFg0UmJPUVhaa2ZBN2pkdVB1NEpFSDFDcTF3aHlWV0NKMnJfb3Z2SnRrV05hLU1WYkw0MlFpa1NyeXRSX3NqMXVNSUtybTluZFhYdXA5bXlyT21IRllDYlV4amRWTkVnTzdvbGxGYkQweEFJeG8tVHFqWDBZLVV0REVycUVpOHFtVGJ3ekhzZw?oc=5"
+   ],
+   [
+    97.94,
+    "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+   ],
+   [
+    114.82,
+    null
+   ],
+   [
+    121.73,
+    "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+   ],
+   [
+    127.58,
+    "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+   ],
+   [
+    134.23,
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBONG1mSGY0dlVZQ3VBOXFJbWVxMjA3ZGx0aU1GYllNbEpqbEFhakdOSlNMXy14Wm1DeW9oSzNTblJiUV82Uk9Vbm5LMmFRbWlIZXdsc3llRkoyQQ?oc=5"
+   ],
+   [
+    148.68,
+    null
+   ],
+   [
+    151.27,
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"
+   ],
+   [
+    155.33,
+    null
+   ],
+   [
+    157.2,
+    "https://www.ndtv.com/world-news/openai-sam-altman-urges-tougher-government-oversight-ai-smarter-than-people-12510642"
+   ],
+   [
+    168.98,
+    "https://www.ndtv.com/india-news/extortion-threats-and-petrol-bomb-manila-based-gangs-punjab-op-busted-12511169"
+   ],
+   [
+    180.05,
+    "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece"
+   ],
+   [
+    186.38,
+    null
+   ],
+   [
+    188.35,
+    "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html"
+   ],
+   [
+    195.02,
+    "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html"
+   ],
+   [
+    201.58,
+    "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410"
+   ],
+   [
+    212.09,
+    null
+   ],
+   [
+    215.06,
+    "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html"
+   ],
+   [
+    224.11,
+    "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms"
+   ],
+   [
+    236.11,
+    "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html"
+   ],
+   [
+    247.13,
+    null
+   ],
+   [
+    249.0,
+    "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump"
+   ],
+   [
+    253.22,
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnAwa1lsNE15NFBpLWJKRk8ycU1NTkFGWWVyZHRPZFM2aVFldUlMSEg5Q2Q1YU03ZHRYNUdEOEl6eS1TOHBleF9zVHVJVWNIcXcwRmw2WnRGTEVfRDFMMWluY1JJVGlCaDY1OGFqNkFCMGJ2Y000bHpwdGRUQWcya0p2QnZRdFpJVm10c2YyeDNFRlF4UVAtQUFuUlh1YmVmUXNYQUx3U0lHblJyTmQ2Y2dwbGTSAbwBQVVfeXFMT2JNUEZSa3lZNW1xWTlZZFNrcVR1d2w1YWRpVHJXOERtUzJDRWFGM0h4X1BrOEI5clR0LXhIbEJmM215ZHFZYWNlQkNhR2tGXzItVjVQU2F3d2RMZ0dtdzRSSFlmdDAzSEtvMmNkQ0F4MUoySWg5SEJFamw0bmN1ZnFUYzhVYV9adzVyRElFUGllYmZYTWYyU2VXUnMzRWplVnRNVUlETUFJdmVOeUFUQllzNi11WTIzaVBzOWc?oc=5"
+   ],
+   [
+    259.54,
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5"
+   ],
+   [
+    265.94,
+    null
+   ],
+   [
+    267.91,
+    "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
+   ],
+   [
+    278.78,
+    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    290.57,
+    "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+   ],
+   [
+    296.26,
+    null
+   ]
+  ]
+ },
+ "section_audio": {
+  "cyber": {
+   "file": "audio/2026-12-25-cyber.mp3",
+   "seconds": 43,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "ea58f009b63a",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.2,
+     "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    ],
+    [
+     13.8,
+     "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    ],
+    [
+     21.41,
+     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBONG1mSGY0dlVZQ3VBOXFJbWVxMjA3ZGx0aU1GYllNbEpqbEFhakdOSlNMXy14Wm1DeW9oSzNTblJiUV82Uk9Vbm5LMmFRbWlIZXdsc3llRkoyQQ?oc=5"
+    ],
+    [
+     38.4,
+     null
+    ]
+   ]
+  },
+  "ai": {
+   "file": "audio/2026-12-25-ai.mp3",
+   "seconds": 16,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "5e67d493f7b2",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.85,
+     "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"
+    ],
+    [
+     10.78,
+     null
+    ]
+   ]
+  },
+  "india": {
+   "file": "audio/2026-12-25-india.mp3",
+   "seconds": 53,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "2da9005f8b31",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.96,
+     "https://www.ndtv.com/world-news/openai-sam-altman-urges-tougher-government-oversight-ai-smarter-than-people-12510642"
+    ],
+    [
+     17.62,
+     "https://www.ndtv.com/india-news/extortion-threats-and-petrol-bomb-manila-based-gangs-punjab-op-busted-12511169"
+    ],
+    [
+     29.83,
+     "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece"
+    ],
+    [
+     48.94,
+     null
+    ]
+   ]
+  },
+  "tech": {
+   "file": "audio/2026-12-25-tech.mp3",
+   "seconds": 72,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "9e219f7d60e1",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.15,
+     "https://www.livemint.com/technology/tech-news/south-koreas-customs-agency-reports-ai-linked-data-breach-860-000-travellers-potentially-affected-11798184971655.html"
+    ],
+    [
+     25.27,
+     "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html"
+    ],
+    [
+     32.83,
+     "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410"
+    ],
+    [
+     44.42,
+     "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+    ],
+    [
+     67.44,
+     null
+    ]
+   ]
+  },
+  "stocks": {
+   "file": "audio/2026-12-25-stocks.mp3",
+   "seconds": 131,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "66c1991bf755",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     5.4,
+     "https://www.livemint.com/market/stock-market-news/tata-sons-shareholding-tata-steel-tata-chemicals-tmpv-tata-power-tata-investment-and-2-others-own-11-9-stake-11798183539991.html"
+    ],
+    [
+     26.95,
+     "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms"
+    ],
+    [
+     47.04,
+     "https://www.livemint.com/market/mark-to-market/weak-demand-overshadows-ramco-cements-calibrated-expansion-plans-11798173252458.html"
+    ],
+    [
+     64.97,
+     "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms"
+    ],
+    [
+     90.31,
+     "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending"
+    ],
+    [
+     109.2,
+     "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group"
+    ],
+    [
+     125.38,
+     null
+    ]
+   ]
+  },
+  "space": {
+   "file": "audio/2026-12-25-space.mp3",
+   "seconds": 48,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "9de0880805a4",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.31,
+     "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump"
+    ],
+    [
+     9.41,
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnAwa1lsNE15NFBpLWJKRk8ycU1NTkFGWWVyZHRPZFM2aVFldUlMSEg5Q2Q1YU03ZHRYNUdEOEl6eS1TOHBleF9zVHVJVWNIcXcwRmw2WnRGTEVfRDFMMWluY1JJVGlCaDY1OGFqNkFCMGJ2Y000bHpwdGRUQWcya0p2QnZRdFpJVm10c2YyeDNFRlF4UVAtQUFuUlh1YmVmUXNYQUx3U0lHblJyTmQ2Y2dwbGTSAbwBQVVfeXFMT2JNUEZSa3lZNW1xWTlZZFNrcVR1d2w1YWRpVHJXOERtUzJDRWFGM0h4X1BrOEI5clR0LXhIbEJmM215ZHFZYWNlQkNhR2tGXzItVjVQU2F3d2RMZ0dtdzRSSFlmdDAzSEtvMmNkQ0F4MUoySWg5SEJFamw0bmN1ZnFUYzhVYV9adzVyRElFUGllYmZYTWYyU2VXUnMzRWplVnRNVUlETUFJdmVOeUFUQllzNi11WTIzaVBzOWc?oc=5"
+    ],
+    [
+     17.06,
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5"
+    ],
+    [
+     24.31,
+     "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+    ],
+    [
+     44.06,
+     null
+    ]
+   ]
+  },
+  "world": {
+   "file": "audio/2026-12-25-world.mp3",
+   "seconds": 66,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "4eade6064743",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.37,
+     "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
+    ],
+    [
+     19.32,
+     "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     32.3,
+     "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+    ],
+    [
+     46.27,
+     "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review"
+    ],
+    [
+     60.89,
+     null
+    ]
+   ]
+  }
+ }
+}

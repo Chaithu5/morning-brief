@@ -1565,17 +1565,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 16 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with ransomware.",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5"
+    "Starting with threats.",
+    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
+   ],
+   [
+    "head",
+    "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack.",
+    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
+   ],
+   [
+    "body",
+    "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
+    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays"
+   ],
+   [
+    "head",
+    "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays.",
+    "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
+   ],
+   [
+    "head",
+    "January full moon 2027: When, where and how to see the Wolf Moon.",
+    "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
+   ],
+   [
+    "body",
+    "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
+    "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
+   ],
+   [
+    "label",
+    "Now, world and conflict.",
+    "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Missile debris kills two women in Riyadh as Yemen fighting intensifies.",
+    "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+   ],
+   [
+    "body",
+    "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+    "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Iran says oil tanker ablaze after sea mine collision in Hormuz.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+   ],
+   [
+    "body",
+    "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWFwbHk4RjdpcmdueGpEUGN6ZEtwS2ZNUjVJQTZFLWd1M2RoSmZXdWlqR1FBV3lwTUxTME0yYWh2aThmeUhFSWRncnI0WlpTLUVWeUEtalJoZGtucVNKbTBhLVNTOHBFaDM3NnZIOGdQXy1seE9Ud3UxZVpyTFVURVFxbEk1SmotblZiVTlzdTNneURILTJKOWJfZ05IUXFLUEl5MlVJOTFwVXQzXzUyV3hsYkhSLXFkLWhCREFKeGhVN1paT094WkRYNzUzS3cyNTFpM0xieHM0aEdWN1BocNIB7gFBVV95cUxNT2RnekJ0SmowbGFJb2NXQlNKV2F6Mi04QmZHVThCMV9Rd0lwMUZWejBKTFhPMW5ZZ2ROTDM4bXdLMzhuVzh2N05Ic1RZakd0WlBwQzlUaUdVa1VhamZHLXI2UTE1VnBPSG1jelNybjFGMUxfXzk0ZTdVTjZpT0VkbXNxVGlYZUJaTXJHSnZQcG56aWRGdVIzblVSLWZIX0RMaGQ3NjlBXzkxTUVfcnNHbUJXV2F4dlp5ak9rbHd6eXlkU1VfM01LM08tRnVPa3RsVDBwZEpoSi1oeXBQMno2X2F3Q0JxZjdiR0txSXpn?oc=5"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWFwbHk4RjdpcmdueGpEUGN6ZEtwS2ZNUjVJQTZFLWd1M2RoSmZXdWlqR1FBV3lwTUxTME0yYWh2aThmeUhFSWRncnI0WlpTLUVWeUEtalJoZGtucVNKbTBhLVNTOHBFaDM3NnZIOGdQXy1seE9Ud3UxZVpyTFVURVFxbEk1SmotblZiVTlzdTNneURILTJKOWJfZ05IUXFLUEl5MlVJOTFwVXQzXzUyV3hsYkhSLXFkLWhCREFKeGhVN1paT094WkRYNzUzS3cyNTFpM0xieHM0aEdWN1BocNIB7gFBVV95cUxNT2RnekJ0SmowbGFJb2NXQlNKV2F6Mi04QmZHVThCMV9Rd0lwMUZWejBKTFhPMW5ZZ2ROTDM4bXdLMzhuVzh2N05Ic1RZakd0WlBwQzlUaUdVa1VhamZHLXI2UTE1VnBPSG1jelNybjFGMUxfXzk0ZTdVTjZpT0VkbXNxVGlYZUJaTXJHSnZQcG56aWRGdVIzblVSLWZIX0RMaGQ3NjlBXzkxTUVfcnNHbUJXV2F4dlp5ak9rbHd6eXlkU1VfM01LM08tRnVPa3RsVDBwZEpoSi1oeXBQMno2X2F3Q0JxZjdiR0txSXpn?oc=5"
+   ],
+   [
+    "head",
+    "Cyberattack keeps Rajasthan govt websites down for third day, 30 lakh farmers affected.",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWFwbHk4RjdpcmdueGpEUGN6ZEtwS2ZNUjVJQTZFLWd1M2RoSmZXdWlqR1FBV3lwTUxTME0yYWh2aThmeUhFSWRncnI0WlpTLUVWeUEtalJoZGtucVNKbTBhLVNTOHBFaDM3NnZIOGdQXy1seE9Ud3UxZVpyTFVURVFxbEk1SmotblZiVTlzdTNneURILTJKOWJfZ05IUXFLUEl5MlVJOTFwVXQzXzUyV3hsYkhSLXFkLWhCREFKeGhVN1paT094WkRYNzUzS3cyNTFpM0xieHM0aEdWN1BocNIB7gFBVV95cUxNT2RnekJ0SmowbGFJb2NXQlNKV2F6Mi04QmZHVThCMV9Rd0lwMUZWejBKTFhPMW5ZZ2ROTDM4bXdLMzhuVzh2N05Ic1RZakd0WlBwQzlUaUdVa1VhamZHLXI2UTE1VnBPSG1jelNybjFGMUxfXzk0ZTdVTjZpT0VkbXNxVGlYZUJaTXJHSnZQcG56aWRGdVIzblVSLWZIX0RMaGQ3NjlBXzkxTUVfcnNHbUJXV2F4dlp5ak9rbHd6eXlkU1VfM01LM08tRnVPa3RsVDBwZEpoSi1oeXBQMno2X2F3Q0JxZjdiR0txSXpn?oc=5"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5"
    ],
    [
@@ -1590,7 +1680,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
    ],
    [
@@ -1605,7 +1695,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5"
    ],
    [
@@ -1615,7 +1705,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
    ],
    [
@@ -1630,7 +1720,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece"
    ],
    [
@@ -1650,7 +1740,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
    ],
    [
@@ -1665,7 +1755,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece"
    ],
    [
@@ -1685,7 +1775,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
    ],
    [
@@ -1705,7 +1795,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
    ],
    [
@@ -1720,7 +1810,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
    ],
    [
@@ -1740,7 +1830,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
    ],
    [
@@ -1755,7 +1845,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
    ],
    [
@@ -1775,7 +1865,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
    ],
    [
@@ -1795,38 +1885,13 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance"
    ],
    [
     "head",
     "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance.",
     "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus"
-   ],
-   [
-    "head",
-    "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus.",
-    "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
-   ],
-   [
-    "head",
-    "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight.",
-    "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
-   ],
-   [
-    "body",
-    "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
-    "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
    ],
    [
     "close",
@@ -2202,88 +2267,204 @@
   },
   "since": {
    "file": "audio/2026-12-26-since.mp3",
-   "seconds": 216,
+   "seconds": 268,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "d985b37298e0",
+   "hash": "1820191698f8",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.04,
+     4.85,
+     "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
+    ],
+    [
+     23.71,
+     "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays"
+    ],
+    [
+     31.66,
+     "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
+    ],
+    [
+     44.16,
+     "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+    ],
+    [
+     59.59,
+     "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+    ],
+    [
+     71.23,
+     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWFwbHk4RjdpcmdueGpEUGN6ZEtwS2ZNUjVJQTZFLWd1M2RoSmZXdWlqR1FBV3lwTUxTME0yYWh2aThmeUhFSWRncnI0WlpTLUVWeUEtalJoZGtucVNKbTBhLVNTOHBFaDM3NnZIOGdQXy1seE9Ud3UxZVpyTFVURVFxbEk1SmotblZiVTlzdTNneURILTJKOWJfZ05IUXFLUEl5MlVJOTFwVXQzXzUyV3hsYkhSLXFkLWhCREFKeGhVN1paT094WkRYNzUzS3cyNTFpM0xieHM0aEdWN1BocNIB7gFBVV95cUxNT2RnekJ0SmowbGFJb2NXQlNKV2F6Mi04QmZHVThCMV9Rd0lwMUZWejBKTFhPMW5ZZ2ROTDM4bXdLMzhuVzh2N05Ic1RZakd0WlBwQzlUaUdVa1VhamZHLXI2UTE1VnBPSG1jelNybjFGMUxfXzk0ZTdVTjZpT0VkbXNxVGlYZUJaTXJHSnZQcG56aWRGdVIzblVSLWZIX0RMaGQ3NjlBXzkxTUVfcnNHbUJXV2F4dlp5ak9rbHd6eXlkU1VfM01LM08tRnVPa3RsVDBwZEpoSi1oeXBQMno2X2F3Q0JxZjdiR0txSXpn?oc=5"
+    ],
+    [
+     80.52,
      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5"
     ],
     [
-     12.72,
+     86.33,
      "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
     ],
     [
-     21.6,
+     95.21,
      "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5"
     ],
     [
-     30.07,
+     103.68,
      "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
     ],
     [
-     44.04,
+     117.65,
      "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece"
     ],
     [
-     57.91,
+     131.52,
      "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
     ],
     [
-     71.93,
+     145.54,
      "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece"
     ],
     [
-     87.38,
+     160.99,
      "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
     ],
     [
-     102.43,
+     176.04,
      "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
     ],
     [
-     117.19,
+     190.8,
      "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
     ],
     [
-     129.29,
+     202.9,
      "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
     ],
     [
-     139.25,
+     212.86,
      "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
     ],
     [
-     161.38,
+     234.98,
      "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
     ],
     [
-     179.62,
+     253.22,
      "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance"
     ],
     [
-     189.29,
-     "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus"
-    ],
-    [
-     195.5,
-     "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
-    ],
-    [
-     211.15,
+     262.9,
      null
     ]
    ]
   }
  },
- "updated": "21:31 IST",
+ "updated": "23:51 IST",
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
+    "added": "23:51"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+    "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays",
+    "source": "Spaceflight Now",
+    "also": [
+     "SpaceX watch"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is…",
+    "added": "23:51"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 1,
+    "title": "January full moon 2027: When, where and how to see the Wolf Moon",
+    "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
+    "source": "Space.com",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
+    "added": "23:51"
+   },
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 2,
+    "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+    "source": "Al Jazeera",
+    "also": [
+     "Reuters"
+    ],
+    "age": "27m",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+    "added": "23:51"
+   },
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 1,
+    "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+    "source": "Al Jazeera",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+    "added": "23:51"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "Cyberattack keeps Rajasthan govt websites down for third day, 30 lakh farmers affected",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWFwbHk4RjdpcmdueGpEUGN6ZEtwS2ZNUjVJQTZFLWd1M2RoSmZXdWlqR1FBV3lwTUxTME0yYWh2aThmeUhFSWRncnI0WlpTLUVWeUEtalJoZGtucVNKbTBhLVNTOHBFaDM3NnZIOGdQXy1seE9Ud3UxZVpyTFVURVFxbEk1SmotblZiVTlzdTNneURILTJKOWJfZ05IUXFLUEl5MlVJOTFwVXQzXzUyV3hsYkhSLXFkLWhCREFKeGhVN1paT094WkRYNzUzS3cyNTFpM0xieHM0aEdWN1BocNIB7gFBVV95cUxNT2RnekJ0SmowbGFJb2NXQlNKV2F6Mi04QmZHVThCMV9Rd0lwMUZWejBKTFhPMW5ZZ2ROTDM4bXdLMzhuVzh2N05Ic1RZakd0WlBwQzlUaUdVa1VhamZHLXI2UTE1VnBPSG1jelNybjFGMUxfXzk0ZTdVTjZpT0VkbXNxVGlYZUJaTXJHSnZQcG56aWRGdVIzblVSLWZIX0RMaGQ3NjlBXzkxTUVfcnNHbUJXV2F4dlp5ak9rbHd6eXlkU1VfM01LM08tRnVPa3RsVDBwZEpoSi1oeXBQMno2X2F3Q0JxZjdiR0txSXpn?oc=5",
+    "source": "Ransomware watch",
+    "also": [],
+    "age": "10h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "",
+    "added": "23:51"
+   },
    {
     "group": "cyber",
     "sub": "Ransomware",
@@ -2506,38 +2687,6 @@
      "Funding"
     ],
     "summary": "Fintech unicorn CRED has received approval from the RBI to acquire the remaining 74.78% stake in NBFC Newtap Finance through…",
-    "added": "17:25"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 1,
-    "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
-    "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus",
-    "source": "Inc42",
-    "also": [],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "Funding"
-    ],
-    "summary": "Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse, in Andhra Pradesh’s…",
-    "added": "17:25"
-   },
-   {
-    "group": "space",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
-    "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
-    "source": "Space.com",
-    "also": [],
-    "age": "55m",
-    "tier": 3,
-    "chips": [
-     "Launch"
-    ],
-    "summary": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
     "added": "17:25"
    }
   ]

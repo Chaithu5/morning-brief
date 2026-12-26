@@ -1565,17 +1565,72 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. Nine stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with privacy and law.",
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
+    "Starting with startups and funding.",
+    "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
    ],
    [
     "label",
     "Number one.",
+    "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
+   ],
+   [
+    "head",
+    "Why Bengaluru Draws Half Of India’s AI Startup Funding.",
+    "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
+   ],
+   [
+    "body",
+    "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection.",
+    "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
+   ],
+   [
+    "label",
+    "Now, world and conflict.",
+    "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+   ],
+   [
+    "head",
+    "What’s happening along the Sudan-Ethiopia border?",
+    "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+   ],
+   [
+    "body",
+    "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+    "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’.",
+    "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+   ],
+   [
+    "body",
+    "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
+    "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Now, privacy and law.",
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
+   ],
+   [
+    "label",
+    "Number four.",
     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
    ],
    [
@@ -1590,7 +1645,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number five.",
     "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
    ],
    [
@@ -1610,7 +1665,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number six.",
     "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
    ],
    [
@@ -1630,7 +1685,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number seven.",
     "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance"
    ],
    [
@@ -1640,7 +1695,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number eight.",
     "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus"
    ],
    [
@@ -1650,7 +1705,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number nine.",
     "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
    ],
    [
@@ -2037,9 +2092,9 @@
   },
   "since": {
    "file": "audio/2026-12-26-since.mp3",
-   "seconds": 92,
+   "seconds": 134,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "afed2a5fc21d",
+   "hash": "4b4156c3943b",
    "marks": [
     [
      0.0,
@@ -2047,38 +2102,98 @@
     ],
     [
      4.97,
+     "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
+    ],
+    [
+     20.16,
+     "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+    ],
+    [
+     34.92,
+     "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+    ],
+    [
+     47.02,
      "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
     ],
     [
-     15.1,
+     56.98,
      "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
     ],
     [
-     37.22,
+     79.1,
      "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
     ],
     [
-     55.46,
+     97.34,
      "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance"
     ],
     [
-     65.14,
+     107.02,
      "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus"
     ],
     [
-     71.35,
+     113.23,
      "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
     ],
     [
-     87.0,
+     128.88,
      null
     ]
    ]
   }
  },
- "updated": "17:25 IST",
+ "updated": "17:31 IST",
  "since": {
   "items": [
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+    "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding",
+    "source": "Inc42",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam…",
+    "added": "17:31"
+   },
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 1,
+    "title": "What’s happening along the Sudan-Ethiopia border?",
+    "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+    "source": "Al Jazeera",
+    "also": [],
+    "age": "2h",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+    "added": "17:31"
+   },
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 1,
+    "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+    "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+    "source": "Al Jazeera",
+    "also": [],
+    "age": "4h",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
+    "added": "17:31"
+   },
    {
     "group": "cyber",
     "sub": "Privacy & law",

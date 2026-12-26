@@ -1565,12 +1565,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Ten stories, in brief.",
+    "Here's what's new since this morning, boss. 16 stories, in brief.",
     null
    ],
    [
     "label",
+    "Starting with ransomware.",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5"
+   ],
+   [
+    "label",
     "Number one.",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5"
+   ],
+   [
+    "head",
+    "FIR registered over LockBit ransomware attack on BESCOM server.",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
+   ],
+   [
+    "head",
+    "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals.",
+    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5"
+   ],
+   [
+    "head",
+    "Cyberattack disrupts BESCOM's solar rooftop services, FIR registered.",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "The S&P 500’s earnings growth runs through Nvidia and Micron — for now.",
+    "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
+    "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece"
+   ],
+   [
+    "head",
+    "Third-year MBBS student suspended over privacy breach complaints.",
+    "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece"
+   ],
+   [
+    "body",
+    "Student placed under suspension pending inquiry; management submits material to police and offers counselling to affected students",
+    "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece"
+   ],
+   [
+    "label",
+    "Now, privacy and law.",
+    "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
+   ],
+   [
+    "head",
+    "Meeting the Moment: Reclaiming Control of Your Data.",
+    "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
+   ],
+   [
+    "body",
+    "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information.",
+    "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece"
    ],
    [
@@ -1585,12 +1680,12 @@
    ],
    [
     "label",
-    "Starting with startups and funding.",
+    "Now, startups and funding.",
     "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
    ],
    [
@@ -1610,7 +1705,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
    ],
    [
@@ -1625,7 +1720,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
    ],
    [
@@ -1645,7 +1740,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
    ],
    [
@@ -1660,7 +1755,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
    ],
    [
@@ -1680,7 +1775,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
    ],
    [
@@ -1700,7 +1795,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance"
    ],
    [
@@ -1710,7 +1805,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus"
    ],
    [
@@ -1720,7 +1815,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
    ],
    [
@@ -2107,64 +2202,182 @@
   },
   "since": {
    "file": "audio/2026-12-26-since.mp3",
-   "seconds": 149,
+   "seconds": 216,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "13b734953c2c",
+   "hash": "d985b37298e0",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.68,
+     5.04,
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5"
+    ],
+    [
+     12.72,
+     "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
+    ],
+    [
+     21.6,
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5"
+    ],
+    [
+     30.07,
+     "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
+    ],
+    [
+     44.04,
+     "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece"
+    ],
+    [
+     57.91,
+     "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
+    ],
+    [
+     71.93,
      "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece"
     ],
     [
-     20.14,
+     87.38,
      "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
     ],
     [
-     35.33,
+     102.43,
      "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
     ],
     [
-     50.09,
+     117.19,
      "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
     ],
     [
-     62.18,
+     129.29,
      "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
     ],
     [
-     72.14,
+     139.25,
      "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
     ],
     [
-     94.27,
+     161.38,
      "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
     ],
     [
-     112.51,
+     179.62,
      "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance"
     ],
     [
-     122.18,
+     189.29,
      "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus"
     ],
     [
-     128.4,
+     195.5,
      "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
     ],
     [
-     144.05,
+     211.15,
      null
     ]
    ]
   }
  },
- "updated": "18:28 IST",
+ "updated": "21:31 IST",
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 2,
+    "title": "FIR registered over LockBit ransomware attack on BESCOM server",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5",
+    "source": "Ransomware watch",
+    "also": [
+     "The Hindu"
+    ],
+    "age": "59m",
+    "tier": 2,
+    "chips": [
+     "Ransomware"
+    ],
+    "summary": "",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "29m",
+    "tier": 0,
+    "chips": [],
+    "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "Cyberattack disrupts BESCOM's solar rooftop services, FIR registered",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5",
+    "source": "Ransomware watch",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "",
+    "added": "21:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+    "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
+    "added": "21:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Third-year MBBS student suspended over privacy breach complaints",
+    "url": "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Student placed under suspension pending inquiry; management submits material to police and offers counselling to affected students",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Privacy & law",
+    "n_sources": 1,
+    "title": "Meeting the Moment: Reclaiming Control of Your Data",
+    "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
+    "source": "EFF",
+    "also": [],
+    "age": "2h",
+    "tier": 0,
+    "chips": [],
+    "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s why EFF provides…",
+    "added": "21:31"
+   },
    {
     "group": "india",
     "sub": "",

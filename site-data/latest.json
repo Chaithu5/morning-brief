@@ -913,6 +913,68 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with ransomware.",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmhxQm1qb193WEFEOXlBRHphazRlQ1JrRzBmTTlhMlpQSFpmSDFrZ2w1bk9BRW1ZOGlVc2VZbmxPWDJoMG1lSGk5d2NyQnVPOFFMak1zdmZlQlF1clJlNHFFdjNVX2RjTFV6TUloNXI3MnFtSktYcFQzLVpZb1RsekxuTTlOVER4V0hIT2plUkVmdzVyakktc1pPbW9KRXB4ODgwYTBWVDhMVUZsclFkdnBub3BUNU1HOFlReE45Z9IBzAFBVV95cUxQampvQW5nUjUzblc1dXBMdFlsemZaZ1NxZDN6cXZOeENXSC01WVpsTTJhTTEyYWlpLWpsVlBSRUd2QVlLUUVaRFFlZExaeXNFUFRjYldfXzNfMUhlVHN3RHB6Qmx6Vm8zdUF6SVZrV0U0U29mM01uNlBQMEhRSU5iZG51UDdGY09qbHlCWk5FLTEtLUxSVVhmakcyZzFXS1l6d1RSb19YeHhqU3BDZnNjbnRvN0RDekhnOFdXMHVpVU1ES2NDaW9pTmllMTk?oc=5"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmhxQm1qb193WEFEOXlBRHphazRlQ1JrRzBmTTlhMlpQSFpmSDFrZ2w1bk9BRW1ZOGlVc2VZbmxPWDJoMG1lSGk5d2NyQnVPOFFMak1zdmZlQlF1clJlNHFFdjNVX2RjTFV6TUloNXI3MnFtSktYcFQzLVpZb1RsekxuTTlOVER4V0hIT2plUkVmdzVyakktc1pPbW9KRXB4ODgwYTBWVDhMVUZsclFkdnBub3BUNU1HOFlReE45Z9IBzAFBVV95cUxQampvQW5nUjUzblc1dXBMdFlsemZaZ1NxZDN6cXZOeENXSC01WVpsTTJhTTEyYWlpLWpsVlBSRUd2QVlLUUVaRFFlZExaeXNFUFRjYldfXzNfMUhlVHN3RHB6Qmx6Vm8zdUF6SVZrV0U0U29mM01uNlBQMEhRSU5iZG51UDdGY09qbHlCWk5FLTEtLUxSVVhmakcyZzFXS1l6d1RSb19YeHhqU3BDZnNjbnRvN0RDekhnOFdXMHVpVU1ES2NDaW9pTmllMTk?oc=5"
+   ],
+   [
+    "head",
+    "Bescom website, solar rooftop server hit by ransomware attack.",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmhxQm1qb193WEFEOXlBRHphazRlQ1JrRzBmTTlhMlpQSFpmSDFrZ2w1bk9BRW1ZOGlVc2VZbmxPWDJoMG1lSGk5d2NyQnVPOFFMak1zdmZlQlF1clJlNHFFdjNVX2RjTFV6TUloNXI3MnFtSktYcFQzLVpZb1RsekxuTTlOVER4V0hIT2plUkVmdzVyakktc1pPbW9KRXB4ODgwYTBWVDhMVUZsclFkdnBub3BUNU1HOFlReE45Z9IBzAFBVV95cUxQampvQW5nUjUzblc1dXBMdFlsemZaZ1NxZDN6cXZOeENXSC01WVpsTTJhTTEyYWlpLWpsVlBSRUd2QVlLUUVaRFFlZExaeXNFUFRjYldfXzNfMUhlVHN3RHB6Qmx6Vm8zdUF6SVZrV0U0U29mM01uNlBQMEhRSU5iZG51UDdGY09qbHlCWk5FLTEtLUxSVVhmakcyZzFXS1l6d1RSb19YeHhqU3BDZnNjbnRvN0RDekhnOFdXMHVpVU1ES2NDaW9pTmllMTk?oc=5"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html"
+   ],
+   [
+    "head",
+    "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028.",
+    "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html"
+   ],
+   [
+    "body",
+    "Memory stocks face high earnings expectations, but slowing revenue growth and rising supply could threaten the rally in 2028.",
+    "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+    "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
+    "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -990,39 +1052,39 @@
     null
    ],
    [
-    153.38,
+    153.41,
     "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
    ],
    [
-    165.86,
+    165.77,
     null
    ],
    [
-    167.74,
+    167.64,
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
    ],
    [
-    171.86,
+    171.77,
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
    ],
    [
-    175.66,
+    175.56,
     null
    ],
    [
-    177.62,
+    177.53,
     "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
    ],
    [
-    188.54,
+    188.45,
     "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
    ],
    [
-    201.07,
+    200.98,
     "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
    ],
    [
-    206.5,
+    206.4,
     null
    ]
   ]
@@ -1119,7 +1181,7 @@
      "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
     ],
     [
-     19.82,
+     19.7,
      null
     ]
    ]
@@ -1175,6 +1237,90 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-27-since.mp3",
+   "seconds": 54,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "f8485b5e2a07",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.82,
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmhxQm1qb193WEFEOXlBRHphazRlQ1JrRzBmTTlhMlpQSFpmSDFrZ2w1bk9BRW1ZOGlVc2VZbmxPWDJoMG1lSGk5d2NyQnVPOFFMak1zdmZlQlF1clJlNHFFdjNVX2RjTFV6TUloNXI3MnFtSktYcFQzLVpZb1RsekxuTTlOVER4V0hIT2plUkVmdzVyakktc1pPbW9KRXB4ODgwYTBWVDhMVUZsclFkdnBub3BUNU1HOFlReE45Z9IBzAFBVV95cUxQampvQW5nUjUzblc1dXBMdFlsemZaZ1NxZDN6cXZOeENXSC01WVpsTTJhTTEyYWlpLWpsVlBSRUd2QVlLUUVaRFFlZExaeXNFUFRjYldfXzNfMUhlVHN3RHB6Qmx6Vm8zdUF6SVZrV0U0U29mM01uNlBQMEhRSU5iZG51UDdGY09qbHlCWk5FLTEtLUxSVVhmakcyZzFXS1l6d1RSb19YeHhqU3BDZnNjbnRvN0RDekhnOFdXMHVpVU1ES2NDaW9pTmllMTk?oc=5"
+    ],
+    [
+     12.6,
+     "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html"
+    ],
+    [
+     33.0,
+     "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main"
+    ],
+    [
+     48.82,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 2,
+    "title": "Bescom website, solar rooftop server hit by ransomware attack",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmhxQm1qb193WEFEOXlBRHphazRlQ1JrRzBmTTlhMlpQSFpmSDFrZ2w1bk9BRW1ZOGlVc2VZbmxPWDJoMG1lSGk5d2NyQnVPOFFMak1zdmZlQlF1clJlNHFFdjNVX2RjTFV6TUloNXI3MnFtSktYcFQzLVpZb1RsekxuTTlOVER4V0hIT2plUkVmdzVyakktc1pPbW9KRXB4ODgwYTBWVDhMVUZsclFkdnBub3BUNU1HOFlReE45Z9IBzAFBVV95cUxQampvQW5nUjUzblc1dXBMdFlsemZaZ1NxZDN6cXZOeENXSC01WVpsTTJhTTEyYWlpLWpsVlBSRUd2QVlLUUVaRFFlZExaeXNFUFRjYldfXzNfMUhlVHN3RHB6Qmx6Vm8zdUF6SVZrV0U0U29mM01uNlBQMEhRSU5iZG51UDdGY09qbHlCWk5FLTEtLUxSVVhmakcyZzFXS1l6d1RSb19YeHhqU3BDZnNjbnRvN0RDekhnOFdXMHVpVU1ES2NDaW9pTmllMTk?oc=5",
+    "source": "Ransomware watch",
+    "also": [
+     "The Hindu"
+    ],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Ransomware"
+    ],
+    "summary": "",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028",
+    "url": "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "55m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Memory stocks face high earnings expectations, but slowing revenue growth and rising supply could threaten the rally in 2028.",
+    "added": "09:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+    "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
+    "added": "09:31"
+   }
+  ]
+ },
+ "updated": "09:31 IST"
 }

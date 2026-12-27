@@ -917,17 +917,62 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 19 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with markets.",
-    "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html"
+    "Starting with world and conflict.",
+    "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
    ],
    [
     "label",
     "Number one.",
+    "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "head",
+    "Two women killed by intercepted Houthi missile debris in Riyadh, officials say.",
+    "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "body",
+    "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+    "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.thehindu.com/news/national/congress-works-on-mantra-to-oppose-everything-people-wont-bring-it-to-power-in-30-years-amit-shah/article71861806.ece"
+   ],
+   [
+    "head",
+    "Congress works on ‘mantra to oppose everything’, people won’t bring it to power in 30 years: Amit Shah.",
+    "https://www.thehindu.com/news/national/congress-works-on-mantra-to-oppose-everything-people-wont-bring-it-to-power-in-30-years-amit-shah/article71861806.ece"
+   ],
+   [
+    "body",
+    "The Union Home Minister praised PM Modi’s eight-day foreign visit for trade deals that “protect farmers, fishermen, and cattle-rearers”, countering Rahul Gandhi’s claims",
+    "https://www.thehindu.com/news/national/congress-works-on-mantra-to-oppose-everything-people-wont-bring-it-to-power-in-30-years-amit-shah/article71861806.ece"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+   ],
+   [
+    "head",
+    "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv.",
+    "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html"
+   ],
+   [
+    "label",
+    "Number four.",
     "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html"
    ],
    [
@@ -947,17 +992,12 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number five.",
     "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance"
    ],
    [
     "head",
     "Meeting the Moment: Building a Future Without Mass Surveillance.",
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance"
-   ],
-   [
-    "body",
-    "We live in a world where corporations and the government are constantly collecting information about us and developing new ways to extract even more of our data.",
     "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance"
    ],
    [
@@ -967,7 +1007,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number six.",
     "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
    ],
    [
@@ -982,7 +1022,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number seven.",
     "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
    ],
    [
@@ -1002,7 +1042,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number eight.",
     "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"
    ],
    [
@@ -1011,13 +1051,8 @@
     "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"
    ],
    [
-    "body",
-    "Stock market this week: US Fed minutes, India’s IIP data and crude oil prices will be in focus in the final trading week of 2026.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"
-   ],
-   [
     "label",
-    "Number six.",
+    "Number nine.",
     "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html"
    ],
    [
@@ -1032,7 +1067,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number ten.",
     "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece"
    ],
    [
@@ -1047,7 +1082,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 11.",
     "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
    ],
    [
@@ -1062,7 +1097,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 12.",
     "https://www.thehindu.com/news/national/telangana/kamineni-medical-student-arrested-over-alleged-ai-based-morphing-of-womens-images/article71861530.ece"
    ],
    [
@@ -1082,7 +1117,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 13.",
     "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas"
    ],
    [
@@ -1092,7 +1127,7 @@
    ],
    [
     "body",
-    "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+    "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own.",
     "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas"
    ],
    [
@@ -1102,7 +1137,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 14.",
     "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html"
    ],
    [
@@ -1117,7 +1152,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 15.",
     "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-bharat-electronics-share-price-order-book-qrsam-defence-stocks-outlook-126122700206_1.html"
    ],
    [
@@ -1126,13 +1161,8 @@
     "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-bharat-electronics-share-price-order-book-qrsam-defence-stocks-outlook-126122700206_1.html"
    ],
    [
-    "body",
-    "Despite underperforming defence peers in CY26, BEL remains a brokerage favourite as a strong order pipeline, new product segments and system-integration capabilities support its earnings outlook",
-    "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-bharat-electronics-share-price-order-book-qrsam-defence-stocks-outlook-126122700206_1.html"
-   ],
-   [
     "label",
-    "Number 13.",
+    "Number 16.",
     "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece"
    ],
    [
@@ -1142,7 +1172,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 17.",
     "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece"
    ],
    [
@@ -1152,7 +1182,7 @@
    ],
    [
     "label",
-    "Number 15.",
+    "Number 18.",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQci1XVWVYN2dVUWNYV0xtb1hQN1pGT0J6eU5Ib1VBME5YME1EUV8zS1ZNSk9UTHZOM1k1cGVSWHN0UFZEYzFoc1Njd2psUE9PcjdRQmdzS3dMTkhIZ1RPUmliUUFRRlhnUUFqeGpuZVVhQWRpNWJsNHNuLUR2UEtmNkNlUS03VFJqb0hrdDF0SmZTTUg1WXd1NF8xWGthcGl2cDVQbC1yWTVKQjBwRTlqaTBtSHloZmpxc0Z6LURuUGk3Zy03OXhKNlpnUUplcTBZTHl6ZjB6Y3ZSMXZSckRvbGNOamlBV3RickZqaks3Z1Q2Z9IB9wFBVV95cUxOQndpbllBY3FTNXlPNUR4aldzampHUHo2Z3BXQlhNRlhKUXlGZk1mTlpmOU1QbFJoeURFVDRRXy1Sd3RXenBfTGkyRzd5Zm52UjYtZ2Fsd1RzTjNwandBeUZPcTN6UUFwSXZEazBBdGFJR2dTSEx2V09OS283MDFNYnhjZy1CdS10eGdiZUhjSGNrLUFoVEwxRFN5T2dMYmxyT2F6ZnJVODE2Q0xLR0xVM0IzaVdqbzQzS3Iwckdlc05ldjBLUmFsOENLZnNFNFlYb1VlQ1NKalpJdDNCSVRjWmE5Zl9ESWkzNGVZSEdqeXp3S3dJS1Vv?oc=5"
    ],
    [
@@ -1167,7 +1197,7 @@
    ],
    [
     "label",
-    "Number 16.",
+    "Number 19.",
     "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026"
    ],
    [
@@ -1182,48 +1212,13 @@
    ],
    [
     "label",
-    "Number 17.",
+    "Number 20.",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmhxQm1qb193WEFEOXlBRHphazRlQ1JrRzBmTTlhMlpQSFpmSDFrZ2w1bk9BRW1ZOGlVc2VZbmxPWDJoMG1lSGk5d2NyQnVPOFFMak1zdmZlQlF1clJlNHFFdjNVX2RjTFV6TUloNXI3MnFtSktYcFQzLVpZb1RsekxuTTlOVER4V0hIT2plUkVmdzVyakktc1pPbW9KRXB4ODgwYTBWVDhMVUZsclFkdnBub3BUNU1HOFlReE45Z9IBzAFBVV95cUxQampvQW5nUjUzblc1dXBMdFlsemZaZ1NxZDN6cXZOeENXSC01WVpsTTJhTTEyYWlpLWpsVlBSRUd2QVlLUUVaRFFlZExaeXNFUFRjYldfXzNfMUhlVHN3RHB6Qmx6Vm8zdUF6SVZrV0U0U29mM01uNlBQMEhRSU5iZG51UDdGY09qbHlCWk5FLTEtLUxSVVhmakcyZzFXS1l6d1RSb19YeHhqU3BDZnNjbnRvN0RDekhnOFdXMHVpVU1ES2NDaW9pTmllMTk?oc=5"
    ],
    [
     "head",
     "Bescom website, solar rooftop server hit by ransomware attack.",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmhxQm1qb193WEFEOXlBRHphazRlQ1JrRzBmTTlhMlpQSFpmSDFrZ2w1bk9BRW1ZOGlVc2VZbmxPWDJoMG1lSGk5d2NyQnVPOFFMak1zdmZlQlF1clJlNHFFdjNVX2RjTFV6TUloNXI3MnFtSktYcFQzLVpZb1RsekxuTTlOVER4V0hIT2plUkVmdzVyakktc1pPbW9KRXB4ODgwYTBWVDhMVUZsclFkdnBub3BUNU1HOFlReE45Z9IBzAFBVV95cUxQampvQW5nUjUzblc1dXBMdFlsemZaZ1NxZDN6cXZOeENXSC01WVpsTTJhTTEyYWlpLWpsVlBSRUd2QVlLUUVaRFFlZExaeXNFUFRjYldfXzNfMUhlVHN3RHB6Qmx6Vm8zdUF6SVZrV0U0U29mM01uNlBQMEhRSU5iZG51UDdGY09qbHlCWk5FLTEtLUxSVVhmakcyZzFXS1l6d1RSb19YeHhqU3BDZnNjbnRvN0RDekhnOFdXMHVpVU1ES2NDaW9pTmllMTk?oc=5"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html"
-   ],
-   [
-    "head",
-    "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028.",
-    "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html"
-   ],
-   [
-    "body",
-    "Memory stocks face high earnings expectations, but slowing revenue growth and rising supply could threaten the rally in 2028.",
-    "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main"
-   ],
-   [
-    "head",
-    "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
-    "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main"
-   ],
-   [
-    "body",
-    "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
-    "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main"
    ],
    [
     "close",
@@ -1495,92 +1490,96 @@
   },
   "since": {
    "file": "audio/2026-12-27-since.mp3",
-   "seconds": 296,
+   "seconds": 264,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "6c6a64ec8655",
+   "hash": "88ed3e0fcc94",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.02,
+     4.85,
+     "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     19.73,
+     "https://www.thehindu.com/news/national/congress-works-on-mantra-to-oppose-everything-people-wont-bring-it-to-power-in-30-years-amit-shah/article71861806.ece"
+    ],
+    [
+     37.68,
+     "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+    ],
+    [
+     43.63,
      "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html"
     ],
     [
-     26.62,
+     65.23,
      "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance"
     ],
     [
-     43.3,
+     72.91,
      "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
     ],
     [
-     57.98,
+     87.6,
      "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
     ],
     [
-     69.74,
+     99.36,
      "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"
     ],
     [
-     89.88,
+     109.9,
      "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html"
     ],
     [
-     110.04,
+     130.06,
      "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece"
     ],
     [
-     124.87,
+     144.89,
      "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
     ],
     [
-     142.2,
+     162.22,
      "https://www.thehindu.com/news/national/telangana/kamineni-medical-student-arrested-over-alleged-ai-based-morphing-of-womens-images/article71861530.ece"
     ],
     [
-     157.63,
+     177.65,
      "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas"
     ],
     [
-     176.64,
+     193.78,
      "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html"
     ],
     [
-     193.2,
+     210.34,
      "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-bharat-electronics-share-price-order-book-qrsam-defence-stocks-outlook-126122700206_1.html"
     ],
     [
-     211.44,
+     215.98,
      "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece"
     ],
     [
-     219.1,
+     223.63,
      "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece"
     ],
     [
-     226.99,
+     231.53,
      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQci1XVWVYN2dVUWNYV0xtb1hQN1pGT0J6eU5Ib1VBME5YME1EUV8zS1ZNSk9UTHZOM1k1cGVSWHN0UFZEYzFoc1Njd2psUE9PcjdRQmdzS3dMTkhIZ1RPUmliUUFRRlhnUUFqeGpuZVVhQWRpNWJsNHNuLUR2UEtmNkNlUS03VFJqb0hrdDF0SmZTTUg1WXd1NF8xWGthcGl2cDVQbC1yWTVKQjBwRTlqaTBtSHloZmpxc0Z6LURuUGk3Zy03OXhKNlpnUUplcTBZTHl6ZjB6Y3ZSMXZSckRvbGNOamlBV3RickZqaks3Z1Q2Z9IB9wFBVV95cUxOQndpbllBY3FTNXlPNUR4aldzampHUHo2Z3BXQlhNRlhKUXlGZk1mTlpmOU1QbFJoeURFVDRRXy1Sd3RXenBfTGkyRzd5Zm52UjYtZ2Fsd1RzTjNwandBeUZPcTN6UUFwSXZEazBBdGFJR2dTSEx2V09OS283MDFNYnhjZy1CdS10eGdiZUhjSGNrLUFoVEwxRFN5T2dMYmxyT2F6ZnJVODE2Q0xLR0xVM0IzaVdqbzQzS3Iwckdlc05ldjBLUmFsOENLZnNFNFlYb1VlQ1NKalpJdDNCSVRjWmE5Zl9ESWkzNGVZSEdqeXp3S3dJS1Vv?oc=5"
     ],
     [
-     237.0,
+     241.54,
      "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026"
     ],
     [
-     246.72,
+     251.26,
      "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmhxQm1qb193WEFEOXlBRHphazRlQ1JrRzBmTTlhMlpQSFpmSDFrZ2w1bk9BRW1ZOGlVc2VZbmxPWDJoMG1lSGk5d2NyQnVPOFFMak1zdmZlQlF1clJlNHFFdjNVX2RjTFV6TUloNXI3MnFtSktYcFQzLVpZb1RsekxuTTlOVER4V0hIT2plUkVmdzVyakktc1pPbW9KRXB4ODgwYTBWVDhMVUZsclFkdnBub3BUNU1HOFlReE45Z9IBzAFBVV95cUxQampvQW5nUjUzblc1dXBMdFlsemZaZ1NxZDN6cXZOeENXSC01WVpsTTJhTTEyYWlpLWpsVlBSRUd2QVlLUUVaRFFlZExaeXNFUFRjYldfXzNfMUhlVHN3RHB6Qmx6Vm8zdUF6SVZrV0U0U29mM01uNlBQMEhRSU5iZG51UDdGY09qbHlCWk5FLTEtLUxSVVhmakcyZzFXS1l6d1RSb19YeHhqU3BDZnNjbnRvN0RDekhnOFdXMHVpVU1ES2NDaW9pTmllMTk?oc=5"
     ],
     [
-     254.5,
-     "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html"
-    ],
-    [
-     274.9,
-     "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main"
-    ],
-    [
-     290.71,
+     259.03,
      null
     ]
    ]
@@ -1588,6 +1587,56 @@
  },
  "since": {
   "items": [
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 2,
+    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+    "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "also": [
+     "Reuters"
+    ],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+    "added": "18:40"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Congress works on ‘mantra to oppose everything’, people won’t bring it to power in 30 years: Amit Shah",
+    "url": "https://www.thehindu.com/news/national/congress-works-on-mantra-to-oppose-everything-people-wont-bring-it-to-power-in-30-years-amit-shah/article71861806.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "11m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "The Union Home Minister praised PM Modi’s eight-day foreign visit for trade deals that “protect farmers, fishermen, and cattle-rearers”, countering Rahul Gandhi’s claims",
+    "added": "18:40"
+   },
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 1,
+    "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+    "source": "The Guardian",
+    "also": [],
+    "age": "26m",
+    "tier": 2,
+    "chips": [
+     "Escalation"
+    ],
+    "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets…",
+    "added": "18:40"
+   },
    {
     "group": "stocks",
     "sub": "Markets",
@@ -1873,41 +1922,8 @@
     ],
     "summary": "",
     "added": "09:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028",
-    "url": "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "55m",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Memory stocks face high earnings expectations, but slowing revenue growth and rising supply could threaten the rally in 2028.",
-    "added": "09:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
-    "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
-    "source": "WSJ Markets",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
-    "added": "09:31"
    }
   ]
  },
- "updated": "17:34 IST"
+ "updated": "18:40 IST"
 }

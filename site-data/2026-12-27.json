@@ -1,0 +1,1180 @@
+{
+ "version": 1,
+ "owner": "Chaithu",
+ "date": "2026-12-27",
+ "label": "Sunday, 27 December 2026",
+ "generated": "07:16 IST",
+ "stats": {
+  "scanned": 967,
+  "sources": 51,
+  "must_read": 5,
+  "stories": 18,
+  "minutes": 9
+ },
+ "threat": {
+  "level": "Guarded",
+  "text": "1 ransomware claim",
+  "exploited": 0,
+  "critical": 0
+ },
+ "must_read": [
+  {
+   "group": "cyber",
+   "sub": "Bug bounty & research",
+   "n_sources": 1,
+   "title": "Intigriti Bug Bytes #243 - December 2026 🚀",
+   "url": "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
+   "source": "Intigriti Bug Bytes",
+   "also": [],
+   "age": "25h",
+   "tier": 0,
+   "chips": [],
+   "summary": "Welcome to the last edition of Bug Bytes for 2026! In this month's issue, we'll be featuring: Pre-auth RCE in IIS from a single GET request Turning documented CDN features into platform-wide XSS A 0-click AirDrop chain built on a TLS bug $31,337 for a bug in Gemini chat titles Bypassing CSP with a new HTML element And…",
+   "why": ""
+  },
+  {
+   "group": "cyber",
+   "sub": "Ransomware",
+   "n_sources": 1,
+   "title": "Thegentlemen ransomware gang claims Melimu",
+   "url": "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
+   "source": "Ransomware.live (India)",
+   "also": [],
+   "age": "8h",
+   "tier": 2,
+   "chips": [
+    "Ransomware"
+   ],
+   "summary": "melimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India. The product began as a tablet-based 'Digital University-in-a-Box' for African universities; it now serves associations, universities…",
+   "why": "Shows who the active gangs are hitting this week. Check whether a vendor or partner of yours is on the list."
+  },
+  {
+   "group": "economy",
+   "sub": "",
+   "n_sources": 1,
+   "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+   "source": "OilPrice.com",
+   "also": [],
+   "age": "1h",
+   "tier": 3,
+   "chips": [
+    "Markets"
+   ],
+   "summary": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil and Chevron to respectively develop the supergiant Majnoon and West Qurna 2 oilfields. ExxonMobil’s…",
+   "why": "Energy and rates move prices and markets in India too."
+  },
+  {
+   "group": "world",
+   "sub": "World & conflict",
+   "n_sources": 1,
+   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+   "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "source": "The Guardian",
+   "also": [],
+   "age": "3h",
+   "tier": 2,
+   "chips": [
+    "Breach",
+    "Escalation"
+   ],
+   "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital Israel has carried out an airstrike just south of Beirut, targeting what it said was the head of Hezbollah’s military wing, in its first airstrike near Lebanon’s capital since a ceasefire was…",
+   "why": "Stolen data fuels the next round of phishing and password stuffing. Check whether your people or vendors are in it."
+  },
+  {
+   "group": "economy",
+   "sub": "",
+   "n_sources": 1,
+   "title": "The Hidden Cost of the World’s Nuclear Revival",
+   "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+   "source": "OilPrice.com",
+   "also": [],
+   "age": "5h",
+   "tier": 2,
+   "chips": [
+    "Escalation"
+   ],
+   "summary": "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security. Nuclear energy can provide abundant clean power for several decades, with greater reliability than renewable energy. However, decommissioning a nuclear…",
+   "why": "Escalation here moves oil, shipping and markets, and usually brings state-backed hacking with it."
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI & AI SECURITY",
+   "color": "#22d3ee",
+   "subs": [],
+   "items": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "4h",
+     "tier": 0,
+     "chips": [],
+     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+    }
+   ],
+   "more": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "7h",
+     "tier": 0,
+     "chips": [],
+     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "label": "INDIA",
+   "color": "#fbbf24",
+   "subs": [],
+   "items": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
+     "url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+     "url": "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "7h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The market watchdog explores domestic market AI model, prepares new AI security guidelines"
+    }
+   ],
+   "more": []
+  },
+  {
+   "id": "tech",
+   "label": "TECH & CHIPS",
+   "color": "#60a5fa",
+   "subs": [
+    "Tech",
+    "Chips & hardware"
+   ],
+   "items": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "It’s a tough time for influencers",
+     "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+     "source": "TechCrunch",
+     "also": [],
+     "age": "4h",
+     "tier": 0,
+     "chips": [],
+     "summary": "There’s been a sharp downturn in the financial prospects for most influencers."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
+     "url": "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "14h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "Built for workplaces adopting cloud tools, remote access, and artificial intelligence, NEXIVAULT comes with 31 built-in detection rules that cover Aadhaar numbers, PAN, IFSC codes, UPI IDs, and payment card details."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+     "source": "TechCrunch",
+     "also": [],
+     "age": "9h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+     "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+     "source": "Tom's Hardware",
+     "also": [],
+     "age": "8h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs."
+    }
+   ],
+   "more": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk?",
+     "url": "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "8h",
+     "tier": 0,
+     "chips": [],
+     "summary": "A Dutch court has ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands over fears of secret filming. The ruling also restricts the…"
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "source": "Hacker News",
+     "also": [],
+     "age": "9h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Everyone is building something and no one is using anything",
+     "url": "https://news.ycombinator.com/item?id=51061881",
+     "source": "Hacker News",
+     "also": [],
+     "age": "10h",
+     "tier": 0,
+     "chips": [],
+     "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every…"
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "label": "INDIAN STOCKS, IPOs & STARTUPS",
+   "color": "#34d399",
+   "subs": [
+    "Startups & funding"
+   ],
+   "items": [
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+     "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report",
+     "source": "Inc42",
+     "also": [],
+     "age": "59m",
+     "tier": 0,
+     "chips": [],
+     "summary": "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to…"
+    }
+   ],
+   "more": []
+  },
+  {
+   "id": "space",
+   "label": "SPACE",
+   "color": "#818cf8",
+   "subs": [],
+   "items": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "NASA “Go” For US Spacewalk 103 to Replace Pump Module",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5",
+     "source": "NASA & Artemis watch",
+     "also": [],
+     "age": "2h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Presidential Commission Submits Space Academy Report",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5",
+     "source": "NASA & Artemis watch",
+     "also": [],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": ""
+    }
+   ],
+   "more": []
+  },
+  {
+   "id": "world",
+   "label": "WORLD & DEFENCE",
+   "color": "#94a3b8",
+   "subs": [
+    "World & conflict",
+    "Defence"
+   ],
+   "items": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "also": [],
+     "age": "4h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 3,
+     "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "Reuters",
+      "NDTV"
+     ],
+     "age": "24h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 3,
+     "title": "US Navy ship spotted off Cuba as fears of military strike mount",
+     "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount",
+     "source": "Defense News",
+     "also": [
+      "CNBC",
+      "Reuters"
+     ],
+     "age": "6h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship."
+    }
+   ],
+   "more": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "also": [
+      "Reuters"
+     ],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+    }
+   ]
+  }
+ ],
+ "script_segments": [
+  [
+   "warm",
+   "Morning, boss. Let's see what the world got up to overnight."
+  ],
+  [
+   "head",
+   "It's Sunday, 27 December. I went through 967 articles from 51 trusted sources, and kept what matters."
+  ],
+  [
+   "label",
+   "Let's start with the five must reads."
+  ],
+  [
+   "label",
+   "Number one."
+  ],
+  [
+   "head",
+   "Intigriti Bug Bytes #243 - December 2026."
+  ],
+  [
+   "body",
+   "Welcome to the last edition of Bug Bytes for 2026!"
+  ],
+  [
+   "label",
+   "Number two."
+  ],
+  [
+   "head",
+   "Thegentlemen ransomware gang claims Melimu."
+  ],
+  [
+   "body",
+   "melimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India."
+  ],
+  [
+   "label",
+   "Number three."
+  ],
+  [
+   "head",
+   "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset."
+  ],
+  [
+   "label",
+   "Number four."
+  ],
+  [
+   "head",
+   "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire."
+  ],
+  [
+   "label",
+   "Number five."
+  ],
+  [
+   "head",
+   "The Hidden Cost of the World’s Nuclear Revival."
+  ],
+  [
+   "body",
+   "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security."
+  ],
+  [
+   "label",
+   "That's the must reads. Now, the rest of the day, section by section."
+  ],
+  [
+   "label",
+   "Next up, AI and AI security."
+  ],
+  [
+   "head",
+   "North Korean crypto hacks are reportedly powered by AI and social engineering."
+  ],
+  [
+   "label",
+   "Moving on, India."
+  ],
+  [
+   "head",
+   "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30."
+  ],
+  [
+   "head",
+   "Also, Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey."
+  ],
+  [
+   "body",
+   "The market watchdog explores domestic market AI model, prepares new AI security guidelines"
+  ],
+  [
+   "label",
+   "Over to tech and chips."
+  ],
+  [
+   "head",
+   "It’s a tough time for influencers."
+  ],
+  [
+   "body",
+   "There’s been a sharp downturn in the financial prospects for most influencers."
+  ],
+  [
+   "head",
+   "Also, Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?"
+  ],
+  [
+   "head",
+   "Next, The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield."
+  ],
+  [
+   "body",
+   "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants."
+  ],
+  [
+   "head",
+   "And finally, Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card."
+  ],
+  [
+   "body",
+   "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs."
+  ],
+  [
+   "label",
+   "Turning to Indian stocks, IPOs and startups."
+  ],
+  [
+   "head",
+   "Now, Jio Payments Bank Hit By Alleged 3.6 Cr Cyber Fraud: Report."
+  ],
+  [
+   "body",
+   "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of 3.6 Cr."
+  ],
+  [
+   "label",
+   "And now, space."
+  ],
+  [
+   "head",
+   "NASA “Go” For US Spacewalk 103 to Replace Pump Module."
+  ],
+  [
+   "head",
+   "Also, Presidential Commission Submits Space Academy Report."
+  ],
+  [
+   "label",
+   "Now, world and defence."
+  ],
+  [
+   "head",
+   "Hezbollah's top military commander targeted in air strike, Israel says."
+  ],
+  [
+   "body",
+   "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+  ],
+  [
+   "head",
+   "Also, Russian missile attack hits Kyiv after Christmas truce ends, says mayor."
+  ],
+  [
+   "body",
+   "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires."
+  ],
+  [
+   "head",
+   "And finally, US Navy ship spotted off Cuba as fears of military strike mount."
+  ],
+  [
+   "close",
+   "And that's a wrap, boss. Everything else is waiting in the app. Have a great one."
+  ]
+ ],
+ "script_urls": [
+  null,
+  null,
+  null,
+  "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
+  "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
+  "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
+  "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
+  "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
+  "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
+  "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+  "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+  "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+  "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+  "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+  "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+  "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+  null,
+  null,
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+  null,
+  "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+  "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+  "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+  null,
+  "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+  "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+  "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html",
+  "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+  "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+  "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+  "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+  null,
+  "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report",
+  "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report",
+  null,
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5",
+  null,
+  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+  "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount",
+  null
+ ],
+ "script": "Morning, boss. Let's see what the world got up to overnight.\nIt's Sunday, 27 December. I went through 967 articles from 51 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one.\nIntigriti Bug Bytes #243 - December 2026.\nWelcome to the last edition of Bug Bytes for 2026!\nNumber two.\nThegentlemen ransomware gang claims Melimu.\nmelimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India.\nNumber three.\nInside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset.\nNumber four.\nIsrael hits ‘military target’ near Beirut in worst breach of June ceasefire.\nNumber five.\nThe Hidden Cost of the World’s Nuclear Revival.\nA nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security.\nThat's the must reads. Now, the rest of the day, section by section.\nNext up, AI and AI security.\nNorth Korean crypto hacks are reportedly powered by AI and social engineering.\nMoving on, India.\nAmritsar court allows jailed MP Amritpal to attend Parliament from December 28-30.\nAlso, Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey.\nThe market watchdog explores domestic market AI model, prepares new AI security guidelines\nOver to tech and chips.\nIt’s a tough time for influencers.\nThere’s been a sharp downturn in the financial prospects for most influencers.\nAlso, Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?\nNext, The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield.\nEvery year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.\nAnd finally, Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card.\nThermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.\nTurning to Indian stocks, IPOs and startups.\nNow, Jio Payments Bank Hit By Alleged 3.6 Cr Cyber Fraud: Report.\nJio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of 3.6 Cr.\nAnd now, space.\nNASA “Go” For US Spacewalk 103 to Replace Pump Module.\nAlso, Presidential Commission Submits Space Academy Report.\nNow, world and defence.\nHezbollah's top military commander targeted in air strike, Israel says.\nIt marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.\nAlso, Russian missile attack hits Kyiv after Christmas truce ends, says mayor.\nBallistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.\nAnd finally, US Navy ship spotted off Cuba as fears of military strike mount.\nAnd that's a wrap, boss. Everything else is waiting in the app. Have a great one.",
+ "section_voice": {
+  "ai": [
+   [
+    "warm",
+    "Here's AI and AI security, boss. One story, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+   ],
+   [
+    "head",
+    "North Korean crypto hacks are reportedly powered by AI and social engineering.",
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+   ],
+   [
+    "close",
+    "That's all for AI and AI security. The full stories are in the app.",
+    null
+   ]
+  ],
+  "india": [
+   [
+    "warm",
+    "Here's India, boss. Two stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+   ],
+   [
+    "head",
+    "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30.",
+    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+   ],
+   [
+    "body",
+    "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations",
+    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+   ],
+   [
+    "head",
+    "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey.",
+    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+   ],
+   [
+    "body",
+    "The market watchdog explores domestic market AI model, prepares new AI security guidelines",
+    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+   ],
+   [
+    "close",
+    "That's all for India. The full stories are in the app.",
+    null
+   ]
+  ],
+  "tech": [
+   [
+    "warm",
+    "Here's tech and chips, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with tech.",
+    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+   ],
+   [
+    "head",
+    "It’s a tough time for influencers.",
+    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+   ],
+   [
+    "body",
+    "There’s been a sharp downturn in the financial prospects for most influencers.",
+    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
+   ],
+   [
+    "head",
+    "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
+    "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+   ],
+   [
+    "head",
+    "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield.",
+    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+   ],
+   [
+    "body",
+    "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+   ],
+   [
+    "label",
+    "Now, chips and hardware.",
+    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+   ],
+   [
+    "head",
+    "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card.",
+    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+   ],
+   [
+    "body",
+    "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
+    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+   ],
+   [
+    "close",
+    "That's all for tech and chips. The full stories are in the app.",
+    null
+   ]
+  ],
+  "stocks": [
+   [
+    "warm",
+    "Here's Indian stocks, IPOs and startups, boss. One story, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
+   ],
+   [
+    "head",
+    "Now, Jio Payments Bank Hit By Alleged 3.6 Cr Cyber Fraud: Report.",
+    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
+   ],
+   [
+    "body",
+    "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of 3.6 Cr.",
+    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
+   ],
+   [
+    "close",
+    "That's all for Indian stocks, IPOs and startups. The full stories are in the app.",
+    null
+   ]
+  ],
+  "space": [
+   [
+    "warm",
+    "Here's space, boss. Two stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
+   ],
+   [
+    "head",
+    "NASA “Go” For US Spacewalk 103 to Replace Pump Module.",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
+   ],
+   [
+    "head",
+    "Presidential Commission Submits Space Academy Report.",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
+   ],
+   [
+    "close",
+    "That's all for space. The full stories are in the app.",
+    null
+   ]
+  ],
+  "world": [
+   [
+    "warm",
+    "Here's world and defence, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with world and conflict.",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "head",
+    "Hezbollah's top military commander targeted in air strike, Israel says.",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "body",
+    "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Russian missile attack hits Kyiv after Christmas truce ends, says mayor.",
+    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+   ],
+   [
+    "body",
+    "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Now, defence.",
+    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+   ],
+   [
+    "head",
+    "US Navy ship spotted off Cuba as fears of military strike mount.",
+    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+   ],
+   [
+    "body",
+    "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship.",
+    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+   ],
+   [
+    "close",
+    "That's all for world and defence. The full stories are in the app.",
+    null
+   ]
+  ]
+ },
+ "audio": {
+  "file": "audio/2026-12-27.mp3",
+  "seconds": 213,
+  "voice": "en-US-AvaMultilingualNeural",
+  "hash": "79c575f4f547",
+  "marks": [
+   [
+    0.0,
+    null
+   ],
+   [
+    13.68,
+    "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026"
+   ],
+   [
+    24.31,
+    "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg"
+   ],
+   [
+    43.82,
+    "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html"
+   ],
+   [
+    50.76,
+    "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+   ],
+   [
+    57.1,
+    "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html"
+   ],
+   [
+    71.57,
+    null
+   ],
+   [
+    79.37,
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+   ],
+   [
+    83.88,
+    null
+   ],
+   [
+    85.75,
+    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+   ],
+   [
+    91.27,
+    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+   ],
+   [
+    102.02,
+    null
+   ],
+   [
+    103.9,
+    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+   ],
+   [
+    109.87,
+    "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
+   ],
+   [
+    116.81,
+    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+   ],
+   [
+    129.65,
+    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+   ],
+   [
+    150.14,
+    null
+   ],
+   [
+    153.38,
+    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
+   ],
+   [
+    165.86,
+    null
+   ],
+   [
+    167.74,
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
+   ],
+   [
+    171.86,
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
+   ],
+   [
+    175.66,
+    null
+   ],
+   [
+    177.62,
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    188.54,
+    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+   ],
+   [
+    201.07,
+    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+   ],
+   [
+    206.5,
+    null
+   ]
+  ]
+ },
+ "section_audio": {
+  "ai": {
+   "file": "audio/2026-12-27-ai.mp3",
+   "seconds": 16,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "bbfc6d94256d",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.85,
+     "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+    ],
+    [
+     11.23,
+     null
+    ]
+   ]
+  },
+  "india": {
+   "file": "audio/2026-12-27-india.mp3",
+   "seconds": 36,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "f83ab4b1dcbb",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.55,
+     "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+    ],
+    [
+     20.16,
+     "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+    ],
+    [
+     32.04,
+     null
+    ]
+   ]
+  },
+  "tech": {
+   "file": "audio/2026-12-27-tech.mp3",
+   "seconds": 64,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "70568a0e6072",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.15,
+     "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+    ],
+    [
+     13.87,
+     "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
+    ],
+    [
+     21.96,
+     "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+    ],
+    [
+     36.05,
+     "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+    ],
+    [
+     60.22,
+     null
+    ]
+   ]
+  },
+  "stocks": {
+   "file": "audio/2026-12-27-stocks.mp3",
+   "seconds": 25,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "380cb5624650",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     5.47,
+     "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
+    ],
+    [
+     19.82,
+     null
+    ]
+   ]
+  },
+  "space": {
+   "file": "audio/2026-12-27-space.mp3",
+   "seconds": 18,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "82517826e26d",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.38,
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
+    ],
+    [
+     9.38,
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
+    ],
+    [
+     14.45,
+     null
+    ]
+   ]
+  },
+  "world": {
+   "file": "audio/2026-12-27-world.mp3",
+   "seconds": 55,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "3403a76e476b",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.22,
+     "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+     19.22,
+     "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+    ],
+    [
+     32.9,
+     "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+    ],
+    [
+     50.45,
+     null
+    ]
+   ]
+  }
+ }
+}

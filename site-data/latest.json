@@ -1,211 +1,104 @@
 {
  "version": 1,
  "owner": "Chaithu",
- "date": "2026-12-26",
- "label": "Saturday, 26 December 2026",
- "generated": "13:19 IST",
+ "date": "2026-12-27",
+ "label": "Sunday, 27 December 2026",
+ "generated": "07:16 IST",
  "stats": {
-  "scanned": 1159,
-  "sources": 55,
+  "scanned": 967,
+  "sources": 51,
   "must_read": 5,
-  "stories": 31,
-  "minutes": 16
+  "stories": 18,
+  "minutes": 9
  },
  "threat": {
   "level": "Guarded",
-  "text": "1 critical bug and 2 ransomware claims",
+  "text": "1 ransomware claim",
   "exploited": 0,
-  "critical": 1
+  "critical": 0
  },
  "must_read": [
   {
    "group": "cyber",
-   "sub": "Threats",
+   "sub": "Bug bounty & research",
    "n_sources": 1,
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "source": "The Hacker News",
+   "title": "Intigriti Bug Bytes #243 - December 2026 🚀",
+   "url": "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
+   "source": "Intigriti Bug Bytes",
    "also": [],
-   "age": "15h",
-   "tier": 1,
-   "chips": [
-    "Critical",
-    "Patch day"
-   ],
-   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today…",
-   "why": "Not known to be exploited yet, but flaws this severe usually are within days. Check your exposure before then."
+   "age": "25h",
+   "tier": 0,
+   "chips": [],
+   "summary": "Welcome to the last edition of Bug Bytes for 2026! In this month's issue, we'll be featuring: Pre-auth RCE in IIS from a single GET request Turning documented CDN features into platform-wide XSS A 0-click AirDrop chain built on a TLS bug $31,337 for a bug in Gemini chat titles Bypassing CSP with a new HTML element And…",
+   "why": ""
   },
   {
-   "group": "india",
-   "sub": "",
-   "n_sources": 3,
-   "title": "Several Rajasthan govt. websites remain inaccessible amid suspected ransomware threat",
-   "url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-   "source": "The Hindu",
-   "also": [
-    "Inc42",
-    "Ransomware watch"
-   ],
-   "age": "49m",
-   "tier": 2,
-   "chips": [
-    "Ransomware",
-    "India"
-   ],
-   "summary": "All relevant system logs are being shared with the Indian Computer Emergency Response Team (CERT-In) for a detailed technical analysis and implementation of necessary security measures",
-   "why": "Ransomware is hitting Indian organisations. Check whether any of them are your vendors, customers or group companies."
-  },
-  {
-   "group": "india",
-   "sub": "",
+   "group": "cyber",
+   "sub": "Ransomware",
    "n_sources": 1,
-   "title": "Ransomware threat knocks 121 state government websites offline",
-   "url": "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ransomware-threat-knocks-121-state-government-websites-offline/137052664",
-   "source": "ETCISO",
+   "title": "Thegentlemen ransomware gang claims Melimu",
+   "url": "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
+   "source": "Ransomware.live (India)",
    "also": [],
-   "age": "4h",
+   "age": "8h",
    "tier": 2,
    "chips": [
     "Ransomware"
    ],
-   "summary": "A cyberattack left 121 Rajasthan government websites inaccessible for a second day, disrupting services and property registrations. Officials said no data was stolen, while investigators examined the motive and cybersecurity teams began restoring portals. The shutdown affected 58 departments, 28 boards and…",
+   "summary": "melimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India. The product began as a tablet-based 'Digital University-in-a-Box' for African universities; it now serves associations, universities…",
    "why": "Shows who the active gangs are hitting this week. Check whether a vendor or partner of yours is on the list."
   },
   {
-   "group": "india",
+   "group": "economy",
    "sub": "",
    "n_sources": 1,
-   "title": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda",
-   "url": "https://ciso.economictimes.indiatimes.com/news/corporate/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda/137053091",
-   "source": "ETCISO",
+   "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+   "source": "OilPrice.com",
    "also": [],
-   "age": "3h",
+   "age": "1h",
    "tier": 3,
    "chips": [
-    "India"
+    "Markets"
    ],
-   "summary": "MeitY’s consultation invites evidence on how India should govern artificial intelligence without stifling innovation. It examines whether existing laws can address emerging risks or whether new, sector-specific or AI-focused rules are needed. Questions cover pre-launch checks for powerful systems, stronger obligations…",
-   "why": "Directly affects Indian organisations, and often the agencies that oversee them."
+   "summary": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil and Chevron to respectively develop the supergiant Majnoon and West Qurna 2 oilfields. ExxonMobil’s…",
+   "why": "Energy and rates move prices and markets in India too."
   },
   {
    "group": "world",
    "sub": "World & conflict",
-   "n_sources": 4,
-   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
-   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "n_sources": 1,
+   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+   "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
    "source": "The Guardian",
-   "also": [
-    "Al Jazeera",
-    "Reuters",
-    "NDTV"
+   "also": [],
+   "age": "3h",
+   "tier": 2,
+   "chips": [
+    "Breach",
+    "Escalation"
    ],
-   "age": "2h",
+   "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital Israel has carried out an airstrike just south of Beirut, targeting what it said was the head of Hezbollah’s military wing, in its first airstrike near Lebanon’s capital since a ceasefire was…",
+   "why": "Stolen data fuels the next round of phishing and password stuffing. Check whether your people or vendors are in it."
+  },
+  {
+   "group": "economy",
+   "sub": "",
+   "n_sources": 1,
+   "title": "The Hidden Cost of the World’s Nuclear Revival",
+   "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+   "source": "OilPrice.com",
+   "also": [],
+   "age": "5h",
    "tier": 2,
    "chips": [
     "Escalation"
    ],
-   "summary": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay in shelters. The…",
+   "summary": "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security. Nuclear energy can provide abundant clean power for several decades, with greater reliability than renewable energy. However, decommissioning a nuclear…",
    "why": "Escalation here moves oil, shipping and markets, and usually brings state-backed hacking with it."
   }
  ],
  "sections": [
-  {
-   "id": "cyber",
-   "label": "CYBERSECURITY",
-   "color": "#fb7185",
-   "subs": [
-    "Threats",
-    "Privacy & law"
-   ],
-   "items": [
-    {
-     "group": "cyber",
-     "sub": "Threats",
-     "n_sources": 1,
-     "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-     "source": "The Hacker News",
-     "also": [],
-     "age": "1h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer…"
-    },
-    {
-     "group": "cyber",
-     "sub": "Threats",
-     "n_sources": 1,
-     "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-     "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-     "source": "The Hacker News",
-     "also": [],
-     "age": "9h",
-     "tier": 3,
-     "chips": [
-      "Threat actor"
-     ],
-     "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed…"
-    },
-    {
-     "group": "cyber",
-     "sub": "Threats",
-     "n_sources": 1,
-     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
-     "source": "BleepingComputer",
-     "also": [],
-     "age": "16h",
-     "tier": 3,
-     "chips": [
-      "Threat actor"
-     ],
-     "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root."
-    },
-    {
-     "group": "cyber",
-     "sub": "Privacy & law",
-     "n_sources": 1,
-     "title": "Share Market: This Smallcap Stock Is Expanding Into Cybersecurity. Do You Own?",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWFBNbEZJeWFjdGwxS09oRHMxTklQNWwtZTlXeUVTXy1mTVV5VUNrN05SdHo4WHhkNmJzc3dVS09mOUhyQmx6TXN4Wlc4U3kzc1NnaUpFQ0FwSkhXMUFfcnFia2R4SnVIaEFuYzJhTk95aVFkVFZOZ2RMX3A5Mi13WlotUC1wUFdKUFpTSU1tbkhlYjg3SVMwUmE0a0JERmkyX0N4NkxLd3RMVVdjbTBnUlFRbTQ5d0JLcy1B0gHDAUFVX3lxTE51alVESEJlaVZabFlfTG5JOWRWd1lBQS0tNUJKOWJTc1RpQnNMa2phQks2cng4MEdlVmZ5WUNrN2dHcVFkOTN4TFgtMjQxOUN2Y2tkNnNnX3JVS2Vnb2RQbWRJWk5jZHI4UVNacWJwMkRtM214Z1MxYTk5S0ZMVTVIam1GX3ZNaUxFZlJDZHliWXViY2tvZ2tyQTJSYjRRbXltNjJFWGpJaE9xSWh6QXBRMkpVSUNpOGRNTkY5MXI2aWtmZw?oc=5",
-     "source": "DPDP & data protection",
-     "also": [],
-     "age": "54m",
-     "tier": 0,
-     "chips": [],
-     "summary": ""
-    },
-    {
-     "group": "cyber",
-     "sub": "Privacy & law",
-     "n_sources": 1,
-     "title": "Meeting the Moment: A Global Fight for a Free Internet",
-     "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
-     "source": "EFF",
-     "also": [],
-     "age": "14h",
-     "tier": 0,
-     "chips": [],
-     "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blogger in Riyadh, or a…"
-    }
-   ],
-   "more": [
-    {
-     "group": "cyber",
-     "sub": "Threats",
-     "n_sources": 1,
-     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-     "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-     "source": "The Hacker News",
-     "also": [],
-     "age": "13h",
-     "tier": 3,
-     "chips": [
-      "Threat actor"
-     ],
-     "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's…"
-    }
-   ]
-  },
   {
    "id": "ai",
    "label": "AI & AI SECURITY",
@@ -216,17 +109,31 @@
      "group": "ai",
      "sub": "",
      "n_sources": 1,
-     "title": "2026 was the year AI pace-quitting became a thing",
-     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
      "source": "TechCrunch AI",
      "also": [],
-     "age": "8h",
+     "age": "4h",
      "tier": 0,
      "chips": [],
-     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
     }
    ],
-   "more": []
+   "more": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "7h",
+     "tier": 0,
+     "chips": [],
+     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    }
+   ]
   },
   {
    "id": "india",
@@ -238,190 +145,97 @@
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Japan's digital push faces scrutiny after cyberattack puts 300,000 users' data at risk",
-     "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/japans-digital-push-faces-scrutiny-after-cyberattack-puts-300000-users-data-at-risk/137052493",
-     "source": "ETCISO",
-     "also": [],
-     "age": "4h",
-     "tier": 2,
-     "chips": [
-      "Breach"
-     ],
-     "summary": "After detecting signs of unauthorized access, Japan shut down Mynaportal, its online service for taxes and government paperwork. Officials said information tied to roughly 300,000 users could have been exposed, including names and…"
-    },
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police",
-     "url": "https://www.thehindu.com/news/cities/Delhi/four-pakistan-nationals-who-obtained-indian-passports-using-forged-documents-held-at-delhi-airport-police/article71858425.ece",
+     "title": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
+     "url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
      "source": "The Hindu",
      "also": [],
-     "age": "1h",
+     "age": "6h",
      "tier": 3,
      "chips": [
       "National"
      ],
-     "summary": "A father and his three sons, who allegedly lived in India for nearly 12 years, were detained on December 11 as they prepared to board a flight to Johannesburg"
+     "summary": "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations"
     },
     {
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Congress slams govt over LPG cylinder costs, asks ‘What kind of Amrit Kaal is this?’",
-     "url": "https://www.thehindu.com/news/national/congress-slams-govt-over-lpg-cylinder-costs-asks-what-kind-of-amrit-kaal-is-this/article71858426.ece",
+     "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+     "url": "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
      "source": "The Hindu",
      "also": [],
-     "age": "2h",
+     "age": "7h",
      "tier": 3,
      "chips": [
       "National"
      ],
-     "summary": "‘Managing household expenses was already difficult due to inflation, and the new gas connections were adding to the financial strain on families,’ Jairam Ramesh said"
-    },
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 1,
-     "title": "MediaNama This Week: Top 10 Stories (19 December – 25 December 2026)",
-     "url": "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-19-december-25-december-2026",
-     "source": "MediaNama",
-     "also": [],
-     "age": "4h",
-     "tier": 0,
-     "chips": [],
-     "summary": "The ten most-read MediaNama stories this week. The full curated edition lands in newsletter inboxes on Monday morning. PhonePe and…"
+     "summary": "The market watchdog explores domestic market AI model, prepares new AI security guidelines"
     }
    ],
-   "more": [
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Data of 860,000 people likely exposed in AI-assisted hack of S. Korea customs site",
-     "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/data-of-860000-people-likely-exposed-in-ai-assisted-hack-of-s-korea-customs-site/137052488",
-     "source": "ETCISO",
-     "also": [],
-     "age": "4h",
-     "tier": 0,
-     "chips": [],
-     "summary": "The personal information of an estimated 860,000 people may have been exposed in a cyberattack involving artificial intelligence that targeted South Korea's…"
-    },
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Bank of Baroda faces data security scrutiny after denying fresh leak, citing July 2026 incident",
-     "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/bank-of-baroda-faces-data-security-scrutiny-after-denying-fresh-leak-citing-july-2026-incident/137052473",
-     "source": "ETCISO",
-     "also": [],
-     "age": "4h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Bank of Baroda said reports concerned an earlier leak, with no evidence of a new breach. It said the July 2026 incident was addressed, and measures were taken…"
-    },
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Nexi's security faces scrutiny after hackers steal transaction data and some card security codes",
-     "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/nexis-security-faces-scrutiny-after-hackers-steal-transaction-data-and-some-card-security-codes/137052479",
-     "source": "ETCISO",
-     "also": [],
-     "age": "4h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Payments group Nexi said hackers stole transaction data, including card details, in an incident detected on December 10. A number of records contained…"
-    },
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Online services likely to be patchy for days as banks run cyber audits",
-     "url": "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/online-services-likely-to-be-patchy-for-days-as-banks-run-cyber-audits/137052472",
-     "source": "ETCISO",
-     "also": [],
-     "age": "4h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Following a series of cyberattacks, banks are reviewing their security systems, with some customers experiencing interruptions. Bank of India halted transfers…"
-    },
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Virtual Galaxy launches SIEM and data loss prevention solutions for enterprise security",
-     "url": "https://ciso.economictimes.indiatimes.com/news/corporate/virtual-galaxy-launches-siem-and-data-loss-prevention-solutions-for-enterprise-security/137052537",
-     "source": "ETCISO",
-     "also": [],
-     "age": "4h",
-     "tier": 0,
-     "chips": [],
-     "summary": "Virtual Galaxy Infotech’s new security offerings pair threat detection with data protection. Cyber Sentinel uses AI and machine learning to analyse logs and…"
-    },
-    {
-     "group": "india",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Women's AI-Morphed Pics Found On Hyderabad Student's Devices, Case Filed",
-     "url": "https://www.ndtv.com/india-news/womens-ai-morphed-pics-found-on-hyderabad-mbbs-students-devices-case-filed-12514119",
-     "source": "NDTV",
-     "also": [],
-     "age": "1h",
-     "tier": 3,
-     "chips": [
-      "National"
-     ],
-     "summary": "Investigators are expected to conduct a detailed forensic examination of the devices."
-    }
-   ]
+   "more": []
   },
   {
    "id": "tech",
    "label": "TECH & CHIPS",
    "color": "#60a5fa",
    "subs": [
-    "Tech"
+    "Tech",
+    "Chips & hardware"
    ],
    "items": [
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "A Hardware Blitz Would Power Apple’s Next Leap",
-     "url": "https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html",
-     "source": "Mint Technology",
+     "title": "It’s a tough time for influencers",
+     "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+     "source": "TechCrunch",
      "also": [],
-     "age": "35m",
+     "age": "4h",
      "tier": 0,
      "chips": [],
-     "summary": "Apple will release 15 to 20 new products in 2027, one analyst says. One possibility is AirPods with cameras in them."
+     "summary": "There’s been a sharp downturn in the financial prospects for most influencers."
     },
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "A look back at the European unicorns of 2026",
-     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+     "title": "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
+     "url": "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "14h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "Built for workplaces adopting cloud tools, remote access, and artificial intelligence, NEXIVAULT comes with 31 built-in detection rules that cover Aadhaar numbers, PAN, IFSC codes, UPI IDs, and payment card details."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
      "source": "TechCrunch",
+     "also": [],
+     "age": "9h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+     "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+     "source": "Tom's Hardware",
      "also": [],
      "age": "8h",
      "tier": 0,
      "chips": [],
-     "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week."
-    },
-    {
-     "group": "tech",
-     "sub": "Tech",
-     "n_sources": 1,
-     "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
-     "url": "https://www.livemint.com/technology/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village-11798261251796.html",
-     "source": "Mint Technology",
-     "also": [],
-     "age": "2h",
-     "tier": 0,
-     "chips": [],
-     "summary": ""
+     "summary": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs."
     }
    ],
    "more": [
@@ -429,40 +243,40 @@
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "Govt wants users to message across apps like WhatsApp and Zoho's Arattai: What IT Minister Ashwini Vaishnaw has proposed",
-     "url": "https://www.livemint.com/technology/govt-wants-users-to-message-across-apps-like-whatsapp-and-zohos-arattai-what-it-minister-ashwini-vaishnaw-has-proposed-11798219358043.html",
+     "title": "Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk?",
+     "url": "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html",
      "source": "Mint Technology",
      "also": [],
-     "age": "13h",
+     "age": "8h",
      "tier": 0,
      "chips": [],
-     "summary": "According to a consultation paper on online safety for citizens, the government has proposed making online communication service providers (OCSPs)…"
+     "summary": "A Dutch court has ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands over fears of secret filming. The ruling also restricts the…"
     },
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "iPhone 17 Pro at ₹49,990? Reliance Digital Christmas sale offers bank discounts and exchange bonuses; check conditions",
-     "url": "https://www.livemint.com/technology/iphone-17-pro-at-49-990-reliance-digital-christmas-sale-offers-bank-discounts-and-exchange-bonuses-check-conditions-11798209290868.html",
-     "source": "Mint Technology",
+     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "source": "Hacker News",
      "also": [],
-     "age": "17h",
+     "age": "9h",
      "tier": 0,
      "chips": [],
-     "summary": "Reliance Digital is advertising the 256GB iPhone 17 Pro at an effective price of ₹49,990 under its Christmas 2026 sale. The deal combines exchange benefits…"
+     "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index."
     },
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "Samsung Galaxy S25 Ultra gets ₹41,452 price cut on Flipkart: Check the latest deal, bank offers and phone features",
-     "url": "https://www.livemint.com/technology/samsung-galaxy-s25-ultra-gets-41-452-price-cut-on-flipkart-check-the-latest-deal-bank-offers-and-phone-features-11798207153725.html",
-     "source": "Mint Technology",
+     "title": "Everyone is building something and no one is using anything",
+     "url": "https://news.ycombinator.com/item?id=51061881",
+     "source": "Hacker News",
      "also": [],
-     "age": "17h",
+     "age": "10h",
      "tier": 0,
      "chips": [],
-     "summary": "The Samsung Galaxy S25 Ultra is available at a lower price on Flipkart, with buyers able to save up to ₹41,452 through the latest deal. Here is a look at the…"
+     "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every…"
     }
    ]
   },
@@ -471,197 +285,24 @@
    "label": "INDIAN STOCKS, IPOs & STARTUPS",
    "color": "#34d399",
    "subs": [
-    "Markets",
-    "IPOs",
     "Startups & funding"
    ],
    "items": [
     {
      "group": "stocks",
-     "sub": "Markets",
-     "n_sources": 1,
-     "title": "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week",
-     "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html",
-     "source": "Mint Markets",
-     "also": [],
-     "age": "52m",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "Nifty prediction for Monday by experts: Stock market experts said that the Nifty index breached its four-week consolidation range of 25,500–26,000 and clsed below 20 DMA. Experts said that Nifty may fall up to 25,000 in short-term, while…"
-    },
-    {
-     "group": "stocks",
-     "sub": "Markets",
-     "n_sources": 1,
-     "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
-     "url": "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html",
-     "source": "Mint Markets",
-     "also": [],
-     "age": "1h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "Transline Technologies IPO date: The mainboard issue is set to open on 28 December 2026, and will remain open until 30 Ddecember 2026"
-    },
-    {
-     "group": "stocks",
-     "sub": "Markets",
-     "n_sources": 1,
-     "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
-     "source": "ET Stocks",
-     "also": [],
-     "age": "2h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "Here are the biggest laggards that have dragged the index down this year."
-    },
-    {
-     "group": "stocks",
-     "sub": "IPOs",
-     "n_sources": 2,
-     "title": "Diesel generator manufacturer Jakson Powergen confidentially files IPO papers with Sebi",
-     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/diesel-generator-manufacturer-jakson-powergen-confidentially-files-ipo-papers-with-sebi/articleshow/137053628.cms",
-     "source": "ET IPOs",
-     "also": [
-      "IPO watch"
-     ],
-     "age": "3h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "Jakson Powergen has filed draft IPO papers with SEBI and stock exchanges through a route that delays public disclosure. The company is planning a main-board listing, but has not revealed the offer’s size or structure. Its portfolio…"
-    },
-    {
-     "group": "stocks",
      "sub": "Startups & funding",
      "n_sources": 1,
-     "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
-     "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week",
+     "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+     "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report",
      "source": "Inc42",
      "also": [],
-     "age": "4h",
-     "tier": 3,
-     "chips": [
-      "Funding"
-     ],
-     "summary": "Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7…"
-    },
-    {
-     "group": "stocks",
-     "sub": "Startups & funding",
-     "n_sources": 1,
-     "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
-     "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
-     "source": "ET Startups",
-     "also": [],
-     "age": "4h",
-     "tier": 3,
-     "chips": [
-      "Funding"
-     ],
-     "summary": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President…"
+     "age": "59m",
+     "tier": 0,
+     "chips": [],
+     "summary": "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to…"
     }
    ],
-   "more": [
-    {
-     "group": "stocks",
-     "sub": "Markets",
-     "n_sources": 1,
-     "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
-     "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
-     "source": "Mint Markets",
-     "also": [],
-     "age": "6h",
-     "tier": 3,
-     "chips": [
-      "Markets",
-      "Stock move"
-     ],
-     "summary": "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending…"
-    },
-    {
-     "group": "stocks",
-     "sub": "Markets",
-     "n_sources": 1,
-     "title": "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details",
-     "url": "https://www.livemint.com/market/ipo/upcoming-ipos-next-week-dec-28-jan-1-5-new-issues-to-open-9-listing-check-price-band-issue-size-and-other-details-11798259195052.html",
-     "source": "Mint Markets",
-     "also": [],
-     "age": "2h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "Five IPOs are expected to open for subscription between December 28 and January 1, including three mainboard offerings: Oswal Cables, Shriram Food Industries…"
-    },
-    {
-     "group": "stocks",
-     "sub": "Markets",
-     "n_sources": 1,
-     "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
-     "url": "https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html",
-     "source": "Mint Markets",
-     "also": [],
-     "age": "4h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "After gold’s sharp 2026 sell-off, analysts expect prices to recover in 2027, with a Financial Times survey’s median forecast near $4,500 an ounce."
-    },
-    {
-     "group": "stocks",
-     "sub": "IPOs",
-     "n_sources": 1,
-     "title": "IPO calendar: 3 public issues worth Rs 1,015 crore to open for subscription next week",
-     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-calendar-3-public-issues-worth-rs-1015-crore-to-open-for-subscription-next-week/articleshow/137053746.cms",
-     "source": "ET IPOs",
-     "also": [],
-     "age": "2h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "Three IPOs from Transline Technologies, Shriram Food Industry and Oswal Cables will open for subscription on December 28 and close on December 30, with BSE and…"
-    },
-    {
-     "group": "stocks",
-     "sub": "IPOs",
-     "n_sources": 1,
-     "title": "APPL Containers IPO Date: Check Issue Date, Price, Lot size, Subscription, News and Details - Moneycontrol",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ybEp6aXBvSkJ5TWQyZVNLcjEySEwwSUFpTlNuc3ZEVFFoSkh6T3VZZ0owNDBrSUVWTTFNWkVwcm04dHpKS0M0U3dURXBVN0tZLUlhRXg4RWIwcEFoSVlvUGxtTmo0akhCekk3b05Icjcydw?oc=5",
-     "source": "IPO watch",
-     "also": [],
-     "age": "3h",
-     "tier": 3,
-     "chips": [
-      "Markets"
-     ],
-     "summary": "APPL Containers IPO: Get APPL Containers IPO Date, Subscription Rate, Lot Size, Listing Date, Allotment Status, Review, Share Price, Analysis, Grey Market…"
-    },
-    {
-     "group": "stocks",
-     "sub": "Startups & funding",
-     "n_sources": 1,
-     "title": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
-     "url": "https://economictimes.indiatimes.com/tech/technology/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says/articleshow/137052634.cms",
-     "source": "ET Startups",
-     "also": [],
-     "age": "4h",
-     "tier": 2,
-     "chips": [
-      "Breach"
-     ],
-     "summary": "\"Our investigations enabled us to contain the incident and establish, with a high degree of certainty, that certain data relating to payment transactions…"
-    }
-   ]
+   "more": []
   },
   {
    "id": "space",
@@ -673,41 +314,11 @@
      "group": "space",
      "sub": "",
      "n_sources": 1,
-     "title": "NASA is letting people adopt their own tiny piece of space for free: Here’s how you can claim yours",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcXdCczJ3UFBTdkpHTXhOMlowNU9FampYQS01bld1U1Z3bVFvcFJwMmQzTnVtVFYyRHdJX0dzbmRiWGMwaVpGTDlTT1kzbWpyWkgwdXk0TlM0UlFuMlNhelFpcWpDb1JiYWVFVS1rTXVsNVZCTTIzVS1nbGZWLTdnZEdtQVY1ejJybGI3S1d1ZzR3cGF0a1RSdzRuWUlfOVV4bUw3eUJKZnVpM2I4aTBOb1poTlhMb1FfWm9oSU9NSGFOT1J3ZFlQLUVKZUlIRWNEVkhGMzB3TE9GU1BKWENhMG9yN1lyam02UURIMVRYYnXSAfYBQVVfeXFMTUIxVnZuMWd2QXZHd1N5SzNva21mWDBFWmRJLXNyX3lXbXl0LWJGVW0yQUJkd0xnaGQzaXEwbEhmdVN6cVlkWEx1TG96cm85b0t1dUppTm0zdWNmbUUyNUpVb3J4d3pTYV9PcGJvRDBRbkxKTHBpS09UaDRFU1JPMTJBV1AwSDM1VVVCV095b1RjOEtvc2FpcWRUUXpRZ2VqZm5JQVFVckFKVHNqVHlNcHJNQV9fUFBwWkprNXItS3NsLTlDdUpSODRqNTBjWndVeTNOWGE2MGZKb05nUnZJR3RHWUdtVGphd3c2MU9VM0lFM2lnX2x3?oc=5",
+     "title": "NASA “Go” For US Spacewalk 103 to Replace Pump Module",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5",
      "source": "NASA & Artemis watch",
      "also": [],
-     "age": "44m",
-     "tier": 3,
-     "chips": [
-      "Launch"
-     ],
-     "summary": "NASA’s Adopt the Pixel programme invites people to claim a tiny piece of a striking image captured by the Roman telescope. The view features the Carina Nebula Complex, Gum 31, and the Cosmic Cliffs. Roman assembled it in nine hours across…"
-    },
-    {
-     "group": "space",
-     "sub": "",
-     "n_sources": 1,
-     "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
-     "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
-     "source": "Space.com",
-     "also": [],
-     "age": "14h",
-     "tier": 3,
-     "chips": [
-      "Launch"
-     ],
-     "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station."
-    },
-    {
-     "group": "space",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Functional validation of Crew Module Uprighting System for Gaganyaan G1 Mission",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTN0NDRRemxzSndCb0VUdGRMV0xQOXpXOEpaSmJYNnBURzBoN0hzUFR3OVRUMVREODM5MXA4WUZpSW9mX2FNX3AzS29VYmdMOFg2bjlWc2syVi1uSmVpdFhXWnJJaVoxbjFUc3V2RkFubEQwT3JjNGVadWsxZmctZXpiVU91SHhmZUJYUEZyYzV3VHpOOGtySGJ4MHI1OTR5QmsyMjFtb3NtV00?oc=5",
-     "source": "ISRO watch",
-     "also": [],
-     "age": "12h",
+     "age": "2h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -718,11 +329,11 @@
      "group": "space",
      "sub": "",
      "n_sources": 1,
-     "title": "Achievements of Department of Space - 2026",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDb2dncVZ1ZkprejhyV1A0MTliUjVPVTd6bFJZa3V1UDd1bUlwY0xRaWFyMHlJSXBfWExXSFpIX2NzUWV6ZFdUOGtoQlJwRWNKM1RUYnRCRjZ1UEY5LVR5Zm94U29aazhya1JReHJwZzFJNkNUck1ZTA?oc=5",
-     "source": "ISRO watch",
+     "title": "Presidential Commission Submits Space Academy Report",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5",
+     "source": "NASA & Artemis watch",
      "also": [],
-     "age": "12h",
+     "age": "6h",
      "tier": 3,
      "chips": [
       "Launch"
@@ -737,55 +348,58 @@
    "label": "WORLD & DEFENCE",
    "color": "#94a3b8",
    "subs": [
-    "World & conflict"
+    "World & conflict",
+    "Defence"
    ],
    "items": [
     {
      "group": "world",
      "sub": "World & conflict",
-     "n_sources": 5,
-     "title": "At least 14 people killed in retirement home fire in southern Brazil",
-     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-     "source": "Al Jazeera",
-     "also": [
-      "BBC World",
-      "The Guardian",
-      "NDTV"
-     ],
-     "age": "19m",
-     "tier": 0,
-     "chips": [],
-     "summary": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover."
-    },
-    {
-     "group": "world",
-     "sub": "World & conflict",
      "n_sources": 1,
-     "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-     "source": "Al Jazeera",
-     "also": [],
-     "age": "7h",
-     "tier": 2,
-     "chips": [
-      "Escalation"
-     ],
-     "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz."
-    },
-    {
-     "group": "world",
-     "sub": "World & conflict",
-     "n_sources": 1,
-     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World",
      "also": [],
-     "age": "8h",
+     "age": "4h",
      "tier": 2,
      "chips": [
       "Escalation"
      ],
-     "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 3,
+     "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "Reuters",
+      "NDTV"
+     ],
+     "age": "24h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 3,
+     "title": "US Navy ship spotted off Cuba as fears of military strike mount",
+     "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount",
+     "source": "Defense News",
+     "also": [
+      "CNBC",
+      "Reuters"
+     ],
+     "age": "6h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship."
     }
    ],
    "more": [
@@ -793,46 +407,16 @@
      "group": "world",
      "sub": "World & conflict",
      "n_sources": 2,
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-     "source": "The Guardian",
+     "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
      "also": [
       "Reuters"
-     ],
-     "age": "34m",
-     "tier": 0,
-     "chips": [],
-     "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed…"
-    },
-    {
-     "group": "world",
-     "sub": "World & conflict",
-     "n_sources": 2,
-     "title": "US warship spotted off Cuba as fears of military strike mount",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-     "source": "Reuters",
-     "also": [
-      "Al Jazeera"
      ],
      "age": "1h",
      "tier": 0,
      "chips": [],
-     "summary": ""
-    },
-    {
-     "group": "world",
-     "sub": "World & conflict",
-     "n_sources": 1,
-     "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-     "source": "The Guardian",
-     "also": [],
-     "age": "8h",
-     "tier": 2,
-     "chips": [
-      "Escalation"
-     ],
-     "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen…"
+     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
     }
    ]
   }
@@ -840,11 +424,11 @@
  "script_segments": [
   [
    "warm",
-   "Hey boss, good afternoon. Here's your news for the day."
+   "Morning, boss. Let's see what the world got up to overnight."
   ],
   [
    "head",
-   "It's Saturday, 26 December. I went through 1159 articles from 55 trusted sources, and kept what matters."
+   "It's Sunday, 27 December. I went through 967 articles from 51 trusted sources, and kept what matters."
   ],
   [
    "label",
@@ -852,15 +436,15 @@
   ],
   [
    "label",
-   "Number one. Heads up, this one's imperative."
+   "Number one."
   ],
   [
    "head",
-   "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version."
+   "Intigriti Bug Bytes #243 - December 2026."
   ],
   [
    "body",
-   "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page."
+   "Welcome to the last edition of Bug Bytes for 2026!"
   ],
   [
    "label",
@@ -868,11 +452,11 @@
   ],
   [
    "head",
-   "Several Rajasthan govt. websites remain inaccessible amid suspected ransomware threat."
+   "Thegentlemen ransomware gang claims Melimu."
   ],
   [
    "body",
-   "All relevant system logs are being shared with the Indian Computer Emergency Response Team (CERT-In) for a detailed technical analysis and implementation of necessary security measures"
+   "melimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India."
   ],
   [
    "label",
@@ -880,11 +464,7 @@
   ],
   [
    "head",
-   "Ransomware threat knocks 121 state government websites offline."
-  ],
-  [
-   "body",
-   "A cyberattack left 121 Rajasthan government websites inaccessible for a second day, disrupting services and property registrations. Officials said no data was stolen, while investigators examined the motive and cybersecurity teams began restoring portals."
+   "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset."
   ],
   [
    "label",
@@ -892,11 +472,7 @@
   ],
   [
    "head",
-   "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda."
-  ],
-  [
-   "body",
-   "MeitY’s consultation invites evidence on how India should govern artificial intelligence without stifling innovation. It examines whether existing laws can address emerging risks or whether new, sector-specific or AI-focused rules are needed."
+   "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire."
   ],
   [
    "label",
@@ -904,7 +480,11 @@
   ],
   [
    "head",
-   "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor."
+   "The Hidden Cost of the World’s Nuclear Revival."
+  ],
+  [
+   "body",
+   "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security."
   ],
   [
    "label",
@@ -912,35 +492,11 @@
   ],
   [
    "label",
-   "First up, cybersecurity."
-  ],
-  [
-   "head",
-   "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data."
-  ],
-  [
-   "head",
-   "Also, INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects."
-  ],
-  [
-   "head",
-   "Next, Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux."
-  ],
-  [
-   "head",
-   "And, Share Market: This Smallcap Stock Is Expanding Into Cybersecurity. Do You Own?"
-  ],
-  [
-   "head",
-   "And finally, Meeting the Moment: A Global Fight for a Free Internet."
-  ],
-  [
-   "label",
    "Next up, AI and AI security."
   ],
   [
    "head",
-   "2026 was the year AI pace-quitting became a thing."
+   "North Korean crypto hacks are reportedly powered by AI and social engineering."
   ],
   [
    "label",
@@ -948,19 +504,15 @@
   ],
   [
    "head",
-   "Japan's digital push faces scrutiny after cyberattack puts 300,000 users' data at risk."
+   "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30."
+  ],
+  [
+   "head",
+   "Also, Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey."
   ],
   [
    "body",
-   "After detecting signs of unauthorized access, Japan shut down Mynaportal, its online service for taxes and government paperwork."
-  ],
-  [
-   "head",
-   "Also, Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police."
-  ],
-  [
-   "head",
-   "And finally, Congress slams govt over LPG cylinder costs, asks ‘What kind of Amrit Kaal is this?’."
+   "The market watchdog explores domestic market AI model, prepares new AI security guidelines"
   ],
   [
    "label",
@@ -968,23 +520,31 @@
   ],
   [
    "head",
-   "A Hardware Blitz Would Power Apple’s Next Leap."
+   "It’s a tough time for influencers."
   ],
   [
    "body",
-   "Apple will release 15 to 20 new products in 2027, one analyst says."
+   "There’s been a sharp downturn in the financial prospects for most influencers."
   ],
   [
    "head",
-   "Also, A look back at the European unicorns of 2026."
+   "Also, Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?"
+  ],
+  [
+   "head",
+   "Next, The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield."
   ],
   [
    "body",
-   "57 new unicorns were born out of Europe in 2026 — more than one a week."
+   "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants."
   ],
   [
    "head",
-   "And finally, Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village."
+   "And finally, Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card."
+  ],
+  [
+   "body",
+   "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs."
   ],
   [
    "label",
@@ -992,19 +552,11 @@
   ],
   [
    "head",
-   "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week."
-  ],
-  [
-   "head",
-   "Also, Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive."
-  ],
-  [
-   "head",
-   "And finally, Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list."
+   "Now, Jio Payments Bank Hit By Alleged 3.6 Cr Cyber Fraud: Report."
   ],
   [
    "body",
-   "Here are the biggest laggards that have dragged the index down this year."
+   "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of 3.6 Cr."
   ],
   [
    "label",
@@ -1012,15 +564,11 @@
   ],
   [
    "head",
-   "NASA is letting people adopt their own tiny piece of space for free: Here’s how you can claim yours."
+   "NASA “Go” For US Spacewalk 103 to Replace Pump Module."
   ],
   [
    "head",
-   "Also, High-flying holiday portrait Space photo of the day for Dec. 25, 2026."
-  ],
-  [
-   "head",
-   "And finally, Functional validation of Crew Module Uprighting System for Gaganyaan G1 Mission."
+   "Also, Presidential Commission Submits Space Academy Report."
   ],
   [
    "label",
@@ -1028,158 +576,77 @@
   ],
   [
    "head",
-   "At least 14 people killed in retirement home fire in southern Brazil."
-  ],
-  [
-   "head",
-   "Also, Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port."
-  ],
-  [
-   "head",
-   "And finally, Russia launches missile attack on Kyiv after Christmas ceasefire expires."
+   "Hezbollah's top military commander targeted in air strike, Israel says."
   ],
   [
    "body",
-   "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+   "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+  ],
+  [
+   "head",
+   "Also, Russian missile attack hits Kyiv after Christmas truce ends, says mayor."
+  ],
+  [
+   "body",
+   "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires."
+  ],
+  [
+   "head",
+   "And finally, US Navy ship spotted off Cuba as fears of military strike mount."
   ],
   [
    "close",
-   "That's the lot for today, boss. Stay sharp out there."
+   "And that's a wrap, boss. Everything else is waiting in the app. Have a great one."
   ]
  ],
  "script_urls": [
   null,
   null,
   null,
-  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-  "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-  "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-  "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-  "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ransomware-threat-knocks-121-state-government-websites-offline/137052664",
-  "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ransomware-threat-knocks-121-state-government-websites-offline/137052664",
-  "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ransomware-threat-knocks-121-state-government-websites-offline/137052664",
-  "https://ciso.economictimes.indiatimes.com/news/corporate/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda/137053091",
-  "https://ciso.economictimes.indiatimes.com/news/corporate/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda/137053091",
-  "https://ciso.economictimes.indiatimes.com/news/corporate/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda/137053091",
-  "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-  "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+  "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
+  "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
+  "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
+  "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
+  "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
+  "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
+  "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+  "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+  "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+  "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+  "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+  "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+  "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
   null,
   null,
-  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-  "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-  "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWFBNbEZJeWFjdGwxS09oRHMxTklQNWwtZTlXeUVTXy1mTVV5VUNrN05SdHo4WHhkNmJzc3dVS09mOUhyQmx6TXN4Wlc4U3kzc1NnaUpFQ0FwSkhXMUFfcnFia2R4SnVIaEFuYzJhTk95aVFkVFZOZ2RMX3A5Mi13WlotUC1wUFdKUFpTSU1tbkhlYjg3SVMwUmE0a0JERmkyX0N4NkxLd3RMVVdjbTBnUlFRbTQ5d0JLcy1B0gHDAUFVX3lxTE51alVESEJlaVZabFlfTG5JOWRWd1lBQS0tNUJKOWJTc1RpQnNMa2phQks2cng4MEdlVmZ5WUNrN2dHcVFkOTN4TFgtMjQxOUN2Y2tkNnNnX3JVS2Vnb2RQbWRJWk5jZHI4UVNacWJwMkRtM214Z1MxYTk5S0ZMVTVIam1GX3ZNaUxFZlJDZHliWXViY2tvZ2tyQTJSYjRRbXltNjJFWGpJaE9xSWh6QXBRMkpVSUNpOGRNTkY5MXI2aWtmZw?oc=5",
-  "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
   null,
-  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+  "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+  "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+  "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
   null,
-  "https://ciso.economictimes.indiatimes.com/news/data-breaches/japans-digital-push-faces-scrutiny-after-cyberattack-puts-300000-users-data-at-risk/137052493",
-  "https://ciso.economictimes.indiatimes.com/news/data-breaches/japans-digital-push-faces-scrutiny-after-cyberattack-puts-300000-users-data-at-risk/137052493",
-  "https://www.thehindu.com/news/cities/Delhi/four-pakistan-nationals-who-obtained-indian-passports-using-forged-documents-held-at-delhi-airport-police/article71858425.ece",
-  "https://www.thehindu.com/news/national/congress-slams-govt-over-lpg-cylinder-costs-asks-what-kind-of-amrit-kaal-is-this/article71858426.ece",
+  "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+  "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+  "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html",
+  "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+  "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+  "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+  "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
   null,
-  "https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html",
-  "https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html",
-  "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
-  "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
-  "https://www.livemint.com/technology/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village-11798261251796.html",
+  "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report",
+  "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report",
   null,
-  "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html",
-  "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html",
-  "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
-  "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5",
   null,
-  "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcXdCczJ3UFBTdkpHTXhOMlowNU9FampYQS01bld1U1Z3bVFvcFJwMmQzTnVtVFYyRHdJX0dzbmRiWGMwaVpGTDlTT1kzbWpyWkgwdXk0TlM0UlFuMlNhelFpcWpDb1JiYWVFVS1rTXVsNVZCTTIzVS1nbGZWLTdnZEdtQVY1ejJybGI3S1d1ZzR3cGF0a1RSdzRuWUlfOVV4bUw3eUJKZnVpM2I4aTBOb1poTlhMb1FfWm9oSU9NSGFOT1J3ZFlQLUVKZUlIRWNEVkhGMzB3TE9GU1BKWENhMG9yN1lyam02UURIMVRYYnXSAfYBQVVfeXFMTUIxVnZuMWd2QXZHd1N5SzNva21mWDBFWmRJLXNyX3lXbXl0LWJGVW0yQUJkd0xnaGQzaXEwbEhmdVN6cVlkWEx1TG96cm85b0t1dUppTm0zdWNmbUUyNUpVb3J4d3pTYV9PcGJvRDBRbkxKTHBpS09UaDRFU1JPMTJBV1AwSDM1VVVCV095b1RjOEtvc2FpcWRUUXpRZ2VqZm5JQVFVckFKVHNqVHlNcHJNQV9fUFBwWkprNXItS3NsLTlDdUpSODRqNTBjWndVeTNOWGE2MGZKb05nUnZJR3RHWUdtVGphd3c2MU9VM0lFM2lnX2x3?oc=5",
-  "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTN0NDRRemxzSndCb0VUdGRMV0xQOXpXOEpaSmJYNnBURzBoN0hzUFR3OVRUMVREODM5MXA4WUZpSW9mX2FNX3AzS29VYmdMOFg2bjlWc2syVi1uSmVpdFhXWnJJaVoxbjFUc3V2RkFubEQwT3JjNGVadWsxZmctZXpiVU91SHhmZUJYUEZyYzV3VHpOOGtySGJ4MHI1OTR5QmsyMjFtb3NtV00?oc=5",
-  null,
-  "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-  "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-  "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+  "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount",
   null
  ],
- "script": "Hey boss, good afternoon. Here's your news for the day.\nIt's Saturday, 26 December. I went through 1159 articles from 55 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nAdminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version.\nAdminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\nNumber two.\nSeveral Rajasthan govt. websites remain inaccessible amid suspected ransomware threat.\nAll relevant system logs are being shared with the Indian Computer Emergency Response Team (CERT-In) for a detailed technical analysis and implementation of necessary security measures\nNumber three.\nRansomware threat knocks 121 state government websites offline.\nA cyberattack left 121 Rajasthan government websites inaccessible for a second day, disrupting services and property registrations. Officials said no data was stolen, while investigators examined the motive and cybersecurity teams began restoring portals.\nNumber four.\nSafety tests for powerful models, role-based duties, liabilities among AI consultation agenda.\nMeitY’s consultation invites evidence on how India should govern artificial intelligence without stifling innovation. It examines whether existing laws can address emerging risks or whether new, sector-specific or AI-focused rules are needed.\nNumber five.\nKyiv hit with missiles shortly after Christmas ceasefire ends, says mayor.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nWebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data.\nAlso, INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects.\nNext, Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux.\nAnd, Share Market: This Smallcap Stock Is Expanding Into Cybersecurity. Do You Own?\nAnd finally, Meeting the Moment: A Global Fight for a Free Internet.\nNext up, AI and AI security.\n2026 was the year AI pace-quitting became a thing.\nMoving on, India.\nJapan's digital push faces scrutiny after cyberattack puts 300,000 users' data at risk.\nAfter detecting signs of unauthorized access, Japan shut down Mynaportal, its online service for taxes and government paperwork.\nAlso, Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police.\nAnd finally, Congress slams govt over LPG cylinder costs, asks ‘What kind of Amrit Kaal is this?’.\nOver to tech and chips.\nA Hardware Blitz Would Power Apple’s Next Leap.\nApple will release 15 to 20 new products in 2027, one analyst says.\nAlso, A look back at the European unicorns of 2026.\n57 new unicorns were born out of Europe in 2026 — more than one a week.\nAnd finally, Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village.\nTurning to Indian stocks, IPOs and startups.\nNifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week.\nAlso, Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive.\nAnd finally, Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list.\nHere are the biggest laggards that have dragged the index down this year.\nAnd now, space.\nNASA is letting people adopt their own tiny piece of space for free: Here’s how you can claim yours.\nAlso, High-flying holiday portrait Space photo of the day for Dec. 25, 2026.\nAnd finally, Functional validation of Crew Module Uprighting System for Gaganyaan G1 Mission.\nNow, world and defence.\nAt least 14 people killed in retirement home fire in southern Brazil.\nAlso, Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port.\nAnd finally, Russia launches missile attack on Kyiv after Christmas ceasefire expires.\nKyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.\nThat's the lot for today, boss. Stay sharp out there.",
+ "script": "Morning, boss. Let's see what the world got up to overnight.\nIt's Sunday, 27 December. I went through 967 articles from 51 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one.\nIntigriti Bug Bytes #243 - December 2026.\nWelcome to the last edition of Bug Bytes for 2026!\nNumber two.\nThegentlemen ransomware gang claims Melimu.\nmelimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India.\nNumber three.\nInside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset.\nNumber four.\nIsrael hits ‘military target’ near Beirut in worst breach of June ceasefire.\nNumber five.\nThe Hidden Cost of the World’s Nuclear Revival.\nA nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security.\nThat's the must reads. Now, the rest of the day, section by section.\nNext up, AI and AI security.\nNorth Korean crypto hacks are reportedly powered by AI and social engineering.\nMoving on, India.\nAmritsar court allows jailed MP Amritpal to attend Parliament from December 28-30.\nAlso, Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey.\nThe market watchdog explores domestic market AI model, prepares new AI security guidelines\nOver to tech and chips.\nIt’s a tough time for influencers.\nThere’s been a sharp downturn in the financial prospects for most influencers.\nAlso, Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?\nNext, The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield.\nEvery year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.\nAnd finally, Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card.\nThermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.\nTurning to Indian stocks, IPOs and startups.\nNow, Jio Payments Bank Hit By Alleged 3.6 Cr Cyber Fraud: Report.\nJio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of 3.6 Cr.\nAnd now, space.\nNASA “Go” For US Spacewalk 103 to Replace Pump Module.\nAlso, Presidential Commission Submits Space Academy Report.\nNow, world and defence.\nHezbollah's top military commander targeted in air strike, Israel says.\nIt marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.\nAlso, Russian missile attack hits Kyiv after Christmas truce ends, says mayor.\nBallistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.\nAnd finally, US Navy ship spotted off Cuba as fears of military strike mount.\nAnd that's a wrap, boss. Everything else is waiting in the app. Have a great one.",
  "section_voice": {
-  "cyber": [
-   [
-    "warm",
-    "Here's cybersecurity, boss. Five stories, in brief.",
-    null
-   ],
-   [
-    "label",
-    "Starting with threats.",
-    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-   ],
-   [
-    "label",
-    "Number one.",
-    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-   ],
-   [
-    "head",
-    "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data.",
-    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-   ],
-   [
-    "label",
-    "Number two.",
-    "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
-   ],
-   [
-    "head",
-    "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects.",
-    "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
-   ],
-   [
-    "label",
-    "Number three.",
-    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
-   ],
-   [
-    "head",
-    "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux.",
-    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
-   ],
-   [
-    "label",
-    "Now, privacy and law.",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWFBNbEZJeWFjdGwxS09oRHMxTklQNWwtZTlXeUVTXy1mTVV5VUNrN05SdHo4WHhkNmJzc3dVS09mOUhyQmx6TXN4Wlc4U3kzc1NnaUpFQ0FwSkhXMUFfcnFia2R4SnVIaEFuYzJhTk95aVFkVFZOZ2RMX3A5Mi13WlotUC1wUFdKUFpTSU1tbkhlYjg3SVMwUmE0a0JERmkyX0N4NkxLd3RMVVdjbTBnUlFRbTQ5d0JLcy1B0gHDAUFVX3lxTE51alVESEJlaVZabFlfTG5JOWRWd1lBQS0tNUJKOWJTc1RpQnNMa2phQks2cng4MEdlVmZ5WUNrN2dHcVFkOTN4TFgtMjQxOUN2Y2tkNnNnX3JVS2Vnb2RQbWRJWk5jZHI4UVNacWJwMkRtM214Z1MxYTk5S0ZMVTVIam1GX3ZNaUxFZlJDZHliWXViY2tvZ2tyQTJSYjRRbXltNjJFWGpJaE9xSWh6QXBRMkpVSUNpOGRNTkY5MXI2aWtmZw?oc=5"
-   ],
-   [
-    "label",
-    "Number four.",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWFBNbEZJeWFjdGwxS09oRHMxTklQNWwtZTlXeUVTXy1mTVV5VUNrN05SdHo4WHhkNmJzc3dVS09mOUhyQmx6TXN4Wlc4U3kzc1NnaUpFQ0FwSkhXMUFfcnFia2R4SnVIaEFuYzJhTk95aVFkVFZOZ2RMX3A5Mi13WlotUC1wUFdKUFpTSU1tbkhlYjg3SVMwUmE0a0JERmkyX0N4NkxLd3RMVVdjbTBnUlFRbTQ5d0JLcy1B0gHDAUFVX3lxTE51alVESEJlaVZabFlfTG5JOWRWd1lBQS0tNUJKOWJTc1RpQnNMa2phQks2cng4MEdlVmZ5WUNrN2dHcVFkOTN4TFgtMjQxOUN2Y2tkNnNnX3JVS2Vnb2RQbWRJWk5jZHI4UVNacWJwMkRtM214Z1MxYTk5S0ZMVTVIam1GX3ZNaUxFZlJDZHliWXViY2tvZ2tyQTJSYjRRbXltNjJFWGpJaE9xSWh6QXBRMkpVSUNpOGRNTkY5MXI2aWtmZw?oc=5"
-   ],
-   [
-    "head",
-    "Share Market: This Smallcap Stock Is Expanding Into Cybersecurity. Do You Own?",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWFBNbEZJeWFjdGwxS09oRHMxTklQNWwtZTlXeUVTXy1mTVV5VUNrN05SdHo4WHhkNmJzc3dVS09mOUhyQmx6TXN4Wlc4U3kzc1NnaUpFQ0FwSkhXMUFfcnFia2R4SnVIaEFuYzJhTk95aVFkVFZOZ2RMX3A5Mi13WlotUC1wUFdKUFpTSU1tbkhlYjg3SVMwUmE0a0JERmkyX0N4NkxLd3RMVVdjbTBnUlFRbTQ5d0JLcy1B0gHDAUFVX3lxTE51alVESEJlaVZabFlfTG5JOWRWd1lBQS0tNUJKOWJTc1RpQnNMa2phQks2cng4MEdlVmZ5WUNrN2dHcVFkOTN4TFgtMjQxOUN2Y2tkNnNnX3JVS2Vnb2RQbWRJWk5jZHI4UVNacWJwMkRtM214Z1MxYTk5S0ZMVTVIam1GX3ZNaUxFZlJDZHliWXViY2tvZ2tyQTJSYjRRbXltNjJFWGpJaE9xSWh6QXBRMkpVSUNpOGRNTkY5MXI2aWtmZw?oc=5"
-   ],
-   [
-    "label",
-    "Number five.",
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet"
-   ],
-   [
-    "head",
-    "Meeting the Moment: A Global Fight for a Free Internet.",
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet"
-   ],
-   [
-    "body",
-    "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights.",
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet"
-   ],
-   [
-    "close",
-    "That's all for cybersecurity. The full stories are in the app.",
-    null
-   ]
-  ],
   "ai": [
    [
     "warm",
@@ -1189,12 +656,12 @@
    [
     "label",
     "Number one.",
-    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
    ],
    [
     "head",
-    "2026 was the year AI pace-quitting became a thing.",
-    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+    "North Korean crypto hacks are reportedly powered by AI and social engineering.",
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
    ],
    [
     "close",
@@ -1205,68 +672,38 @@
   "india": [
    [
     "warm",
-    "Here's India, boss. Four stories, in brief.",
+    "Here's India, boss. Two stories, in brief.",
     null
    ],
    [
     "label",
     "Number one.",
-    "https://ciso.economictimes.indiatimes.com/news/data-breaches/japans-digital-push-faces-scrutiny-after-cyberattack-puts-300000-users-data-at-risk/137052493"
+    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
    ],
    [
     "head",
-    "Japan's digital push faces scrutiny after cyberattack puts 300,000 users' data at risk.",
-    "https://ciso.economictimes.indiatimes.com/news/data-breaches/japans-digital-push-faces-scrutiny-after-cyberattack-puts-300000-users-data-at-risk/137052493"
+    "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30.",
+    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
    ],
    [
     "body",
-    "After detecting signs of unauthorized access, Japan shut down Mynaportal, its online service for taxes and government paperwork.",
-    "https://ciso.economictimes.indiatimes.com/news/data-breaches/japans-digital-push-faces-scrutiny-after-cyberattack-puts-300000-users-data-at-risk/137052493"
+    "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations",
+    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
    ],
    [
     "label",
     "Number two.",
-    "https://www.thehindu.com/news/cities/Delhi/four-pakistan-nationals-who-obtained-indian-passports-using-forged-documents-held-at-delhi-airport-police/article71858425.ece"
+    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
    ],
    [
     "head",
-    "Four Pakistan nationals who obtained Indian passports using forged documents held at Delhi airport: Police.",
-    "https://www.thehindu.com/news/cities/Delhi/four-pakistan-nationals-who-obtained-indian-passports-using-forged-documents-held-at-delhi-airport-police/article71858425.ece"
+    "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey.",
+    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
    ],
    [
     "body",
-    "A father and his three sons, who allegedly lived in India for nearly 12 years, were detained on December 11 as they prepared to board a flight to Johannesburg",
-    "https://www.thehindu.com/news/cities/Delhi/four-pakistan-nationals-who-obtained-indian-passports-using-forged-documents-held-at-delhi-airport-police/article71858425.ece"
-   ],
-   [
-    "label",
-    "Number three.",
-    "https://www.thehindu.com/news/national/congress-slams-govt-over-lpg-cylinder-costs-asks-what-kind-of-amrit-kaal-is-this/article71858426.ece"
-   ],
-   [
-    "head",
-    "Congress slams govt over LPG cylinder costs, asks ‘What kind of Amrit Kaal is this?’.",
-    "https://www.thehindu.com/news/national/congress-slams-govt-over-lpg-cylinder-costs-asks-what-kind-of-amrit-kaal-is-this/article71858426.ece"
-   ],
-   [
-    "body",
-    "‘Managing household expenses was already difficult due to inflation, and the new gas connections were adding to the financial strain on families,’ Jairam Ramesh said",
-    "https://www.thehindu.com/news/national/congress-slams-govt-over-lpg-cylinder-costs-asks-what-kind-of-amrit-kaal-is-this/article71858426.ece"
-   ],
-   [
-    "label",
-    "Number four.",
-    "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-19-december-25-december-2026"
-   ],
-   [
-    "head",
-    "MediaNama This Week: Top 10 Stories (19 December – 25 December 2026).",
-    "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-19-december-25-december-2026"
-   ],
-   [
-    "body",
-    "The ten most-read MediaNama stories this week. The full curated edition lands in newsletter inboxes on Monday morning.",
-    "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-19-december-25-december-2026"
+    "The market watchdog explores domestic market AI model, prepares new AI security guidelines",
+    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
    ],
    [
     "close",
@@ -1277,48 +714,73 @@
   "tech": [
    [
     "warm",
-    "Here's tech and chips, boss. Three stories, in brief.",
+    "Here's tech and chips, boss. Four stories, in brief.",
     null
    ],
    [
     "label",
+    "Starting with tech.",
+    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+   ],
+   [
+    "label",
     "Number one.",
-    "https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html"
+    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
    ],
    [
     "head",
-    "A Hardware Blitz Would Power Apple’s Next Leap.",
-    "https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html"
+    "It’s a tough time for influencers.",
+    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
    ],
    [
     "body",
-    "Apple will release 15 to 20 new products in 2027, one analyst says. One possibility is AirPods with cameras in them.",
-    "https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html"
+    "There’s been a sharp downturn in the financial prospects for most influencers.",
+    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
    ],
    [
     "label",
     "Number two.",
-    "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026"
+    "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
    ],
    [
     "head",
-    "A look back at the European unicorns of 2026.",
-    "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026"
-   ],
-   [
-    "body",
-    "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-    "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026"
+    "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
+    "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
    ],
    [
     "label",
     "Number three.",
-    "https://www.livemint.com/technology/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village-11798261251796.html"
+    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
    ],
    [
     "head",
-    "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village.",
-    "https://www.livemint.com/technology/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village-11798261251796.html"
+    "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield.",
+    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+   ],
+   [
+    "body",
+    "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+   ],
+   [
+    "label",
+    "Now, chips and hardware.",
+    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+   ],
+   [
+    "head",
+    "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card.",
+    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+   ],
+   [
+    "body",
+    "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
+    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
    ],
    [
     "close",
@@ -1329,113 +791,23 @@
   "stocks": [
    [
     "warm",
-    "Here's Indian stocks, IPOs and startups, boss. Six stories, in brief.",
+    "Here's Indian stocks, IPOs and startups, boss. One story, in brief.",
     null
    ],
    [
     "label",
-    "Starting with markets.",
-    "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html"
-   ],
-   [
-    "label",
     "Number one.",
-    "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html"
+    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
    ],
    [
     "head",
-    "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week.",
-    "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html"
+    "Now, Jio Payments Bank Hit By Alleged 3.6 Cr Cyber Fraud: Report.",
+    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
    ],
    [
     "body",
-    "Nifty prediction for Monday by experts: Stock market experts said that the Nifty index breached its four-week consolidation range of 25,500–26,000 and clsed below 20 DMA.",
-    "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html"
-   ],
-   [
-    "label",
-    "Number two.",
-    "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html"
-   ],
-   [
-    "head",
-    "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive.",
-    "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html"
-   ],
-   [
-    "body",
-    "Transline Technologies IPO date: The mainboard issue is set to open on 28 December 2026, and will remain open until 30 Ddecember 2026",
-    "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html"
-   ],
-   [
-    "label",
-    "Number three.",
-    "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms"
-   ],
-   [
-    "head",
-    "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list.",
-    "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms"
-   ],
-   [
-    "body",
-    "Here are the biggest laggards that have dragged the index down this year.",
-    "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms"
-   ],
-   [
-    "label",
-    "Now, ipos.",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/diesel-generator-manufacturer-jakson-powergen-confidentially-files-ipo-papers-with-sebi/articleshow/137053628.cms"
-   ],
-   [
-    "label",
-    "Number four.",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/diesel-generator-manufacturer-jakson-powergen-confidentially-files-ipo-papers-with-sebi/articleshow/137053628.cms"
-   ],
-   [
-    "head",
-    "Diesel generator manufacturer Jakson Powergen confidentially files IPO papers with Sebi.",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/diesel-generator-manufacturer-jakson-powergen-confidentially-files-ipo-papers-with-sebi/articleshow/137053628.cms"
-   ],
-   [
-    "body",
-    "Jakson Powergen has filed draft IPO papers with SEBI and stock exchanges through a route that delays public disclosure.",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/diesel-generator-manufacturer-jakson-powergen-confidentially-files-ipo-papers-with-sebi/articleshow/137053628.cms"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week"
-   ],
-   [
-    "label",
-    "Number five.",
-    "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week"
-   ],
-   [
-    "head",
-    "From Traya To Yu Foods— Indian Startups Raised About $184.7 million This Week.",
-    "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week"
-   ],
-   [
-    "body",
-    "Indian startup funding activity slowed down further in the fourth week of December.",
-    "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week"
-   ],
-   [
-    "label",
-    "Number six.",
-    "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms"
-   ],
-   [
-    "head",
-    "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause.",
-    "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms"
-   ],
-   [
-    "body",
-    "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter.",
-    "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms"
+    "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of 3.6 Cr.",
+    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
    ],
    [
     "close",
@@ -1446,58 +818,28 @@
   "space": [
    [
     "warm",
-    "Here's space, boss. Four stories, in brief.",
+    "Here's space, boss. Two stories, in brief.",
     null
    ],
    [
     "label",
     "Number one.",
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcXdCczJ3UFBTdkpHTXhOMlowNU9FampYQS01bld1U1Z3bVFvcFJwMmQzTnVtVFYyRHdJX0dzbmRiWGMwaVpGTDlTT1kzbWpyWkgwdXk0TlM0UlFuMlNhelFpcWpDb1JiYWVFVS1rTXVsNVZCTTIzVS1nbGZWLTdnZEdtQVY1ejJybGI3S1d1ZzR3cGF0a1RSdzRuWUlfOVV4bUw3eUJKZnVpM2I4aTBOb1poTlhMb1FfWm9oSU9NSGFOT1J3ZFlQLUVKZUlIRWNEVkhGMzB3TE9GU1BKWENhMG9yN1lyam02UURIMVRYYnXSAfYBQVVfeXFMTUIxVnZuMWd2QXZHd1N5SzNva21mWDBFWmRJLXNyX3lXbXl0LWJGVW0yQUJkd0xnaGQzaXEwbEhmdVN6cVlkWEx1TG96cm85b0t1dUppTm0zdWNmbUUyNUpVb3J4d3pTYV9PcGJvRDBRbkxKTHBpS09UaDRFU1JPMTJBV1AwSDM1VVVCV095b1RjOEtvc2FpcWRUUXpRZ2VqZm5JQVFVckFKVHNqVHlNcHJNQV9fUFBwWkprNXItS3NsLTlDdUpSODRqNTBjWndVeTNOWGE2MGZKb05nUnZJR3RHWUdtVGphd3c2MU9VM0lFM2lnX2x3?oc=5"
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
    ],
    [
     "head",
-    "NASA is letting people adopt their own tiny piece of space for free: Here’s how you can claim yours.",
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcXdCczJ3UFBTdkpHTXhOMlowNU9FampYQS01bld1U1Z3bVFvcFJwMmQzTnVtVFYyRHdJX0dzbmRiWGMwaVpGTDlTT1kzbWpyWkgwdXk0TlM0UlFuMlNhelFpcWpDb1JiYWVFVS1rTXVsNVZCTTIzVS1nbGZWLTdnZEdtQVY1ejJybGI3S1d1ZzR3cGF0a1RSdzRuWUlfOVV4bUw3eUJKZnVpM2I4aTBOb1poTlhMb1FfWm9oSU9NSGFOT1J3ZFlQLUVKZUlIRWNEVkhGMzB3TE9GU1BKWENhMG9yN1lyam02UURIMVRYYnXSAfYBQVVfeXFMTUIxVnZuMWd2QXZHd1N5SzNva21mWDBFWmRJLXNyX3lXbXl0LWJGVW0yQUJkd0xnaGQzaXEwbEhmdVN6cVlkWEx1TG96cm85b0t1dUppTm0zdWNmbUUyNUpVb3J4d3pTYV9PcGJvRDBRbkxKTHBpS09UaDRFU1JPMTJBV1AwSDM1VVVCV095b1RjOEtvc2FpcWRUUXpRZ2VqZm5JQVFVckFKVHNqVHlNcHJNQV9fUFBwWkprNXItS3NsLTlDdUpSODRqNTBjWndVeTNOWGE2MGZKb05nUnZJR3RHWUdtVGphd3c2MU9VM0lFM2lnX2x3?oc=5"
-   ],
-   [
-    "body",
-    "NASA’s Adopt the Pixel programme invites people to claim a tiny piece of a striking image captured by the Roman telescope.",
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcXdCczJ3UFBTdkpHTXhOMlowNU9FampYQS01bld1U1Z3bVFvcFJwMmQzTnVtVFYyRHdJX0dzbmRiWGMwaVpGTDlTT1kzbWpyWkgwdXk0TlM0UlFuMlNhelFpcWpDb1JiYWVFVS1rTXVsNVZCTTIzVS1nbGZWLTdnZEdtQVY1ejJybGI3S1d1ZzR3cGF0a1RSdzRuWUlfOVV4bUw3eUJKZnVpM2I4aTBOb1poTlhMb1FfWm9oSU9NSGFOT1J3ZFlQLUVKZUlIRWNEVkhGMzB3TE9GU1BKWENhMG9yN1lyam02UURIMVRYYnXSAfYBQVVfeXFMTUIxVnZuMWd2QXZHd1N5SzNva21mWDBFWmRJLXNyX3lXbXl0LWJGVW0yQUJkd0xnaGQzaXEwbEhmdVN6cVlkWEx1TG96cm85b0t1dUppTm0zdWNmbUUyNUpVb3J4d3pTYV9PcGJvRDBRbkxKTHBpS09UaDRFU1JPMTJBV1AwSDM1VVVCV095b1RjOEtvc2FpcWRUUXpRZ2VqZm5JQVFVckFKVHNqVHlNcHJNQV9fUFBwWkprNXItS3NsLTlDdUpSODRqNTBjWndVeTNOWGE2MGZKb05nUnZJR3RHWUdtVGphd3c2MU9VM0lFM2lnX2x3?oc=5"
+    "NASA “Go” For US Spacewalk 103 to Replace Pump Module.",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
    ],
    [
     "label",
     "Number two.",
-    "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
    ],
    [
     "head",
-    "High-flying holiday portrait Space photo of the day for Dec. 25, 2026.",
-    "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
-   ],
-   [
-    "body",
-    "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
-    "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
-   ],
-   [
-    "label",
-    "Number three.",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTN0NDRRemxzSndCb0VUdGRMV0xQOXpXOEpaSmJYNnBURzBoN0hzUFR3OVRUMVREODM5MXA4WUZpSW9mX2FNX3AzS29VYmdMOFg2bjlWc2syVi1uSmVpdFhXWnJJaVoxbjFUc3V2RkFubEQwT3JjNGVadWsxZmctZXpiVU91SHhmZUJYUEZyYzV3VHpOOGtySGJ4MHI1OTR5QmsyMjFtb3NtV00?oc=5"
-   ],
-   [
-    "head",
-    "Functional validation of Crew Module Uprighting System for Gaganyaan G1 Mission.",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTN0NDRRemxzSndCb0VUdGRMV0xQOXpXOEpaSmJYNnBURzBoN0hzUFR3OVRUMVREODM5MXA4WUZpSW9mX2FNX3AzS29VYmdMOFg2bjlWc2syVi1uSmVpdFhXWnJJaVoxbjFUc3V2RkFubEQwT3JjNGVadWsxZmctZXpiVU91SHhmZUJYUEZyYzV3VHpOOGtySGJ4MHI1OTR5QmsyMjFtb3NtV00?oc=5"
-   ],
-   [
-    "label",
-    "Number four.",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDb2dncVZ1ZkprejhyV1A0MTliUjVPVTd6bFJZa3V1UDd1bUlwY0xRaWFyMHlJSXBfWExXSFpIX2NzUWV6ZFdUOGtoQlJwRWNKM1RUYnRCRjZ1UEY5LVR5Zm94U29aazhya1JReHJwZzFJNkNUck1ZTA?oc=5"
-   ],
-   [
-    "head",
-    "Achievements of Department of Space - 2026.",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDb2dncVZ1ZkprejhyV1A0MTliUjVPVTd6bFJZa3V1UDd1bUlwY0xRaWFyMHlJSXBfWExXSFpIX2NzUWV6ZFdUOGtoQlJwRWNKM1RUYnRCRjZ1UEY5LVR5Zm94U29aazhya1JReHJwZzFJNkNUck1ZTA?oc=5"
+    "Presidential Commission Submits Space Academy Report.",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
    ],
    [
     "close",
@@ -1513,547 +855,228 @@
    ],
    [
     "label",
+    "Starting with world and conflict.",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   ],
+   [
+    "label",
     "Number one.",
-    "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
    ],
    [
     "head",
-    "At least 14 people killed in retirement home fire in southern Brazil.",
-    "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+    "Hezbollah's top military commander targeted in air strike, Israel says.",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
    ],
    [
     "body",
-    "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
-    "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+    "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
    ],
    [
     "label",
     "Number two.",
-    "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
    ],
    [
     "head",
-    "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port.",
-    "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
+    "Russian missile attack hits Kyiv after Christmas truce ends, says mayor.",
+    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
    ],
    [
     "body",
-    "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
-    "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
+    "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
+    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Now, defence.",
+    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
    ],
    [
     "label",
     "Number three.",
-    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
    ],
    [
     "head",
-    "Russia launches missile attack on Kyiv after Christmas ceasefire expires.",
-    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    "US Navy ship spotted off Cuba as fears of military strike mount.",
+    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
    ],
    [
     "body",
-    "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship.",
+    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
    ],
    [
     "close",
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
-  ],
-  "since": [
-   [
-    "warm",
-    "Here's what's new since this morning, boss. 20 stories, in brief.",
-    null
-   ],
-   [
-    "label",
-    "Starting with threats.",
-    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
-   ],
-   [
-    "label",
-    "Number one.",
-    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
-   ],
-   [
-    "head",
-    "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack.",
-    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
-   ],
-   [
-    "body",
-    "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
-    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
-   ],
-   [
-    "label",
-    "Number two.",
-    "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays"
-   ],
-   [
-    "head",
-    "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays.",
-    "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays"
-   ],
-   [
-    "label",
-    "Number three.",
-    "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
-   ],
-   [
-    "head",
-    "January full moon 2027: When, where and how to see the Wolf Moon.",
-    "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
-   ],
-   [
-    "body",
-    "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
-    "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
-   ],
-   [
-    "label",
-    "Now, world and conflict.",
-    "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Number four.",
-    "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-   ],
-   [
-    "head",
-    "Missile debris kills two women in Riyadh as Yemen fighting intensifies.",
-    "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-   ],
-   [
-    "body",
-    "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-    "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Number five.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
-   ],
-   [
-    "head",
-    "Iran says oil tanker ablaze after sea mine collision in Hormuz.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
-   ],
-   [
-    "body",
-    "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Now, ransomware.",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWFwbHk4RjdpcmdueGpEUGN6ZEtwS2ZNUjVJQTZFLWd1M2RoSmZXdWlqR1FBV3lwTUxTME0yYWh2aThmeUhFSWRncnI0WlpTLUVWeUEtalJoZGtucVNKbTBhLVNTOHBFaDM3NnZIOGdQXy1seE9Ud3UxZVpyTFVURVFxbEk1SmotblZiVTlzdTNneURILTJKOWJfZ05IUXFLUEl5MlVJOTFwVXQzXzUyV3hsYkhSLXFkLWhCREFKeGhVN1paT094WkRYNzUzS3cyNTFpM0xieHM0aEdWN1BocNIB7gFBVV95cUxNT2RnekJ0SmowbGFJb2NXQlNKV2F6Mi04QmZHVThCMV9Rd0lwMUZWejBKTFhPMW5ZZ2ROTDM4bXdLMzhuVzh2N05Ic1RZakd0WlBwQzlUaUdVa1VhamZHLXI2UTE1VnBPSG1jelNybjFGMUxfXzk0ZTdVTjZpT0VkbXNxVGlYZUJaTXJHSnZQcG56aWRGdVIzblVSLWZIX0RMaGQ3NjlBXzkxTUVfcnNHbUJXV2F4dlp5ak9rbHd6eXlkU1VfM01LM08tRnVPa3RsVDBwZEpoSi1oeXBQMno2X2F3Q0JxZjdiR0txSXpn?oc=5"
-   ],
-   [
-    "label",
-    "Number six.",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWFwbHk4RjdpcmdueGpEUGN6ZEtwS2ZNUjVJQTZFLWd1M2RoSmZXdWlqR1FBV3lwTUxTME0yYWh2aThmeUhFSWRncnI0WlpTLUVWeUEtalJoZGtucVNKbTBhLVNTOHBFaDM3NnZIOGdQXy1seE9Ud3UxZVpyTFVURVFxbEk1SmotblZiVTlzdTNneURILTJKOWJfZ05IUXFLUEl5MlVJOTFwVXQzXzUyV3hsYkhSLXFkLWhCREFKeGhVN1paT094WkRYNzUzS3cyNTFpM0xieHM0aEdWN1BocNIB7gFBVV95cUxNT2RnekJ0SmowbGFJb2NXQlNKV2F6Mi04QmZHVThCMV9Rd0lwMUZWejBKTFhPMW5ZZ2ROTDM4bXdLMzhuVzh2N05Ic1RZakd0WlBwQzlUaUdVa1VhamZHLXI2UTE1VnBPSG1jelNybjFGMUxfXzk0ZTdVTjZpT0VkbXNxVGlYZUJaTXJHSnZQcG56aWRGdVIzblVSLWZIX0RMaGQ3NjlBXzkxTUVfcnNHbUJXV2F4dlp5ak9rbHd6eXlkU1VfM01LM08tRnVPa3RsVDBwZEpoSi1oeXBQMno2X2F3Q0JxZjdiR0txSXpn?oc=5"
-   ],
-   [
-    "head",
-    "Cyberattack keeps Rajasthan govt websites down for third day, 30 lakh farmers affected.",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWFwbHk4RjdpcmdueGpEUGN6ZEtwS2ZNUjVJQTZFLWd1M2RoSmZXdWlqR1FBV3lwTUxTME0yYWh2aThmeUhFSWRncnI0WlpTLUVWeUEtalJoZGtucVNKbTBhLVNTOHBFaDM3NnZIOGdQXy1seE9Ud3UxZVpyTFVURVFxbEk1SmotblZiVTlzdTNneURILTJKOWJfZ05IUXFLUEl5MlVJOTFwVXQzXzUyV3hsYkhSLXFkLWhCREFKeGhVN1paT094WkRYNzUzS3cyNTFpM0xieHM0aEdWN1BocNIB7gFBVV95cUxNT2RnekJ0SmowbGFJb2NXQlNKV2F6Mi04QmZHVThCMV9Rd0lwMUZWejBKTFhPMW5ZZ2ROTDM4bXdLMzhuVzh2N05Ic1RZakd0WlBwQzlUaUdVa1VhamZHLXI2UTE1VnBPSG1jelNybjFGMUxfXzk0ZTdVTjZpT0VkbXNxVGlYZUJaTXJHSnZQcG56aWRGdVIzblVSLWZIX0RMaGQ3NjlBXzkxTUVfcnNHbUJXV2F4dlp5ak9rbHd6eXlkU1VfM01LM08tRnVPa3RsVDBwZEpoSi1oeXBQMno2X2F3Q0JxZjdiR0txSXpn?oc=5"
-   ],
-   [
-    "label",
-    "Number seven.",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5"
-   ],
-   [
-    "head",
-    "FIR registered over LockBit ransomware attack on BESCOM server.",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
-   ],
-   [
-    "label",
-    "Number eight.",
-    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
-   ],
-   [
-    "head",
-    "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals.",
-    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
-   ],
-   [
-    "label",
-    "Now, ransomware.",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5"
-   ],
-   [
-    "label",
-    "Number nine.",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5"
-   ],
-   [
-    "head",
-    "Cyberattack disrupts BESCOM's solar rooftop services, FIR registered.",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5"
-   ],
-   [
-    "label",
-    "Number ten.",
-    "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
-   ],
-   [
-    "head",
-    "The S&P 500’s earnings growth runs through Nvidia and Micron — for now.",
-    "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
-   ],
-   [
-    "body",
-    "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
-    "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
-   ],
-   [
-    "label",
-    "Number 11.",
-    "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece"
-   ],
-   [
-    "head",
-    "Third-year MBBS student suspended over privacy breach complaints.",
-    "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece"
-   ],
-   [
-    "body",
-    "Student placed under suspension pending inquiry; management submits material to police and offers counselling to affected students",
-    "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece"
-   ],
-   [
-    "label",
-    "Now, privacy and law.",
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
-   ],
-   [
-    "label",
-    "Number 12.",
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
-   ],
-   [
-    "head",
-    "Meeting the Moment: Reclaiming Control of Your Data.",
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
-   ],
-   [
-    "body",
-    "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information.",
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
-   ],
-   [
-    "label",
-    "Number 13.",
-    "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece"
-   ],
-   [
-    "head",
-    "IPA opposes data exclusivity, warns of delays in affordable generic medicines.",
-    "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece"
-   ],
-   [
-    "body",
-    "Indian Pharmaceutical Alliance challenges the argument that stronger data protection is necessary to attract investment in pharmaceutical research",
-    "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
-   ],
-   [
-    "label",
-    "Number 14.",
-    "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
-   ],
-   [
-    "head",
-    "Why Bengaluru Draws Half Of India’s AI Startup Funding.",
-    "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
-   ],
-   [
-    "body",
-    "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection.",
-    "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
-   ],
-   [
-    "label",
-    "Now, world and conflict.",
-    "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
-   ],
-   [
-    "head",
-    "What’s happening along the Sudan-Ethiopia border?",
-    "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
-   ],
-   [
-    "body",
-    "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-    "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
-   ],
-   [
-    "head",
-    "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’.",
-    "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
-   ],
-   [
-    "body",
-    "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
-    "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Now, privacy and law.",
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
-   ],
-   [
-    "head",
-    "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-   ],
-   [
-    "head",
-    "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs.",
-    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-   ],
-   [
-    "body",
-    "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers.",
-    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-   ],
-   [
-    "label",
-    "Now, ransomware.",
-    "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
-   ],
-   [
-    "head",
-    "Blackout ransomware gang claims arkade.in.",
-    "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
-   ],
-   [
-    "body",
-    "Arkade Developers Limited is an Indian real estate developer founded in 1. Leak deadline: 2027-01-15 23:00:00 UTC",
-    "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance"
-   ],
-   [
-    "head",
-    "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance.",
-    "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance"
-   ],
-   [
-    "close",
-    "That's all for what's new since this morning. The full stories are in the app.",
-    null
-   ]
   ]
  },
  "audio": {
-  "file": "audio/2026-12-26.mp3",
-  "seconds": 280,
+  "file": "audio/2026-12-27.mp3",
+  "seconds": 213,
   "voice": "en-US-AvaMultilingualNeural",
-  "hash": "60eb7d7c9540",
+  "hash": "79c575f4f547",
   "marks": [
    [
     0.0,
     null
    ],
    [
-    13.37,
-    "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    13.68,
+    "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026"
    ],
    [
-    32.16,
-    "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece"
+    24.31,
+    "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg"
    ],
    [
-    50.09,
-    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ransomware-threat-knocks-121-state-government-websites-offline/137052664"
+    43.82,
+    "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html"
    ],
    [
-    73.27,
-    "https://ciso.economictimes.indiatimes.com/news/corporate/safety-tests-for-powerful-models-role-based-duties-liabilities-among-ai-consultation-agenda/137053091"
+    50.76,
+    "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
    ],
    [
-    96.02,
-    "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+    57.1,
+    "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html"
    ],
    [
-    102.0,
+    71.57,
     null
    ],
    [
-    108.91,
-    "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    79.37,
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
    ],
    [
-    115.22,
-    "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
-   ],
-   [
-    123.74,
-    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
-   ],
-   [
-    129.46,
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWFBNbEZJeWFjdGwxS09oRHMxTklQNWwtZTlXeUVTXy1mTVV5VUNrN05SdHo4WHhkNmJzc3dVS09mOUhyQmx6TXN4Wlc4U3kzc1NnaUpFQ0FwSkhXMUFfcnFia2R4SnVIaEFuYzJhTk95aVFkVFZOZ2RMX3A5Mi13WlotUC1wUFdKUFpTSU1tbkhlYjg3SVMwUmE0a0JERmkyX0N4NkxLd3RMVVdjbTBnUlFRbTQ5d0JLcy1B0gHDAUFVX3lxTE51alVESEJlaVZabFlfTG5JOWRWd1lBQS0tNUJKOWJTc1RpQnNMa2phQks2cng4MEdlVmZ5WUNrN2dHcVFkOTN4TFgtMjQxOUN2Y2tkNnNnX3JVS2Vnb2RQbWRJWk5jZHI4UVNacWJwMkRtM214Z1MxYTk5S0ZMVTVIam1GX3ZNaUxFZlJDZHliWXViY2tvZ2tyQTJSYjRRbXltNjJFWGpJaE9xSWh6QXBRMkpVSUNpOGRNTkY5MXI2aWtmZw?oc=5"
-   ],
-   [
-    134.86,
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet"
-   ],
-   [
-    138.86,
+    83.88,
     null
    ],
    [
-    141.82,
-    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+    85.75,
+    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
    ],
    [
-    145.46,
+    91.27,
+    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+   ],
+   [
+    102.02,
     null
    ],
    [
-    147.34,
-    "https://ciso.economictimes.indiatimes.com/news/data-breaches/japans-digital-push-faces-scrutiny-after-cyberattack-puts-300000-users-data-at-risk/137052493"
+    103.9,
+    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
    ],
    [
-    161.76,
-    "https://www.thehindu.com/news/cities/Delhi/four-pakistan-nationals-who-obtained-indian-passports-using-forged-documents-held-at-delhi-airport-police/article71858425.ece"
+    109.87,
+    "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
    ],
    [
-    168.41,
-    "https://www.thehindu.com/news/national/congress-slams-govt-over-lpg-cylinder-costs-asks-what-kind-of-amrit-kaal-is-this/article71858426.ece"
+    116.81,
+    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
    ],
    [
-    175.32,
+    129.65,
+    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+   ],
+   [
+    150.14,
     null
    ],
    [
-    177.19,
-    "https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html"
+    153.38,
+    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
    ],
    [
-    185.69,
-    "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026"
-   ],
-   [
-    195.5,
-    "https://www.livemint.com/technology/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village-11798261251796.html"
-   ],
-   [
-    201.36,
+    165.86,
     null
    ],
    [
-    204.6,
-    "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html"
+    167.74,
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
    ],
    [
-    212.47,
-    "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html"
+    171.86,
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
    ],
    [
-    221.35,
-    "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms"
-   ],
-   [
-    234.65,
+    175.66,
     null
    ],
    [
-    236.52,
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcXdCczJ3UFBTdkpHTXhOMlowNU9FampYQS01bld1U1Z3bVFvcFJwMmQzTnVtVFYyRHdJX0dzbmRiWGMwaVpGTDlTT1kzbWpyWkgwdXk0TlM0UlFuMlNhelFpcWpDb1JiYWVFVS1rTXVsNVZCTTIzVS1nbGZWLTdnZEdtQVY1ejJybGI3S1d1ZzR3cGF0a1RSdzRuWUlfOVV4bUw3eUJKZnVpM2I4aTBOb1poTlhMb1FfWm9oSU9NSGFOT1J3ZFlQLUVKZUlIRWNEVkhGMzB3TE9GU1BKWENhMG9yN1lyam02UURIMVRYYnXSAfYBQVVfeXFMTUIxVnZuMWd2QXZHd1N5SzNva21mWDBFWmRJLXNyX3lXbXl0LWJGVW0yQUJkd0xnaGQzaXEwbEhmdVN6cVlkWEx1TG96cm85b0t1dUppTm0zdWNmbUUyNUpVb3J4d3pTYV9PcGJvRDBRbkxKTHBpS09UaDRFU1JPMTJBV1AwSDM1VVVCV095b1RjOEtvc2FpcWRUUXpRZ2VqZm5JQVFVckFKVHNqVHlNcHJNQV9fUFBwWkprNXItS3NsLTlDdUpSODRqNTBjWndVeTNOWGE2MGZKb05nUnZJR3RHWUdtVGphd3c2MU9VM0lFM2lnX2x3?oc=5"
+    177.62,
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
    ],
    [
-    242.28,
-    "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
+    188.54,
+    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
    ],
    [
-    248.04,
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTN0NDRRemxzSndCb0VUdGRMV0xQOXpXOEpaSmJYNnBURzBoN0hzUFR3OVRUMVREODM5MXA4WUZpSW9mX2FNX3AzS29VYmdMOFg2bjlWc2syVi1uSmVpdFhXWnJJaVoxbjFUc3V2RkFubEQwT3JjNGVadWsxZmctZXpiVU91SHhmZUJYUEZyYzV3VHpOOGtySGJ4MHI1OTR5QmsyMjFtb3NtV00?oc=5"
+    201.07,
+    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
    ],
    [
-    253.94,
-    null
-   ],
-   [
-    256.2,
-    "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
-   ],
-   [
-    260.3,
-    "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
-   ],
-   [
-    265.73,
-    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-   ],
-   [
-    276.7,
+    206.5,
     null
    ]
   ]
  },
  "section_audio": {
-  "cyber": {
-   "file": "audio/2026-12-26-cyber.mp3",
-   "seconds": 60,
+  "ai": {
+   "file": "audio/2026-12-27-ai.mp3",
+   "seconds": 16,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "d83c5c8d3aed",
+   "hash": "bbfc6d94256d",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.85,
+     "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+    ],
+    [
+     11.23,
+     null
+    ]
+   ]
+  },
+  "india": {
+   "file": "audio/2026-12-27-india.mp3",
+   "seconds": 36,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "f83ab4b1dcbb",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.55,
+     "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+    ],
+    [
+     20.16,
+     "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+    ],
+    [
+     32.04,
+     null
+    ]
+   ]
+  },
+  "tech": {
+   "file": "audio/2026-12-27-tech.mp3",
+   "seconds": 64,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "70568a0e6072",
    "marks": [
     [
      0.0,
@@ -2061,187 +1084,75 @@
     ],
     [
      4.15,
-     "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+     "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
     ],
     [
-     14.21,
-     "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+     13.87,
+     "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
     ],
     [
-     23.81,
-     "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux"
+     21.96,
+     "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
     ],
     [
-     30.65,
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWFBNbEZJeWFjdGwxS09oRHMxTklQNWwtZTlXeUVTXy1mTVV5VUNrN05SdHo4WHhkNmJzc3dVS09mOUhyQmx6TXN4Wlc4U3kzc1NnaUpFQ0FwSkhXMUFfcnFia2R4SnVIaEFuYzJhTk95aVFkVFZOZ2RMX3A5Mi13WlotUC1wUFdKUFpTSU1tbkhlYjg3SVMwUmE0a0JERmkyX0N4NkxLd3RMVVdjbTBnUlFRbTQ5d0JLcy1B0gHDAUFVX3lxTE51alVESEJlaVZabFlfTG5JOWRWd1lBQS0tNUJKOWJTc1RpQnNMa2phQks2cng4MEdlVmZ5WUNrN2dHcVFkOTN4TFgtMjQxOUN2Y2tkNnNnX3JVS2Vnb2RQbWRJWk5jZHI4UVNacWJwMkRtM214Z1MxYTk5S0ZMVTVIam1GX3ZNaUxFZlJDZHliWXViY2tvZ2tyQTJSYjRRbXltNjJFWGpJaE9xSWh6QXBRMkpVSUNpOGRNTkY5MXI2aWtmZw?oc=5"
+     36.05,
+     "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
     ],
     [
-     39.65,
-     "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet"
-    ],
-    [
-     56.02,
-     null
-    ]
-   ]
-  },
-  "ai": {
-   "file": "audio/2026-12-26-ai.mp3",
-   "seconds": 15,
-   "voice": "en-US-AvaMultilingualNeural",
-   "hash": "a3b2cd4e541b",
-   "marks": [
-    [
-     0.0,
-     null
-    ],
-    [
-     4.85,
-     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
-    ],
-    [
-     10.37,
-     null
-    ]
-   ]
-  },
-  "india": {
-   "file": "audio/2026-12-26-india.mp3",
-   "seconds": 76,
-   "voice": "en-US-AvaMultilingualNeural",
-   "hash": "75f3c7b23b54",
-   "marks": [
-    [
-     0.0,
-     null
-    ],
-    [
-     3.7,
-     "https://ciso.economictimes.indiatimes.com/news/data-breaches/japans-digital-push-faces-scrutiny-after-cyberattack-puts-300000-users-data-at-risk/137052493"
-    ],
-    [
-     19.99,
-     "https://www.thehindu.com/news/cities/Delhi/four-pakistan-nationals-who-obtained-indian-passports-using-forged-documents-held-at-delhi-airport-police/article71858425.ece"
-    ],
-    [
-     38.4,
-     "https://www.thehindu.com/news/national/congress-slams-govt-over-lpg-cylinder-costs-asks-what-kind-of-amrit-kaal-is-this/article71858426.ece"
-    ],
-    [
-     55.94,
-     "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-19-december-25-december-2026"
-    ],
-    [
-     72.1,
-     null
-    ]
-   ]
-  },
-  "tech": {
-   "file": "audio/2026-12-26-tech.mp3",
-   "seconds": 40,
-   "voice": "en-US-AvaMultilingualNeural",
-   "hash": "d69650c53fa1",
-   "marks": [
-    [
-     0.0,
-     null
-    ],
-    [
-     4.13,
-     "https://www.livemint.com/technology/a-hardware-blitz-would-power-apple-s-next-leap-11798268656941.html"
-    ],
-    [
-     17.64,
-     "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026"
-    ],
-    [
-     28.75,
-     "https://www.livemint.com/technology/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village-11798261251796.html"
-    ],
-    [
-     35.59,
+     60.22,
      null
     ]
    ]
   },
   "stocks": {
-   "file": "audio/2026-12-26-stocks.mp3",
-   "seconds": 119,
+   "file": "audio/2026-12-27-stocks.mp3",
+   "seconds": 25,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "e5134e427c2e",
+   "hash": "380cb5624650",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.4,
-     "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html"
+     5.47,
+     "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
     ],
     [
-     29.66,
-     "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html"
-    ],
-    [
-     50.88,
-     "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms"
-    ],
-    [
-     65.3,
-     "https://economictimes.indiatimes.com/markets/ipos/fpos/diesel-generator-manufacturer-jakson-powergen-confidentially-files-ipo-papers-with-sebi/articleshow/137053628.cms"
-    ],
-    [
-     82.46,
-     "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week"
-    ],
-    [
-     97.34,
-     "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms"
-    ],
-    [
-     113.76,
+     19.82,
      null
     ]
    ]
   },
   "space": {
-   "file": "audio/2026-12-26-space.mp3",
-   "seconds": 50,
+   "file": "audio/2026-12-27-space.mp3",
+   "seconds": 18,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "090100caea50",
+   "hash": "82517826e26d",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     3.31,
-     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcXdCczJ3UFBTdkpHTXhOMlowNU9FampYQS01bld1U1Z3bVFvcFJwMmQzTnVtVFYyRHdJX0dzbmRiWGMwaVpGTDlTT1kzbWpyWkgwdXk0TlM0UlFuMlNhelFpcWpDb1JiYWVFVS1rTXVsNVZCTTIzVS1nbGZWLTdnZEdtQVY1ejJybGI3S1d1ZzR3cGF0a1RSdzRuWUlfOVV4bUw3eUJKZnVpM2I4aTBOb1poTlhMb1FfWm9oSU9NSGFOT1J3ZFlQLUVKZUlIRWNEVkhGMzB3TE9GU1BKWENhMG9yN1lyam02UURIMVRYYnXSAfYBQVVfeXFMTUIxVnZuMWd2QXZHd1N5SzNva21mWDBFWmRJLXNyX3lXbXl0LWJGVW0yQUJkd0xnaGQzaXEwbEhmdVN6cVlkWEx1TG96cm85b0t1dUppTm0zdWNmbUUyNUpVb3J4d3pTYV9PcGJvRDBRbkxKTHBpS09UaDRFU1JPMTJBV1AwSDM1VVVCV095b1RjOEtvc2FpcWRUUXpRZ2VqZm5JQVFVckFKVHNqVHlNcHJNQV9fUFBwWkprNXItS3NsLTlDdUpSODRqNTBjWndVeTNOWGE2MGZKb05nUnZJR3RHWUdtVGphd3c2MU9VM0lFM2lnX2x3?oc=5"
+     3.38,
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
     ],
     [
-     18.26,
-     "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
+     9.38,
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
     ],
     [
-     34.01,
-     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTN0NDRRemxzSndCb0VUdGRMV0xQOXpXOEpaSmJYNnBURzBoN0hzUFR3OVRUMVREODM5MXA4WUZpSW9mX2FNX3AzS29VYmdMOFg2bjlWc2syVi1uSmVpdFhXWnJJaVoxbjFUc3V2RkFubEQwT3JjNGVadWsxZmctZXpiVU91SHhmZUJYUEZyYzV3VHpOOGtySGJ4MHI1OTR5QmsyMjFtb3NtV00?oc=5"
-    ],
-    [
-     40.85,
-     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDb2dncVZ1ZkprejhyV1A0MTliUjVPVTd6bFJZa3V1UDd1bUlwY0xRaWFyMHlJSXBfWExXSFpIX2NzUWV6ZFdUOGtoQlJwRWNKM1RUYnRCRjZ1UEY5LVR5Zm94U29aazhya1JReHJwZzFJNkNUck1ZTA?oc=5"
-    ],
-    [
-     46.06,
+     14.45,
      null
     ]
    ]
   },
   "world": {
-   "file": "audio/2026-12-26-world.mp3",
-   "seconds": 48,
+   "file": "audio/2026-12-27-world.mp3",
+   "seconds": 55,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "1c6abaeb9aef",
+   "hash": "3403a76e476b",
    "marks": [
     [
      0.0,
@@ -2249,446 +1160,21 @@
     ],
     [
      4.22,
-     "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+     "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     ],
     [
-     16.49,
-     "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
+     19.22,
+     "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
     ],
     [
-     31.08,
-     "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+     32.9,
+     "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
     ],
     [
-     42.98,
-     null
-    ]
-   ]
-  },
-  "since": {
-   "file": "audio/2026-12-26-since.mp3",
-   "seconds": 268,
-   "voice": "en-US-AvaMultilingualNeural",
-   "hash": "1820191698f8",
-   "marks": [
-    [
-     0.0,
-     null
-    ],
-    [
-     4.85,
-     "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
-    ],
-    [
-     23.71,
-     "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays"
-    ],
-    [
-     31.66,
-     "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
-    ],
-    [
-     44.16,
-     "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-    ],
-    [
-     59.59,
-     "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
-    ],
-    [
-     71.23,
-     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWFwbHk4RjdpcmdueGpEUGN6ZEtwS2ZNUjVJQTZFLWd1M2RoSmZXdWlqR1FBV3lwTUxTME0yYWh2aThmeUhFSWRncnI0WlpTLUVWeUEtalJoZGtucVNKbTBhLVNTOHBFaDM3NnZIOGdQXy1seE9Ud3UxZVpyTFVURVFxbEk1SmotblZiVTlzdTNneURILTJKOWJfZ05IUXFLUEl5MlVJOTFwVXQzXzUyV3hsYkhSLXFkLWhCREFKeGhVN1paT094WkRYNzUzS3cyNTFpM0xieHM0aEdWN1BocNIB7gFBVV95cUxNT2RnekJ0SmowbGFJb2NXQlNKV2F6Mi04QmZHVThCMV9Rd0lwMUZWejBKTFhPMW5ZZ2ROTDM4bXdLMzhuVzh2N05Ic1RZakd0WlBwQzlUaUdVa1VhamZHLXI2UTE1VnBPSG1jelNybjFGMUxfXzk0ZTdVTjZpT0VkbXNxVGlYZUJaTXJHSnZQcG56aWRGdVIzblVSLWZIX0RMaGQ3NjlBXzkxTUVfcnNHbUJXV2F4dlp5ak9rbHd6eXlkU1VfM01LM08tRnVPa3RsVDBwZEpoSi1oeXBQMno2X2F3Q0JxZjdiR0txSXpn?oc=5"
-    ],
-    [
-     80.52,
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5"
-    ],
-    [
-     86.33,
-     "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
-    ],
-    [
-     95.21,
-     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5"
-    ],
-    [
-     103.68,
-     "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
-    ],
-    [
-     117.65,
-     "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece"
-    ],
-    [
-     131.52,
-     "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy"
-    ],
-    [
-     145.54,
-     "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece"
-    ],
-    [
-     160.99,
-     "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding"
-    ],
-    [
-     176.04,
-     "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
-    ],
-    [
-     190.8,
-     "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
-    ],
-    [
-     202.9,
-     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5"
-    ],
-    [
-     212.86,
-     "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-    ],
-    [
-     234.98,
-     "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
-    ],
-    [
-     253.22,
-     "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance"
-    ],
-    [
-     262.9,
+     50.45,
      null
     ]
    ]
   }
- },
- "updated": "23:51 IST",
- "since": {
-  "items": [
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
-    "source": "BleepingComputer",
-    "also": [],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
-    "added": "23:51"
-   },
-   {
-    "group": "space",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
-    "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays",
-    "source": "Spaceflight Now",
-    "also": [
-     "SpaceX watch"
-    ],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Launch"
-    ],
-    "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is…",
-    "added": "23:51"
-   },
-   {
-    "group": "space",
-    "sub": "",
-    "n_sources": 1,
-    "title": "January full moon 2027: When, where and how to see the Wolf Moon",
-    "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
-    "source": "Space.com",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Launch"
-    ],
-    "summary": "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
-    "added": "23:51"
-   },
-   {
-    "group": "world",
-    "sub": "World & conflict",
-    "n_sources": 2,
-    "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-    "source": "Al Jazeera",
-    "also": [
-     "Reuters"
-    ],
-    "age": "27m",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-    "added": "23:51"
-   },
-   {
-    "group": "world",
-    "sub": "World & conflict",
-    "n_sources": 1,
-    "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-    "source": "Al Jazeera",
-    "also": [],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-    "added": "23:51"
-   },
-   {
-    "group": "cyber",
-    "sub": "Ransomware",
-    "n_sources": 1,
-    "title": "Cyberattack keeps Rajasthan govt websites down for third day, 30 lakh farmers affected",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdWFwbHk4RjdpcmdueGpEUGN6ZEtwS2ZNUjVJQTZFLWd1M2RoSmZXdWlqR1FBV3lwTUxTME0yYWh2aThmeUhFSWRncnI0WlpTLUVWeUEtalJoZGtucVNKbTBhLVNTOHBFaDM3NnZIOGdQXy1seE9Ud3UxZVpyTFVURVFxbEk1SmotblZiVTlzdTNneURILTJKOWJfZ05IUXFLUEl5MlVJOTFwVXQzXzUyV3hsYkhSLXFkLWhCREFKeGhVN1paT094WkRYNzUzS3cyNTFpM0xieHM0aEdWN1BocNIB7gFBVV95cUxNT2RnekJ0SmowbGFJb2NXQlNKV2F6Mi04QmZHVThCMV9Rd0lwMUZWejBKTFhPMW5ZZ2ROTDM4bXdLMzhuVzh2N05Ic1RZakd0WlBwQzlUaUdVa1VhamZHLXI2UTE1VnBPSG1jelNybjFGMUxfXzk0ZTdVTjZpT0VkbXNxVGlYZUJaTXJHSnZQcG56aWRGdVIzblVSLWZIX0RMaGQ3NjlBXzkxTUVfcnNHbUJXV2F4dlp5ak9rbHd6eXlkU1VfM01LM08tRnVPa3RsVDBwZEpoSi1oeXBQMno2X2F3Q0JxZjdiR0txSXpn?oc=5",
-    "source": "Ransomware watch",
-    "also": [],
-    "age": "10h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "",
-    "added": "23:51"
-   },
-   {
-    "group": "cyber",
-    "sub": "Ransomware",
-    "n_sources": 2,
-    "title": "FIR registered over LockBit ransomware attack on BESCOM server",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjNqc0Rwc3BrV3R6OGw3OHZsVHlobjdvQnVTUjQ0My1ReE1Wa09RR3N3Y0ZFVXRYUHZVLWFjQ2FxcWZhOVVsY3pHVlB2cWZnSkxkaEQ3SHdUZ0RLQlhHMmtGeV9xUUxnM2txNEs1MDFzUkg4QndPZVVEMWNmUjVSWElITTRoMVQtcHhqN01Ta24yWEdvY09na0Nwblp1Zm1pdDRZX3l1VXhBUW9iTTd1UExUVGMzdndSOHc00gHAAUFVX3lxTE5HSS1IQl9pa1lIQl91NWVKUEpjZDRoZ0poSzhET0VsOUlUaElMY0dEanBLdU8xaVZQLUtOY3VjUVJxVG5VYkhGbXFGdllZcnRzc3k5NnRxUGtnRk9IYjFUY1pPcWFDOXhYOWg2U2dEanBfdzNiYWRnSWhVblV3NWN4RHBzVFF5alFmaThqOXd5c1N3Z1BzejZtVFQyX0tXcFVBeVNMU0xrWGE5RllQVHZ1ZU9LaE0wcWVTdVdYcGFkVw?oc=5",
-    "source": "Ransomware watch",
-    "also": [
-     "The Hindu"
-    ],
-    "age": "59m",
-    "tier": 2,
-    "chips": [
-     "Ransomware"
-    ],
-    "summary": "",
-    "added": "21:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
-    "source": "BleepingComputer",
-    "also": [],
-    "age": "29m",
-    "tier": 0,
-    "chips": [],
-    "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
-    "added": "21:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Ransomware",
-    "n_sources": 1,
-    "title": "Cyberattack disrupts BESCOM's solar rooftop services, FIR registered",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGo1clhrd1kxNzVtVVVuR0YxWm5YS19xc1A0c2xFR1FhbGQ2RlNqWnZReUM2eEtVYzZaMGFTamJEZl9rLVpORlB3LWx2TGJYUFR5VnhEVVQyUWlFaWd4dWI0X2lwVkVCSGtjdlhudE5fYzJKNlVMUnN6ZFlHOURSN1o1S3NLSU1RR0ZjTkVNOEdOcHlqMHl0SVlUb3NuZGlHWkZFVDNZMzVWd2dpQ0xRQXBQejlMSDVjZkE0YkVZVWtIWXp5R2ZyVVpSdzXSAdIBQVVfeXFMTlpQam52RnQtUExYeTdvX3E2QW5HRGFkd0E0Y0Z4WGc1aXozR0JPSnVkRUZuNG9kb19CZ0lLbnJwaE0tWjNHdUJlbnppd2taRUlhRHE1MUs3VUw3SVFlY25TS0ZLQk5DaWUtUU5FcjlxeHJWQVhiMkxmVzNHUXR6Y0lBZ2dBZWlpalYzdkZ1QUNZZzZEWVN2NnJtWlpPTmRScmZodFc2bWlaUE90cFFwQ1EzeXMzSE9kNmNvZ01sODhkaXF4SndmUnUzY2hBek5nMVdB?oc=5",
-    "source": "Ransomware watch",
-    "also": [],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "",
-    "added": "21:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-    "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "also": [],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
-    "added": "21:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Third-year MBBS student suspended over privacy breach complaints",
-    "url": "https://www.thehindu.com/news/national/telangana/third-year-mbbs-student-suspended-over-privacy-breach-complaints/article71859589.ece",
-    "source": "The Hindu",
-    "also": [],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "Student placed under suspension pending inquiry; management submits material to police and offers counselling to affected students",
-    "added": "21:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Privacy & law",
-    "n_sources": 1,
-    "title": "Meeting the Moment: Reclaiming Control of Your Data",
-    "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
-    "source": "EFF",
-    "also": [],
-    "age": "2h",
-    "tier": 0,
-    "chips": [],
-    "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s why EFF provides…",
-    "added": "21:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "IPA opposes data exclusivity, warns of delays in affordable generic medicines",
-    "url": "https://www.thehindu.com/sci-tech/health/ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-generic-medicines/article71859042.ece",
-    "source": "The Hindu",
-    "also": [],
-    "age": "5m",
-    "tier": 3,
-    "chips": [
-     "National"
-    ],
-    "summary": "Indian Pharmaceutical Alliance challenges the argument that stronger data protection is necessary to attract investment in pharmaceutical research",
-    "added": "18:28"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 1,
-    "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
-    "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding",
-    "source": "Inc42",
-    "also": [],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "Funding"
-    ],
-    "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam…",
-    "added": "17:31"
-   },
-   {
-    "group": "world",
-    "sub": "World & conflict",
-    "n_sources": 1,
-    "title": "What’s happening along the Sudan-Ethiopia border?",
-    "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-    "source": "Al Jazeera",
-    "also": [],
-    "age": "2h",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-    "added": "17:31"
-   },
-   {
-    "group": "world",
-    "sub": "World & conflict",
-    "n_sources": 1,
-    "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-    "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-    "source": "Al Jazeera",
-    "also": [],
-    "age": "4h",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
-    "added": "17:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Privacy & law",
-    "n_sources": 2,
-    "title": "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOGZOTDdWZHNQMzRtbzZuRWF1YkxVWTROMFJrU3ktTGZiUm5WOU80cl9IX3N6dW5PdFV4bm43MXBFU0RReFRMNUlZZVpvRE9JX0thNkhIVVhERmNNSW9JSG04M1pnQ0JOU1U0cWpjMXhtVkNvWnhSZ1dTdkhCYVZsMW5yM1pPNWI5VUkyYTRNWFZiMkdqSE02QUxMNkFOZWZQbGExRzRycnUzU0xZOTh3OFREajJuOEVTWFUtMWFxZG5uLVFXSVk5R3MxTXA3MV9DOEtDMV9HOU9kZ1lJVi1KZHRMNmo5MThadzZwOXNn0gHzAUFVX3lxTE5kYVIwa0xXTzlWb0VocnF0QkxUTTl0ellQdlo5T29uQzlabmdYVWljc1dRbkFRMVNtMmZpOG5tWm5meW5tMC0yYkF6ZXlmZ2hEZ2laTktobVhxTXEtMW9WVXJBR2ZUb1ROZGdaUkJGQnlQV3ZoZzNwcVgwd013azg1VDcxbTdqUGVTVE9qZG5UR0Y4QnpmNFZQTkRQSlB5UjR4YW01OWlqRGlFZ0lKaktZMGotV3RsY1lvWjBKZS04TGo5dzlCUWVlbVlvbXZQRVJ3NGh6dUlFdG1PTFJYMjZBb05kNklaM2tJWnBCTU5QdEFfUQ?oc=5",
-    "source": "DPDP & data protection",
-    "also": [
-     "Mint Technology"
-    ],
-    "age": "58m",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "",
-    "added": "17:25"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-    "source": "The Hacker News",
-    "also": [],
-    "age": "3h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on…",
-    "added": "17:25"
-   },
-   {
-    "group": "cyber",
-    "sub": "Ransomware",
-    "n_sources": 1,
-    "title": "Blackout ransomware gang claims arkade.in",
-    "url": "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0",
-    "source": "Ransomware.live (India)",
-    "also": [],
-    "age": "3h",
-    "tier": 2,
-    "chips": [
-     "Ransomware"
-    ],
-    "summary": "Arkade Developers Limited is an Indian real estate developer founded in 1... Leak deadline: 2027-01-15 23:00:00 UTC",
-    "added": "17:25"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 1,
-    "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
-    "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance",
-    "source": "Inc42",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Funding"
-    ],
-    "summary": "Fintech unicorn CRED has received approval from the RBI to acquire the remaining 74.78% stake in NBFC Newtap Finance through…",
-    "added": "17:25"
-   }
-  ]
  }
 }

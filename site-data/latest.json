@@ -1425,6 +1425,113 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
+   ],
+   [
+    "head",
+    "AI-driven cyberattacks cut across sectors in 2026; govt tightens rules.",
+    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
+   ],
+   [
+    "body",
+    "Cyber incidents affected Indian sectors in 2026, and CERT-In reported 10.75 lakh during half-year alone.",
+    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
+   ],
+   [
+    "head",
+    "India's decade-long stock winning streak at risk as AI hedge fades.",
+    "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/maybank-singapore-cyberattack-affects-1160-customers-with-s227000-in-unauthorised-transfers/137095222"
+   ],
+   [
+    "head",
+    "Maybank Singapore cyberattack affects 1,160 customers, with S$227,000 in unauthorised transfers.",
+    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/maybank-singapore-cyberattack-affects-1160-customers-with-s227000-in-unauthorised-transfers/137095222"
+   ],
+   [
+    "body",
+    "Maybank Singapore detected unusual activity on December 24 and temporarily suspended its Maybank2u SG web banking service. The incident affected around 1,160 customers; 138 experienced unauthorised transfers totalling S$227,000.",
+    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/maybank-singapore-cyberattack-affects-1160-customers-with-s227000-in-unauthorised-transfers/137095222"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
+   ],
+   [
+    "head",
+    "Stock Market LIVE: Sensex drops 200 pts, Nifty tests 25,200; Nifty PSU Bank down 1%.",
+    "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
+   ],
+   [
+    "body",
+    "Sensex Today Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.27 per cent and 0.46 per cent, respectively",
+    "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
+   ],
+   [
+    "label",
+    "Now, ipos.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-opens-today-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137095763.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-opens-today-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137095763.cms"
+   ],
+   [
+    "head",
+    "Oswal Cables IPO opens today: Should you subscribe? Check price band, objectives and brokerage reviews.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-opens-today-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137095763.cms"
+   ],
+   [
+    "body",
+    "Oswal Cables' 435 crore rupees IPO opens on December 28 and closes on December 30, with a price band of 100 rupees–106 per share.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-opens-today-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137095763.cms"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Gold Falls Amid Expectations for More Rate Hikes.",
+    "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Gold fell amid expectations for more rate hikes by the Federal Reserve and a strong U.S. dollar.",
+    "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -1787,6 +1894,157 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-28-since.mp3",
+   "seconds": 120,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "7032d692b719",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
+    ],
+    [
+     20.45,
+     "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
+    ],
+    [
+     28.27,
+     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/maybank-singapore-cyberattack-affects-1160-customers-with-s227000-in-unauthorised-transfers/137095222"
+    ],
+    [
+     58.92,
+     "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
+    ],
+    [
+     82.8,
+     "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-opens-today-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137095763.cms"
+    ],
+    [
+     104.4,
+     "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
+    ],
+    [
+     115.3,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "AI-driven cyberattacks cut across sectors in 2026; govt tightens rules",
+    "url": "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238",
+    "source": "ETCISO",
+    "also": [
+     "CERT-In watch"
+    ],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Ransomware",
+     "India"
+    ],
+    "summary": "Cyber incidents affected Indian sectors in 2026, and CERT-In reported 10.75 lakh during half-year alone. Ransomware, breaches and fraud hit companies, banks, infrastructure and government services, with differing reported consequences…",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 3,
+    "title": "India's decade-long stock winning streak at risk as AI hedge fades",
+    "url": "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html",
+    "source": "Business Standard Markets",
+    "also": [
+     "ET Stocks",
+     "Mint Markets"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "The NSE Nifty 50 Index has dropped more than 3% in December after posting its best month since 2020 in November, a rally that briefly erased its losses for the year and took it close to a record high",
+    "added": "09:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Maybank Singapore cyberattack affects 1,160 customers, with S$227,000 in unauthorised transfers",
+    "url": "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/maybank-singapore-cyberattack-affects-1160-customers-with-s227000-in-unauthorised-transfers/137095222",
+    "source": "ETCISO",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Maybank Singapore detected unusual activity on December 24 and temporarily suspended its Maybank2u SG web banking service. The incident affected around 1,160 customers; 138 experienced unauthorised transfers totalling S$227,000. The bank…",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Stock Market LIVE: Sensex drops 200 pts, Nifty tests 25,200; Nifty PSU Bank down 1%",
+    "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
+    "source": "Business Standard Markets",
+    "also": [
+     "ET Stocks"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.27 per cent and 0.46 per cent, respectively",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "IPOs",
+    "n_sources": 1,
+    "title": "Oswal Cables IPO opens today: Should you subscribe? Check price band, objectives and brokerage reviews",
+    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-opens-today-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137095763.cms",
+    "source": "ET IPOs",
+    "also": [],
+    "age": "44m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Oswal Cables' Rs 435 crore IPO opens on December 28 and closes on December 30, with a price band of Rs 100–106 per share. The issue comprises a fresh issue worth Rs 300 crore and an OFS of 1.27 crore shares worth Rs 135 crore by promoter…",
+    "added": "09:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Gold Falls Amid Expectations for More Rate Hikes",
+    "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Gold fell amid expectations for more rate hikes by the Federal Reserve and a strong U.S. dollar.",
+    "added": "09:31"
+   }
+  ]
+ },
+ "updated": "09:31 IST"
 }

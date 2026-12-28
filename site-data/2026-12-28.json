@@ -1429,17 +1429,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 12 stories, in brief.",
+    "Here's what's new since this morning, boss. 18 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with threats.",
-    "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    "Number one.",
+    "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPelI3SXEweGpwanByYldSZVlITG02c0NxNThFU3pIcGU0SHhVc0RSS1E5WEFXcWVHRHQ1eDc1bDYzcTliVEhONVVYVlQtYlJpTUVxVGxlNURLZGtNSHZuZU9QLVlvU1FOQklyeHJSNWdNSjNqb3JMcDUtSV9FZTJOMllQa0ZNblhWNzJJd1o0TGNIQ1k3d1hpYzVtdXoxOXVrd0o1U2JZZnllNzM1OWsyNU9nbWMyb0lNMC1jZTlIZExzZDNHRDZNM1Q3bEhGYm5lS3Bna1JxeW1vb0d0M0g5YWdCczJreUxXcUtva3JBWlQxWElsc2VkUW5MX0tKaXFVU1FCdVpXRUpYWUJPS29PMG5CTEpUOG1wTUZUdlg5U3pZX3laVjdJQ3RWRXRpTW0tYTNvbUNKc2JNYVgzcGhpaUItUUdNUDZlNk1WZzZzMU40NS02dUNfUEFTSEE2aW80Z1Q3Z1E0VE5JeFZrMHM3cS130gGOAkFVX3lxTE00TzdraWpraVZWOUdYRlFsOUVwZUhXQzZXMldtQWFPTFNNS2dodzdZTjdsTFZFWTRocHhBTExNaGlLYmxYRTlwT2k5NzNRSFAwV2tiYnBfTTBiUnF4X2R4YjNWTmJ0MFZRb0tVZE82MjVPYUVGX1gwejNXTkE1b29ndV9NYUFFX3JRUnFoZzB0RjZqRl9meERSa3VveFNvTnQ4MjQ3VWY0b0lQU3JpR3Zid3FpRlY4TTNMekxzNDB1TTMtMnc0WThObERUcHBrMEhqa09TR0tfeF9xb0E4eWd2Znd4d0tkRmotd3ZZUHY5N2hHMUttMFc0S2psakZ5UVYxVjFYYkJBWkJCSjVWUQ?oc=5"
+   ],
+   [
+    "head",
+    "CERT-In issues second high-severity Apple warning in a week over actively exploited flaw.",
+    "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPelI3SXEweGpwanByYldSZVlITG02c0NxNThFU3pIcGU0SHhVc0RSS1E5WEFXcWVHRHQ1eDc1bDYzcTliVEhONVVYVlQtYlJpTUVxVGxlNURLZGtNSHZuZU9QLVlvU1FOQklyeHJSNWdNSjNqb3JMcDUtSV9FZTJOMllQa0ZNblhWNzJJd1o0TGNIQ1k3d1hpYzVtdXoxOXVrd0o1U2JZZnllNzM1OWsyNU9nbWMyb0lNMC1jZTlIZExzZDNHRDZNM1Q3bEhGYm5lS3Bna1JxeW1vb0d0M0g5YWdCczJreUxXcUtva3JBWlQxWElsc2VkUW5MX0tKaXFVU1FCdVpXRUpYWUJPS29PMG5CTEpUOG1wTUZUdlg5U3pZX3laVjdJQ3RWRXRpTW0tYTNvbUNKc2JNYVgzcGhpaUItUUdNUDZlNk1WZzZzMU40NS02dUNfUEFTSEE2aW80Z1Q3Z1E0VE5JeFZrMHM3cS130gGOAkFVX3lxTE00TzdraWpraVZWOUdYRlFsOUVwZUhXQzZXMldtQWFPTFNNS2dodzdZTjdsTFZFWTRocHhBTExNaGlLYmxYRTlwT2k5NzNRSFAwV2tiYnBfTTBiUnF4X2R4YjNWTmJ0MFZRb0tVZE82MjVPYUVGX1gwejNXTkE1b29ndV9NYUFFX3JRUnFoZzB0RjZqRl9meERSa3VveFNvTnQ4MjQ3VWY0b0lQU3JpR3Zid3FpRlY4TTNMekxzNDB1TTMtMnc0WThObERUcHBrMEhqa09TR0tfeF9xb0E4eWd2Znd4d0tkRmotd3ZZUHY5N2hHMUttMFc0S2psakZ5UVYxVjFYYkJBWkJCSjVWUQ?oc=5"
    ],
    [
     "label",
-    "Number one.",
+    "Number two.",
+    "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
+   ],
+   [
+    "head",
+    "Iran Steps Up Attacks on Ships in the Middle East.",
+    "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup"
+   ],
+   [
+    "head",
+    "UPI transactions fell 3.0% to 24.72 billion in Nov 2026, but daily average continued to rise.",
+    "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup"
+   ],
+   [
+    "body",
+    "Despite a 3% monthly decline in overall UPI transactions, average daily transaction volumes rose 0.3% and daily transaction value increased 2% in November.",
+    "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup"
+   ],
+   [
+    "label",
+    "Starting with startups and funding.",
+    "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
+   ],
+   [
+    "head",
+    "Govt accords highest priority to cybersecurity, be it financial, other sectors: IT Secretary.",
+    "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
+   ],
+   [
+    "body",
+    "The government says cybersecurity remains a priority, with resources to be deployed against threats across financial and other sectors.",
+    "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
+   ],
+   [
+    "head",
+    "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
+   ],
+   [
+    "body",
+    "Stock Market Outlook for 2027: A sustained fall in crude oil prices to $70 a barrel could fuel a broader stock market rally, says Axis Mutual Fund.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
+   ],
+   [
+    "head",
+    "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack.",
+    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
+   ],
+   [
+    "body",
+    "The company said “limited information” about some customers was accessed and that affected users were told by email.",
+    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
    ],
    [
@@ -1454,7 +1544,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
    ],
    [
@@ -1464,7 +1554,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers"
    ],
    [
@@ -1484,7 +1574,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
    ],
    [
@@ -1499,7 +1589,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229"
    ],
    [
@@ -1514,7 +1604,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html"
    ],
    [
@@ -1524,7 +1614,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
    ],
    [
@@ -1539,7 +1629,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
    ],
    [
@@ -1549,7 +1639,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/maybank-singapore-cyberattack-affects-1160-customers-with-s227000-in-unauthorised-transfers/137095222"
    ],
    [
@@ -1564,7 +1654,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
    ],
    [
@@ -1584,7 +1674,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-opens-today-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137095763.cms"
    ],
    [
@@ -1599,7 +1689,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
    ],
    [
@@ -1658,107 +1748,107 @@
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5"
    ],
    [
-    100.54,
+    100.63,
     null
    ],
    [
-    103.01,
+    103.1,
     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
    ],
    [
-    107.04,
+    107.14,
     null
    ],
    [
-    108.91,
+    109.01,
     "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432"
    ],
    [
-    120.98,
+    121.08,
     "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece"
    ],
    [
-    128.42,
+    128.52,
     "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece"
    ],
    [
-    133.56,
+    133.66,
     null
    ],
    [
-    135.43,
+    135.53,
     "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers"
    ],
    [
-    147.62,
+    147.72,
     "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html"
    ],
    [
-    159.31,
+    159.41,
     "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling"
    ],
    [
-    163.2,
+    163.3,
     null
    ],
    [
-    166.2,
+    166.3,
     "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html"
    ],
    [
-    173.47,
+    173.57,
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html"
    ],
    [
-    183.89,
+    183.98,
     "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-4-issues-to-raise-around-rs-1000-crore-in-final-week-of-2026/articleshow/137094074.cms"
    ],
    [
-    198.62,
+    198.72,
     null
    ],
    [
-    201.36,
+    201.46,
     "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
    ],
    [
-    207.77,
+    207.86,
     "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main"
    ],
    [
-    213.89,
+    213.98,
     "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main"
    ],
    [
-    226.92,
+    227.02,
     null
    ],
    [
-    228.79,
+    228.89,
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndUxBWTl1OENoOTBpQ3RiQ2tKMDJSSXB4MHJPWEZmR1JYcWR4R2xzZjdUSVlHQnF0VUtUYUFqVGJkamJvc3lpQUh4dzdOOFIzc2VQSWc4dEJkTWs?oc=5"
    ],
    [
-    233.3,
+    233.4,
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5"
    ],
    [
-    243.55,
+    243.65,
     null
    ],
    [
-    245.57,
+    245.66,
     "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss"
    ],
    [
-    248.95,
+    249.05,
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5"
    ],
    [
-    253.46,
+    253.56,
     "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
    ],
    [
-    264.36,
+    264.46,
     null
    ]
   ]
@@ -1766,7 +1856,7 @@
  "section_audio": {
   "cyber": {
    "file": "audio/2026-12-28-cyber.mp3",
-   "seconds": 28,
+   "seconds": 29,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "31da14d237ae",
    "marks": [
@@ -1779,7 +1869,7 @@
      "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5"
     ],
     [
-     24.26,
+     24.38,
      null
     ]
    ]
@@ -1982,9 +2072,9 @@
   },
   "since": {
    "file": "audio/2026-12-28-since.mp3",
-   "seconds": 204,
+   "seconds": 291,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "12b134874c30",
+   "hash": "4406061b6756",
    "marks": [
     [
      0.0,
@@ -1992,54 +2082,78 @@
     ],
     [
      4.75,
+     "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPelI3SXEweGpwanByYldSZVlITG02c0NxNThFU3pIcGU0SHhVc0RSS1E5WEFXcWVHRHQ1eDc1bDYzcTliVEhONVVYVlQtYlJpTUVxVGxlNURLZGtNSHZuZU9QLVlvU1FOQklyeHJSNWdNSjNqb3JMcDUtSV9FZTJOMllQa0ZNblhWNzJJd1o0TGNIQ1k3d1hpYzVtdXoxOXVrd0o1U2JZZnllNzM1OWsyNU9nbWMyb0lNMC1jZTlIZExzZDNHRDZNM1Q3bEhGYm5lS3Bna1JxeW1vb0d0M0g5YWdCczJreUxXcUtva3JBWlQxWElsc2VkUW5MX0tKaXFVU1FCdVpXRUpYWUJPS29PMG5CTEpUOG1wTUZUdlg5U3pZX3laVjdJQ3RWRXRpTW0tYTNvbUNKc2JNYVgzcGhpaUItUUdNUDZlNk1WZzZzMU40NS02dUNfUEFTSEE2aW80Z1Q3Z1E0VE5JeFZrMHM3cS130gGOAkFVX3lxTE00TzdraWpraVZWOUdYRlFsOUVwZUhXQzZXMldtQWFPTFNNS2dodzdZTjdsTFZFWTRocHhBTExNaGlLYmxYRTlwT2k5NzNRSFAwV2tiYnBfTTBiUnF4X2R4YjNWTmJ0MFZRb0tVZE82MjVPYUVGX1gwejNXTkE1b29ndV9NYUFFX3JRUnFoZzB0RjZqRl9meERSa3VveFNvTnQ4MjQ3VWY0b0lQU3JpR3Zid3FpRlY4TTNMekxzNDB1TTMtMnc0WThObERUcHBrMEhqa09TR0tfeF9xb0E4eWd2Znd4d0tkRmotd3ZZUHY5N2hHMUttMFc0S2psakZ5UVYxVjFYYkJBWkJCSjVWUQ?oc=5"
+    ],
+    [
+     11.45,
+     "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
+    ],
+    [
+     16.18,
+     "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup"
+    ],
+    [
+     37.9,
+     "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
+    ],
+    [
+     56.02,
+     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
+    ],
+    [
+     78.02,
+     "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
+    ],
+    [
+     93.65,
      "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
     ],
     [
-     22.8,
+     109.82,
      "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
     ],
     [
-     30.94,
+     117.96,
      "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers"
     ],
     [
-     51.67,
+     138.7,
      "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
     ],
     [
-     65.59,
+     152.62,
      "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229"
     ],
     [
-     80.52,
+     167.54,
      "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html"
     ],
     [
-     90.26,
+     177.29,
      "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
     ],
     [
-     105.74,
+     192.77,
      "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
     ],
     [
-     111.7,
+     198.72,
      "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/maybank-singapore-cyberattack-affects-1160-customers-with-s227000-in-unauthorised-transfers/137095222"
     ],
     [
-     142.34,
+     229.37,
      "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
     ],
     [
-     166.22,
+     253.25,
      "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-opens-today-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137095763.cms"
     ],
     [
-     187.82,
+     274.85,
      "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
     ],
     [
-     198.72,
+     285.74,
      null
     ]
    ]
@@ -2047,6 +2161,108 @@
  },
  "since": {
   "items": [
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "CERT-In issues second high-severity Apple warning in a week over actively exploited flaw",
+    "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPelI3SXEweGpwanByYldSZVlITG02c0NxNThFU3pIcGU0SHhVc0RSS1E5WEFXcWVHRHQ1eDc1bDYzcTliVEhONVVYVlQtYlJpTUVxVGxlNURLZGtNSHZuZU9QLVlvU1FOQklyeHJSNWdNSjNqb3JMcDUtSV9FZTJOMllQa0ZNblhWNzJJd1o0TGNIQ1k3d1hpYzVtdXoxOXVrd0o1U2JZZnllNzM1OWsyNU9nbWMyb0lNMC1jZTlIZExzZDNHRDZNM1Q3bEhGYm5lS3Bna1JxeW1vb0d0M0g5YWdCczJreUxXcUtva3JBWlQxWElsc2VkUW5MX0tKaXFVU1FCdVpXRUpYWUJPS29PMG5CTEpUOG1wTUZUdlg5U3pZX3laVjdJQ3RWRXRpTW0tYTNvbUNKc2JNYVgzcGhpaUItUUdNUDZlNk1WZzZzMU40NS02dUNfUEFTSEE2aW80Z1Q3Z1E0VE5JeFZrMHM3cS130gGOAkFVX3lxTE00TzdraWpraVZWOUdYRlFsOUVwZUhXQzZXMldtQWFPTFNNS2dodzdZTjdsTFZFWTRocHhBTExNaGlLYmxYRTlwT2k5NzNRSFAwV2tiYnBfTTBiUnF4X2R4YjNWTmJ0MFZRb0tVZE82MjVPYUVGX1gwejNXTkE1b29ndV9NYUFFX3JRUnFoZzB0RjZqRl9meERSa3VveFNvTnQ4MjQ3VWY0b0lQU3JpR3Zid3FpRlY4TTNMekxzNDB1TTMtMnc0WThObERUcHBrMEhqa09TR0tfeF9xb0E4eWd2Znd4d0tkRmotd3ZZUHY5N2hHMUttMFc0S2psakZ5UVYxVjFYYkJBWkJCSjVWUQ?oc=5",
+    "source": "CERT-In watch",
+    "also": [],
+    "age": "3h",
+    "tier": 1,
+    "chips": [
+     "Exploited",
+     "India"
+    ],
+    "summary": "",
+    "added": "17:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Iran Steps Up Attacks on Ships in the Middle East",
+    "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Exploited",
+     "Escalation"
+    ],
+    "summary": "A total of seven vessels have come under attack in the Persian Gulf, the Strait of Hormuz, and the Gulf of Oman since December 24, as Iran continues to target oil shipments from the Middle East, keeping the market on alert about potential…",
+    "added": "17:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "UPI transactions fell 3.0% to 24.72 billion in Nov 2026, but daily average continued to rise",
+    "url": "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup",
+    "source": "MediaNama",
+    "also": [],
+    "age": "28m",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "Despite a 3% monthly decline in overall UPI transactions, average daily transaction volumes rose 0.3% and daily transaction value increased 2% in November.",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Govt accords highest priority to cybersecurity, be it financial, other sectors: IT Secretary",
+    "url": "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms",
+    "source": "ET Startups",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Funding"
+    ],
+    "summary": "The government says cybersecurity remains a priority, with resources to be deployed against threats across financial and other sectors. After recent cyber incidents at Indian banks raised security concerns, Krishnan said the issue was…",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors",
+    "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html",
+    "source": "Mint Markets",
+    "also": [
+     "Energy & Fed"
+    ],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Stock Market Outlook for 2027: A sustained fall in crude oil prices to $70 a barrel could fuel a broader stock market rally, says Axis Mutual Fund. The fund sees opportunities in capital goods, auto ancillaries and electronics…",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack",
+    "source": "SecurityWeek",
+    "also": [],
+    "age": "2h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email.",
+    "added": "17:31"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -2259,5 +2475,5 @@
    }
   ]
  },
- "updated": "13:32 IST"
+ "updated": "17:31 IST"
 }

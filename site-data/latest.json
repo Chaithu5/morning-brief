@@ -1,15 +1,15 @@
 {
  "version": 1,
  "owner": "Chaithu",
- "date": "2026-12-27",
- "label": "Sunday, 27 December 2026",
+ "date": "2026-12-28",
+ "label": "Monday, 28 December 2026",
  "generated": "07:16 IST",
  "stats": {
-  "scanned": 967,
-  "sources": 51,
+  "scanned": 921,
+  "sources": 42,
   "must_read": 5,
-  "stories": 18,
-  "minutes": 9
+  "stories": 27,
+  "minutes": 14
  },
  "threat": {
   "level": "Guarded",
@@ -19,86 +19,117 @@
  },
  "must_read": [
   {
-   "group": "cyber",
-   "sub": "Bug bounty & research",
-   "n_sources": 1,
-   "title": "Intigriti Bug Bytes #243 - December 2026 🚀",
-   "url": "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
-   "source": "Intigriti Bug Bytes",
-   "also": [],
-   "age": "25h",
-   "tier": 0,
-   "chips": [],
-   "summary": "Welcome to the last edition of Bug Bytes for 2026! In this month's issue, we'll be featuring: Pre-auth RCE in IIS from a single GET request Turning documented CDN features into platform-wide XSS A 0-click AirDrop chain built on a TLS bug $31,337 for a bug in Gemini chat titles Bypassing CSP with a new HTML element And…",
-   "why": ""
-  },
-  {
-   "group": "cyber",
-   "sub": "Ransomware",
-   "n_sources": 1,
-   "title": "Thegentlemen ransomware gang claims Melimu",
-   "url": "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
-   "source": "Ransomware.live (India)",
-   "also": [],
-   "age": "8h",
-   "tier": 2,
-   "chips": [
-    "Ransomware"
+   "group": "stocks",
+   "sub": "Markets",
+   "n_sources": 2,
+   "title": "Global stocks hesitant as US bill to curb China's chip access casts shadow",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms",
+   "source": "ET Markets",
+   "also": [
+    "Reuters"
    ],
-   "summary": "melimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India. The product began as a tablet-based 'Digital University-in-a-Box' for African universities; it now serves associations, universities…",
-   "why": "Shows who the active gangs are hitting this week. Check whether a vendor or partner of yours is on the list."
-  },
-  {
-   "group": "economy",
-   "sub": "",
-   "n_sources": 1,
-   "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
-   "source": "OilPrice.com",
-   "also": [],
-   "age": "1h",
+   "age": "33m",
    "tier": 3,
    "chips": [
     "Markets"
    ],
-   "summary": "As Iraq pushes OPEC+ to raise its quota to 5.9 million barrels per day (bpd) while pursuing a long-term domestic capacity target of 10 million bpd by 2030–2032, Baghdad last week signed deals with U.S. majors ExxonMobil and Chevron to respectively develop the supergiant Majnoon and West Qurna 2 oilfields. ExxonMobil’s…",
-   "why": "Energy and rates move prices and markets in India too."
+   "summary": "Stocks stumble at the start of final week of 2026 on chip worries. No respite for AI trade as US bill raises prospect of retaliation from China * Dollar steady ahead of Fed minutes, on pace for 8%",
+   "why": "Sets the tone for Dalal Street today."
   },
   {
-   "group": "world",
-   "sub": "World & conflict",
-   "n_sources": 1,
-   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-   "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-   "source": "The Guardian",
-   "also": [],
-   "age": "3h",
-   "tier": 2,
-   "chips": [
-    "Breach",
-    "Escalation"
+   "group": "stocks",
+   "sub": "Markets",
+   "n_sources": 2,
+   "title": "Five PE-VC-backed firms join India's growing IPO pipeline",
+   "url": "https://www.livemint.com/market/ipo/five-pe-vc-backed-firms-join-india-growing-ipo-pipeline-11798195135011.html",
+   "source": "Mint Markets",
+   "also": [
+    "IPO watch"
    ],
-   "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital Israel has carried out an airstrike just south of Beirut, targeting what it said was the head of Hezbollah’s military wing, in its first airstrike near Lebanon’s capital since a ceasefire was…",
-   "why": "Stolen data fuels the next round of phishing and password stuffing. Check whether your people or vendors are in it."
+   "age": "46m",
+   "tier": 3,
+   "chips": [
+    "Markets"
+   ],
+   "summary": "Vertis Infrastructure Trust, Straive, Quest Global, Acko and Scripbox have filed draft IPO papers, adding to a strong pipeline of companies looking to tap India's public markets in 2027.",
+   "why": ""
   },
   {
-   "group": "economy",
+   "group": "space",
    "sub": "",
    "n_sources": 1,
-   "title": "The Hidden Cost of the World’s Nuclear Revival",
-   "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
-   "source": "OilPrice.com",
+   "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+   "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair",
+   "source": "Spaceflight Now",
    "also": [],
-   "age": "5h",
+   "age": "4h",
+   "tier": 3,
+   "chips": [
+    "Launch"
+   ],
+   "summary": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to resolve a potentially major problem.",
+   "why": ""
+  },
+  {
+   "group": "space",
+   "sub": "",
+   "n_sources": 1,
+   "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+   "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair",
+   "source": "Spaceflight Now",
+   "also": [],
+   "age": "4h",
+   "tier": 3,
+   "chips": [
+    "Launch"
+   ],
+   "summary": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
+   "why": ""
+  },
+  {
+   "group": "cyber",
+   "sub": "Threats",
+   "n_sources": 1,
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+   "source": "BleepingComputer",
+   "also": [],
+   "age": "9h",
    "tier": 2,
    "chips": [
-    "Escalation"
+    "Breach"
    ],
-   "summary": "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security. Nuclear energy can provide abundant clean power for several decades, with greater reliability than renewable energy. However, decommissioning a nuclear…",
-   "why": "Escalation here moves oil, shipping and markets, and usually brings state-backed hacking with it."
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
+   "why": "Stolen data fuels the next round of phishing and password stuffing. Check whether your people or vendors are in it."
   }
  ],
  "sections": [
+  {
+   "id": "cyber",
+   "label": "CYBERSECURITY",
+   "color": "#fb7185",
+   "subs": [
+    "Ransomware"
+   ],
+   "items": [
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 1,
+     "title": "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5",
+     "source": "Ransomware watch",
+     "also": [],
+     "age": "7h",
+     "tier": 2,
+     "chips": [
+      "Ransomware"
+     ],
+     "summary": "India faces an evolving cybersecurity challenge as financial frauds, AI-powered attacks, deepfakes, ransomware and phishing threaten individuals and institutions. With cybercrime cases doubling between 2020 and 2024, the government is…"
+    }
+   ],
+   "more": []
+  },
   {
    "id": "ai",
    "label": "AI & AI SECURITY",
@@ -109,29 +140,33 @@
      "group": "ai",
      "sub": "",
      "n_sources": 1,
-     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
      "source": "TechCrunch AI",
      "also": [],
-     "age": "4h",
-     "tier": 0,
-     "chips": [],
-     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
     }
    ],
    "more": [
     {
      "group": "ai",
      "sub": "",
-     "n_sources": 1,
-     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+     "n_sources": 2,
+     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
      "source": "TechCrunch AI",
-     "also": [],
-     "age": "7h",
+     "also": [
+      "Tom's Hardware"
+     ],
+     "age": "3h",
      "tier": 0,
      "chips": [],
-     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World…"
     }
    ]
   },
@@ -145,8 +180,23 @@
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
-     "url": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
+     "title": "SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On?",
+     "url": "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432",
+     "source": "NDTV",
+     "also": [],
+     "age": "20m",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Experts have flagged the possible use of AI-assisted tools to speed up reconnaissance and attacks."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Punjab and Haryana HC sets aside Amritsar court order allowing Amritpal to attend Winter Session of Parliament",
+     "url": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
      "source": "The Hindu",
      "also": [],
      "age": "6h",
@@ -154,22 +204,22 @@
      "chips": [
       "National"
      ],
-     "summary": "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations"
+     "summary": "Mr. Amritpal, the chief of Waris Punjab De, has been held in Assam's Dibrugarh jail since his arrest in April 2023 following the February 2023 attack on the Ajnala police station in Amritsar district"
     },
     {
      "group": "india",
      "sub": "",
      "n_sources": 1,
-     "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
-     "url": "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+     "title": "PM Modi calls on States to tap into opportunities from recent FTAs",
+     "url": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece",
      "source": "The Hindu",
      "also": [],
-     "age": "7h",
+     "age": "8h",
      "tier": 3,
      "chips": [
       "National"
      ],
-     "summary": "The market watchdog explores domestic market AI model, prepares new AI security guidelines"
+     "summary": "At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-government’ and ‘whole-of-society’ approach to tackle drug abuse"
     }
    ],
    "more": []
@@ -186,56 +236,60 @@
     {
      "group": "tech",
      "sub": "Tech",
-     "n_sources": 1,
-     "title": "It’s a tough time for influencers",
-     "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+     "n_sources": 2,
+     "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+     "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
      "source": "TechCrunch",
-     "also": [],
-     "age": "4h",
-     "tier": 0,
-     "chips": [],
-     "summary": "There’s been a sharp downturn in the financial prospects for most influencers."
+     "also": [
+      "The Guardian"
+     ],
+     "age": "8h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\""
     },
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
-     "url": "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html",
+     "title": "Vodafone UK suffers cyber attack just before Christmas: What happened to customer data and who is affected?",
+     "url": "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html",
      "source": "Mint Technology",
      "also": [],
-     "age": "14h",
-     "tier": 3,
+     "age": "8h",
+     "tier": 2,
      "chips": [
-      "India"
+      "Breach"
      ],
-     "summary": "Built for workplaces adopting cloud tools, remote access, and artificial intelligence, NEXIVAULT comes with 31 built-in detection rules that cover Aadhaar numbers, PAN, IFSC codes, UPI IDs, and payment card details."
+     "summary": "Vodafone UK has suffered a cyber attack, exposing customer information. The telecom giant says fewer than 25,000 customers were affected."
     },
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-     "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+     "title": "Tired of doomscrolling? Try these apps instead",
+     "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
      "source": "TechCrunch",
      "also": [],
-     "age": "9h",
+     "age": "3h",
      "tier": 0,
      "chips": [],
-     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special."
+     "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive."
     },
     {
      "group": "tech",
      "sub": "Chips & hardware",
      "n_sources": 1,
-     "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
-     "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+     "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead",
+     "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
      "source": "Tom's Hardware",
      "also": [],
-     "age": "8h",
+     "age": "10h",
      "tier": 0,
      "chips": [],
-     "summary": "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs."
+     "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes."
     }
    ],
    "more": [
@@ -243,40 +297,53 @@
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk?",
-     "url": "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html",
-     "source": "Mint Technology",
+     "title": "Elizabeth Holmes has a new legal team",
+     "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
+     "source": "TechCrunch",
      "also": [],
-     "age": "8h",
+     "age": "4h",
      "tier": 0,
      "chips": [],
-     "summary": "A Dutch court has ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands over fears of secret filming. The ruling also restricts the…"
+     "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel."
     },
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-     "source": "Hacker News",
+     "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+     "source": "TechCrunch",
      "also": [],
      "age": "9h",
      "tier": 0,
      "chips": [],
-     "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index."
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact…"
     },
     {
      "group": "tech",
      "sub": "Tech",
      "n_sources": 1,
-     "title": "Everyone is building something and no one is using anything",
-     "url": "https://news.ycombinator.com/item?id=51061881",
-     "source": "Hacker News",
+     "title": "WhatsApp quantum safe messaging: Could future hackers break into your private chats? Here’s Meta’s plan",
+     "url": "https://www.livemint.com/technology/whatsapp-quantum-safe-messaging-could-future-hackers-break-into-your-private-chats-here-s-meta-s-plan-11798375825473.html",
+     "source": "Mint Technology",
      "also": [],
-     "age": "10h",
+     "age": "12h",
      "tier": 0,
      "chips": [],
-     "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every…"
+     "summary": "WhatsApp is rolling out a new layer if quantum-resistant encryption to protect private messages from future cyber threats. The update initially covers…"
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7",
+     "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+     "source": "Tom's Hardware",
+     "also": [],
+     "age": "11h",
+     "tier": 0,
+     "chips": [],
+     "summary": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average."
     }
    ]
   },
@@ -285,21 +352,213 @@
    "label": "INDIAN STOCKS, IPOs & STARTUPS",
    "color": "#34d399",
    "subs": [
+    "Markets",
+    "IPOs",
     "Startups & funding"
    ],
    "items": [
     {
      "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 2,
+     "title": "India's private equity IPO exits surged in 2026. Valuations will face greater scrutiny in 2027",
+     "url": "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html",
+     "source": "Mint Markets",
+     "also": [
+      "IPO watch"
+     ],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "PE and venture capital investors monetized over ₹78,000 crore through IPOs in 2026, but divergent post-listing returns are sharpening the focus on pricing, earnings visibility and exit timing."
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+     "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "25m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Stock market prediction for Monday, 28 December, 2026: The Indian stock market is likely to open on a lower note as GIFT Nifty signalled a muted opening on Monday."
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "IPO rush continues: 4 issues to raise around Rs 1,000 crore in final week of 2026",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-4-issues-to-raise-around-rs-1000-crore-in-final-week-of-2026/articleshow/137094074.cms",
+     "source": "ET IPOs",
+     "also": [],
+     "age": "33m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Four IPOs, including three mainboard offerings, are aiming to raise about ₹1,000 crore in the final week. Oswal Cables plans to raise ₹435 crore, while Transline and Shriram are targeting ₹429 crore and ₹150 crore, respectively. Conceptia…"
+    },
+    {
+     "group": "stocks",
      "sub": "Startups & funding",
      "n_sources": 1,
-     "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
-     "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report",
+     "title": "India’s top 50 listed new-age companies cross $200 billion in market capitalisation",
+     "url": "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms",
+     "source": "ET Startups",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "India’s 50 largest listed new-age companies had a combined market capitalisation of $202.1 billion on December 23, with Eternal leading the group. The six biggest firms accounted for nearly 54% of the total. Since 2021, the index has…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+     "url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar",
      "source": "Inc42",
      "also": [],
-     "age": "59m",
+     "age": "13h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter. After 18…"
+    }
+   ],
+   "more": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Gold slips as Fed rate-hike bets dampen appeal",
+     "url": "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal-11798418388173.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "FII underweight on India has narrowed, but there is ample room for inflows: Mirae Asset's Surana",
+     "url": "https://www.livemint.com/market/stock-market-news/fpi-inflows-india-stock-market-earnings-growth-mirae-asset-neelesh-surana-11798347806634.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Mirae Asset’s Neelesh Surana expects earnings to grow about 15% in 2027, led by financials, autos and other sectors. What are the sectors he sees driving the…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+     "url": "https://www.livemint.com/market/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027-11798417103426.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Stock move"
+     ],
+     "summary": "Japanese stocks are expected to extend their rally in 2027, with government policy support and easing upward pressure on bond yields helping drive gains beyond…"
+    },
+    {
+     "group": "stocks",
+     "sub": "IPOs",
+     "n_sources": 1,
+     "title": "Unlisted stocks extend losses in 2026; Zepto, Bira among worst hit",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/unlisted-stocks-extend-losses-in-2026-zepto-bira-among-worst-hit/articleshow/137093674.cms",
+     "source": "ET IPOs",
+     "also": [],
+     "age": "57m",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "Investor enthusiasm cooled across the unlisted-stock market in 2026, with two-thirds of tracked companies ending lower. Matrix Gas & Renewables, Spray…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "Maharashtra pilot lets banks compete to lend against farmers’ stored crops",
+     "url": "https://economictimes.indiatimes.com/tech/technology/maharashtra-pilot-lets-banks-compete-to-lend-against-farmers-stored-crops/articleshow/137086456.cms",
+     "source": "ET Startups",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "Maharashtra is testing a digital system that lets lenders review shared crop records and compete to offer farmers loans. Across four locations, the pilot runs…"
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "GLOBAL & US MARKETS",
+   "color": "#2dd4bf",
+   "subs": [],
+   "items": [
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "2 big things we're watching in the stock market in the week ahead",
+     "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+     "source": "CNBC",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Markets"
+     ],
+     "summary": "The Federal Reserve's December meeting minutes are the main event."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Yen Consolidates Vs. Dollar, But Wide U.S.-Japan Rate Differential May Weigh",
+     "url": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "30m",
      "tier": 0,
      "chips": [],
-     "summary": "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to…"
+     "summary": "The yen consolidated against the dollar in early trade but may be weighed by a wide U.S.-Japan interest-rate differential that enhances the allure of the greenback."
+    },
+    {
+     "group": "economy",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation",
+     "url": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+     "source": "WSJ Markets",
+     "also": [],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Japan’s Nikkei Stock Average declined 0.3% early Monday amid year-end-holiday-thinned trade."
     }
    ],
    "more": []
@@ -313,32 +572,34 @@
     {
      "group": "space",
      "sub": "",
-     "n_sources": 1,
-     "title": "NASA “Go” For US Spacewalk 103 to Replace Pump Module",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5",
+     "n_sources": 2,
+     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndUxBWTl1OENoOTBpQ3RiQ2tKMDJSSXB4MHJPWEZmR1JYcWR4R2xzZjdUSVlHQnF0VUtUYUFqVGJkamJvc3lpQUh4dzdOOFIzc2VQSWc4dEJkTWs?oc=5",
      "source": "NASA & Artemis watch",
-     "also": [],
-     "age": "2h",
-     "tier": 3,
-     "chips": [
-      "Launch"
+     "also": [
+      "BBC World"
      ],
-     "summary": ""
-    },
-    {
-     "group": "space",
-     "sub": "",
-     "n_sources": 1,
-     "title": "Presidential Commission Submits Space Academy Report",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5",
-     "source": "NASA & Artemis watch",
-     "also": [],
      "age": "6h",
      "tier": 3,
      "chips": [
       "Launch"
      ],
-     "summary": ""
+     "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Spare ISS Cooling Pump Installed, One More Spacewalk Needed",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5",
+     "source": "NASA & Artemis watch",
+     "also": [],
+     "age": "5h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "ISS cooling pump work moved ahead Sunday as spacewalkers bolted in a spare pump module. NASA plans a third spacewalk no earlier than Dec. 29."
     }
    ],
    "more": []
@@ -348,75 +609,102 @@
    "label": "WORLD & DEFENCE",
    "color": "#94a3b8",
    "subs": [
-    "World & conflict",
-    "Defence"
+    "World & conflict"
    ],
    "items": [
     {
      "group": "world",
      "sub": "World & conflict",
      "n_sources": 1,
-     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "also": [],
-     "age": "4h",
-     "tier": 2,
-     "chips": [
-      "Escalation"
-     ],
-     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
-    },
-    {
-     "group": "world",
-     "sub": "World & conflict",
-     "n_sources": 3,
-     "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+     "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
      "source": "Al Jazeera",
-     "also": [
-      "Reuters",
-      "NDTV"
-     ],
-     "age": "24h",
+     "also": [],
+     "age": "1h",
      "tier": 2,
      "chips": [
       "Escalation"
      ],
-     "summary": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires."
+     "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history."
     },
-    {
-     "group": "world",
-     "sub": "Defence",
-     "n_sources": 3,
-     "title": "US Navy ship spotted off Cuba as fears of military strike mount",
-     "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount",
-     "source": "Defense News",
-     "also": [
-      "CNBC",
-      "Reuters"
-     ],
-     "age": "6h",
-     "tier": 0,
-     "chips": [],
-     "summary": "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship."
-    }
-   ],
-   "more": [
     {
      "group": "world",
      "sub": "World & conflict",
      "n_sources": 2,
-     "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
+     "title": "Iran says it will continue nuclear activities 'stronger than before'",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+     "source": "Reuters",
+     "also": [
+      "CNBC"
+     ],
+     "age": "11h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "Serbia’s Saicic set to win presidential vote",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+     "source": "Al Jazeera",
      "also": [
       "Reuters"
      ],
      "age": "1h",
      "tier": 0,
      "chips": [],
-     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+     "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory."
+    }
+   ],
+   "more": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+     "source": "The Guardian",
+     "also": [],
+     "age": "7h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Officials said arms store was among targets in Bekaa region, and strikes followed earlier ones against militant group Israel has launched a wave of airstrikes…"
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+     "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "also": [],
+     "age": "9h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Russian attacks kill at least 12 across Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [],
+     "age": "9h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory."
     }
    ]
   }
@@ -424,11 +712,11 @@
  "script_segments": [
   [
    "warm",
-   "Morning, boss. Let's see what the world got up to overnight."
+   "Hey boss, rise and shine. Here's your news for the day."
   ],
   [
    "head",
-   "It's Sunday, 27 December. I went through 967 articles from 51 trusted sources, and kept what matters."
+   "It's Monday, 28 December. I went through 921 articles from 42 trusted sources, and kept what matters."
   ],
   [
    "label",
@@ -440,11 +728,11 @@
   ],
   [
    "head",
-   "Intigriti Bug Bytes #243 - December 2026."
+   "Global stocks hesitant as US bill to curb China's chip access casts shadow."
   ],
   [
    "body",
-   "Welcome to the last edition of Bug Bytes for 2026!"
+   "Stocks stumble at the start of final week of 2026 on chip worries."
   ],
   [
    "label",
@@ -452,11 +740,11 @@
   ],
   [
    "head",
-   "Thegentlemen ransomware gang claims Melimu."
+   "Five PE-VC-backed firms join India's growing IPO pipeline."
   ],
   [
    "body",
-   "melimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India."
+   "Vertis Infrastructure Trust, Straive, Quest Global, Acko and Scripbox have filed draft IPO papers, adding to a strong pipeline of companies looking to tap India's public markets in 2027."
   ],
   [
    "label",
@@ -464,7 +752,7 @@
   ],
   [
    "head",
-   "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset."
+   "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair."
   ],
   [
    "label",
@@ -472,7 +760,7 @@
   ],
   [
    "head",
-   "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire."
+   "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair."
   ],
   [
    "label",
@@ -480,11 +768,11 @@
   ],
   [
    "head",
-   "The Hidden Cost of the World’s Nuclear Revival."
+   "Vodafone data breach exposes banking details of some UK customers."
   ],
   [
    "body",
-   "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security."
+   "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information."
   ],
   [
    "label",
@@ -492,161 +780,238 @@
   ],
   [
    "label",
-   "Next up, AI and AI security."
+   "First up, cybersecurity."
   ],
   [
    "head",
-   "North Korean crypto hacks are reportedly powered by AI and social engineering."
+   "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027."
+  ],
+  [
+   "body",
+   "India faces an evolving cybersecurity challenge as financial frauds, AI-powered attacks, deepfakes, ransomware and phishing threaten individuals and institutions."
   ],
   [
    "label",
-   "Moving on, India."
+   "Over to AI and AI security."
   ],
   [
    "head",
-   "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30."
-  ],
-  [
-   "head",
-   "Also, Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey."
-  ],
-  [
-   "body",
-   "The market watchdog explores domestic market AI model, prepares new AI security guidelines"
+   "Google says it’s adding guardrails to prevent Gemini from weakening cryptography."
   ],
   [
    "label",
-   "Over to tech and chips."
+   "Turning to India."
   ],
   [
    "head",
-   "It’s a tough time for influencers."
+   "SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On?"
   ],
   [
    "body",
-   "There’s been a sharp downturn in the financial prospects for most influencers."
+   "Experts have flagged the possible use of AI-assisted tools to speed up reconnaissance and attacks."
   ],
   [
    "head",
-   "Also, Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?"
+   "Also, Punjab and Haryana HC sets aside Amritsar court order allowing Amritpal to attend Winter Session of Parliament."
   ],
   [
    "head",
-   "Next, The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield."
-  ],
-  [
-   "body",
-   "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants."
-  ],
-  [
-   "head",
-   "And finally, Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card."
-  ],
-  [
-   "body",
-   "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs."
+   "And finally, PM Modi calls on States to tap into opportunities from recent FTAs."
   ],
   [
    "label",
-   "Turning to Indian stocks, IPOs and startups."
+   "And now, tech and chips."
   ],
   [
    "head",
-   "Now, Jio Payments Bank Hit By Alleged 3.6 Cr Cyber Fraud: Report."
+   "Vodafone says cyberattack affected ‘limited information about some customers’."
   ],
   [
    "body",
-   "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of 3.6 Cr."
+   "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\""
+  ],
+  [
+   "head",
+   "Also, Vodafone UK suffers cyber attack just before Christmas: What happened to customer data and who is affected?"
+  ],
+  [
+   "body",
+   "Vodafone UK has suffered a cyber attack, exposing customer information."
+  ],
+  [
+   "head",
+   "And finally, Tired of doomscrolling? Try these apps instead."
   ],
   [
    "label",
-   "And now, space."
+   "Now, Indian stocks, IPOs and startups."
   ],
   [
    "head",
-   "NASA “Go” For US Spacewalk 103 to Replace Pump Module."
+   "India's private equity IPO exits surged in 2026. Valuations will face greater scrutiny in 2027."
   ],
   [
    "head",
-   "Also, Presidential Commission Submits Space Academy Report."
+   "Also, Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues."
+  ],
+  [
+   "head",
+   "And finally, IPO rush continues: 4 issues to raise around 1,000 crore rupees in final week of 2026."
+  ],
+  [
+   "body",
+   "Four IPOs, including three mainboard offerings, are aiming to raise about 1,000 crore in the final week."
   ],
   [
    "label",
-   "Now, world and defence."
+   "Next up, global and US markets."
   ],
   [
    "head",
-   "Hezbollah's top military commander targeted in air strike, Israel says."
+   "2 big things we're watching in the stock market in the week ahead."
   ],
   [
    "body",
-   "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+   "The Federal Reserve's December meeting minutes are the main event."
   ],
   [
    "head",
-   "Also, Russian missile attack hits Kyiv after Christmas truce ends, says mayor."
+   "Also, Yen Consolidates versus. Dollar, But Wide U.S.-Japan Rate Differential May Weigh."
+  ],
+  [
+   "head",
+   "And finally, Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation."
   ],
   [
    "body",
-   "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires."
+   "Japan’s Nikkei Stock Average declined 0.3% early Monday amid year-end-holiday-thinned trade."
+  ],
+  [
+   "label",
+   "Moving on, space."
   ],
   [
    "head",
-   "And finally, US Navy ship spotted off Cuba as fears of military strike mount."
+   "Astronauts complete six-hour spacewalk to fix faulty pump on ISS."
+  ],
+  [
+   "head",
+   "Also, Spare ISS Cooling Pump Installed, One More Spacewalk Needed."
+  ],
+  [
+   "body",
+   "ISS cooling pump work moved ahead Sunday as spacewalkers bolted in a spare pump module."
+  ],
+  [
+   "label",
+   "Over to world and defence."
+  ],
+  [
+   "head",
+   "How Trump’s fuel embargo is devastating healthcare in Cuba."
+  ],
+  [
+   "head",
+   "Also, Iran says it will continue nuclear activities 'stronger than before'."
+  ],
+  [
+   "head",
+   "And finally, Serbia’s Saicic set to win presidential vote."
+  ],
+  [
+   "body",
+   "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory."
   ],
   [
    "close",
-   "And that's a wrap, boss. Everything else is waiting in the app. Have a great one."
+   "And that's your news for the day, boss. The full stories are in the app. Go get 'em."
   ]
  ],
  "script_urls": [
   null,
   null,
   null,
-  "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
-  "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
-  "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026",
-  "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
-  "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
-  "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg",
-  "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
-  "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
-  "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-  "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-  "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
-  "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
-  "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+  "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms",
+  "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms",
+  "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms",
+  "https://www.livemint.com/market/ipo/five-pe-vc-backed-firms-join-india-growing-ipo-pipeline-11798195135011.html",
+  "https://www.livemint.com/market/ipo/five-pe-vc-backed-firms-join-india-growing-ipo-pipeline-11798195135011.html",
+  "https://www.livemint.com/market/ipo/five-pe-vc-backed-firms-join-india-growing-ipo-pipeline-11798195135011.html",
+  "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair",
+  "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair",
+  "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair",
+  "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair",
+  "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+  "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+  "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
   null,
   null,
-  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5",
+  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5",
   null,
-  "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
-  "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
-  "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
   null,
-  "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
-  "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
-  "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html",
-  "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
-  "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
-  "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
-  "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+  "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432",
+  "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432",
+  "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
+  "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece",
   null,
-  "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report",
-  "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report",
+  "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+  "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+  "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html",
+  "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html",
+  "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
   null,
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5",
+  "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html",
+  "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html",
+  "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-4-issues-to-raise-around-rs-1000-crore-in-final-week-of-2026/articleshow/137094074.cms",
+  "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-4-issues-to-raise-around-rs-1000-crore-in-final-week-of-2026/articleshow/137094074.cms",
   null,
-  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-  "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-  "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount",
+  "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+  "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+  "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+  "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+  "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+  null,
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndUxBWTl1OENoOTBpQ3RiQ2tKMDJSSXB4MHJPWEZmR1JYcWR4R2xzZjdUSVlHQnF0VUtUYUFqVGJkamJvc3lpQUh4dzdOOFIzc2VQSWc4dEJkTWs?oc=5",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5",
+  null,
+  "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
   null
  ],
- "script": "Morning, boss. Let's see what the world got up to overnight.\nIt's Sunday, 27 December. I went through 967 articles from 51 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one.\nIntigriti Bug Bytes #243 - December 2026.\nWelcome to the last edition of Bug Bytes for 2026!\nNumber two.\nThegentlemen ransomware gang claims Melimu.\nmelimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India.\nNumber three.\nInside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset.\nNumber four.\nIsrael hits ‘military target’ near Beirut in worst breach of June ceasefire.\nNumber five.\nThe Hidden Cost of the World’s Nuclear Revival.\nA nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security.\nThat's the must reads. Now, the rest of the day, section by section.\nNext up, AI and AI security.\nNorth Korean crypto hacks are reportedly powered by AI and social engineering.\nMoving on, India.\nAmritsar court allows jailed MP Amritpal to attend Parliament from December 28-30.\nAlso, Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey.\nThe market watchdog explores domestic market AI model, prepares new AI security guidelines\nOver to tech and chips.\nIt’s a tough time for influencers.\nThere’s been a sharp downturn in the financial prospects for most influencers.\nAlso, Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?\nNext, The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield.\nEvery year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.\nAnd finally, Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card.\nThermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.\nTurning to Indian stocks, IPOs and startups.\nNow, Jio Payments Bank Hit By Alleged 3.6 Cr Cyber Fraud: Report.\nJio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of 3.6 Cr.\nAnd now, space.\nNASA “Go” For US Spacewalk 103 to Replace Pump Module.\nAlso, Presidential Commission Submits Space Academy Report.\nNow, world and defence.\nHezbollah's top military commander targeted in air strike, Israel says.\nIt marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.\nAlso, Russian missile attack hits Kyiv after Christmas truce ends, says mayor.\nBallistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.\nAnd finally, US Navy ship spotted off Cuba as fears of military strike mount.\nAnd that's a wrap, boss. Everything else is waiting in the app. Have a great one.",
+ "script": "Hey boss, rise and shine. Here's your news for the day.\nIt's Monday, 28 December. I went through 921 articles from 42 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one.\nGlobal stocks hesitant as US bill to curb China's chip access casts shadow.\nStocks stumble at the start of final week of 2026 on chip worries.\nNumber two.\nFive PE-VC-backed firms join India's growing IPO pipeline.\nVertis Infrastructure Trust, Straive, Quest Global, Acko and Scripbox have filed draft IPO papers, adding to a strong pipeline of companies looking to tap India's public markets in 2027.\nNumber three.\nAstronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair.\nNumber four.\nAs it happened: spacewalk frees stuck clamp that slowed critical coolant system repair.\nNumber five.\nVodafone data breach exposes banking details of some UK customers.\nVodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nCybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027.\nIndia faces an evolving cybersecurity challenge as financial frauds, AI-powered attacks, deepfakes, ransomware and phishing threaten individuals and institutions.\nOver to AI and AI security.\nGoogle says it’s adding guardrails to prevent Gemini from weakening cryptography.\nTurning to India.\nSBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On?\nExperts have flagged the possible use of AI-assisted tools to speed up reconnaissance and attacks.\nAlso, Punjab and Haryana HC sets aside Amritsar court order allowing Amritpal to attend Winter Session of Parliament.\nAnd finally, PM Modi calls on States to tap into opportunities from recent FTAs.\nAnd now, tech and chips.\nVodafone says cyberattack affected ‘limited information about some customers’.\nMobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"\nAlso, Vodafone UK suffers cyber attack just before Christmas: What happened to customer data and who is affected?\nVodafone UK has suffered a cyber attack, exposing customer information.\nAnd finally, Tired of doomscrolling? Try these apps instead.\nNow, Indian stocks, IPOs and startups.\nIndia's private equity IPO exits surged in 2026. Valuations will face greater scrutiny in 2027.\nAlso, Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues.\nAnd finally, IPO rush continues: 4 issues to raise around 1,000 crore rupees in final week of 2026.\nFour IPOs, including three mainboard offerings, are aiming to raise about 1,000 crore in the final week.\nNext up, global and US markets.\n2 big things we're watching in the stock market in the week ahead.\nThe Federal Reserve's December meeting minutes are the main event.\nAlso, Yen Consolidates versus. Dollar, But Wide U.S.-Japan Rate Differential May Weigh.\nAnd finally, Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation.\nJapan’s Nikkei Stock Average declined 0.3% early Monday amid year-end-holiday-thinned trade.\nMoving on, space.\nAstronauts complete six-hour spacewalk to fix faulty pump on ISS.\nAlso, Spare ISS Cooling Pump Installed, One More Spacewalk Needed.\nISS cooling pump work moved ahead Sunday as spacewalkers bolted in a spare pump module.\nOver to world and defence.\nHow Trump’s fuel embargo is devastating healthcare in Cuba.\nAlso, Iran says it will continue nuclear activities 'stronger than before'.\nAnd finally, Serbia’s Saicic set to win presidential vote.\nRadomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.\nAnd that's your news for the day, boss. The full stories are in the app. Go get 'em.",
  "section_voice": {
+  "cyber": [
+   [
+    "warm",
+    "Here's cybersecurity, boss. One story, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5"
+   ],
+   [
+    "head",
+    "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027.",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5"
+   ],
+   [
+    "body",
+    "India faces an evolving cybersecurity challenge as financial frauds, AI-powered attacks, deepfakes, ransomware and phishing threaten individuals and institutions.",
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5"
+   ],
+   [
+    "close",
+    "That's all for cybersecurity. The full stories are in the app.",
+    null
+   ]
+  ],
   "ai": [
    [
     "warm",
@@ -656,12 +1021,17 @@
    [
     "label",
     "Number one.",
-    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
    ],
    [
     "head",
-    "North Korean crypto hacks are reportedly powered by AI and social engineering.",
-    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+    "Google says it’s adding guardrails to prevent Gemini from weakening cryptography.",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+   ],
+   [
+    "body",
+    "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
    ],
    [
     "close",
@@ -672,38 +1042,48 @@
   "india": [
    [
     "warm",
-    "Here's India, boss. Two stories, in brief.",
+    "Here's India, boss. Three stories, in brief.",
     null
    ],
    [
     "label",
     "Number one.",
-    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+    "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432"
    ],
    [
     "head",
-    "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30.",
-    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+    "SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On?",
+    "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432"
    ],
    [
     "body",
-    "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations",
-    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+    "Experts have flagged the possible use of AI-assisted tools to speed up reconnaissance and attacks.",
+    "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432"
    ],
    [
     "label",
     "Number two.",
-    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+    "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece"
    ],
    [
     "head",
-    "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey.",
-    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+    "Punjab and Haryana HC sets aside Amritsar court order allowing Amritpal to attend Winter Session of Parliament.",
+    "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece"
+   ],
+   [
+    "head",
+    "PM Modi calls on States to tap into opportunities from recent FTAs.",
+    "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece"
    ],
    [
     "body",
-    "The market watchdog explores domestic market AI model, prepares new AI security guidelines",
-    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+    "At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-government’ and ‘whole-of-society’ approach to tackle drug abuse",
+    "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece"
    ],
    [
     "close",
@@ -720,67 +1100,72 @@
    [
     "label",
     "Starting with tech.",
-    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+    "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers"
    ],
    [
     "label",
     "Number one.",
-    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+    "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers"
    ],
    [
     "head",
-    "It’s a tough time for influencers.",
-    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+    "Vodafone says cyberattack affected ‘limited information about some customers’.",
+    "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers"
    ],
    [
     "body",
-    "There’s been a sharp downturn in the financial prospects for most influencers.",
-    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+    "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+    "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers"
    ],
    [
     "label",
     "Number two.",
-    "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
+    "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html"
    ],
    [
     "head",
-    "Aadhaar, PAN, UPI leaks: How Nagpur tech firm’s NEXIVAULT works—and can it keep your data safe?",
-    "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
+    "Vodafone UK suffers cyber attack just before Christmas: What happened to customer data and who is affected?",
+    "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html"
+   ],
+   [
+    "body",
+    "Vodafone UK has suffered a cyber attack, exposing customer information. The telecom giant says fewer than 25,000 customers were affected.",
+    "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html"
    ],
    [
     "label",
     "Number three.",
-    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+    "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling"
    ],
    [
     "head",
-    "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield.",
-    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+    "Tired of doomscrolling? Try these apps instead.",
+    "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling"
    ],
    [
     "body",
-    "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
-    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+    "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+    "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling"
    ],
    [
     "label",
     "Now, chips and hardware.",
-    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+    "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
    ],
    [
     "label",
     "Number four.",
-    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+    "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
    ],
    [
     "head",
-    "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card.",
-    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+    "Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead.",
+    "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
    ],
    [
     "body",
-    "Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.",
-    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+    "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+    "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
    ],
    [
     "close",
@@ -791,27 +1176,159 @@
   "stocks": [
    [
     "warm",
-    "Here's Indian stocks, IPOs and startups, boss. One story, in brief.",
+    "Here's Indian stocks, IPOs and startups, boss. Five stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html"
+   ],
+   [
+    "head",
+    "India's private equity IPO exits surged in 2026. Valuations will face greater scrutiny in 2027.",
+    "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html"
+   ],
+   [
+    "body",
+    "PE and venture capital investors monetized over 78,000 crore through IPOs in 2026, but divergent post-listing returns are sharpening the focus on pricing, earnings visibility and exit timing.",
+    "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html"
+   ],
+   [
+    "head",
+    "Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html"
+   ],
+   [
+    "body",
+    "Stock market prediction for Monday, 28 December, 2026: The Indian stock market is likely to open on a lower note as GIFT Nifty signalled a muted opening on Monday.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html"
+   ],
+   [
+    "label",
+    "Now, ipos.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-4-issues-to-raise-around-rs-1000-crore-in-final-week-of-2026/articleshow/137094074.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-4-issues-to-raise-around-rs-1000-crore-in-final-week-of-2026/articleshow/137094074.cms"
+   ],
+   [
+    "head",
+    "IPO rush continues: 4 issues to raise around 1,000 crore rupees in final week of 2026.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-4-issues-to-raise-around-rs-1000-crore-in-final-week-of-2026/articleshow/137094074.cms"
+   ],
+   [
+    "body",
+    "Four IPOs, including three mainboard offerings, are aiming to raise about 1,000 crore in the final week.",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-4-issues-to-raise-around-rs-1000-crore-in-final-week-of-2026/articleshow/137094074.cms"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms"
+   ],
+   [
+    "head",
+    "India’s top 50 listed new-age companies cross $200 billion in market capitalisation.",
+    "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms"
+   ],
+   [
+    "body",
+    "India’s 50 largest listed new-age companies had a combined market capitalisation of $202.1 billion on December 23, with Eternal leading the group.",
+    "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar"
+   ],
+   [
+    "head",
+    "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar.",
+    "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar"
+   ],
+   [
+    "body",
+    "Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter.",
+    "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar"
+   ],
+   [
+    "close",
+    "That's all for Indian stocks, IPOs and startups. The full stories are in the app.",
+    null
+   ]
+  ],
+  "economy": [
+   [
+    "warm",
+    "Here's global and US markets, boss. Three stories, in brief.",
     null
    ],
    [
     "label",
     "Number one.",
-    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
+    "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
    ],
    [
     "head",
-    "Now, Jio Payments Bank Hit By Alleged 3.6 Cr Cyber Fraud: Report.",
-    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
+    "2 big things we're watching in the stock market in the week ahead.",
+    "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
    ],
    [
     "body",
-    "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of 3.6 Cr.",
-    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
+    "The Federal Reserve's December meeting minutes are the main event.",
+    "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Yen Consolidates versus. Dollar, But Wide U.S.-Japan Rate Differential May Weigh.",
+    "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "The yen consolidated against the dollar in early trade but may be weighed by a wide U.S.-Japan interest-rate differential that enhances the allure of the greenback.",
+    "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation.",
+    "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Japan’s Nikkei Stock Average declined 0.3% early Monday amid year-end-holiday-thinned trade.",
+    "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main"
    ],
    [
     "close",
-    "That's all for Indian stocks, IPOs and startups. The full stories are in the app.",
+    "That's all for global and US markets. The full stories are in the app.",
     null
    ]
   ],
@@ -824,22 +1341,32 @@
    [
     "label",
     "Number one.",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndUxBWTl1OENoOTBpQ3RiQ2tKMDJSSXB4MHJPWEZmR1JYcWR4R2xzZjdUSVlHQnF0VUtUYUFqVGJkamJvc3lpQUh4dzdOOFIzc2VQSWc4dEJkTWs?oc=5"
    ],
    [
     "head",
-    "NASA “Go” For US Spacewalk 103 to Replace Pump Module.",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
+    "Astronauts complete six-hour spacewalk to fix faulty pump on ISS.",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndUxBWTl1OENoOTBpQ3RiQ2tKMDJSSXB4MHJPWEZmR1JYcWR4R2xzZjdUSVlHQnF0VUtUYUFqVGJkamJvc3lpQUh4dzdOOFIzc2VQSWc4dEJkTWs?oc=5"
+   ],
+   [
+    "body",
+    "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndUxBWTl1OENoOTBpQ3RiQ2tKMDJSSXB4MHJPWEZmR1JYcWR4R2xzZjdUSVlHQnF0VUtUYUFqVGJkamJvc3lpQUh4dzdOOFIzc2VQSWc4dEJkTWs?oc=5"
    ],
    [
     "label",
     "Number two.",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5"
    ],
    [
     "head",
-    "Presidential Commission Submits Space Academy Report.",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
+    "Spare ISS Cooling Pump Installed, One More Spacewalk Needed.",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5"
+   ],
+   [
+    "body",
+    "ISS cooling pump work moved ahead Sunday as spacewalkers bolted in a spare pump module. NASA plans a third spacewalk no earlier than Dec. 29.",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5"
    ],
    [
     "close",
@@ -855,481 +1382,221 @@
    ],
    [
     "label",
-    "Starting with world and conflict.",
-    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-   ],
-   [
-    "label",
     "Number one.",
-    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss"
    ],
    [
     "head",
-    "Hezbollah's top military commander targeted in air strike, Israel says.",
-    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    "How Trump’s fuel embargo is devastating healthcare in Cuba.",
+    "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss"
    ],
    [
     "body",
-    "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+    "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss"
    ],
    [
     "label",
     "Number two.",
-    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5"
    ],
    [
     "head",
-    "Russian missile attack hits Kyiv after Christmas truce ends, says mayor.",
-    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
-   ],
-   [
-    "body",
-    "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
-    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Now, defence.",
-    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+    "Iran says it will continue nuclear activities 'stronger than before'.",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5"
    ],
    [
     "label",
     "Number three.",
-    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
    ],
    [
     "head",
-    "US Navy ship spotted off Cuba as fears of military strike mount.",
-    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+    "Serbia’s Saicic set to win presidential vote.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
    ],
    [
     "body",
-    "The expeditionary mobile base USS Hershel \"Woody\" Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship.",
-    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+    "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
    ],
    [
     "close",
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
-  ],
-  "since": [
-   [
-    "warm",
-    "Here's what's new since this morning, boss. 20 stories, in brief.",
-    null
-   ],
-   [
-    "label",
-    "Starting with world and conflict.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Number one.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
-   ],
-   [
-    "head",
-    "Sailors killed and oil spills mount as Iran war engulfs Hormuz.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
-   ],
-   [
-    "body",
-    "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers"
-   ],
-   [
-    "label",
-    "Number two.",
-    "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers"
-   ],
-   [
-    "head",
-    "Rogers warns of data breach impacting internet and TV customers.",
-    "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers"
-   ],
-   [
-    "label",
-    "Number three.",
-    "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
-   ],
-   [
-    "head",
-    "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio.",
-    "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
-   ],
-   [
-    "body",
-    "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-    "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
-   ],
-   [
-    "label",
-    "Number four.",
-    "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories"
-   ],
-   [
-    "head",
-    "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-    "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories"
-   ],
-   [
-    "body",
-    "The concept of the Santa Claus rally has been a staple on Wall Street for decades.",
-    "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html"
-   ],
-   [
-    "label",
-    "Number five.",
-    "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html"
-   ],
-   [
-    "head",
-    "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
-    "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html"
-   ],
-   [
-    "label",
-    "Number six.",
-    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
-   ],
-   [
-    "head",
-    "Dedicated cryptanalysis safeguards for Gemini.",
-    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
-   ],
-   [
-    "label",
-    "Now, world and conflict.",
-    "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-   ],
-   [
-    "label",
-    "Number seven.",
-    "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-   ],
-   [
-    "head",
-    "Two women killed by intercepted Houthi missile debris in Riyadh, officials say.",
-    "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-   ],
-   [
-    "label",
-    "Number eight.",
-    "https://www.thehindu.com/news/national/congress-works-on-mantra-to-oppose-everything-people-wont-bring-it-to-power-in-30-years-amit-shah/article71861806.ece"
-   ],
-   [
-    "head",
-    "Congress works on ‘mantra to oppose everything’, people won’t bring it to power in 30 years: Amit Shah.",
-    "https://www.thehindu.com/news/national/congress-works-on-mantra-to-oppose-everything-people-wont-bring-it-to-power-in-30-years-amit-shah/article71861806.ece"
-   ],
-   [
-    "label",
-    "Number nine.",
-    "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
-   ],
-   [
-    "head",
-    "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv.",
-    "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html"
-   ],
-   [
-    "label",
-    "Number ten.",
-    "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html"
-   ],
-   [
-    "head",
-    "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?",
-    "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html"
-   ],
-   [
-    "label",
-    "Now, privacy and law.",
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance"
-   ],
-   [
-    "label",
-    "Number 11.",
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance"
-   ],
-   [
-    "head",
-    "Meeting the Moment: Building a Future Without Mass Surveillance.",
-    "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance"
-   ],
-   [
-    "label",
-    "Now, world and conflict.",
-    "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Number 12.",
-    "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
-   ],
-   [
-    "head",
-    "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander.",
-    "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
-   ],
-   [
-    "body",
-    "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
-    "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Number 13.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
-   ],
-   [
-    "head",
-    "Israel releases footage of deadly airstrike in southern Syria.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
-   ],
-   [
-    "body",
-    "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"
-   ],
-   [
-    "label",
-    "Number 14.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"
-   ],
-   [
-    "head",
-    "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html"
-   ],
-   [
-    "head",
-    "Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027?",
-    "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html"
-   ],
-   [
-    "body",
-    "Nifty Pharma surged 38.5% in 2026, led by Laurus Labs, Divi’s Laboratories and Gland Pharma.",
-    "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece"
-   ],
-   [
-    "head",
-    "2026 has been full of achievements for India: PM Modi in 'Mann Ki Baat'.",
-    "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
-   ],
-   [
-    "head",
-    "Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today.",
-    "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.thehindu.com/news/national/telangana/kamineni-medical-student-arrested-over-alleged-ai-based-morphing-of-womens-images/article71861530.ece"
-   ],
-   [
-    "head",
-    "Kamineni medical student arrested over alleged AI-based morphing of women’s images.",
-    "https://www.thehindu.com/news/national/telangana/kamineni-medical-student-arrested-over-alleged-ai-based-morphing-of-womens-images/article71861530.ece"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas"
-   ],
-   [
-    "head",
-    "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn.",
-    "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html"
-   ],
-   [
-    "head",
-    "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
-    "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html"
-   ],
-   [
-    "body",
-    "Foreign investors turned cautious in December after record November buying.",
-    "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html"
-   ],
-   [
-    "close",
-    "That's all for what's new since this morning. The full stories are in the app.",
-    null
-   ]
   ]
  },
  "audio": {
-  "file": "audio/2026-12-27.mp3",
-  "seconds": 212,
+  "file": "audio/2026-12-28.mp3",
+  "seconds": 271,
   "voice": "en-US-AvaMultilingualNeural",
-  "hash": "79c575f4f547",
+  "hash": "b46f94e1df85",
   "marks": [
    [
     0.0,
     null
    ],
    [
-    13.68,
-    "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026"
+    13.75,
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms"
    ],
    [
-    24.31,
-    "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg"
+    25.56,
+    "https://www.livemint.com/market/ipo/five-pe-vc-backed-firms-join-india-growing-ipo-pipeline-11798195135011.html"
    ],
    [
-    43.82,
-    "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html"
+    44.16,
+    "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair"
    ],
    [
-    50.76,
-    "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+    51.12,
+    "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair"
    ],
    [
-    57.1,
-    "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html"
+    57.96,
+    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers"
    ],
    [
-    71.57,
+    75.31,
     null
    ],
    [
-    79.37,
-    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+    82.22,
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5"
    ],
    [
-    83.88,
+    100.54,
     null
    ],
    [
-    85.75,
-    "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+    103.01,
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
    ],
    [
-    91.27,
-    "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
-   ],
-   [
-    102.02,
+    107.04,
     null
    ],
    [
-    103.9,
-    "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+    108.91,
+    "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432"
    ],
    [
-    109.87,
-    "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
+    120.98,
+    "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece"
    ],
    [
-    116.81,
-    "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+    128.42,
+    "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece"
    ],
    [
-    129.65,
-    "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
-   ],
-   [
-    150.14,
+    133.56,
     null
    ],
    [
-    153.24,
-    "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
+    135.43,
+    "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers"
    ],
    [
-    165.6,
+    147.62,
+    "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html"
+   ],
+   [
+    159.31,
+    "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling"
+   ],
+   [
+    163.2,
     null
    ],
    [
-    167.47,
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
+    166.2,
+    "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html"
    ],
    [
-    171.6,
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
+    173.47,
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html"
    ],
    [
-    175.39,
+    183.89,
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-4-issues-to-raise-around-rs-1000-crore-in-final-week-of-2026/articleshow/137094074.cms"
+   ],
+   [
+    198.62,
     null
    ],
    [
-    177.36,
-    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    201.36,
+    "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
    ],
    [
-    188.28,
-    "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+    207.77,
+    "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main"
    ],
    [
-    200.81,
-    "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+    213.89,
+    "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main"
    ],
    [
-    206.23,
+    226.92,
+    null
+   ],
+   [
+    228.79,
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndUxBWTl1OENoOTBpQ3RiQ2tKMDJSSXB4MHJPWEZmR1JYcWR4R2xzZjdUSVlHQnF0VUtUYUFqVGJkamJvc3lpQUh4dzdOOFIzc2VQSWc4dEJkTWs?oc=5"
+   ],
+   [
+    233.3,
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5"
+   ],
+   [
+    243.55,
+    null
+   ],
+   [
+    245.57,
+    "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss"
+   ],
+   [
+    248.95,
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5"
+   ],
+   [
+    253.46,
+    "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
+   ],
+   [
+    264.36,
     null
    ]
   ]
  },
  "section_audio": {
-  "ai": {
-   "file": "audio/2026-12-27-ai.mp3",
-   "seconds": 16,
+  "cyber": {
+   "file": "audio/2026-12-28-cyber.mp3",
+   "seconds": 28,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "bbfc6d94256d",
+   "hash": "31da14d237ae",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.1,
+     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5"
+    ],
+    [
+     24.29,
+     null
+    ]
+   ]
+  },
+  "ai": {
+   "file": "audio/2026-12-28-ai.mp3",
+   "seconds": 21,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "17df8b6d6d1c",
    "marks": [
     [
      0.0,
@@ -1337,43 +1604,47 @@
     ],
     [
      4.85,
-     "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
     ],
     [
-     11.23,
+     16.42,
      null
     ]
    ]
   },
   "india": {
-   "file": "audio/2026-12-27-india.mp3",
-   "seconds": 36,
+   "file": "audio/2026-12-28-india.mp3",
+   "seconds": 45,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "f83ab4b1dcbb",
+   "hash": "57cb14bf6bbc",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     3.55,
-     "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece"
+     3.96,
+     "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432"
     ],
     [
-     20.21,
-     "https://www.thehindu.com/news/national/karnataka/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+     17.9,
+     "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece"
     ],
     [
-     32.09,
+     26.21,
+     "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece"
+    ],
+    [
+     41.66,
      null
     ]
    ]
   },
   "tech": {
-   "file": "audio/2026-12-27-tech.mp3",
-   "seconds": 64,
+   "file": "audio/2026-12-28-tech.mp3",
+   "seconds": 82,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "70568a0e6072",
+   "hash": "ae35173286b6",
    "marks": [
     [
      0.0,
@@ -1381,51 +1652,95 @@
     ],
     [
      4.15,
-     "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers"
+     "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers"
     ],
     [
-     13.87,
-     "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
+     20.09,
+     "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html"
     ],
     [
-     21.96,
-     "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+     37.2,
+     "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling"
     ],
     [
-     36.05,
-     "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
+     49.8,
+     "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead"
     ],
     [
-     60.22,
+     77.78,
      null
     ]
    ]
   },
   "stocks": {
-   "file": "audio/2026-12-27-stocks.mp3",
-   "seconds": 25,
+   "file": "audio/2026-12-28-stocks.mp3",
+   "seconds": 110,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "380cb5624650",
+   "hash": "8a7d25d93bb1",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     5.47,
-     "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report"
+     5.45,
+     "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html"
     ],
     [
-     19.7,
+     29.86,
+     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html"
+    ],
+    [
+     52.97,
+     "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-4-issues-to-raise-around-rs-1000-crore-in-final-week-of-2026/articleshow/137094074.cms"
+    ],
+    [
+     70.73,
+     "https://economictimes.indiatimes.com/tech/technology/indias-top-50-listed-new-age-companies-cross-200-billion-in-market-capitalisation/articleshow/137087690.cms"
+    ],
+    [
+     90.91,
+     "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar"
+    ],
+    [
+     104.52,
+     null
+    ]
+   ]
+  },
+  "economy": {
+   "file": "audio/2026-12-28-economy.mp3",
+   "seconds": 49,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "88f01ec987d9",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     5.02,
+     "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+    ],
+    [
+     13.3,
+     "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main"
+    ],
+    [
+     30.26,
+     "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main"
+    ],
+    [
+     44.23,
      null
     ]
    ]
   },
   "space": {
-   "file": "audio/2026-12-27-space.mp3",
-   "seconds": 18,
+   "file": "audio/2026-12-28-space.mp3",
+   "seconds": 36,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "82517826e26d",
+   "hash": "6caeb6cbf420",
    "marks": [
     [
      0.0,
@@ -1433,23 +1748,23 @@
     ],
     [
      3.38,
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5"
+     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndUxBWTl1OENoOTBpQ3RiQ2tKMDJSSXB4MHJPWEZmR1JYcWR4R2xzZjdUSVlHQnF0VUtUYUFqVGJkamJvc3lpQUh4dzdOOFIzc2VQSWc4dEJkTWs?oc=5"
     ],
     [
-     9.38,
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY0t4TTJlRmY4aWw1ZE9sNW5BX0M4aDVFY3J1WXhETGt5WXdaNnNRQnNnckFucTNBZmdMcl90dml2dVVoYkRMdmN4a3ZCS2ozOUVOdmdwNGY0TGxwMnhNLTlWREUydF9JenNYLUxPVTNOVXFVUXpENXpkWmVmNnJqbFJFckpBVGs4Rzg1OWY0NA?oc=5"
+     16.54,
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5"
     ],
     [
-     14.45,
+     32.45,
      null
     ]
    ]
   },
   "world": {
-   "file": "audio/2026-12-27-world.mp3",
-   "seconds": 55,
+   "file": "audio/2026-12-28-world.mp3",
+   "seconds": 39,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "3403a76e476b",
+   "hash": "1724989763c5",
    "marks": [
     [
      0.0,
@@ -1457,453 +1772,21 @@
     ],
     [
      4.22,
-     "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+     "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss"
     ],
     [
-     19.22,
-     "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
+     16.8,
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5"
     ],
     [
-     32.9,
-     "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount"
+     22.39,
+     "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
     ],
     [
-     50.45,
-     null
-    ]
-   ]
-  },
-  "since": {
-   "file": "audio/2026-12-27-since.mp3",
-   "seconds": 218,
-   "voice": "en-US-AvaMultilingualNeural",
-   "hash": "3bdc9a049f98",
-   "marks": [
-    [
-     0.0,
-     null
-    ],
-    [
-     4.85,
-     "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
-    ],
-    [
-     18.72,
-     "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers"
-    ],
-    [
-     26.54,
-     "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
-    ],
-    [
-     40.58,
-     "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories"
-    ],
-    [
-     51.89,
-     "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html"
-    ],
-    [
-     61.92,
-     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
-    ],
-    [
-     66.79,
-     "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-     75.07,
-     "https://www.thehindu.com/news/national/congress-works-on-mantra-to-oppose-everything-people-wont-bring-it-to-power-in-30-years-amit-shah/article71861806.ece"
-    ],
-    [
-     82.97,
-     "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
-    ],
-    [
-     88.92,
-     "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html"
-    ],
-    [
-     102.1,
-     "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance"
-    ],
-    [
-     109.78,
-     "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
-    ],
-    [
-     124.61,
-     "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
-    ],
-    [
-     136.37,
-     "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"
-    ],
-    [
-     146.9,
-     "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html"
-    ],
-    [
-     167.06,
-     "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece"
-    ],
-    [
-     173.88,
-     "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today"
-    ],
-    [
-     181.42,
-     "https://www.thehindu.com/news/national/telangana/kamineni-medical-student-arrested-over-alleged-ai-based-morphing-of-womens-images/article71861530.ece"
-    ],
-    [
-     188.14,
-     "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas"
-    ],
-    [
-     197.02,
-     "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html"
-    ],
-    [
-     213.65,
+     34.18,
      null
     ]
    ]
   }
- },
- "since": {
-  "items": [
-   {
-    "group": "world",
-    "sub": "World & conflict",
-    "n_sources": 1,
-    "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-    "source": "Al Jazeera",
-    "also": [],
-    "age": "55m",
-    "tier": 1,
-    "chips": [
-     "Exploited",
-     "Escalation"
-    ],
-    "summary": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-    "added": "21:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Rogers warns of data breach impacting internet and TV customers",
-    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
-    "source": "BleepingComputer",
-    "also": [],
-    "age": "24m",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.",
-    "added": "21:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-    "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-    "source": "CNBC",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-    "added": "21:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-    "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-    "source": "MarketWatch",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
-    "added": "21:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
-    "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "US stocks posted a second consecutive weekly gain, with the Dow up 1.95%, the S&P 500 1.78% and the Nasdaq 1.20%. Investors will watch Federal Reserve minutes and year-end trading to see whether the Santa rally continues, alongside…",
-    "added": "21:31"
-   },
-   {
-    "group": "ai",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Dedicated cryptanalysis safeguards for Gemini",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-    "source": "Google DeepMind",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Frontier AI"
-    ],
-    "summary": "",
-    "added": "21:31"
-   },
-   {
-    "group": "world",
-    "sub": "World & conflict",
-    "n_sources": 2,
-    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "also": [
-     "Reuters"
-    ],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-    "added": "18:40"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Congress works on ‘mantra to oppose everything’, people won’t bring it to power in 30 years: Amit Shah",
-    "url": "https://www.thehindu.com/news/national/congress-works-on-mantra-to-oppose-everything-people-wont-bring-it-to-power-in-30-years-amit-shah/article71861806.ece",
-    "source": "The Hindu",
-    "also": [],
-    "age": "11m",
-    "tier": 3,
-    "chips": [
-     "National"
-    ],
-    "summary": "The Union Home Minister praised PM Modi’s eight-day foreign visit for trade deals that “protect farmers, fishermen, and cattle-rearers”, countering Rahul Gandhi’s claims",
-    "added": "18:40"
-   },
-   {
-    "group": "world",
-    "sub": "World & conflict",
-    "n_sources": 1,
-    "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-    "source": "The Guardian",
-    "also": [],
-    "age": "26m",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets…",
-    "added": "18:40"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?",
-    "url": "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "15m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Gold and silver extended their declines as a stronger US dollar and expectations of further Federal Reserve rate hikes pressured precious metals. Gold fell 0.6% on the week to ₹1,25,344, while silver dropped 0.83% to ₹1,50,138.",
-    "added": "17:34"
-   },
-   {
-    "group": "cyber",
-    "sub": "Privacy & law",
-    "n_sources": 1,
-    "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
-    "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
-    "source": "EFF",
-    "also": [],
-    "age": "15m",
-    "tier": 0,
-    "chips": [],
-    "summary": "We live in a world where corporations and the government are constantly collecting information about us and developing new ways to extract even more of our data. In both the physical world and online, rapidly advancing digital technology…",
-    "added": "17:34"
-   },
-   {
-    "group": "world",
-    "sub": "World & conflict",
-    "n_sources": 1,
-    "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-    "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-    "source": "Al Jazeera",
-    "also": [],
-    "age": "39m",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
-    "added": "17:34"
-   },
-   {
-    "group": "world",
-    "sub": "World & conflict",
-    "n_sources": 1,
-    "title": "Israel releases footage of deadly airstrike in southern Syria",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-    "source": "Al Jazeera",
-    "also": [],
-    "age": "7h",
-    "tier": 2,
-    "chips": [
-     "Escalation"
-    ],
-    "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
-    "added": "17:34"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 2,
-    "title": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List",
-    "url": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html",
-    "source": "Mint Markets",
-    "also": [
-     "Energy & Fed"
-    ],
-    "age": "52m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Stock market this week: US Fed minutes, India’s IIP data and crude oil prices will be in focus in the final trading week of 2026.\\ FII flows and monthly auto sales numbers will also guide market sentiment on D-Street",
-    "added": "17:32"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027?",
-    "url": "https://www.livemint.com/market/stock-market-news/nifty-pharma-stocks-on-a-high-dose-rally-laurus-labs-gland-pharma-and-6-others-rally-up-to-163-what-s-next-in-2027-11798361026015.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "2h",
-    "tier": 2,
-    "chips": [
-     "Supply chain",
-     "Markets"
-    ],
-    "summary": "Nifty Pharma surged 38.5% in 2026, led by Laurus Labs, Divi’s Laboratories and Gland Pharma. Gains were supported by resilient domestic demand, improving US generics profitability and opportunities from supply-chain shifts and weight-loss…",
-    "added": "17:32"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 2,
-    "title": "2026 has been full of achievements for India: PM Modi in 'Mann Ki Baat'",
-    "url": "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece",
-    "source": "The Hindu",
-    "also": [
-     "NDTV"
-    ],
-    "age": "4h",
-    "tier": 3,
-    "chips": [
-     "National"
-    ],
-    "summary": "The Prime Minister also said that India's total exports have been $860 billion, which is approximately ₹80 lakh crore",
-    "added": "17:32"
-   },
-   {
-    "group": "space",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today",
-    "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
-    "source": "Space.com",
-    "also": [
-     "NASA & Artemis watch"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Launch"
-    ],
-    "summary": "Two astronauts will continue to work on restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.",
-    "added": "17:32"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Kamineni medical student arrested over alleged AI-based morphing of women’s images",
-    "url": "https://www.thehindu.com/news/national/telangana/kamineni-medical-student-arrested-over-alleged-ai-based-morphing-of-womens-images/article71861530.ece",
-    "source": "The Hindu",
-    "also": [],
-    "age": "25m",
-    "tier": 3,
-    "chips": [
-     "National"
-    ],
-    "summary": "Police seize laptop, tablet and mobile phone, say photographs of female students were stored in concealed folders and cloud storage",
-    "added": "17:32"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
-    "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas",
-    "source": "WIRED Security",
-    "also": [],
-    "age": "1h",
-    "tier": 0,
-    "chips": [],
-    "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
-    "added": "17:32"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 2,
-    "title": "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
-    "url": "https://www.livemint.com/market/stock-market-news/fpis-turn-cautious-after-record-november-buying-what-will-drive-2027-flows-as-nifty-falls-3-2-in-2026-11798352460156.html",
-    "source": "Mint Markets",
-    "also": [
-     "Energy & Fed"
-    ],
-    "age": "23m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Foreign investors turned cautious in December after record November buying. US rate concerns, a strong dollar and elevated oil prices weighed on sentiment, while analysts see potential for inflows in 2027, depending partly on global rates…",
-    "added": "13:31"
-   }
-  ]
- },
- "updated": "21:31 IST"
+ }
 }

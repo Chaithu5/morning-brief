@@ -1434,12 +1434,107 @@
    ],
    [
     "label",
-    "Starting with markets.",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms"
+    "Starting with ransomware.",
+    "https://therecord.media/france-cyberattack-ransomware-anubis"
    ],
    [
     "label",
     "Number one.",
+    "https://therecord.media/france-cyberattack-ransomware-anubis"
+   ],
+   [
+    "head",
+    "French law firm whose clients include Telegram’s Durov confirms cyberattack.",
+    "https://therecord.media/france-cyberattack-ransomware-anubis"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
+   ],
+   [
+    "head",
+    "Mistral AI discloses breach, asks users to rotate credentials.",
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
+   ],
+   [
+    "body",
+    "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
+   ],
+   [
+    "label",
+    "Now, supply chain and cloud.",
+    "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting"
+   ],
+   [
+    "head",
+    "Abuse with RMMs: The Needle in a Haystack.",
+    "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting"
+   ],
+   [
+    "body",
+    "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse.",
+    "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative"
+   ],
+   [
+    "head",
+    "AI cyberattacks pummel Indian banks; Axis Bank, Saraswat Co-operative report fresh incidents.",
+    "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations"
+   ],
+   [
+    "head",
+    "MeitY seeks views on mandatory pre-release safety and security evaluations for frontier AI models.",
+    "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations"
+   ],
+   [
+    "body",
+    "MeitY seeks views on whether frontier AI models should undergo mandatory safety evaluations before release or deployment in India.",
+    "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data"
+   ],
+   [
+    "head",
+    "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data.",
+    "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data"
+   ],
+   [
+    "body",
+    "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+    "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms"
    ],
    [
@@ -1459,7 +1554,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action"
    ],
    [
@@ -1474,7 +1569,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://therecord.media/krakow-poland-cyberattack-outages"
    ],
    [
@@ -1484,7 +1579,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses"
    ],
    [
@@ -1499,7 +1594,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack"
    ],
    [
@@ -1514,7 +1609,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece"
    ],
    [
@@ -1529,7 +1624,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPelI3SXEweGpwanByYldSZVlITG02c0NxNThFU3pIcGU0SHhVc0RSS1E5WEFXcWVHRHQ1eDc1bDYzcTliVEhONVVYVlQtYlJpTUVxVGxlNURLZGtNSHZuZU9QLVlvU1FOQklyeHJSNWdNSjNqb3JMcDUtSV9FZTJOMllQa0ZNblhWNzJJd1o0TGNIQ1k3d1hpYzVtdXoxOXVrd0o1U2JZZnllNzM1OWsyNU9nbWMyb0lNMC1jZTlIZExzZDNHRDZNM1Q3bEhGYm5lS3Bna1JxeW1vb0d0M0g5YWdCczJreUxXcUtva3JBWlQxWElsc2VkUW5MX0tKaXFVU1FCdVpXRUpYWUJPS29PMG5CTEpUOG1wTUZUdlg5U3pZX3laVjdJQ3RWRXRpTW0tYTNvbUNKc2JNYVgzcGhpaUItUUdNUDZlNk1WZzZzMU40NS02dUNfUEFTSEE2aW80Z1Q3Z1E0VE5JeFZrMHM3cS130gGOAkFVX3lxTE00TzdraWpraVZWOUdYRlFsOUVwZUhXQzZXMldtQWFPTFNNS2dodzdZTjdsTFZFWTRocHhBTExNaGlLYmxYRTlwT2k5NzNRSFAwV2tiYnBfTTBiUnF4X2R4YjNWTmJ0MFZRb0tVZE82MjVPYUVGX1gwejNXTkE1b29ndV9NYUFFX3JRUnFoZzB0RjZqRl9meERSa3VveFNvTnQ4MjQ3VWY0b0lQU3JpR3Zid3FpRlY4TTNMekxzNDB1TTMtMnc0WThObERUcHBrMEhqa09TR0tfeF9xb0E4eWd2Znd4d0tkRmotd3ZZUHY5N2hHMUttMFc0S2psakZ5UVYxVjFYYkJBWkJCSjVWUQ?oc=5"
    ],
    [
@@ -1539,7 +1634,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
    ],
    [
@@ -1549,7 +1644,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup"
    ],
    [
@@ -1569,7 +1664,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
    ],
    [
@@ -1589,7 +1684,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
    ],
    [
@@ -1609,7 +1704,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
    ],
    [
@@ -1624,7 +1719,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
    ],
    [
@@ -1639,98 +1734,13 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
    ],
    [
     "head",
     "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled.",
     "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers"
-   ],
-   [
-    "head",
-    "Rajasthan shuts down over 100 government websites over ransomware threat, affecting 30 lakh farmers.",
-    "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers"
-   ],
-   [
-    "body",
-    "Rajasthan took over 100 government websites offline after a suspected ransomware attack. The shutdown halted property registrations and disrupted cooperative banking services for 30 lakh farmers.",
-    "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
-   ],
-   [
-    "head",
-    "Year-end lull, oil risks curb India bond moves.",
-    "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
-   ],
-   [
-    "body",
-    "Indian government bonds traded on Monday as trading at year end slowed and oil prices stayed above $90.",
-    "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229"
-   ],
-   [
-    "head",
-    "Vodafone cyberattack raises fresh alarm as UK faces a record year for cyber incidents.",
-    "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229"
-   ],
-   [
-    "body",
-    "Vodafone said a cyberattack accessed customer information, while communications services continued to operate without disruption.",
-    "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html"
-   ],
-   [
-    "head",
-    "IPO mobilisation hits 1.97 trn in 2026, 3.56 trn in pipeline for 2027.",
-    "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
-   ],
-   [
-    "head",
-    "AI-driven cyberattacks cut across sectors in 2026; govt tightens rules.",
-    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
-   ],
-   [
-    "body",
-    "Cyber incidents affected Indian sectors in 2026, and CERT-In reported 10.75 lakh during half-year alone.",
-    "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
-   ],
-   [
-    "head",
-    "India's decade-long stock winning streak at risk as AI hedge fades.",
-    "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
    ],
    [
     "close",
@@ -1778,107 +1788,107 @@
     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5"
    ],
    [
-    100.63,
+    100.73,
     null
    ],
    [
-    103.1,
+    103.2,
     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
    ],
    [
-    107.14,
+    107.23,
     null
    ],
    [
-    109.01,
+    109.1,
     "https://www.ndtv.com/business-news/sbi-axis-bank-of-india-among-banks-hit-by-cyber-attacks-whats-going-on-12519432"
    ],
    [
-    121.08,
+    121.18,
     "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece"
    ],
    [
-    128.52,
+    128.62,
     "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece"
    ],
    [
-    133.66,
+    133.75,
     null
    ],
    [
-    135.53,
+    135.62,
     "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers"
    ],
    [
-    147.72,
+    147.82,
     "https://www.livemint.com/technology/vodafone-uk-suffers-cyber-attack-just-before-christmas-what-happened-to-customer-data-and-who-is-affected-11798390134115.html"
    ],
    [
-    159.41,
+    159.5,
     "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling"
    ],
    [
-    163.3,
+    163.39,
     null
    ],
    [
-    166.3,
+    166.39,
     "https://www.livemint.com/market/ipo/indias-private-equity-ipo-exits-surged-in-2026-valuations-will-face-greater-scrutiny-in-2027-11797746918374.html"
    ],
    [
-    173.57,
+    173.66,
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html"
    ],
    [
-    183.98,
+    184.08,
     "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-rush-continues-4-issues-to-raise-around-rs-1000-crore-in-final-week-of-2026/articleshow/137094074.cms"
    ],
    [
-    198.72,
+    198.82,
     null
    ],
    [
-    201.46,
+    201.55,
     "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
    ],
    [
-    207.86,
+    207.96,
     "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main"
    ],
    [
-    213.98,
+    214.08,
     "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main"
    ],
    [
-    227.02,
+    227.11,
     null
    ],
    [
-    228.89,
+    228.98,
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndUxBWTl1OENoOTBpQ3RiQ2tKMDJSSXB4MHJPWEZmR1JYcWR4R2xzZjdUSVlHQnF0VUtUYUFqVGJkamJvc3lpQUh4dzdOOFIzc2VQSWc4dEJkTWs?oc=5"
    ],
    [
-    233.4,
+    233.5,
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5"
    ],
    [
-    243.65,
+    243.74,
     null
    ],
    [
-    245.66,
+    245.76,
     "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss"
    ],
    [
-    249.05,
+    249.14,
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5"
    ],
    [
-    253.56,
+    253.66,
     "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
    ],
    [
-    264.46,
+    264.55,
     null
    ]
   ]
@@ -1899,7 +1909,7 @@
      "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5"
     ],
     [
-     24.38,
+     24.48,
      null
     ]
    ]
@@ -2063,11 +2073,11 @@
      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndUxBWTl1OENoOTBpQ3RiQ2tKMDJSSXB4MHJPWEZmR1JYcWR4R2xzZjdUSVlHQnF0VUtUYUFqVGJkamJvc3lpQUh4dzdOOFIzc2VQSWc4dEJkTWs?oc=5"
     ],
     [
-     16.39,
+     16.54,
      "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5"
     ],
     [
-     32.3,
+     32.45,
      null
     ]
    ]
@@ -2102,9 +2112,9 @@
   },
   "since": {
    "file": "audio/2026-12-28-since.mp3",
-   "seconds": 285,
+   "seconds": 288,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "88167029f4da",
+   "hash": "05358c4179f9",
    "marks": [
     [
      0.0,
@@ -2112,86 +2122,86 @@
     ],
     [
      4.85,
+     "https://therecord.media/france-cyberattack-ransomware-anubis"
+    ],
+    [
+     12.86,
+     "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
+    ],
+    [
+     31.42,
+     "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting"
+    ],
+    [
+     48.36,
+     "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative"
+    ],
+    [
+     56.26,
+     "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations"
+    ],
+    [
+     72.12,
+     "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data"
+    ],
+    [
+     89.04,
      "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms"
     ],
     [
-     18.48,
+     102.67,
      "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action"
     ],
     [
-     26.88,
+     111.07,
      "https://therecord.media/krakow-poland-cyberattack-outages"
     ],
     [
-     35.4,
+     119.59,
      "https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses"
     ],
     [
-     56.66,
+     140.86,
      "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack"
     ],
     [
-     71.47,
+     155.66,
      "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece"
     ],
     [
-     86.3,
+     170.5,
      "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPelI3SXEweGpwanByYldSZVlITG02c0NxNThFU3pIcGU0SHhVc0RSS1E5WEFXcWVHRHQ1eDc1bDYzcTliVEhONVVYVlQtYlJpTUVxVGxlNURLZGtNSHZuZU9QLVlvU1FOQklyeHJSNWdNSjNqb3JMcDUtSV9FZTJOMllQa0ZNblhWNzJJd1o0TGNIQ1k3d1hpYzVtdXoxOXVrd0o1U2JZZnllNzM1OWsyNU9nbWMyb0lNMC1jZTlIZExzZDNHRDZNM1Q3bEhGYm5lS3Bna1JxeW1vb0d0M0g5YWdCczJreUxXcUtva3JBWlQxWElsc2VkUW5MX0tKaXFVU1FCdVpXRUpYWUJPS29PMG5CTEpUOG1wTUZUdlg5U3pZX3laVjdJQ3RWRXRpTW0tYTNvbUNKc2JNYVgzcGhpaUItUUdNUDZlNk1WZzZzMU40NS02dUNfUEFTSEE2aW80Z1Q3Z1E0VE5JeFZrMHM3cS130gGOAkFVX3lxTE00TzdraWpraVZWOUdYRlFsOUVwZUhXQzZXMldtQWFPTFNNS2dodzdZTjdsTFZFWTRocHhBTExNaGlLYmxYRTlwT2k5NzNRSFAwV2tiYnBfTTBiUnF4X2R4YjNWTmJ0MFZRb0tVZE82MjVPYUVGX1gwejNXTkE1b29ndV9NYUFFX3JRUnFoZzB0RjZqRl9meERSa3VveFNvTnQ4MjQ3VWY0b0lQU3JpR3Zid3FpRlY4TTNMekxzNDB1TTMtMnc0WThObERUcHBrMEhqa09TR0tfeF9xb0E4eWd2Znd4d0tkRmotd3ZZUHY5N2hHMUttMFc0S2psakZ5UVYxVjFYYkJBWkJCSjVWUQ?oc=5"
     ],
     [
-     93.0,
+     177.19,
      "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
     ],
     [
-     97.73,
+     181.92,
      "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup"
     ],
     [
-     119.45,
+     203.64,
      "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
     ],
     [
-     137.42,
+     221.62,
      "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
     ],
     [
-     159.43,
+     243.62,
      "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
     ],
     [
-     175.06,
+     259.25,
      "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
     ],
     [
-     191.23,
+     275.42,
      "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
     ],
     [
-     199.37,
-     "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers"
-    ],
-    [
-     220.1,
-     "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
-    ],
-    [
-     234.02,
-     "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229"
-    ],
-    [
-     248.95,
-     "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html"
-    ],
-    [
-     258.7,
-     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
-    ],
-    [
-     274.18,
-     "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
-    ],
-    [
-     280.13,
+     283.56,
      null
     ]
    ]
@@ -2199,6 +2209,107 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+    "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+    "source": "The Record",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Ransomware",
+     "Breach"
+    ],
+    "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility…",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+    "source": "BleepingComputer",
+    "also": [
+     "SecurityWeek"
+    ],
+    "age": "16m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Supply chain & cloud",
+    "n_sources": 1,
+    "title": "Abuse with RMMs: The Needle in a Haystack",
+    "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting",
+    "source": "Unit 42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse.",
+    "added": "21:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "AI cyberattacks pummel Indian banks; Axis Bank, Saraswat Co-operative report fresh incidents",
+    "url": "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative",
+    "source": "MediaNama",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "While Axis Bank initiated precautionary remedial measures and disclosed that there was no impact on its operations or business continuity, Saraswat Co-operative Bank temporarily put its mobile and internet banking services on hold due to…",
+    "added": "21:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "MeitY seeks views on mandatory pre-release safety and security evaluations for frontier AI models",
+    "url": "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations",
+    "source": "MediaNama",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "MeitY seeks views on whether frontier AI models should undergo mandatory safety evaluations before release or deployment in India.",
+    "added": "21:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+    "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
+    "source": "NASA",
+    "also": [
+     "NASA & Artemis watch"
+    ],
+    "age": "36m",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+    "added": "21:31"
+   },
    {
     "group": "stocks",
     "sub": "Markets",
@@ -2434,119 +2545,8 @@
     ],
     "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were…",
     "added": "13:32"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 3,
-    "title": "Rajasthan shuts down over 100 government websites over ransomware threat, affecting 30 lakh farmers",
-    "url": "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers",
-    "source": "MediaNama",
-    "also": [
-     "Ransomware watch",
-     "NDTV"
-    ],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Ransomware",
-     "Breach"
-    ],
-    "summary": "Rajasthan took over 100 government websites offline after a suspected ransomware attack. The shutdown halted property registrations and disrupted cooperative banking services for 30 lakh farmers.",
-    "added": "13:32"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Year-end lull, oil risks curb India bond moves",
-    "url": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
-    "source": "ET Markets",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "India",
-     "Markets"
-    ],
-    "summary": "Indian government bonds traded on Monday as trading at year end slowed and oil prices stayed above $90. The 2036 bond yield fell to 7.2616%, while traders forecast a 7.22%-7.30% range for the week. Oil prices and a 3.3 trillion rupee…",
-    "added": "13:32"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Vodafone cyberattack raises fresh alarm as UK faces a record year for cyber incidents",
-    "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229",
-    "source": "ETCISO",
-    "also": [],
-    "age": "5h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "Vodafone said a cyberattack accessed customer information, while communications services continued to operate without disruption. Vodafone detected unauthorised access on December 22, took services offline, and notified authorities and…",
-    "added": "13:32"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 3,
-    "title": "IPO mobilisation hits ₹1.97 trn in 2026, ₹3.56 trn in pipeline for 2027",
-    "url": "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html",
-    "source": "Business Standard Markets",
-    "also": [
-     "IPO watch",
-     "ET Markets"
-    ],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "India's primary market witnessed a record-breaking year in 2026, with 138 companies raising Rs 1.97 lakh crore through initial public offerings (IPOs), driven by strong domestic investor participation, deep liquidity and a series of mega…",
-    "added": "13:32"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 2,
-    "title": "AI-driven cyberattacks cut across sectors in 2026; govt tightens rules",
-    "url": "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238",
-    "source": "ETCISO",
-    "also": [
-     "CERT-In watch"
-    ],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Ransomware",
-     "India"
-    ],
-    "summary": "Cyber incidents affected Indian sectors in 2026, and CERT-In reported 10.75 lakh during half-year alone. Ransomware, breaches and fraud hit companies, banks, infrastructure and government services, with differing reported consequences…",
-    "added": "09:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 3,
-    "title": "India's decade-long stock winning streak at risk as AI hedge fades",
-    "url": "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html",
-    "source": "Business Standard Markets",
-    "also": [
-     "ET Stocks",
-     "Mint Markets"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "The NSE Nifty 50 Index has dropped more than 3% in December after posting its best month since 2020 in November, a rally that briefly erased its losses for the year and took it close to a record high",
-    "added": "09:31"
    }
   ]
  },
- "updated": "20:20 IST"
+ "updated": "21:31 IST"
 }

@@ -1429,12 +1429,102 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
+    "Starting with threats.",
+    "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+   ],
+   [
+    "label",
     "Number one.",
+    "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+   ],
+   [
+    "head",
+    "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups.",
+    "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+   ],
+   [
+    "body",
+    "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found.",
+    "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+   ],
+   [
+    "head",
+    "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled.",
+    "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers"
+   ],
+   [
+    "head",
+    "Rajasthan shuts down over 100 government websites over ransomware threat, affecting 30 lakh farmers.",
+    "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers"
+   ],
+   [
+    "body",
+    "Rajasthan took over 100 government websites offline after a suspected ransomware attack. The shutdown halted property registrations and disrupted cooperative banking services for 30 lakh farmers.",
+    "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
+   ],
+   [
+    "head",
+    "Year-end lull, oil risks curb India bond moves.",
+    "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
+   ],
+   [
+    "body",
+    "Indian government bonds traded on Monday as trading at year end slowed and oil prices stayed above $90.",
+    "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229"
+   ],
+   [
+    "head",
+    "Vodafone cyberattack raises fresh alarm as UK faces a record year for cyber incidents.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229"
+   ],
+   [
+    "body",
+    "Vodafone said a cyberattack accessed customer information, while communications services continued to operate without disruption.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html"
+   ],
+   [
+    "head",
+    "IPO mobilisation hits 1.97 trn in 2026, 3.56 trn in pipeline for 2027.",
+    "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
    ],
    [
@@ -1449,12 +1539,7 @@
    ],
    [
     "label",
-    "Starting with markets.",
-    "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
-   ],
-   [
-    "label",
-    "Number two.",
+    "Number eight.",
     "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
    ],
    [
@@ -1464,7 +1549,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/maybank-singapore-cyberattack-affects-1160-customers-with-s227000-in-unauthorised-transfers/137095222"
    ],
    [
@@ -1479,7 +1564,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
    ],
    [
@@ -1499,7 +1584,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-opens-today-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137095763.cms"
    ],
    [
@@ -1514,7 +1599,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
    ],
    [
@@ -1897,40 +1982,64 @@
   },
   "since": {
    "file": "audio/2026-12-28-since.mp3",
-   "seconds": 120,
+   "seconds": 204,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "7032d692b719",
+   "hash": "12b134874c30",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.97,
+     4.75,
+     "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    ],
+    [
+     22.8,
+     "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+    ],
+    [
+     30.94,
+     "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers"
+    ],
+    [
+     51.67,
+     "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms"
+    ],
+    [
+     65.59,
+     "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229"
+    ],
+    [
+     80.52,
+     "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html"
+    ],
+    [
+     90.26,
      "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ai-driven-cyberattacks-cut-across-sectors-in-2026-govt-tightens-rules/137095238"
     ],
     [
-     20.45,
+     105.74,
      "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html"
     ],
     [
-     28.27,
+     111.7,
      "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/maybank-singapore-cyberattack-affects-1160-customers-with-s227000-in-unauthorised-transfers/137095222"
     ],
     [
-     58.92,
+     142.34,
      "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html"
     ],
     [
-     82.8,
+     166.22,
      "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-opens-today-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137095763.cms"
     ],
     [
-     104.4,
+     187.82,
      "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
     ],
     [
-     115.3,
+     198.72,
      null
     ]
    ]
@@ -1938,6 +2047,110 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "2h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the…",
+    "added": "13:32"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "3h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were…",
+    "added": "13:32"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 3,
+    "title": "Rajasthan shuts down over 100 government websites over ransomware threat, affecting 30 lakh farmers",
+    "url": "https://www.medianama.com/2026/12/223-rajasthan-government-websites-ransomware-threat-farmers",
+    "source": "MediaNama",
+    "also": [
+     "Ransomware watch",
+     "NDTV"
+    ],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Ransomware",
+     "Breach"
+    ],
+    "summary": "Rajasthan took over 100 government websites offline after a suspected ransomware attack. The shutdown halted property registrations and disrupted cooperative banking services for 30 lakh farmers.",
+    "added": "13:32"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Year-end lull, oil risks curb India bond moves",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
+    "source": "ET Markets",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Markets"
+    ],
+    "summary": "Indian government bonds traded on Monday as trading at year end slowed and oil prices stayed above $90. The 2036 bond yield fell to 7.2616%, while traders forecast a 7.22%-7.30% range for the week. Oil prices and a 3.3 trillion rupee…",
+    "added": "13:32"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Vodafone cyberattack raises fresh alarm as UK faces a record year for cyber incidents",
+    "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/vodafone-cyberattack-raises-fresh-alarm-as-uk-faces-a-record-year-for-cyber-incidents/137095229",
+    "source": "ETCISO",
+    "also": [],
+    "age": "5h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Vodafone said a cyberattack accessed customer information, while communications services continued to operate without disruption. Vodafone detected unauthorised access on December 22, took services offline, and notified authorities and…",
+    "added": "13:32"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 3,
+    "title": "IPO mobilisation hits ₹1.97 trn in 2026, ₹3.56 trn in pipeline for 2027",
+    "url": "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html",
+    "source": "Business Standard Markets",
+    "also": [
+     "IPO watch",
+     "ET Markets"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "India's primary market witnessed a record-breaking year in 2026, with 138 companies raising Rs 1.97 lakh crore through initial public offerings (IPOs), driven by strong domestic investor participation, deep liquidity and a series of mega…",
+    "added": "13:32"
+   },
    {
     "group": "india",
     "sub": "",
@@ -2046,5 +2259,5 @@
    }
   ]
  },
- "updated": "09:31 IST"
+ "updated": "13:32 IST"
 }

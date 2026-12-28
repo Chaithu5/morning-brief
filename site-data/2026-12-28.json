@@ -1434,12 +1434,97 @@
    ],
    [
     "label",
-    "Starting with ransomware.",
-    "https://therecord.media/france-cyberattack-ransomware-anubis"
+    "Starting with threats.",
+    "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
    ],
    [
     "label",
     "Number one.",
+    "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+   ],
+   [
+    "head",
+    "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation.",
+    "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+   ],
+   [
+    "head",
+    "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo.",
+    "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+   ],
+   [
+    "body",
+    "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).",
+    "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.medianama.com/2026/12/223-groceries-upi-merchant-transactions-november"
+   ],
+   [
+    "head",
+    "Groceries made up 25.7% of UPI merchant transactions in November 2026.",
+    "https://www.medianama.com/2026/12/223-groceries-upi-merchant-transactions-november"
+   ],
+   [
+    "body",
+    "Groceries accounted for 25.7% of UPI merchant transactions in November 2026, while debt collection agencies accounted for just 1.7%. Yet, both received nearly the same share of payment value.",
+    "https://www.medianama.com/2026/12/223-groceries-upi-merchant-transactions-november"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.medianama.com/2026/12/223-npci-upi-transactions-unclassified-in-november"
+   ],
+   [
+    "head",
+    "NPCI leaves 42.4% UPI transactions ‘unclassified’ in November, down 7.2% from October.",
+    "https://www.medianama.com/2026/12/223-npci-upi-transactions-unclassified-in-november"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light"
+   ],
+   [
+    "head",
+    "Webb Telescope Brings Hidden Stars to Light.",
+    "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light"
+   ],
+   [
+    "body",
+    "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope.",
+    "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
+   ],
+   [
+    "head",
+    "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live.",
+    "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
+   ],
+   [
+    "body",
+    "NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec.",
+    "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://therecord.media/france-cyberattack-ransomware-anubis"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://therecord.media/france-cyberattack-ransomware-anubis"
    ],
    [
@@ -1454,7 +1539,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
    ],
    [
@@ -1474,7 +1559,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting"
    ],
    [
@@ -1489,7 +1574,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative"
    ],
    [
@@ -1499,7 +1584,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations"
    ],
    [
@@ -1514,7 +1599,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data"
    ],
    [
@@ -1534,7 +1619,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms"
    ],
    [
@@ -1554,7 +1639,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action"
    ],
    [
@@ -1569,7 +1654,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://therecord.media/krakow-poland-cyberattack-outages"
    ],
    [
@@ -1579,7 +1664,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses"
    ],
    [
@@ -1594,7 +1679,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack"
    ],
    [
@@ -1609,7 +1694,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece"
    ],
    [
@@ -1624,7 +1709,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPelI3SXEweGpwanByYldSZVlITG02c0NxNThFU3pIcGU0SHhVc0RSS1E5WEFXcWVHRHQ1eDc1bDYzcTliVEhONVVYVlQtYlJpTUVxVGxlNURLZGtNSHZuZU9QLVlvU1FOQklyeHJSNWdNSjNqb3JMcDUtSV9FZTJOMllQa0ZNblhWNzJJd1o0TGNIQ1k3d1hpYzVtdXoxOXVrd0o1U2JZZnllNzM1OWsyNU9nbWMyb0lNMC1jZTlIZExzZDNHRDZNM1Q3bEhGYm5lS3Bna1JxeW1vb0d0M0g5YWdCczJreUxXcUtva3JBWlQxWElsc2VkUW5MX0tKaXFVU1FCdVpXRUpYWUJPS29PMG5CTEpUOG1wTUZUdlg5U3pZX3laVjdJQ3RWRXRpTW0tYTNvbUNKc2JNYVgzcGhpaUItUUdNUDZlNk1WZzZzMU40NS02dUNfUEFTSEE2aW80Z1Q3Z1E0VE5JeFZrMHM3cS130gGOAkFVX3lxTE00TzdraWpraVZWOUdYRlFsOUVwZUhXQzZXMldtQWFPTFNNS2dodzdZTjdsTFZFWTRocHhBTExNaGlLYmxYRTlwT2k5NzNRSFAwV2tiYnBfTTBiUnF4X2R4YjNWTmJ0MFZRb0tVZE82MjVPYUVGX1gwejNXTkE1b29ndV9NYUFFX3JRUnFoZzB0RjZqRl9meERSa3VveFNvTnQ4MjQ3VWY0b0lQU3JpR3Zid3FpRlY4TTNMekxzNDB1TTMtMnc0WThObERUcHBrMEhqa09TR0tfeF9xb0E4eWd2Znd4d0tkRmotd3ZZUHY5N2hHMUttMFc0S2psakZ5UVYxVjFYYkJBWkJCSjVWUQ?oc=5"
    ],
    [
@@ -1634,113 +1719,13 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
    ],
    [
     "head",
     "Iran Steps Up Attacks on Ships in the Middle East.",
     "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup"
-   ],
-   [
-    "head",
-    "UPI transactions fell 3.0% to 24.72 billion in Nov 2026, but daily average continued to rise.",
-    "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup"
-   ],
-   [
-    "body",
-    "Despite a 3% monthly decline in overall UPI transactions, average daily transaction volumes rose 0.3% and daily transaction value increased 2% in November.",
-    "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup"
-   ],
-   [
-    "label",
-    "Now, startups and funding.",
-    "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
-   ],
-   [
-    "head",
-    "Govt accords highest priority to cybersecurity, be it financial, other sectors: IT Secretary.",
-    "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
-   ],
-   [
-    "body",
-    "The government says cybersecurity remains a priority, with resources to be deployed against threats across financial and other sectors.",
-    "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
-   ],
-   [
-    "head",
-    "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
-   ],
-   [
-    "body",
-    "Stock Market Outlook for 2027: A sustained fall in crude oil prices to $70 a barrel could fuel a broader stock market rally, says Axis Mutual Fund.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
-   ],
-   [
-    "head",
-    "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack.",
-    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
-   ],
-   [
-    "body",
-    "The company said “limited information” about some customers was accessed and that affected users were told by email.",
-    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
-   ],
-   [
-    "head",
-    "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups.",
-    "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
-   ],
-   [
-    "body",
-    "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found.",
-    "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
-   ],
-   [
-    "head",
-    "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled.",
-    "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
    ],
    [
     "close",
@@ -2073,11 +2058,11 @@
      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ndUxBWTl1OENoOTBpQ3RiQ2tKMDJSSXB4MHJPWEZmR1JYcWR4R2xzZjdUSVlHQnF0VUtUYUFqVGJkamJvc3lpQUh4dzdOOFIzc2VQSWc4dEJkTWs?oc=5"
     ],
     [
-     16.54,
+     16.39,
      "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0VKXzNaY1o2ZUVpaVMxT29iWFhjRUY0eFZsQlYySWxSRTc1UjU5eFNfSW84dHd6RHFoOEs1dVhWNjBxeUQ3ckhvM1dlRDRoVXB1aVFYZTBfMTFLczFDT2dVdWtaSVFRTVlZMEk2Y3U1OHVHQTM5Y3lJREREUi0zZWZ3?oc=5"
     ],
     [
-     32.45,
+     32.3,
      null
     ]
    ]
@@ -2112,9 +2097,9 @@
   },
   "since": {
    "file": "audio/2026-12-28-since.mp3",
-   "seconds": 288,
+   "seconds": 280,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "05358c4179f9",
+   "hash": "13c88cfb4e15",
    "marks": [
     [
      0.0,
@@ -2122,86 +2107,86 @@
     ],
     [
      4.85,
+     "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    ],
+    [
+     14.47,
+     "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+    ],
+    [
+     35.59,
+     "https://www.medianama.com/2026/12/223-groceries-upi-merchant-transactions-november"
+    ],
+    [
+     59.14,
+     "https://www.medianama.com/2026/12/223-npci-upi-transactions-unclassified-in-november"
+    ],
+    [
+     68.33,
+     "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light"
+    ],
+    [
+     83.02,
+     "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
+    ],
+    [
+     98.42,
      "https://therecord.media/france-cyberattack-ransomware-anubis"
     ],
     [
-     12.86,
+     106.44,
      "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
     ],
     [
-     31.42,
+     124.99,
      "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting"
     ],
     [
-     48.36,
+     141.94,
      "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative"
     ],
     [
-     56.26,
+     149.83,
      "https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations"
     ],
     [
-     72.12,
+     165.7,
      "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data"
     ],
     [
-     89.04,
+     182.62,
      "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms"
     ],
     [
-     102.67,
+     196.25,
      "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action"
     ],
     [
-     111.07,
+     204.65,
      "https://therecord.media/krakow-poland-cyberattack-outages"
     ],
     [
-     119.59,
+     213.17,
      "https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses"
     ],
     [
-     140.86,
+     234.43,
      "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack"
     ],
     [
-     155.66,
+     249.24,
      "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece"
     ],
     [
-     170.5,
+     264.07,
      "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPelI3SXEweGpwanByYldSZVlITG02c0NxNThFU3pIcGU0SHhVc0RSS1E5WEFXcWVHRHQ1eDc1bDYzcTliVEhONVVYVlQtYlJpTUVxVGxlNURLZGtNSHZuZU9QLVlvU1FOQklyeHJSNWdNSjNqb3JMcDUtSV9FZTJOMllQa0ZNblhWNzJJd1o0TGNIQ1k3d1hpYzVtdXoxOXVrd0o1U2JZZnllNzM1OWsyNU9nbWMyb0lNMC1jZTlIZExzZDNHRDZNM1Q3bEhGYm5lS3Bna1JxeW1vb0d0M0g5YWdCczJreUxXcUtva3JBWlQxWElsc2VkUW5MX0tKaXFVU1FCdVpXRUpYWUJPS29PMG5CTEpUOG1wTUZUdlg5U3pZX3laVjdJQ3RWRXRpTW0tYTNvbUNKc2JNYVgzcGhpaUItUUdNUDZlNk1WZzZzMU40NS02dUNfUEFTSEE2aW80Z1Q3Z1E0VE5JeFZrMHM3cS130gGOAkFVX3lxTE00TzdraWpraVZWOUdYRlFsOUVwZUhXQzZXMldtQWFPTFNNS2dodzdZTjdsTFZFWTRocHhBTExNaGlLYmxYRTlwT2k5NzNRSFAwV2tiYnBfTTBiUnF4X2R4YjNWTmJ0MFZRb0tVZE82MjVPYUVGX1gwejNXTkE1b29ndV9NYUFFX3JRUnFoZzB0RjZqRl9meERSa3VveFNvTnQ4MjQ3VWY0b0lQU3JpR3Zid3FpRlY4TTNMekxzNDB1TTMtMnc0WThObERUcHBrMEhqa09TR0tfeF9xb0E4eWd2Znd4d0tkRmotd3ZZUHY5N2hHMUttMFc0S2psakZ5UVYxVjFYYkJBWkJCSjVWUQ?oc=5"
     ],
     [
-     177.19,
+     270.77,
      "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
     ],
     [
-     181.92,
-     "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup"
-    ],
-    [
-     203.64,
-     "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms"
-    ],
-    [
-     221.62,
-     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html"
-    ],
-    [
-     243.62,
-     "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
-    ],
-    [
-     259.25,
-     "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
-    ],
-    [
-     275.42,
-     "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
-    ],
-    [
-     283.56,
+     275.5,
      null
     ]
    ]
@@ -2209,6 +2194,108 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "22m",
+    "tier": 2,
+    "chips": [
+     "Supply chain",
+     "Threat actor"
+    ],
+    "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24…",
+    "added": "22:01"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "26m",
+    "tier": 2,
+    "chips": [
+     "Supply chain",
+     "Threat actor"
+    ],
+    "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to…",
+    "added": "22:01"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Groceries made up 25.7% of UPI merchant transactions in November 2026",
+    "url": "https://www.medianama.com/2026/12/223-groceries-upi-merchant-transactions-november",
+    "source": "MediaNama",
+    "also": [],
+    "age": "7h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "Groceries accounted for 25.7% of UPI merchant transactions in November 2026, while debt collection agencies accounted for just 1.7%. Yet, both received nearly the same share of payment value.",
+    "added": "22:01"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "NPCI leaves 42.4% UPI transactions ‘unclassified’ in November, down 7.2% from October",
+    "url": "https://www.medianama.com/2026/12/223-npci-upi-transactions-unclassified-in-november",
+    "source": "MediaNama",
+    "also": [],
+    "age": "7h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "While the volume of 'unclassified' UPI transactions declined 7.2% seen in October, the percentage actually increased 21% from the 8.66 billion seen in November 2025 to 10.48 billion in November this year.",
+    "added": "22:01"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Webb Telescope Brings Hidden Stars to Light",
+    "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light",
+    "source": "NASA",
+    "also": [
+     "NASA & Artemis watch"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas…",
+    "added": "22:01"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+    "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+    "source": "Space.com",
+    "also": [
+     "NASA & Artemis watch"
+    ],
+    "age": "5h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a fueling test.",
+    "added": "22:01"
+   },
    {
     "group": "cyber",
     "sub": "Ransomware",
@@ -2445,108 +2532,8 @@
     ],
     "summary": "A total of seven vessels have come under attack in the Persian Gulf, the Strait of Hormuz, and the Gulf of Oman since December 24, as Iran continues to target oil shipments from the Middle East, keeping the market on alert about potential…",
     "added": "17:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "UPI transactions fell 3.0% to 24.72 billion in Nov 2026, but daily average continued to rise",
-    "url": "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup",
-    "source": "MediaNama",
-    "also": [],
-    "age": "28m",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "Despite a 3% monthly decline in overall UPI transactions, average daily transaction volumes rose 0.3% and daily transaction value increased 2% in November.",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Startups & funding",
-    "n_sources": 1,
-    "title": "Govt accords highest priority to cybersecurity, be it financial, other sectors: IT Secretary",
-    "url": "https://economictimes.indiatimes.com/tech/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/articleshow/137103435.cms",
-    "source": "ET Startups",
-    "also": [],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "India",
-     "Funding"
-    ],
-    "summary": "The government says cybersecurity remains a priority, with resources to be deployed against threats across financial and other sectors. After recent cyber incidents at Indian banks raised security concerns, Krishnan said the issue was…",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 2,
-    "title": "Stock market outlook for 2027: Will crude oil at $70 trigger a broader rally? Axis MF bets on these sectors",
-    "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-2027-will-crude-oil-at-usd-70-trigger-a-broader-rally-axis-mf-bets-on-these-sectors-11798445004859.html",
-    "source": "Mint Markets",
-    "also": [
-     "Energy & Fed"
-    ],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Stock Market Outlook for 2027: A sustained fall in crude oil prices to $70 a barrel could fuel a broader stock market rally, says Axis Mutual Fund. The fund sees opportunities in capital goods, auto ancillaries and electronics…",
-    "added": "17:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-    "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack",
-    "source": "SecurityWeek",
-    "also": [],
-    "age": "2h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email.",
-    "added": "17:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-    "source": "The Hacker News",
-    "also": [],
-    "age": "2h",
-    "tier": 1,
-    "chips": [
-     "Critical"
-    ],
-    "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the…",
-    "added": "13:32"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-    "source": "The Hacker News",
-    "also": [],
-    "age": "3h",
-    "tier": 1,
-    "chips": [
-     "Critical"
-    ],
-    "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were…",
-    "added": "13:32"
    }
   ]
  },
- "updated": "21:31 IST"
+ "updated": "22:01 IST"
 }

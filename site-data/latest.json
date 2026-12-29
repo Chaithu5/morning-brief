@@ -2127,6 +2127,113 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
+   ],
+   [
+    "head",
+    "Oil edges up as Hormuz attacks stoke supply concern.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
+   ],
+   [
+    "body",
+    "Oil prices edged higher in Asian trading as attacks on shipping in the Strait of Hormuz kept fears of Gulf supply disruptions alive.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html"
+   ],
+   [
+    "head",
+    "Stock Market Outlook 2027: Earnings, oil prices and FPI flows to drive next leg of rally, says expert.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html"
+   ],
+   [
+    "body",
+    "The Nifty 50 index has declined 2.9% YTD, while the BSE Sensex has slipped 3.1% in 2026 so far, data as on December 28 close.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169"
+   ],
+   [
+    "head",
+    "Banks turn to MeitY for cybersecurity support amid spate of attacks.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169"
+   ],
+   [
+    "body",
+    "MeitY is providing cybersecurity guidance to banks, while CERT-In identifies vulnerabilities and alerts institutions directly. Officials encourage banks to migrate from TLS 1.2 to TLS 1.3 and adopt communications protocols.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219"
+   ],
+   [
+    "head",
+    "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219"
+   ],
+   [
+    "body",
+    "As AI tools help attackers spot weaknesses and coordinate effective attacks, banks are boosting cybersecurity spending. Executives call cyber defence a priority, redirecting technology resources and expanding security budgets.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+   ],
+   [
+    "head",
+    "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server.",
+    "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
+   ],
+   [
+    "head",
+    "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha.",
+    "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
+   ],
+   [
+    "body",
+    "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
+    "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2561,7 +2668,152 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-29-since.mp3",
+   "seconds": 115,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "0c9942e8cdfa",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
+    ],
+    [
+     19.63,
+     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html"
+    ],
+    [
+     41.21,
+     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169"
+    ],
+    [
+     63.48,
+     "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219"
+    ],
+    [
+     85.51,
+     "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+    ],
+    [
+     94.25,
+     "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
+    ],
+    [
+     110.26,
+     null
+    ]
+   ]
   }
  },
- "updated": "07:21 IST"
+ "updated": "09:31 IST",
+ "since": {
+  "items": [
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 3,
+    "title": "Oil edges up as Hormuz attacks stoke supply concern",
+    "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
+    "source": "ET Markets",
+    "also": [
+     "Business Standard Markets",
+     "Energy & Fed"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Oil prices edged higher in Asian trading as attacks on shipping in the Strait of Hormuz kept fears of Gulf supply disruptions alive. Brent reached $90.56 a barrel, while WTI rose to $80.33 after Monday's drop. Traders shrugged off the…",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Stock Market Outlook 2027: Earnings, oil prices and FPI flows to drive next leg of rally, says expert",
+    "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html",
+    "source": "Mint Markets",
+    "also": [
+     "Energy & Fed"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "The Nifty 50 index has declined 2.9% YTD, while the BSE Sensex has slipped 3.1% in 2026 so far, data as on December 28 close.",
+    "added": "09:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Banks turn to MeitY for cybersecurity support amid spate of attacks",
+    "url": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169",
+    "source": "ETCISO",
+    "also": [],
+    "age": "58m",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "MeitY is providing cybersecurity guidance to banks, while CERT-In identifies vulnerabilities and alerts institutions directly. Officials encourage banks to migrate from TLS 1.2 to TLS 1.3 and adopt communications protocols. CERT-In is…",
+    "added": "09:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats",
+    "url": "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219",
+    "source": "ETCISO",
+    "also": [
+     "Mint Technology"
+    ],
+    "age": "1h",
+    "tier": 0,
+    "chips": [],
+    "summary": "As AI tools help attackers spot weaknesses and coordinate effective attacks, banks are boosting cybersecurity spending. Executives call cyber defence a priority, redirecting technology resources and expanding security budgets. Bank of…",
+    "added": "09:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "1h",
+    "tier": 0,
+    "chips": [],
+    "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files…",
+    "added": "09:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
+    "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
+    "source": "The Hindu",
+    "also": [],
+    "age": "10m",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
+    "added": "09:31"
+   }
+  ]
+ }
 }

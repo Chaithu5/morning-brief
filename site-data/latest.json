@@ -2131,17 +2131,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 18 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
     "Starting with exploits and zero-days.",
-    "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
+    "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
    ],
    [
     "label",
     "Number one.",
+    "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+   ],
+   [
+    "head",
+    "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws.",
+    "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack"
+   ],
+   [
+    "head",
+    "Red Hat Investigating Ansible Galaxy Hack.",
+    "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack"
+   ],
+   [
+    "body",
+    "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.",
+    "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.medianama.com/2026/12/223-age-verification-parental-controls-safety-audits-meity"
+   ],
+   [
+    "head",
+    "Age verification, parental controls safety audits: MeitY’s plan for online child protection.",
+    "https://www.medianama.com/2026/12/223-age-verification-parental-controls-safety-audits-meity"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores"
+   ],
+   [
+    "head",
+    "MeitY proposes fair listing, transparent billing rules for app stores, but leaves competition questions open.",
+    "https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores"
+   ],
+   [
+    "body",
+    "MeitY wants app stores to disclose fees and follow fair listing policies. What constitutes fair treatment?",
+    "https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html"
+   ],
+   [
+    "head",
+    "Vedanta Aluminium versus NALCO: Which stock could gain as experts see aluminium prices stabilising in 2027? Target price.",
+    "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html"
+   ],
+   [
+    "body",
+    "Aditya Birla Money initiated coverage on NALCO and Vedanta Aluminium, forecasting a recovery in aluminium prices through 2027.",
+    "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html"
+   ],
+   [
+    "head",
+    "360 ONE WAM, Divis Lab, KFin Tech shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar.",
+    "https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html"
+   ],
+   [
+    "body",
+    "Indian markets fell Tuesday as escalating Middle East tensions and attacks on Strait of Hormuz shipping lifted Brent crude near $91 a barrel.",
+    "https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
    ],
    [
@@ -2151,7 +2241,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure"
    ],
    [
@@ -2166,7 +2256,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1hRaVR4c055b25FMkxkN1dmRUpsRWVQeExpYmFNYzF3R2FPelhPTFBYSGhHRl8zX3J1anJuaGEtbXlUazR3LV9kU0hlZjNSeFczUzg4VC16WnJsOU10cXFGRWVuaGtkdGstcU1oTjM2c2NsRzNFVTJWcUEwMkpsLUlQM0k5enBnTHRadXlqdHRSdlNudWpTTEFLNzBtaHFlWVNzT1pNRmRSS2F2bFBpUG9yZkNSWFhWdDFPc2loNnFnSWtyWlNEVWt6NG1mb09EaUQ4V2VyWjFsQndNelN3eDRMbGVvUXI3ZE9jWk40MkdXZ9IB9wFBVV95cUxOVHcyS0hVTkFiNENDdzg5Q01UeXpLdGFfRklLQ1FFTkJVZjFKZFljRGpkMTg4dmdCbURucmVrdENHZG5XaldLY29XUHVqcW56bzZXTTc1QjlNR0lDUDJrekV2MDBOeS1sSGhXV1lsTW84MGFCNmJYZHo4OWZXT1IxMWtRMEFCbDY2d1NTSHp4WWhuNUFMYVV1a3Y0bnNyNG9EVXlLbWdpVk9ZQ2VaT1g5Y2x2UFBJUTVJMFpHQTRPOFQwRVNVVW5OaExVemhKR01jWG0zbmRRa29tSXNTRUxpLVNrZXdHWDJNUFZMMVJXWHB4UzhUaEkw?oc=5"
    ],
    [
@@ -2176,7 +2266,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed"
    ],
    [
@@ -2196,7 +2286,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html"
    ],
    [
@@ -2216,7 +2306,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-booked-89-so-far-on-day-2-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137133664.cms"
    ],
    [
@@ -2226,7 +2316,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
    ],
    [
@@ -2241,7 +2331,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
    ],
    [
@@ -2261,7 +2351,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
    ],
    [
@@ -2270,13 +2360,8 @@
     "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
    ],
    [
-    "body",
-    "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.",
-    "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
-   ],
-   [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude"
    ],
    [
@@ -2286,7 +2371,7 @@
    ],
    [
     "body",
-    "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege.",
+    "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension.",
     "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude"
    ],
    [
@@ -2296,7 +2381,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms"
    ],
    [
@@ -2311,7 +2396,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.medianama.com/2026/12/223-detection-meity-options-deepfake-regulation"
    ],
    [
@@ -2326,7 +2411,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
    ],
    [
@@ -2341,78 +2426,13 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html"
    ],
    [
     "head",
     "Stock Market Outlook 2027: Earnings, oil prices and FPI flows to drive next leg of rally, says expert.",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html"
-   ],
-   [
-    "body",
-    "The Nifty 50 index has declined 2.9% YTD, while the BSE Sensex has slipped 3.1% in 2026 so far, data as on December 28 close.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169"
-   ],
-   [
-    "head",
-    "Banks turn to MeitY for cybersecurity support amid spate of attacks.",
-    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169"
-   ],
-   [
-    "body",
-    "MeitY is providing cybersecurity guidance to banks, while CERT-In identifies vulnerabilities and alerts institutions directly. Officials encourage banks to migrate from TLS 1.2 to TLS 1.3 and adopt communications protocols.",
-    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219"
-   ],
-   [
-    "head",
-    "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats.",
-    "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219"
-   ],
-   [
-    "body",
-    "As AI tools help attackers spot weaknesses and coordinate effective attacks, banks are boosting cybersecurity spending. Executives call cyber defence a priority, redirecting technology resources and expanding security budgets.",
-    "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
-   ],
-   [
-    "head",
-    "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server.",
-    "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
-   ],
-   [
-    "head",
-    "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha.",
-    "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
-   ],
-   [
-    "body",
-    "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
-    "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
    ],
    [
     "close",
@@ -2452,59 +2472,59 @@
     "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
    ],
    [
-    111.79,
+    111.94,
     null
    ],
    [
-    118.7,
+    118.85,
     "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach"
    ],
    [
-    122.57,
+    122.71,
     "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage"
    ],
    [
-    127.56,
+    127.7,
     "https://therecord.media/arizona-cyberattack-university-ai"
    ],
    [
-    138.07,
+    138.22,
     "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
    ],
    [
-    142.46,
+    142.61,
     "https://www.ransomware.live/id/S3JrYSBQaGFybWEgSW5kaWFAV2FzcA"
    ],
    [
-    146.28,
+    146.42,
     null
    ],
    [
-    148.82,
+    148.97,
     "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027"
    ],
    [
-    154.25,
+    154.39,
     null
    ],
    [
-    156.12,
+    156.26,
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbUhmTThYZFBsRmlsNkZ2c1dVOVA5Nl84RVlaVVBZRm1kdHNHOHlNR2NhaUVjTEJQbHJzSW1tRWlsNEUxb0FKRjJJZWtZNDdIY3Bra2VFTVVDWUlfVHEtb25KcE1ta3NtcE12MkJmbXRjcmhpeGEtcHpVZTl1bmFNTGVLWkVsNjlvWHI3MktOYWFoaWJLMVNwNWpWMWZfS3V6bGFkRV9VWXJ2elF5ZnpyTDU4bG5jak1iT1NtSHVESHRGREVBS3fSAcwBQVVfeXFMT3V5dXZQcnBFd181eXJiN3cyTWRBdVlqcnNGZE5yb3ppTWVEaERBWXowdk5UcTlyeUtuV3pObFNKQ2dWTDFZdlUwRWxGb1lCdVczYzVjNzlMRGRGTUhQWDl1MU1LZzRqUnp3LS0yLUUwNTFQMXFRc2FvMjQyMUxhY2dadk5pUzhEN1FpNmV5ME1IVk96bUI3bHo0MTRSUDBTS0xpd25SMW1acjN1ckdZRkVzWnBubjRvdkRFcHVmTk1tX2NUekxubWQxVWZQ?oc=5"
    ],
    [
-    159.98,
+    160.13,
     "https://www.medianama.com/2026/12/223-meity-ai-consultation-personal-data-consent-copyright"
    ],
    [
-    173.9,
+    174.05,
     "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece"
    ],
    [
-    182.3,
+    182.45,
     null
    ],
    [
-    184.18,
+    184.32,
     "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
    ],
    [
@@ -2588,7 +2608,7 @@
  "section_audio": {
   "cyber": {
    "file": "audio/2026-12-29-cyber.mp3",
-   "seconds": 123,
+   "seconds": 124,
    "voice": "en-US-AvaMultilingualNeural",
    "hash": "9bd10083c66a",
    "marks": [
@@ -2625,11 +2645,11 @@
      "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
     ],
     [
-     104.57,
+     104.74,
      "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack"
     ],
     [
-     119.21,
+     119.38,
      null
     ]
    ]
@@ -2856,96 +2876,204 @@
   },
   "since": {
    "file": "audio/2026-12-29-since.mp3",
-   "seconds": 294,
+   "seconds": 283,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "aa3dec037cb5",
+   "hash": "c1d5b0feb5f2",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.75,
+     4.85,
+     "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+    ],
+    [
+     14.74,
+     "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack"
+    ],
+    [
+     28.3,
+     "https://www.medianama.com/2026/12/223-age-verification-parental-controls-safety-audits-meity"
+    ],
+    [
+     36.05,
+     "https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores"
+    ],
+    [
+     51.12,
+     "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html"
+    ],
+    [
+     72.36,
+     "https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html"
+    ],
+    [
+     92.02,
      "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
     ],
     [
-     13.22,
+     100.56,
      "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure"
     ],
     [
-     26.23,
+     113.57,
      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1hRaVR4c055b25FMkxkN1dmRUpsRWVQeExpYmFNYzF3R2FPelhPTFBYSGhHRl8zX3J1anJuaGEtbXlUazR3LV9kU0hlZjNSeFczUzg4VC16WnJsOU10cXFGRWVuaGtkdGstcU1oTjM2c2NsRzNFVTJWcUEwMkpsLUlQM0k5enBnTHRadXlqdHRSdlNudWpTTEFLNzBtaHFlWVNzT1pNRmRSS2F2bFBpUG9yZkNSWFhWdDFPc2loNnFnSWtyWlNEVWt6NG1mb09EaUQ4V2VyWjFsQndNelN3eDRMbGVvUXI3ZE9jWk40MkdXZ9IB9wFBVV95cUxOVHcyS0hVTkFiNENDdzg5Q01UeXpLdGFfRklLQ1FFTkJVZjFKZFljRGpkMTg4dmdCbURucmVrdENHZG5XaldLY29XUHVqcW56bzZXTTc1QjlNR0lDUDJrekV2MDBOeS1sSGhXV1lsTW84MGFCNmJYZHo4OWZXT1IxMWtRMEFCbDY2d1NTSHp4WWhuNUFMYVV1a3Y0bnNyNG9EVXlLbWdpVk9ZQ2VaT1g5Y2x2UFBJUTVJMFpHQTRPOFQwRVNVVW5OaExVemhKR01jWG0zbmRRa29tSXNTRUxpLVNrZXdHWDJNUFZMMVJXWHB4UzhUaEkw?oc=5"
     ],
     [
-     34.08,
+     121.42,
      "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed"
     ],
     [
-     48.89,
+     136.22,
      "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html"
     ],
     [
-     70.42,
+     157.75,
      "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-booked-89-so-far-on-day-2-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137133664.cms"
     ],
     [
-     83.06,
+     170.4,
      "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
     ],
     [
-     88.97,
+     176.3,
      "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
     ],
     [
-     110.21,
+     197.54,
      "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
     ],
     [
-     131.26,
+     206.78,
      "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude"
     ],
     [
-     151.39,
+     222.02,
      "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms"
     ],
     [
-     166.37,
+     237.0,
      "https://www.medianama.com/2026/12/223-detection-meity-options-deepfake-regulation"
     ],
     [
-     185.4,
+     256.03,
      "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
     ],
     [
-     198.19,
+     268.82,
      "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html"
     ],
     [
-     219.77,
-     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169"
-    ],
-    [
-     242.04,
-     "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219"
-    ],
-    [
-     264.07,
-     "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
-    ],
-    [
-     272.81,
-     "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
-    ],
-    [
-     288.82,
+     278.06,
      null
     ]
    ]
   }
  },
- "updated": "17:31 IST",
+ "updated": "19:27 IST",
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal…",
+    "added": "19:27"
+   },
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 2,
+    "title": "Red Hat Investigating Ansible Galaxy Hack",
+    "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack",
+    "source": "SecurityWeek",
+    "also": [
+     "BleepingComputer"
+    ],
+    "age": "56m",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.",
+    "added": "19:27"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Age verification, parental controls safety audits: MeitY’s plan for online child protection",
+    "url": "https://www.medianama.com/2026/12/223-age-verification-parental-controls-safety-audits-meity",
+    "source": "MediaNama",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "\"The services, content, features, algorithms, recommendation systems, and everything else that affects the well-being and safety of children\" should be designed under the basic premise of keeping them safe, says the MeitY's consultation…",
+    "added": "19:27"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "MeitY proposes fair listing, transparent billing rules for app stores, but leaves competition questions open",
+    "url": "https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores",
+    "source": "MediaNama",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "MeitY wants app stores to disclose fees and follow fair listing policies. What constitutes fair treatment? How can developers challenge decisions to remove their apps?",
+    "added": "19:27"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Vedanta Aluminium vs NALCO: Which stock could gain as experts see aluminium prices stabilising in 2027? Target price",
+    "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Aditya Birla Money initiated coverage on NALCO and Vedanta Aluminium, forecasting a recovery in aluminium prices through 2027. It set targets of ₹335 for NALCO and ₹390 for Vedanta Aluminium, while noting that softer price assumptions pose…",
+    "added": "19:27"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "360 ONE WAM, Divis Lab, KFin Tech shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
+    "url": "https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Indian markets fell Tuesday as escalating Middle East tensions and attacks on Strait of Hormuz shipping lifted Brent crude near $91 a barrel. The Nifty 50 lost 0.46% and the Sensex 0.41%, while broad sectoral weakness and oil-related…",
+    "added": "19:27"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3186,68 +3314,6 @@
      "Stock move"
     ],
     "summary": "The Nifty 50 index has declined 2.9% YTD, while the BSE Sensex has slipped 3.1% in 2026 so far, data as on December 28 close.",
-    "added": "09:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Banks turn to MeitY for cybersecurity support amid spate of attacks",
-    "url": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169",
-    "source": "ETCISO",
-    "also": [],
-    "age": "58m",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "MeitY is providing cybersecurity guidance to banks, while CERT-In identifies vulnerabilities and alerts institutions directly. Officials encourage banks to migrate from TLS 1.2 to TLS 1.3 and adopt communications protocols. CERT-In is…",
-    "added": "09:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats",
-    "url": "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219",
-    "source": "ETCISO",
-    "also": [
-     "Mint Technology"
-    ],
-    "age": "1h",
-    "tier": 0,
-    "chips": [],
-    "summary": "As AI tools help attackers spot weaknesses and coordinate effective attacks, banks are boosting cybersecurity spending. Executives call cyber defence a priority, redirecting technology resources and expanding security budgets. Bank of…",
-    "added": "09:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-    "source": "The Hacker News",
-    "also": [],
-    "age": "1h",
-    "tier": 0,
-    "chips": [],
-    "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files…",
-    "added": "09:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
-    "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-    "source": "The Hindu",
-    "also": [],
-    "age": "10m",
-    "tier": 3,
-    "chips": [
-     "National"
-    ],
-    "summary": "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
     "added": "09:31"
    }
   ]

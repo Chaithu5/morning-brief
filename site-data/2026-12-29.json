@@ -2136,12 +2136,107 @@
    ],
    [
     "label",
-    "Starting with exploits and zero-days.",
-    "https://www.wired.com/story/the-worst-hacks-of-2026"
+    "Starting with threats.",
+    "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days"
    ],
    [
     "label",
     "Number one.",
+    "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days"
+   ],
+   [
+    "head",
+    "PaperCut Rolls Out Patches for Exploited Zero-Days.",
+    "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days"
+   ],
+   [
+    "body",
+    "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.",
+    "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+   ],
+   [
+    "head",
+    "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages.",
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+   ],
+   [
+    "body",
+    "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.",
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+   ],
+   [
+    "label",
+    "Now, ransomware.",
+    "https://www.ransomware.live/id/VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.ransomware.live/id/VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu"
+   ],
+   [
+    "head",
+    "Thegentlemen ransomware gang claims Teadit North America.",
+    "https://www.ransomware.live/id/VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms"
+   ],
+   [
+    "head",
+    "8 remarkable trades in global markets in 2026.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms"
+   ],
+   [
+    "body",
+    "Global markets witnessed extraordinary trades in 2026 as geopolitical conflicts, inflation and the AI boom reshaped investment trends.",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper"
+   ],
+   [
+    "head",
+    "What could India’s AI regulation look like? Answers from MeitY’s AI consultation paper.",
+    "https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool"
+   ],
+   [
+    "head",
+    "PhysicsWallah To Acquire Majority Stake In SmartSchool.",
+    "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://www.wired.com/story/the-worst-hacks-of-2026"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://www.wired.com/story/the-worst-hacks-of-2026"
    ],
    [
@@ -2161,7 +2256,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
    ],
    [
@@ -2181,7 +2276,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.livemint.com/market/invested-in-bse-shares-at-the-start-of-2026-heres-how-much-your-investment-would-be-worth-now-as-stock-surges-60-11798552137618.html"
    ],
    [
@@ -2196,7 +2291,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.medianama.com/2026/12/223-meity-online-safety-paper-messaging-apps-interoperability-proposal"
    ],
    [
@@ -2211,7 +2306,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.medianama.com/2026/12/223-meitys-online-safety-paper-digital-arrest-scams"
    ],
    [
@@ -2231,7 +2326,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://inc42.com/buzz/fareye-swings-to-the-black-in-q1-fy27-reports-profit-of-%e2%82%b92-8-cr"
    ],
    [
@@ -2246,7 +2341,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
    ],
    [
@@ -2256,7 +2351,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack"
    ],
    [
@@ -2271,7 +2366,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.medianama.com/2026/12/223-age-verification-parental-controls-safety-audits-meity"
    ],
    [
@@ -2281,7 +2376,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores"
    ],
    [
@@ -2301,7 +2396,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html"
    ],
    [
@@ -2316,7 +2411,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html"
    ],
    [
@@ -2336,7 +2431,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
    ],
    [
@@ -2346,7 +2441,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure"
    ],
    [
@@ -2358,96 +2453,6 @@
     "body",
     "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.",
     "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1hRaVR4c055b25FMkxkN1dmRUpsRWVQeExpYmFNYzF3R2FPelhPTFBYSGhHRl8zX3J1anJuaGEtbXlUazR3LV9kU0hlZjNSeFczUzg4VC16WnJsOU10cXFGRWVuaGtkdGstcU1oTjM2c2NsRzNFVTJWcUEwMkpsLUlQM0k5enBnTHRadXlqdHRSdlNudWpTTEFLNzBtaHFlWVNzT1pNRmRSS2F2bFBpUG9yZkNSWFhWdDFPc2loNnFnSWtyWlNEVWt6NG1mb09EaUQ4V2VyWjFsQndNelN3eDRMbGVvUXI3ZE9jWk40MkdXZ9IB9wFBVV95cUxOVHcyS0hVTkFiNENDdzg5Q01UeXpLdGFfRklLQ1FFTkJVZjFKZFljRGpkMTg4dmdCbURucmVrdENHZG5XaldLY29XUHVqcW56bzZXTTc1QjlNR0lDUDJrekV2MDBOeS1sSGhXV1lsTW84MGFCNmJYZHo4OWZXT1IxMWtRMEFCbDY2d1NTSHp4WWhuNUFMYVV1a3Y0bnNyNG9EVXlLbWdpVk9ZQ2VaT1g5Y2x2UFBJUTVJMFpHQTRPOFQwRVNVVW5OaExVemhKR01jWG0zbmRRa29tSXNTRUxpLVNrZXdHWDJNUFZMMVJXWHB4UzhUaEkw?oc=5"
-   ],
-   [
-    "head",
-    "CERT-In flags multiple vulnerabilities in Apple products, Apache Tomcat, & ServiceNow platform.",
-    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1hRaVR4c055b25FMkxkN1dmRUpsRWVQeExpYmFNYzF3R2FPelhPTFBYSGhHRl8zX3J1anJuaGEtbXlUazR3LV9kU0hlZjNSeFczUzg4VC16WnJsOU10cXFGRWVuaGtkdGstcU1oTjM2c2NsRzNFVTJWcUEwMkpsLUlQM0k5enBnTHRadXlqdHRSdlNudWpTTEFLNzBtaHFlWVNzT1pNRmRSS2F2bFBpUG9yZkNSWFhWdDFPc2loNnFnSWtyWlNEVWt6NG1mb09EaUQ4V2VyWjFsQndNelN3eDRMbGVvUXI3ZE9jWk40MkdXZ9IB9wFBVV95cUxOVHcyS0hVTkFiNENDdzg5Q01UeXpLdGFfRklLQ1FFTkJVZjFKZFljRGpkMTg4dmdCbURucmVrdENHZG5XaldLY29XUHVqcW56bzZXTTc1QjlNR0lDUDJrekV2MDBOeS1sSGhXV1lsTW84MGFCNmJYZHo4OWZXT1IxMWtRMEFCbDY2d1NTSHp4WWhuNUFMYVV1a3Y0bnNyNG9EVXlLbWdpVk9ZQ2VaT1g5Y2x2UFBJUTVJMFpHQTRPOFQwRVNVVW5OaExVemhKR01jWG0zbmRRa29tSXNTRUxpLVNrZXdHWDJNUFZMMVJXWHB4UzhUaEkw?oc=5"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed"
-   ],
-   [
-    "head",
-    "Indian Express hit by data breach, phone numbers and email IDs of users exposed.",
-    "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed"
-   ],
-   [
-    "body",
-    "Nearly a month after an API breach, The Indian Express warned readers that hackers may have accessed their email addresses and phone numbers.",
-    "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html"
-   ],
-   [
-    "head",
-    "BSE versus NSE versus Groww versus Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks.",
-    "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html"
-   ],
-   [
-    "body",
-    "Capital market stocks: Motilal Oswal has shared a positive outlook on capital market stocks, including BSE, NSE, Groww and Angel One.",
-    "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html"
-   ],
-   [
-    "label",
-    "Now, ipos.",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-booked-89-so-far-on-day-2-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137133664.cms"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-booked-89-so-far-on-day-2-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137133664.cms"
-   ],
-   [
-    "head",
-    "Oswal Cables IPO booked 89% so far on Day 2. Should you subscribe? Check price band, objectives and brokerage reviews.",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-booked-89-so-far-on-day-2-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137133664.cms"
-   ],
-   [
-    "label",
-    "Number 19.",
-    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
-   ],
-   [
-    "head",
-    "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz.",
-    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
-   ],
-   [
-    "label",
-    "Now, exploits and zero-days.",
-    "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
-   ],
-   [
-    "label",
-    "Number 20.",
-    "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
-   ],
-   [
-    "head",
-    "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers.",
-    "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
-   ],
-   [
-    "body",
-    "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.",
-    "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
    ],
    [
     "close",
@@ -2531,91 +2536,91 @@
     "https://www.medianama.com/2026/12/223-meity-ai-consultation-personal-data-consent-copyright"
    ],
    [
-    174.1,
+    174.0,
     "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece"
    ],
    [
-    182.5,
+    182.4,
     null
    ],
    [
-    184.37,
+    184.27,
     "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
    ],
    [
-    192.96,
+    192.86,
     "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
    ],
    [
-    197.52,
+    197.42,
     "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html"
    ],
    [
-    204.48,
+    204.38,
     null
    ],
    [
-    207.86,
+    207.77,
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief/articleshow/137124973.cms"
    ],
    [
-    219.34,
+    219.24,
     "https://www.livemint.com/market/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues-11798504488032.html"
    ],
    [
-    224.04,
+    223.94,
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-29-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798505112199.html"
    ],
    [
-    235.15,
+    235.06,
     null
    ],
    [
-    237.84,
+    237.74,
     "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main"
    ],
    [
-    243.46,
+    243.36,
     "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
    ],
    [
-    254.06,
+    253.97,
     "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html"
    ],
    [
-    258.05,
+    257.95,
     null
    ],
    [
-    259.92,
+    259.82,
     "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration"
    ],
    [
-    264.65,
+    264.55,
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLVVBVHNGUlQxQjQ2SlZQbDJPeTlMUEU5SEJtOW5qSkp4Zno5VzNIUzhSNFFjdko4Z290a1l6OHJwVUQ4ZDdxTTEwUV81M3p1bDJDbE9VcWVlZjBlcXdhN05nclBXZUg1VWVnQzg1aHFxam5Hb3piT2haTTZZOF9hOEswQzFjMGtfYlg3NkxzSlg0QlBHWkhGNldRd9IBogFBVV95cUxOTlNnZjk5dHdVc1VUV0FFUG9kWXZxSG5CTXU4dnB6SkxwZkphX050SVB1QlE4dkU5c1hmWEZIQTJXVFIzX2dXbzhEY2lGUW1vT3BlUW5fa2pROFhDU0RzZHl2VGhEZWtFR3NNNU1xR2RKcVM1MlNUemNqbjBIOVVqTUIyMlEwaU1FNDU4dnk3WTF2N29WQUYzNUlvYlVCYnFPbFE?oc=5"
    ],
    [
-    269.78,
+    269.69,
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODJsSlo0bjg1c0tGUzJNUk5xMkFzNm5ZX2d4RVJBVlZXRENPSURaLS1QbnUtMjdXSWNVd2tqWVhwcEstVXVxOURlclNhS2hRYzFkOXFCM3pxNlhfc3FDVmlxRTYwZVFiQlVickxyTjNnUENBWWZYTG1BWTg5c3NhNUQ1NGVjZ1RzdW40eWpsLUlxUWtiNFpCYU5FdGFTTVBBRWhaT2xsRG44LTQ?oc=5"
    ],
    [
-    279.31,
+    279.22,
     null
    ],
    [
-    281.54,
+    281.45,
     "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss"
    ],
    [
-    285.38,
+    285.29,
     "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
    ],
    [
-    297.02,
+    296.93,
     "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came"
    ],
    [
-    301.66,
+    301.56,
     null
    ]
   ]
@@ -2891,9 +2896,9 @@
   },
   "since": {
    "file": "audio/2026-12-29-since.mp3",
-   "seconds": 309,
+   "seconds": 298,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "b5d843dcd5f9",
+   "hash": "06a2683bab05",
    "marks": [
     [
      0.0,
@@ -2901,94 +2906,192 @@
     ],
     [
      4.85,
+     "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days"
+    ],
+    [
+     18.89,
+     "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    ],
+    [
+     38.98,
+     "https://www.ransomware.live/id/VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu"
+    ],
+    [
+     46.06,
+     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms"
+    ],
+    [
+     63.46,
+     "https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper"
+    ],
+    [
+     70.87,
+     "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool"
+    ],
+    [
+     78.1,
      "https://www.wired.com/story/the-worst-hacks-of-2026"
     ],
     [
-     20.06,
+     93.38,
      "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
     ],
     [
-     39.94,
+     113.26,
      "https://www.livemint.com/market/invested-in-bse-shares-at-the-start-of-2026-heres-how-much-your-investment-would-be-worth-now-as-stock-surges-60-11798552137618.html"
     ],
     [
-     60.98,
+     134.3,
      "https://www.medianama.com/2026/12/223-meity-online-safety-paper-messaging-apps-interoperability-proposal"
     ],
     [
-     76.97,
+     150.29,
      "https://www.medianama.com/2026/12/223-meitys-online-safety-paper-digital-arrest-scams"
     ],
     [
-     97.73,
+     171.05,
      "https://inc42.com/buzz/fareye-swings-to-the-black-in-q1-fy27-reports-profit-of-%e2%82%b92-8-cr"
     ],
     [
-     107.62,
+     180.94,
      "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
     ],
     [
-     117.58,
+     190.9,
      "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack"
     ],
     [
-     131.14,
+     204.46,
      "https://www.medianama.com/2026/12/223-age-verification-parental-controls-safety-audits-meity"
     ],
     [
-     138.89,
+     212.21,
      "https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores"
     ],
     [
-     157.56,
+     230.88,
      "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vs-nalco-which-stock-could-gain-as-experts-see-aluminium-prices-stabilising-in-2027-target-price-11798545042787.html"
     ],
     [
-     178.8,
+     252.12,
      "https://www.livemint.com/market/stock-market-news/360-one-wam-divis-lab-kfin-tech-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11798544773774.html"
     ],
     [
-     198.46,
+     271.78,
      "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
     ],
     [
-     207.0,
+     280.32,
      "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure"
     ],
     [
-     220.01,
-     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1hRaVR4c055b25FMkxkN1dmRUpsRWVQeExpYmFNYzF3R2FPelhPTFBYSGhHRl8zX3J1anJuaGEtbXlUazR3LV9kU0hlZjNSeFczUzg4VC16WnJsOU10cXFGRWVuaGtkdGstcU1oTjM2c2NsRzNFVTJWcUEwMkpsLUlQM0k5enBnTHRadXlqdHRSdlNudWpTTEFLNzBtaHFlWVNzT1pNRmRSS2F2bFBpUG9yZkNSWFhWdDFPc2loNnFnSWtyWlNEVWt6NG1mb09EaUQ4V2VyWjFsQndNelN3eDRMbGVvUXI3ZE9jWk40MkdXZ9IB9wFBVV95cUxOVHcyS0hVTkFiNENDdzg5Q01UeXpLdGFfRklLQ1FFTkJVZjFKZFljRGpkMTg4dmdCbURucmVrdENHZG5XaldLY29XUHVqcW56bzZXTTc1QjlNR0lDUDJrekV2MDBOeS1sSGhXV1lsTW84MGFCNmJYZHo4OWZXT1IxMWtRMEFCbDY2d1NTSHp4WWhuNUFMYVV1a3Y0bnNyNG9EVXlLbWdpVk9ZQ2VaT1g5Y2x2UFBJUTVJMFpHQTRPOFQwRVNVVW5OaExVemhKR01jWG0zbmRRa29tSXNTRUxpLVNrZXdHWDJNUFZMMVJXWHB4UzhUaEkw?oc=5"
-    ],
-    [
-     227.86,
-     "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed"
-    ],
-    [
-     242.66,
-     "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html"
-    ],
-    [
-     264.19,
-     "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-booked-89-so-far-on-day-2-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137133664.cms"
-    ],
-    [
-     276.84,
-     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
-    ],
-    [
-     282.74,
-     "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
-    ],
-    [
-     303.98,
+     293.33,
      null
     ]
    ]
   }
  },
- "updated": "20:27 IST",
+ "updated": "21:31 IST",
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+    "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days",
+    "source": "SecurityWeek",
+    "also": [],
+    "age": "7h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "8h",
+    "tier": 1,
+    "chips": [
+     "Critical",
+     "Supply chain"
+    ],
+    "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of…",
+    "added": "21:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "Thegentlemen ransomware gang claims Teadit North America",
+    "url": "https://www.ransomware.live/id/VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu",
+    "source": "Ransomware.live (India)",
+    "also": [],
+    "age": "54m",
+    "tier": 2,
+    "chips": [
+     "Ransomware"
+    ],
+    "summary": "Teadit.com Teadit North America, the Pasadena, Texas arm of the Brazilian-owned Teadit Group, makes gaskets, compression packing and sealing products at a 190,000 sq ft plant plus a Geismar, Louisiana service center, both ISO 9001…",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "8 remarkable trades in global markets in 2026",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms",
+    "source": "ET Markets",
+    "also": [],
+    "age": "56m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Global markets witnessed extraordinary trades in 2026 as geopolitical conflicts, inflation and the AI boom reshaped investment trends. From South Korea's spectacular stock rally and oil trading windfalls to prediction-market bets, Turkey's…",
+    "added": "21:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "What could India’s AI regulation look like? Answers from MeitY’s AI consultation paper",
+    "url": "https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper",
+    "source": "MediaNama",
+    "also": [],
+    "age": "7h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "The MeitY's consultation paper for AI framework has proposed 15 foundational principles to guide future AI legislation and covers evidence-based, adaptive governance, regulatory coordination along with call for setting an AI Safety…",
+    "added": "21:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "PhysicsWallah To Acquire Majority Stake In SmartSchool",
+    "url": "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "On an acquisition spree, edtech major PhysicsWallah’s (PW) board has now approved the acquisition of up to 65.85% stake in…",
+    "added": "21:31"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -3218,109 +3321,6 @@
     ],
     "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.",
     "added": "17:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 2,
-    "title": "CERT-In flags multiple vulnerabilities in Apple products, Apache Tomcat, & ServiceNow platform",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb1hRaVR4c055b25FMkxkN1dmRUpsRWVQeExpYmFNYzF3R2FPelhPTFBYSGhHRl8zX3J1anJuaGEtbXlUazR3LV9kU0hlZjNSeFczUzg4VC16WnJsOU10cXFGRWVuaGtkdGstcU1oTjM2c2NsRzNFVTJWcUEwMkpsLUlQM0k5enBnTHRadXlqdHRSdlNudWpTTEFLNzBtaHFlWVNzT1pNRmRSS2F2bFBpUG9yZkNSWFhWdDFPc2loNnFnSWtyWlNEVWt6NG1mb09EaUQ4V2VyWjFsQndNelN3eDRMbGVvUXI3ZE9jWk40MkdXZ9IB9wFBVV95cUxOVHcyS0hVTkFiNENDdzg5Q01UeXpLdGFfRklLQ1FFTkJVZjFKZFljRGpkMTg4dmdCbURucmVrdENHZG5XaldLY29XUHVqcW56bzZXTTc1QjlNR0lDUDJrekV2MDBOeS1sSGhXV1lsTW84MGFCNmJYZHo4OWZXT1IxMWtRMEFCbDY2d1NTSHp4WWhuNUFMYVV1a3Y0bnNyNG9EVXlLbWdpVk9ZQ2VaT1g5Y2x2UFBJUTVJMFpHQTRPOFQwRVNVVW5OaExVemhKR01jWG0zbmRRa29tSXNTRUxpLVNrZXdHWDJNUFZMMVJXWHB4UzhUaEkw?oc=5",
-    "source": "CERT-In watch",
-    "also": [
-     "ET Startups"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "",
-    "added": "17:31"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Indian Express hit by data breach, phone numbers and email IDs of users exposed",
-    "url": "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed",
-    "source": "MediaNama",
-    "also": [],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "Nearly a month after an API breach, The Indian Express warned readers that hackers may have accessed their email addresses and phone numbers. Why did it take long to notify them?",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks",
-    "url": "https://www.livemint.com/market/stock-market-news/bse-vs-nse-vs-groww-vs-angel-one-motilal-oswal-shares-target-prices-after-earnings-upgrade-for-capital-market-stocks-11798537455985.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "2h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Capital market stocks: Motilal Oswal has shared a positive outlook on capital market stocks, including BSE, NSE, Groww and Angel One. The brokerage has raised its earnings estimates and shared revised target prices for each stock.",
-    "added": "17:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "IPOs",
-    "n_sources": 2,
-    "title": "Oswal Cables IPO booked 89% so far on Day 2. Should you subscribe? Check price band, objectives and brokerage reviews",
-    "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-ipo-booked-89-so-far-on-day-2-should-you-subscribe-check-price-band-objectives-and-brokerage-reviews/articleshow/137133664.cms",
-    "source": "ET IPOs",
-    "also": [
-     "IPO watch"
-    ],
-    "age": "3h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Oswal Cables' Rs 435 crore IPO was subscribed 0.89 times by 12:55 pm on Day 2, with retail investors leading at 1.19 times, followed by NIIs at 0.99 times and QIBs at 0.28 times. The issue, priced at Rs 100–106 per share, comprises a fresh…",
-    "added": "17:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
-    "source": "OilPrice.com",
-    "also": [],
-    "age": "1h",
-    "tier": 1,
-    "chips": [
-     "Exploited",
-     "Markets"
-    ],
-    "summary": "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait. At the time of…",
-    "added": "13:32"
-   },
-   {
-    "group": "cyber",
-    "sub": "Exploits & zero-days",
-    "n_sources": 1,
-    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-    "source": "The Hacker News",
-    "also": [],
-    "age": "3h",
-    "tier": 1,
-    "chips": [
-     "Exploited"
-    ],
-    "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published…",
-    "added": "13:32"
    }
   ]
  }

@@ -2131,17 +2131,112 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with markets.",
-    "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
+    "Number one.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+   ],
+   [
+    "head",
+    "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz.",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
    ],
    [
     "label",
-    "Number one.",
+    "Starting with exploits and zero-days.",
+    "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+   ],
+   [
+    "head",
+    "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers.",
+    "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+   ],
+   [
+    "body",
+    "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.",
+    "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+   ],
+   [
+    "head",
+    "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution.",
+    "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+   ],
+   [
+    "body",
+    "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.",
+    "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude"
+   ],
+   [
+    "head",
+    "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895).",
+    "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude"
+   ],
+   [
+    "body",
+    "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege.",
+    "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms"
+   ],
+   [
+    "head",
+    "Higher US yields, oil drag India bonds in muted trade.",
+    "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms"
+   ],
+   [
+    "body",
+    "Indian government bonds weakened early Tuesday as rising US Treasury yields and crude oil prices pressured markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.medianama.com/2026/12/223-detection-meity-options-deepfake-regulation"
+   ],
+   [
+    "head",
+    "No single detection method works in every context: MeitY weighs options for deepfake regulation.",
+    "https://www.medianama.com/2026/12/223-detection-meity-options-deepfake-regulation"
+   ],
+   [
+    "body",
+    "While India already mandates labels on AI-generated content, MeitY’s consultation paper leaves open questions about their effectiveness, accountability and the need for additional safeguards.",
+    "https://www.medianama.com/2026/12/223-detection-meity-options-deepfake-regulation"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
    ],
    [
@@ -2156,7 +2251,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html"
    ],
    [
@@ -2171,7 +2266,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169"
    ],
    [
@@ -2186,7 +2281,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219"
    ],
    [
@@ -2206,7 +2301,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
    ],
    [
@@ -2216,7 +2311,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
    ],
    [
@@ -2238,7 +2333,7 @@
  },
  "audio": {
   "file": "audio/2026-12-29.mp3",
-  "seconds": 306,
+  "seconds": 305,
   "voice": "en-US-AvaMultilingualNeural",
   "hash": "c90979fd3c78",
   "marks": [
@@ -2259,143 +2354,143 @@
     "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
    ],
    [
-    72.26,
+    72.24,
     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZGRUZHpRdGxWTXZHaXM0b0kyVTJ2X2Y4c0JTNlVVQzd4dE5IRDMxcGFFQU1WeGJXUlViMGZhNldaVmxXdHZYekY4VFdORTY5RFhzazluTl9XMnV5SEs1WG5CaEFlTVdiUEthTk1uX3JZdTBzOW11UEV5LTVadG5aQ0ZKbmtoXzZNYWdFRWdWdzk3STI5SlB5elBoNDVBLXNuampDbk5wWnRVMWRnbS1VMWhvRVQtdGUyVVgwM1RTS0YtcUU3UWxZcmtwVWZTdXpWX3BfbU9nbzUzd2owTjBleVBKaVNCVmR5MlExSWFTOXdsTnFLSW92TjJlbWN1cnU4OGdMZGk0YnTSAY4CQVVfeXFMTTRPN2tpamtpVlY5R1hGUWw5RXBlSFdDNlcyV21BYU9MU01LZ2h3N1lON2xMVkVZNGhweEFMTE1oaUtibFhFOXBPaTk3M1FIUDBXa2JicF9NMGJScXhfZHhiM1ZOYnQwVlFvS1VkTzYyNU9hRUZfWDB6M1dOQTVvb2d1X01hQUVfclFScWhnMHRGNmpGX2Z4RFJrdW94U29OdDgyNDdVZjRvSVBTcmlHdmJ3cWlGVjhNM0x6THM0MHVNMy0ydzRZOE5sRFRwcGswSGprT1NHS194X3FvQTh5Z3Zmd3h3S2RGai13dllQdjk3aEcxS20wVzRLamxqRnlRVjFWMVhiQkFaQkJKNVZR?oc=5"
    ],
    [
-    93.96,
+    93.94,
     "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
    ],
    [
-    111.89,
+    111.86,
     null
    ],
    [
-    118.8,
+    118.78,
     "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach"
    ],
    [
-    122.66,
+    122.64,
     "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage"
    ],
    [
-    127.66,
+    127.63,
     "https://therecord.media/arizona-cyberattack-university-ai"
    ],
    [
-    138.17,
+    138.14,
     "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
    ],
    [
-    142.56,
+    142.54,
     "https://www.ransomware.live/id/S3JrYSBQaGFybWEgSW5kaWFAV2FzcA"
    ],
    [
-    146.38,
+    146.35,
     null
    ],
    [
-    148.92,
+    148.9,
     "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027"
    ],
    [
-    154.34,
+    154.32,
     null
    ],
    [
-    156.22,
+    156.19,
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbUhmTThYZFBsRmlsNkZ2c1dVOVA5Nl84RVlaVVBZRm1kdHNHOHlNR2NhaUVjTEJQbHJzSW1tRWlsNEUxb0FKRjJJZWtZNDdIY3Bra2VFTVVDWUlfVHEtb25KcE1ta3NtcE12MkJmbXRjcmhpeGEtcHpVZTl1bmFNTGVLWkVsNjlvWHI3MktOYWFoaWJLMVNwNWpWMWZfS3V6bGFkRV9VWXJ2elF5ZnpyTDU4bG5jak1iT1NtSHVESHRGREVBS3fSAcwBQVVfeXFMT3V5dXZQcnBFd181eXJiN3cyTWRBdVlqcnNGZE5yb3ppTWVEaERBWXowdk5UcTlyeUtuV3pObFNKQ2dWTDFZdlUwRWxGb1lCdVczYzVjNzlMRGRGTUhQWDl1MU1LZzRqUnp3LS0yLUUwNTFQMXFRc2FvMjQyMUxhY2dadk5pUzhEN1FpNmV5ME1IVk96bUI3bHo0MTRSUDBTS0xpd25SMW1acjN1ckdZRkVzWnBubjRvdkRFcHVmTk1tX2NUekxubWQxVWZQ?oc=5"
    ],
    [
-    160.08,
+    160.06,
     "https://www.medianama.com/2026/12/223-meity-ai-consultation-personal-data-consent-copyright"
    ],
    [
-    174.07,
+    174.05,
     "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece"
    ],
    [
-    182.47,
+    182.45,
     null
    ],
    [
-    184.34,
+    184.32,
     "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
    ],
    [
-    193.08,
+    193.06,
     "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
    ],
    [
-    197.64,
+    197.62,
     "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html"
    ],
    [
-    204.6,
+    204.58,
     null
    ],
    [
-    207.98,
+    207.96,
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief/articleshow/137124973.cms"
    ],
    [
-    219.46,
+    219.43,
     "https://www.livemint.com/market/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues-11798504488032.html"
    ],
    [
-    224.16,
+    224.14,
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-29-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798505112199.html"
    ],
    [
-    235.27,
+    235.25,
     null
    ],
    [
-    237.96,
+    237.94,
     "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main"
    ],
    [
-    243.58,
+    243.55,
     "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
    ],
    [
-    254.18,
+    254.16,
     "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html"
    ],
    [
-    258.17,
+    258.14,
     null
    ],
    [
-    260.04,
+    260.02,
     "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration"
    ],
    [
-    264.77,
+    264.74,
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLVVBVHNGUlQxQjQ2SlZQbDJPeTlMUEU5SEJtOW5qSkp4Zno5VzNIUzhSNFFjdko4Z290a1l6OHJwVUQ4ZDdxTTEwUV81M3p1bDJDbE9VcWVlZjBlcXdhN05nclBXZUg1VWVnQzg1aHFxam5Hb3piT2haTTZZOF9hOEswQzFjMGtfYlg3NkxzSlg0QlBHWkhGNldRd9IBogFBVV95cUxOTlNnZjk5dHdVc1VUV0FFUG9kWXZxSG5CTXU4dnB6SkxwZkphX050SVB1QlE4dkU5c1hmWEZIQTJXVFIzX2dXbzhEY2lGUW1vT3BlUW5fa2pROFhDU0RzZHl2VGhEZWtFR3NNNU1xR2RKcVM1MlNUemNqbjBIOVVqTUIyMlEwaU1FNDU4dnk3WTF2N29WQUYzNUlvYlVCYnFPbFE?oc=5"
    ],
    [
-    269.9,
+    269.88,
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOODJsSlo0bjg1c0tGUzJNUk5xMkFzNm5ZX2d4RVJBVlZXRENPSURaLS1QbnUtMjdXSWNVd2tqWVhwcEstVXVxOURlclNhS2hRYzFkOXFCM3pxNlhfc3FDVmlxRTYwZVFiQlVickxyTjNnUENBWWZYTG1BWTg5c3NhNUQ1NGVjZ1RzdW40eWpsLUlxUWtiNFpCYU5FdGFTTVBBRWhaT2xsRG44LTQ?oc=5"
    ],
    [
-    279.43,
+    279.41,
     null
    ],
    [
-    281.66,
+    281.64,
     "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss"
    ],
    [
-    285.5,
+    285.48,
     "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
    ],
    [
-    297.14,
+    297.12,
     "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came"
    ],
    [
-    301.78,
+    301.75,
     null
    ]
   ]
@@ -2671,48 +2766,172 @@
   },
   "since": {
    "file": "audio/2026-12-29-since.mp3",
-   "seconds": 115,
+   "seconds": 215,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "0c9942e8cdfa",
+   "hash": "3cf6dc5848f9",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.97,
+     4.75,
+     "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+    ],
+    [
+     10.66,
+     "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    ],
+    [
+     31.82,
+     "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+    ],
+    [
+     52.87,
+     "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude"
+    ],
+    [
+     73.01,
+     "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms"
+    ],
+    [
+     87.98,
+     "https://www.medianama.com/2026/12/223-detection-meity-options-deepfake-regulation"
+    ],
+    [
+     107.02,
      "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms"
     ],
     [
-     19.63,
+     119.81,
      "https://www.livemint.com/market/stock-market-news/stock-market-outlook-2027-earnings-oil-prices-and-fpi-flows-to-drive-next-leg-of-rally-says-expert-11798510801116.html"
     ],
     [
-     41.21,
+     141.38,
      "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/banks-turn-to-meity-for-cybersecurity-support-amid-spate-of-attacks/137126169"
     ],
     [
-     63.48,
+     163.66,
      "https://ciso.economictimes.indiatimes.com/news/corporate/global-banks-focusing-tech-resources-on-cyber-defenses-as-ai-fuels-hacking-threats/137126219"
     ],
     [
-     85.51,
+     185.69,
      "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
     ],
     [
-     94.25,
+     194.42,
      "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
     ],
     [
-     110.26,
+     210.43,
      null
     ]
    ]
   }
  },
- "updated": "09:31 IST",
+ "updated": "13:32 IST",
  "since": {
   "items": [
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+    "source": "OilPrice.com",
+    "also": [],
+    "age": "1h",
+    "tier": 1,
+    "chips": [
+     "Exploited",
+     "Markets"
+    ],
+    "summary": "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait. At the time of…",
+    "added": "13:32"
+   },
+   {
+    "group": "cyber",
+    "sub": "Exploits & zero-days",
+    "n_sources": 1,
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "3h",
+    "tier": 1,
+    "chips": [
+     "Exploited"
+    ],
+    "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published…",
+    "added": "13:32"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "4h",
+    "tier": 1,
+    "chips": [
+     "Critical"
+    ],
+    "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and…",
+    "added": "13:32"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+    "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude",
+    "source": "Embrace The Red",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Frontier AI"
+    ],
+    "summary": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser…",
+    "added": "13:32"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Higher US yields, oil drag India bonds in muted trade",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms",
+    "source": "ET Markets",
+    "also": [
+     "Energy & Fed"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Markets"
+    ],
+    "summary": "Indian government bonds weakened early Tuesday as rising US Treasury yields and crude oil prices pressured markets. Monday’s trading volume fell to a four-year low, with 118 billion rupees exchanged, CCIL data showed. Brent and 10-year US…",
+    "added": "13:32"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "No single detection method works in every context: MeitY weighs options for deepfake regulation",
+    "url": "https://www.medianama.com/2026/12/223-detection-meity-options-deepfake-regulation",
+    "source": "MediaNama",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "While India already mandates labels on AI-generated content, MeitY’s consultation paper leaves open questions about their effectiveness, accountability and the need for additional safeguards.",
+    "added": "13:32"
+   },
    {
     "group": "stocks",
     "sub": "Markets",

@@ -2186,17 +2186,102 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 18 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with threats.",
-    "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+    "Starting with markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms"
    ],
    [
     "label",
     "Number one.",
+    "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms"
+   ],
+   [
+    "head",
+    "India's 10-year bond posts best day in a week as oil retreats.",
+    "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms"
+   ],
+   [
+    "body",
+    "Indian government bonds advanced on Wednesday as softer oil prices and lower US Treasury yields lifted sentiment.",
+    "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.medianama.com/2026/12/223-meity-classification-code-ott-platforms"
+   ],
+   [
+    "head",
+    "MeitY proposes government-issued content classification code for OTT platforms.",
+    "https://www.medianama.com/2026/12/223-meity-classification-code-ott-platforms"
+   ],
+   [
+    "body",
+    "OTT platforms already display age ratings. MeitY now wants a common classification code to let viewers challenge these ratings.",
+    "https://www.medianama.com/2026/12/223-meity-classification-code-ott-platforms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html"
+   ],
+   [
+    "head",
+    "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
+    "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html"
+   ],
+   [
+    "body",
+    "Cupid shares fell to 292 on December 30, down 39% from their December 10 record high of 475.",
+    "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories"
+   ],
+   [
+    "head",
+    "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+    "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories"
+   ],
+   [
+    "body",
+    "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach?",
+    "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros"
+   ],
+   [
+    "head",
+    "26-year-old Linux glibc flaw gives hackers root on most distros.",
+    "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls"
+   ],
+   [
+    "head",
+    "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls.",
+    "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
    ],
    [
@@ -2211,7 +2296,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.livemint.com/market/stock-market-news/lodha-bharat-dynamics-shares-top-2-stocks-to-buy-or-sell-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11798628814712.html"
    ],
    [
@@ -2226,7 +2311,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
    ],
    [
@@ -2241,7 +2326,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue"
    ],
    [
@@ -2251,7 +2336,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.medianama.com/2026/12/223-npci-upi-data-transactions-unclassified-october"
    ],
    [
@@ -2266,7 +2351,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://ciso.economictimes.indiatimes.com/news/corporate/hdfc-bank-faces-technical-glitch-soundbox-services-hit-but-no-impact-on-core-banking/137126684"
    ],
    [
@@ -2281,7 +2366,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://www.medianama.com/2026/12/223-online-safety-paper-transparent-fair-non-addictive"
    ],
    [
@@ -2296,7 +2381,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRWtLMXJyVHBHck53c2o5YzZMVEhEc09jaFhDTEhJU3NObWhpOFdyaXBtLVIwOVJBUWhxR2ZJRGhvbU5Kc1htcUdZQkFsX2s3UG9OdWpqemN2R09lb3RadklwS01TX05iRWhRbVN3Z1RMT3g2NXFWTnc4SVV6UGtvN1ZEbGZMczZxRGRsR0JjeDRqZnV6cmpWc1cybEdwaG1KZGZvd1VueXd2RHJTR2lvMWdDNGpveWxBRkpQZUY1VEV2ZWd4ZjI1TTEzSE02TE1xdHVCMXNVQkM1WkFNV2VoMDFJc2liNEdscnloaEdTRdIB9AFBVV95cUxNNk4yaWlvMFc5R1dSWXZjVEhwb3hkOWxyRzhxZEZYWExtMm1LOExIVUpuaXo4b0xzTC1adFg5WTRRTHA5NVoyZ0tYdlB4N3VIa182ZmhJU2lHUVVTN1pYZllnODhmcFJWZVJreS1LR0NMZ09IckpMV29NU1JncWxwRHo1Z3RNQTFaVXF5dHkxU2hqeWN3Mmdla2RxWS1zZ2pXZXNkdVpqNkhjVzN3YklnTGFfNU5xbU80dHFvZnNWcXdoLXRERS1TWXRPWW5mTG94SlVlOWlQRXpOZDY1VWtkZ19HMkNaa2xQVGFPZXB1bWt5TElC?oc=5"
    ],
    [
@@ -2311,7 +2396,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://www.livemint.com/technology/banks-face-cyberattack-storm-in-december-yet-123456-remains-indias-favourite-password-how-to-make-yours-foolproof-11798606018491.html"
    ],
    [
@@ -2331,7 +2416,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report"
    ],
    [
@@ -2346,7 +2431,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://economictimes.indiatimes.com/tech/technology/jio-financial-services-says-cyber-incident-at-jio-payments-bank-has-no-material-impact-on-company/articleshow/137162005.cms"
    ],
    [
@@ -2366,7 +2451,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://www.livemint.com/market/stock-market-news/cupid-shares-multibagger-stock-hits-20-lower-circuit-despite-sensex-nifty-rally-what-should-investors-do-11798608580009.html"
    ],
    [
@@ -2376,7 +2461,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://ciso.economictimes.indiatimes.com/news/data-breaches/endowus-says-vendor-breach-exposed-client-data-no-sign-of-account-access/137157494"
    ],
    [
@@ -2391,7 +2476,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://ciso.economictimes.indiatimes.com/news/data-breaches/south-korea-data-breach-exposes-personal-information-of-nearly-4-lakh-foreign-nationals/137157469"
    ],
    [
@@ -2403,66 +2488,6 @@
     "body",
     "South Korea’s justice ministry said cyberattacks may have exposed personal information tied to 398,000 foreign nationals.",
     "https://ciso.economictimes.indiatimes.com/news/data-breaches/south-korea-data-breach-exposes-personal-information-of-nearly-4-lakh-foreign-nationals/137157469"
-   ],
-   [
-    "label",
-    "Now, threats.",
-    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
-   ],
-   [
-    "head",
-    "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials.",
-    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
-   ],
-   [
-    "label",
-    "Now, markets.",
-    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms"
-   ],
-   [
-    "head",
-    "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities.",
-    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms"
-   ],
-   [
-    "head",
-    "Gold holds steady as markets await Fed minutes for rate clues.",
-    "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms"
-   ],
-   [
-    "body",
-    "Gold prices steadied in Asian trading after falling more than 1%, as investors awaited Federal Reserve meeting minutes.",
-    "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main"
-   ],
-   [
-    "head",
-    "Oil Markets Shift Focus to Supply Disruptions.",
-    "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main"
-   ],
-   [
-    "body",
-    "Oil prices were lower in Asia. Oil markets were shifting their attention to actual supply disruptions from political rhetoric, Phillip Nova said.",
-    "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main"
    ],
    [
     "close",
@@ -2914,88 +2939,96 @@
   },
   "since": {
    "file": "audio/2026-12-30-since.mp3",
-   "seconds": 230,
+   "seconds": 262,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "380e21fc74ee",
+   "hash": "4a46a330461c",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.75,
+     4.85,
+     "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms"
+    ],
+    [
+     19.44,
+     "https://www.medianama.com/2026/12/223-meity-classification-code-ott-platforms"
+    ],
+    [
+     34.85,
+     "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html"
+    ],
+    [
+     54.38,
+     "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories"
+    ],
+    [
+     68.88,
+     "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros"
+    ],
+    [
+     77.21,
+     "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls"
+    ],
+    [
+     83.09,
      "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
     ],
     [
-     14.38,
+     90.84,
      "https://www.livemint.com/market/stock-market-news/lodha-bharat-dynamics-shares-top-2-stocks-to-buy-or-sell-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11798628814712.html"
     ],
     [
-     26.09,
+     102.55,
      "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
     ],
     [
-     35.09,
+     111.55,
      "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue"
     ],
     [
-     44.95,
+     121.42,
      "https://www.medianama.com/2026/12/223-npci-upi-data-transactions-unclassified-october"
     ],
     [
-     62.83,
+     139.3,
      "https://ciso.economictimes.indiatimes.com/news/corporate/hdfc-bank-faces-technical-glitch-soundbox-services-hit-but-no-impact-on-core-banking/137126684"
     ],
     [
-     79.73,
+     156.19,
      "https://www.medianama.com/2026/12/223-online-safety-paper-transparent-fair-non-addictive"
     ],
     [
-     93.14,
+     169.61,
      "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRWtLMXJyVHBHck53c2o5YzZMVEhEc09jaFhDTEhJU3NObWhpOFdyaXBtLVIwOVJBUWhxR2ZJRGhvbU5Kc1htcUdZQkFsX2s3UG9OdWpqemN2R09lb3RadklwS01TX05iRWhRbVN3Z1RMT3g2NXFWTnc4SVV6UGtvN1ZEbGZMczZxRGRsR0JjeDRqZnV6cmpWc1cybEdwaG1KZGZvd1VueXd2RHJTR2lvMWdDNGpveWxBRkpQZUY1VEV2ZWd4ZjI1TTEzSE02TE1xdHVCMXNVQkM1WkFNV2VoMDFJc2liNEdscnloaEdTRdIB9AFBVV95cUxNNk4yaWlvMFc5R1dSWXZjVEhwb3hkOWxyRzhxZEZYWExtMm1LOExIVUpuaXo4b0xzTC1adFg5WTRRTHA5NVoyZ0tYdlB4N3VIa182ZmhJU2lHUVVTN1pYZllnODhmcFJWZVJreS1LR0NMZ09IckpMV29NU1JncWxwRHo1Z3RNQTFaVXF5dHkxU2hqeWN3Mmdla2RxWS1zZ2pXZXNkdVpqNkhjVzN3YklnTGFfNU5xbU80dHFvZnNWcXdoLXRERS1TWXRPWW5mTG94SlVlOWlQRXpOZDY1VWtkZ19HMkNaa2xQVGFPZXB1bWt5TElC?oc=5"
     ],
     [
-     100.27,
+     176.74,
      "https://www.livemint.com/technology/banks-face-cyberattack-storm-in-december-yet-123456-remains-indias-favourite-password-how-to-make-yours-foolproof-11798606018491.html"
     ],
     [
-     117.74,
+     194.21,
      "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report"
     ],
     [
-     125.11,
+     201.58,
      "https://economictimes.indiatimes.com/tech/technology/jio-financial-services-says-cyber-incident-at-jio-payments-bank-has-no-material-impact-on-company/articleshow/137162005.cms"
     ],
     [
-     138.91,
+     215.38,
      "https://www.livemint.com/market/stock-market-news/cupid-shares-multibagger-stock-hits-20-lower-circuit-despite-sensex-nifty-rally-what-should-investors-do-11798608580009.html"
     ],
     [
-     149.16,
+     225.62,
      "https://ciso.economictimes.indiatimes.com/news/data-breaches/endowus-says-vendor-breach-exposed-client-data-no-sign-of-account-access/137157494"
     ],
     [
-     164.71,
+     241.18,
      "https://ciso.economictimes.indiatimes.com/news/data-breaches/south-korea-data-breach-exposes-personal-information-of-nearly-4-lakh-foreign-nationals/137157469"
     ],
     [
-     180.53,
-     "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
-    ],
-    [
-     190.22,
-     "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms"
-    ],
-    [
-     198.24,
-     "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms"
-    ],
-    [
-     211.34,
-     "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main"
-    ],
-    [
-     225.29,
+     256.99,
      null
     ]
    ]
@@ -3003,6 +3036,105 @@
  },
  "since": {
   "items": [
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "India's 10-year bond posts best day in a week as oil retreats",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
+    "source": "ET Markets",
+    "also": [
+     "Energy & Fed"
+    ],
+    "age": "41m",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Markets"
+    ],
+    "summary": "Indian government bonds advanced on Wednesday as softer oil prices and lower US Treasury yields lifted sentiment. The benchmark 2036 bond yield dropped three basis points to 7.2707%, its lowest in a week. Despite severe liquidity tightness…",
+    "added": "18:39"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "MeitY proposes government-issued content classification code for OTT platforms",
+    "url": "https://www.medianama.com/2026/12/223-meity-classification-code-ott-platforms",
+    "source": "MediaNama",
+    "also": [],
+    "age": "59m",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "OTT platforms already display age ratings. MeitY now wants a common classification code to let viewers challenge these ratings. Who would decide if a film or show needs a different rating?",
+    "added": "18:39"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
+    "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "54m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Cupid shares fell to ₹292 on December 30, down 39% from their December 10 record high of ₹475. The stock’s slide intensified after its inclusion in the exchanges’ LT-ASM framework and coincided with its entry into NSE’s F&O segment.",
+    "added": "18:39"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+    "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
+    "added": "18:39"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "17m",
+    "tier": 0,
+    "chips": [],
+    "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.",
+    "added": "18:39"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 2,
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
+    "source": "BleepingComputer",
+    "also": [
+     "The Hacker News"
+    ],
+    "age": "4h",
+    "tier": 0,
+    "chips": [],
+    "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external…",
+    "added": "18:39"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -3237,76 +3369,8 @@
     ],
     "summary": "South Korea’s justice ministry said cyberattacks may have exposed personal information tied to 398,000 foreign nationals. The records were linked to the Korea Visa Portal, Hi Korea and K-ETA platform. Applications may have revealed names…",
     "added": "09:31"
-   },
-   {
-    "group": "cyber",
-    "sub": "Threats",
-    "n_sources": 1,
-    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-    "source": "The Hacker News",
-    "also": [],
-    "age": "1h",
-    "tier": 2,
-    "chips": [
-     "Breach"
-    ],
-    "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope…",
-    "added": "09:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 2,
-    "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
-    "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
-    "source": "ET Markets",
-    "also": [
-     "Energy & Fed"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Oil prices fell as traders digested an 8.5-million-barrel increase in US crude inventories reported by the American Petroleum Institute and awaited the Energy Information Administration’s data. Brent dropped 0.84% to $88.62 per barrel…",
-    "added": "09:31"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 2,
-    "title": "Gold holds steady as markets await Fed minutes for rate clues",
-    "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms",
-    "source": "ET Markets",
-    "also": [
-     "Reuters"
-    ],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Gold prices steadied in Asian trading after falling more than 1%, as investors awaited Federal Reserve meeting minutes. Spot bullion was nearly unchanged, while February US futures slipped and gold remained headed for another monthly…",
-    "added": "09:31"
-   },
-   {
-    "group": "economy",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Oil Markets Shift Focus to Supply Disruptions",
-    "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
-    "source": "WSJ Markets",
-    "also": [],
-    "age": "5m",
-    "tier": 3,
-    "chips": [
-     "Markets"
-    ],
-    "summary": "Oil prices were lower in Asia. Oil markets were shifting their attention to actual supply disruptions from political rhetoric, Phillip Nova said.",
-    "added": "09:31"
    }
   ]
  },
- "updated": "17:31 IST"
+ "updated": "18:39 IST"
 }

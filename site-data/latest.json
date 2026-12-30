@@ -2182,6 +2182,118 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/endowus-says-vendor-breach-exposed-client-data-no-sign-of-account-access/137157494"
+   ],
+   [
+    "head",
+    "Endowus says vendor breach exposed client data, no sign of account access.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/endowus-says-vendor-breach-exposed-client-data-no-sign-of-account-access/137157494"
+   ],
+   [
+    "body",
+    "Following a security incident, Endowus said an unauthorised party used Nightfall access to download files holding clients’ personal details.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/endowus-says-vendor-breach-exposed-client-data-no-sign-of-account-access/137157494"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/south-korea-data-breach-exposes-personal-information-of-nearly-4-lakh-foreign-nationals/137157469"
+   ],
+   [
+    "head",
+    "South Korea data breach exposes personal information of nearly 4 lakh foreign nationals.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/south-korea-data-breach-exposes-personal-information-of-nearly-4-lakh-foreign-nationals/137157469"
+   ],
+   [
+    "body",
+    "South Korea’s justice ministry said cyberattacks may have exposed personal information tied to 398,000 foreign nationals. The records were linked to the Korea Visa Portal, Hi Korea and K-ETA platform.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/south-korea-data-breach-exposes-personal-information-of-nearly-4-lakh-foreign-nationals/137157469"
+   ],
+   [
+    "label",
+    "Starting with threats.",
+    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+   ],
+   [
+    "head",
+    "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials.",
+    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+   ],
+   [
+    "body",
+    "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.",
+    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms"
+   ],
+   [
+    "head",
+    "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms"
+   ],
+   [
+    "body",
+    "Oil prices fell as traders digested an 8.5-million-barrel increase in US crude inventories reported by the American Petroleum Institute and awaited the Energy Information Administration’s data.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms"
+   ],
+   [
+    "head",
+    "Gold holds steady as markets await Fed minutes for rate clues.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms"
+   ],
+   [
+    "body",
+    "Gold prices steadied in Asian trading after falling more than 1%, as investors awaited Federal Reserve meeting minutes.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Oil Markets Shift Focus to Supply Disruptions.",
+    "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "Oil prices were lower in Asia. Oil markets were shifting their attention to actual supply disruptions from political rhetoric, Phillip Nova said.",
+    "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2624,6 +2736,153 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-30-since.mp3",
+   "seconds": 114,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "753492e68247",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://ciso.economictimes.indiatimes.com/news/data-breaches/endowus-says-vendor-breach-exposed-client-data-no-sign-of-account-access/137157494"
+    ],
+    [
+     20.52,
+     "https://ciso.economictimes.indiatimes.com/news/data-breaches/south-korea-data-breach-exposes-personal-information-of-nearly-4-lakh-foreign-nationals/137157469"
+    ],
+    [
+     41.62,
+     "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    ],
+    [
+     62.33,
+     "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms"
+    ],
+    [
+     82.58,
+     "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms"
+    ],
+    [
+     95.69,
+     "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main"
+    ],
+    [
+     109.63,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Endowus says vendor breach exposed client data, no sign of account access",
+    "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/endowus-says-vendor-breach-exposed-client-data-no-sign-of-account-access/137157494",
+    "source": "ETCISO",
+    "also": [
+     "Reuters"
+    ],
+    "age": "18m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Following a security incident, Endowus said an unauthorised party used Nightfall access to download files holding clients’ personal details. The files were kept outside its app and website and were insufficient to access accounts. Endowus…",
+    "added": "09:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "South Korea data breach exposes personal information of nearly 4 lakh foreign nationals",
+    "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/south-korea-data-breach-exposes-personal-information-of-nearly-4-lakh-foreign-nationals/137157469",
+    "source": "ETCISO",
+    "also": [],
+    "age": "20m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "South Korea’s justice ministry said cyberattacks may have exposed personal information tied to 398,000 foreign nationals. The records were linked to the Korea Visa Portal, Hi Korea and K-ETA platform. Applications may have revealed names…",
+    "added": "09:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope…",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+    "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+    "source": "ET Markets",
+    "also": [
+     "Energy & Fed"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Oil prices fell as traders digested an 8.5-million-barrel increase in US crude inventories reported by the American Petroleum Institute and awaited the Energy Information Administration’s data. Brent dropped 0.84% to $88.62 per barrel…",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 2,
+    "title": "Gold holds steady as markets await Fed minutes for rate clues",
+    "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms",
+    "source": "ET Markets",
+    "also": [
+     "Reuters"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Gold prices steadied in Asian trading after falling more than 1%, as investors awaited Federal Reserve meeting minutes. Spot bullion was nearly unchanged, while February US futures slipped and gold remained headed for another monthly…",
+    "added": "09:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Oil Markets Shift Focus to Supply Disruptions",
+    "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "5m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Oil prices were lower in Asia. Oil markets were shifting their attention to actual supply disruptions from political rhetoric, Phillip Nova said.",
+    "added": "09:31"
+   }
+  ]
+ },
+ "updated": "09:31 IST"
 }

@@ -2337,6 +2337,108 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/zoho-flags-security-breach-involving-customer-records-passwords-application-data-unaffected/137187255"
+   ],
+   [
+    "head",
+    "Zoho flags security breach involving customer records; passwords, application data unaffected.",
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/zoho-flags-security-breach-involving-customer-records-passwords-application-data-unaffected/137187255"
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms"
+   ],
+   [
+    "head",
+    "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee.",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms"
+   ],
+   [
+    "body",
+    "The rupee may start Thursday on a weaker note as demand for dollars builds following Federal Reserve minutes that signaled further rate increases.",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms"
+   ],
+   [
+    "head",
+    "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms"
+   ],
+   [
+    "body",
+    "Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged.",
+    "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder.",
+    "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "The Asian financial hub faces headwinds from a tougher regulatory environment and heightened market volatility.",
+    "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos"
+   ],
+   [
+    "head",
+    "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs.",
+    "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main"
+   ],
+   [
+    "head",
+    "Hawkish Fed, Haven Demand Lift Dollar Into Year-End.",
+    "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main"
+   ],
+   [
+    "body",
+    "The dollar was ending 2026 near its highs, driven by hawkish Fed expectations, solid U.S. growth and safe-haven demand amid Middle East and Cuba tensions, Saxo Markets’ said.",
+    "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2783,6 +2885,153 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2026-12-31-since.mp3",
+   "seconds": 96,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "c91cd65bf397",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://ciso.economictimes.indiatimes.com/news/data-breaches/zoho-flags-security-breach-involving-customer-records-passwords-application-data-unaffected/137187255"
+    ],
+    [
+     12.82,
+     "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms"
+    ],
+    [
+     28.08,
+     "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms"
+    ],
+    [
+     51.31,
+     "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main"
+    ],
+    [
+     65.42,
+     "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos"
+    ],
+    [
+     74.42,
+     "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main"
+    ],
+    [
+     91.42,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Zoho flags security breach involving customer records; passwords, application data unaffected",
+    "url": "https://ciso.economictimes.indiatimes.com/news/data-breaches/zoho-flags-security-breach-involving-customer-records-passwords-application-data-unaffected/137187255",
+    "source": "ETCISO",
+    "also": [],
+    "age": "19m",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Software company Zoho has reported a security incident in which two employees' work accounts were compromised through a social engineering attack, leading to the copying of information from its customer records system, although the company…",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 3,
+    "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
+    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
+    "source": "ET Markets",
+    "also": [
+     "Energy & Fed",
+     "Reuters"
+    ],
+    "age": "51m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The rupee may start Thursday on a weaker note as demand for dollars builds following Federal Reserve minutes that signaled further rate increases. Traders are pricing in a January hike and more tightening next year. Down about 4% this…",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 3,
+    "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+    "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
+    "source": "ET Markets",
+    "also": [
+     "Energy & Fed",
+     "Reuters"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged. Prices have dropped more than 18% this year from…",
+    "added": "09:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
+    "url": "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "16m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The Asian financial hub faces headwinds from a tougher regulatory environment and heightened market volatility.",
+    "added": "09:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+    "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos",
+    "source": "Inc42",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Bengaluru retained its position as India’s most-funded startup hub in 2026, attracting nearly half of the capital raised during the…",
+    "added": "09:31"
+   },
+   {
+    "group": "economy",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End",
+    "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+    "source": "WSJ Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "The dollar was ending 2026 near its highs, driven by hawkish Fed expectations, solid U.S. growth and safe-haven demand amid Middle East and Cuba tensions, Saxo Markets’ said.",
+    "added": "09:31"
+   }
+  ]
+ },
+ "updated": "09:31 IST"
 }

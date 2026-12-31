@@ -2341,12 +2341,102 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Six stories, in brief.",
+    "Here's what's new since this morning, boss. 12 stories, in brief.",
     null
    ],
    [
     "label",
     "Number one.",
+    "https://www.medianama.com/2026/12/223-ads-subscriptions-meity-online-safety-paid-content-disclosures"
+   ],
+   [
+    "head",
+    "Sponsorships, ads, or subscriptions? How MeitY’s online safety paper blurs paid content disclosures.",
+    "https://www.medianama.com/2026/12/223-ads-subscriptions-meity-online-safety-paid-content-disclosures"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.medianama.com/2026/12/223-meity-retention-info-online-services-vpn-dns"
+   ],
+   [
+    "head",
+    "MeitY proposes retention of ‘all information’ by online services, data-sharing duties for VPN and DNS providers.",
+    "https://www.medianama.com/2026/12/223-meity-retention-info-online-services-vpn-dns"
+   ],
+   [
+    "body",
+    "The consultation paper does not specify what information online service providers must retain, for how long, or who can access it.",
+    "https://www.medianama.com/2026/12/223-meity-retention-info-online-services-vpn-dns"
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms"
+   ],
+   [
+    "head",
+    "India bonds buckle on last day of worst year in four.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms"
+   ],
+   [
+    "body",
+    "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning.",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html"
+   ],
+   [
+    "head",
+    "Is US stock market open on New Year's Eve, New Year's Day? What Indian & global investors should know Holiday details.",
+    "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html"
+   ],
+   [
+    "body",
+    "US stocks fell as the Nasdaq 100 and S&P 500 dropped 0.7% and 0.8%, weighed down by technology shares and rising rate-hike expectations.",
+    "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks"
+   ],
+   [
+    "head",
+    "Fintech Funding Stays Flat At $2.2 billion As Deal Count Tanks.",
+    "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://economictimes.indiatimes.com/tech/technology/flipkarts-sriram-venkataraman-to-continue-as-group-cfo/articleshow/137192593.cms"
+   ],
+   [
+    "head",
+    "Flipkart’s Sriram Venkataraman to continue as group CFO.",
+    "https://economictimes.indiatimes.com/tech/technology/flipkarts-sriram-venkataraman-to-continue-as-group-cfo/articleshow/137192593.cms"
+   ],
+   [
+    "body",
+    "Flipkart has reversed its earlier plan for Sriram Venkataraman to leave, confirming he will continue as group CFO. Interim CEO Balaji Thiagarajan praised his financial leadership and broad experience.",
+    "https://economictimes.indiatimes.com/tech/technology/flipkarts-sriram-venkataraman-to-continue-as-group-cfo/articleshow/137192593.cms"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://ciso.economictimes.indiatimes.com/news/data-breaches/zoho-flags-security-breach-involving-customer-records-passwords-application-data-unaffected/137187255"
    ],
    [
@@ -2356,12 +2446,12 @@
    ],
    [
     "label",
-    "Starting with markets.",
+    "Now, markets.",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms"
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms"
    ],
    [
@@ -2376,7 +2466,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms"
    ],
    [
@@ -2391,7 +2481,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main"
    ],
    [
@@ -2411,7 +2501,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos"
    ],
    [
@@ -2421,7 +2511,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main"
    ],
    [
@@ -2888,40 +2978,64 @@
   },
   "since": {
    "file": "audio/2026-12-31-since.mp3",
-   "seconds": 96,
+   "seconds": 194,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "c91cd65bf397",
+   "hash": "e5aac65050c3",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.97,
+     4.75,
+     "https://www.medianama.com/2026/12/223-ads-subscriptions-meity-online-safety-paid-content-disclosures"
+    ],
+    [
+     13.61,
+     "https://www.medianama.com/2026/12/223-meity-retention-info-online-services-vpn-dns"
+    ],
+    [
+     30.82,
+     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms"
+    ],
+    [
+     54.31,
+     "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html"
+    ],
+    [
+     75.72,
+     "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks"
+    ],
+    [
+     84.22,
+     "https://economictimes.indiatimes.com/tech/technology/flipkarts-sriram-venkataraman-to-continue-as-group-cfo/articleshow/137192593.cms"
+    ],
+    [
+     102.34,
      "https://ciso.economictimes.indiatimes.com/news/data-breaches/zoho-flags-security-breach-involving-customer-records-passwords-application-data-unaffected/137187255"
     ],
     [
-     12.82,
+     110.18,
      "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms"
     ],
     [
-     28.08,
+     125.45,
      "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms"
     ],
     [
-     51.31,
+     148.68,
      "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main"
     ],
     [
-     65.42,
+     162.79,
      "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos"
     ],
     [
-     74.42,
+     171.79,
      "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main"
     ],
     [
-     91.42,
+     188.78,
      null
     ]
    ]
@@ -2929,6 +3043,106 @@
  },
  "since": {
   "items": [
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Sponsorships, ads, or subscriptions? How MeitY’s online safety paper blurs paid content disclosures",
+    "url": "https://www.medianama.com/2026/12/223-ads-subscriptions-meity-online-safety-paid-content-disclosures",
+    "source": "MediaNama",
+    "also": [],
+    "age": "41m",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "While Section 23 of MeitY's online safety paper calls for general awareness of monetised content, a separate provision under Section 21(e) goes further by explicitly requiring platforms or publishers to label paid recommendations and…",
+    "added": "13:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "MeitY proposes retention of ‘all information’ by online services, data-sharing duties for VPN and DNS providers",
+    "url": "https://www.medianama.com/2026/12/223-meity-retention-info-online-services-vpn-dns",
+    "source": "MediaNama",
+    "also": [],
+    "age": "53m",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "The consultation paper does not specify what information online service providers must retain, for how long, or who can access it.",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "India bonds buckle on last day of worst year in four",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+    "source": "ET Markets",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Markets"
+    ],
+    "summary": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964% on Thursday morning. Yields have gained 70 basis points in…",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 3,
+    "title": "Is US stock market open on New Year's Eve, New Year's Day? What Indian & global investors should know | Holiday details",
+    "url": "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html",
+    "source": "Mint Markets",
+    "also": [
+     "MarketWatch",
+     "NDTV"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "US stocks fell as the Nasdaq 100 and S&P 500 dropped 0.7% and 0.8%, weighed down by technology shares and rising rate-hike expectations. Markets will trade regular hours on New Year’s Eve, while US stock and bond markets will be closed on…",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
+    "url": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks",
+    "source": "Inc42",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "The fintech sector continued to dominate India’s startup funding charts in 2026, even as investor interest tilted towards lending platforms,…",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Flipkart’s Sriram Venkataraman to continue as group CFO",
+    "url": "https://economictimes.indiatimes.com/tech/technology/flipkarts-sriram-venkataraman-to-continue-as-group-cfo/articleshow/137192593.cms",
+    "source": "ET Startups",
+    "also": [],
+    "age": "11m",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Flipkart has reversed its earlier plan for Sriram Venkataraman to leave, confirming he will continue as group CFO. Interim CEO Balaji Thiagarajan praised his financial leadership and broad experience. Venkataraman joined in 2015 after…",
+    "added": "13:31"
+   },
    {
     "group": "india",
     "sub": "",
@@ -3033,5 +3247,5 @@
    }
   ]
  },
- "updated": "09:31 IST"
+ "updated": "13:31 IST"
 }

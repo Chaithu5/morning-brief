@@ -1846,17 +1846,122 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 12 stories, in brief.",
+    "Here's what's new since this morning, boss. 18 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with exploits and zero-days.",
-    "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    "Starting with threats.",
+    "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
    ],
    [
     "label",
     "Number one.",
+    "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+   ],
+   [
+    "head",
+    "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates.",
+    "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html"
+   ],
+   [
+    "head",
+    "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
+    "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html"
+   ],
+   [
+    "body",
+    "Adroit Industries shares jumped 12.32% to 172, rebounding from a record low of 150 and ending a two-session losing streak.",
+    "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
+   ],
+   [
+    "head",
+    "ISRO invites proposals to study data from XPoSat mission.",
+    "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
+   ],
+   [
+    "body",
+    "60% of total observing time is open to Indian scientists and researchers residing and working at institutes, universities and colleges in India",
+    "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+   ],
+   [
+    "head",
+    "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens.",
+    "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+   ],
+   [
+    "body",
+    "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.",
+    "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html"
+   ],
+   [
+    "head",
+    "Indian stock market in New Year 2027: Can Nifty 50 index break the 8-year 'January Jinx'? Here's what experts predict.",
+    "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook"
+   ],
+   [
+    "head",
+    "Zepto raises 444 rupees Cr in pre-IPO placement, to trim fresh issue.",
+    "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook"
+   ],
+   [
+    "body",
+    "The company allotted 145 million compulsorily convertible preference shares of face value 10 rupees each at 30.63 rupees apiece on December 31, 2026.",
+    "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook"
+   ],
+   [
+    "label",
+    "Now, exploits and zero-days.",
+    "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
    ],
    [
@@ -1876,7 +1981,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
    ],
    [
@@ -1891,7 +1996,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms"
    ],
    [
@@ -1911,7 +2016,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026"
    ],
    [
@@ -1926,7 +2031,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://ciso.economictimes.indiatimes.com/news/corporate/dcb-bank-detects-cyber-security-incident-says-no-financial-impact-on-customer-accounts/137214807"
    ],
    [
@@ -1946,7 +2051,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms"
    ],
    [
@@ -1966,7 +2071,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
    ],
    [
@@ -1986,7 +2091,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms"
    ],
    [
@@ -2001,7 +2106,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264"
    ],
    [
@@ -2016,7 +2121,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html"
    ],
    [
@@ -2031,7 +2136,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818"
    ],
    [
@@ -2046,7 +2151,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier"
    ],
    [
@@ -2472,9 +2577,9 @@
   },
   "since": {
    "file": "audio/2027-01-01-since.mp3",
-   "seconds": 213,
+   "seconds": 311,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "08a1c3b35ac6",
+   "hash": "583c7bae53ef",
    "marks": [
     [
      0.0,
@@ -2482,54 +2587,78 @@
     ],
     [
      4.75,
+     "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+    ],
+    [
+     13.85,
+     "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html"
+    ],
+    [
+     36.07,
+     "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
+    ],
+    [
+     51.12,
+     "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    ],
+    [
+     68.54,
+     "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html"
+    ],
+    [
+     80.42,
+     "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook"
+    ],
+    [
+     102.34,
      "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
     ],
     [
-     26.35,
+     124.01,
      "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
     ],
     [
-     35.88,
+     133.54,
      "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms"
     ],
     [
-     53.14,
+     150.79,
      "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026"
     ],
     [
-     66.65,
+     164.3,
      "https://ciso.economictimes.indiatimes.com/news/corporate/dcb-bank-detects-cyber-security-incident-says-no-financial-impact-on-customer-accounts/137214807"
     ],
     [
-     82.82,
+     180.48,
      "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms"
     ],
     [
-     109.92,
+     207.58,
      "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
     ],
     [
-     128.11,
+     225.77,
      "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms"
     ],
     [
-     144.19,
+     241.85,
      "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264"
     ],
     [
-     162.79,
+     260.45,
      "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html"
     ],
     [
-     186.17,
+     283.82,
      "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818"
     ],
     [
-     203.47,
+     301.13,
      "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier"
     ],
     [
-     208.27,
+     305.93,
      null
     ]
    ]
@@ -2537,6 +2666,108 @@
  },
  "since": {
   "items": [
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "41m",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted…",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
+    "url": "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "7m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Adroit Industries shares jumped 12.32% to ₹172, rebounding from a record low of ₹150 and ending a two-session losing streak. Despite trading 28.7% above its IPO price, the stock remains 33.6% below its record high after a month-long…",
+    "added": "17:31"
+   },
+   {
+    "group": "space",
+    "sub": "",
+    "n_sources": 2,
+    "title": "ISRO invites proposals to study data from XPoSat mission",
+    "url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
+    "source": "The Hindu Science",
+    "also": [
+     "ISRO watch"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Launch"
+    ],
+    "summary": "60% of total observing time is open to Indian scientists and researchers residing and working at institutes, universities and colleges in India",
+    "added": "17:31"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "5h",
+    "tier": 2,
+    "chips": [
+     "Breach"
+    ],
+    "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its…",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Indian stock market in New Year 2027: Can Nifty 50 index break the 8-year 'January Jinx'? Here's what experts predict",
+    "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "47m",
+    "tier": 3,
+    "chips": [
+     "Markets"
+    ],
+    "summary": "Indian stock market in New Year 2027: On the first trading session of January 2027, the Nifty 50 index ended in red, triggering a debate whether key index will break January jinx or finish lower for the ninth straight year",
+    "added": "17:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 2,
+    "title": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
+    "url": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
+    "source": "YourStory",
+    "also": [
+     "IPO watch"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Funding",
+     "Markets"
+    ],
+    "summary": "The company allotted 145 million compulsorily convertible preference shares of face value Rs 10 each at Rs 30.63 apiece on December 31, 2026.",
+    "added": "17:31"
+   },
    {
     "group": "cyber",
     "sub": "Exploits & zero-days",
@@ -2735,5 +2966,5 @@
    }
   ]
  },
- "updated": "13:31 IST"
+ "updated": "17:31 IST"
 }

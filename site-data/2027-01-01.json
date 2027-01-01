@@ -1842,6 +1842,113 @@
     "That's all for world and defence. The full stories are in the app.",
     null
    ]
+  ],
+  "since": [
+   [
+    "warm",
+    "Here's what's new since this morning, boss. Six stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with ransomware.",
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+   ],
+   [
+    "head",
+    "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories.",
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+   ],
+   [
+    "body",
+    "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one.",
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+   ],
+   [
+    "label",
+    "Now, markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms"
+   ],
+   [
+    "head",
+    "Oil, US yield surge to weigh on India bonds at 2027 start.",
+    "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms"
+   ],
+   [
+    "body",
+    "Indian government bonds may begin Friday on a weaker footing as rising oil prices and US Treasury yields weigh on sentiment.",
+    "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264"
+   ],
+   [
+    "head",
+    "Beyond DPDP compliance: Why data governance must become a CISO priority.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264"
+   ],
+   [
+    "body",
+    "DPDP prompts organisations to map personal data across systems, users, vendors and retention periods, while extending visibility to operational, financial and commercial information.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html"
+   ],
+   [
+    "head",
+    "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html"
+   ],
+   [
+    "body",
+    "Stock market 2027 predictions: Brokerage firms Jefferies, JPMorgan, Goldman Sachs, Nomura, Macquarie have shared their outlook in Indian stock market and set their targets for Nifty index.",
+    "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818"
+   ],
+   [
+    "head",
+    "Hackers race to weaponize recently discovered iOS vulnerabilities.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818"
+   ],
+   [
+    "body",
+    "An evolving iPhone exploit called d0wnp0ur shows how compromised websites could become a route into devices, researchers at iVerify and Report URI say.",
+    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier"
+   ],
+   [
+    "head",
+    "Becoming an AI Hacker and Breaking the Frontier.",
+    "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier"
+   ],
+   [
+    "close",
+    "That's all for what's new since this morning. The full stories are in the app.",
+    null
+   ]
   ]
  },
  "audio": {
@@ -2252,6 +2359,148 @@
      null
     ]
    ]
+  },
+  "since": {
+   "file": "audio/2027-01-01-since.mp3",
+   "seconds": 108,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "0e9bd339fc21",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    ],
+    [
+     23.16,
+     "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms"
+    ],
+    [
+     39.24,
+     "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264"
+    ],
+    [
+     57.84,
+     "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html"
+    ],
+    [
+     81.22,
+     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818"
+    ],
+    [
+     98.52,
+     "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier"
+    ],
+    [
+     103.32,
+     null
+    ]
+   ]
   }
- }
+ },
+ "since": {
+  "items": [
+   {
+    "group": "cyber",
+    "sub": "Ransomware",
+    "n_sources": 1,
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "source": "The Hacker News",
+    "also": [],
+    "age": "1h",
+    "tier": 2,
+    "chips": [
+     "Ransomware",
+     "Breach"
+    ],
+    "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make…",
+    "added": "09:32"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Oil, US yield surge to weigh on India bonds at 2027 start",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms",
+    "source": "ET Markets",
+    "also": [],
+    "age": "30m",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Markets"
+    ],
+    "summary": "Indian government bonds may begin Friday on a weaker footing as rising oil prices and US Treasury yields weigh on sentiment. The benchmark 2036 yield ended Thursday at 7.304%, up roughly 71 basis points in 2026. Inflation, costly energy…",
+    "added": "09:32"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Beyond DPDP compliance: Why data governance must become a CISO priority",
+    "url": "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264",
+    "source": "ETCISO",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "DPDP prompts organisations to map personal data across systems, users, vendors and retention periods, while extending visibility to operational, financial and commercial information. Poor data quality and duplicate records weaken controls…",
+    "added": "09:32"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct",
+    "url": "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Stock market 2027 predictions: Brokerage firms Jefferies, JPMorgan, Goldman Sachs, Nomura, Macquarie have shared their outlook in Indian stock market and set their targets for Nifty index. Brokerages believe that Nifty may cross 29,000 and…",
+    "added": "09:32"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Hackers race to weaponize recently discovered iOS vulnerabilities",
+    "url": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818",
+    "source": "ETCISO",
+    "also": [
+     "ET Startups"
+    ],
+    "age": "34m",
+    "tier": 0,
+    "chips": [],
+    "summary": "An evolving iPhone exploit called d0wnp0ur shows how compromised websites could become a route into devices, researchers at iVerify and Report URI say. By combining vulnerabilities, the package may capture traffic data and bypass…",
+    "added": "09:32"
+   },
+   {
+    "group": "ai",
+    "sub": "",
+    "n_sources": 1,
+    "title": "Becoming an AI Hacker and Breaking the Frontier",
+    "url": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier",
+    "source": "Embrace The Red",
+    "also": [],
+    "age": "1h",
+    "tier": 0,
+    "chips": [],
+    "summary": "In November, I gave a keynote at Prompt2Pwn about how I got into hacking, how I use AI for security research, and what I learned from breaking agents powered by frontier models. NahamCon Live at Prompt2Pwn was the conference track at…",
+    "added": "09:32"
+   }
+  ]
+ },
+ "updated": "09:32 IST"
 }

@@ -1846,17 +1846,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. 18 stories, in brief.",
+    "Here's what's new since this morning, boss. 20 stories, in brief.",
     null
    ],
    [
     "label",
-    "Starting with threats.",
+    "Number one.",
+    "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc05CbkJYczFNck9ScHpfTmNXc2dCV25SMFlFNnZRdkpwcnlUNkhVX0hUdF9fT0tLSEQ3TFBOaU1jT2FNVWZnYmxqbEVTWF9mX1JoT0tfR3FsUzZfMm5MeWJVb2VOSXpCeVRaeG11Mk4yUEhzcTE5blh5MXE2SnBEUXZObGlRZ2lQWTRqcHRKekc5SXVKQkpxTC1CLTFkOEptR0t5dXFTazF3TElid0JZdWxyajduNzVvMmpJcXhIdl80U0Q5YUVYUEtuOWxYQWJfbzRseVloOWY5aWt0czZNNjhsQm9JLWVkM1BOMk5CSmcxMkNfMk5KQkFKcmhqMlphWTl30gGIAkFVX3lxTFBEaExtRV9jSDV1eklLVTgtOVBTYVRzdDk2Tl9GMXpHanh0OXhMOFQxMVRTN0xIWFlfRkVHWjIwU080cTFuRWs1WVJrdTM5dTRydWpuRWktQy0tVlJ3ZUZQSEc4M185TFdaN3Jmcm1NeHlRU3JmX29ZVC1Hd1NpTXQwb21TOEloVTNIU1BiU0xnWXZmMHBhcVd3T2xubm1YcUJocE5DY1FGQ2s0bWtUdndyUUJ5QmZqbDh1cTB0RUhfRGRHUHRrNERTY19OUjdSSC1oNEUwY0pFejdvZVhycjdpMWFwR2RUaWlRVE1Rb3EtaXlsWWtERnFSXzdxNU8yWFg4TUNPSkZMNA?oc=5"
+   ],
+   [
+    "head",
+    "CERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks.",
+    "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc05CbkJYczFNck9ScHpfTmNXc2dCV25SMFlFNnZRdkpwcnlUNkhVX0hUdF9fT0tLSEQ3TFBOaU1jT2FNVWZnYmxqbEVTWF9mX1JoT0tfR3FsUzZfMm5MeWJVb2VOSXpCeVRaeG11Mk4yUEhzcTE5blh5MXE2SnBEUXZObGlRZ2lQWTRqcHRKekc5SXVKQkpxTC1CLTFkOEptR0t5dXFTazF3TElid0JZdWxyajduNzVvMmpJcXhIdl80U0Q5YUVYUEtuOWxYQWJfbzRseVloOWY5aWt0czZNNjhsQm9JLWVkM1BOMk5CSmcxMkNfMk5KQkFKcmhqMlphWTl30gGIAkFVX3lxTFBEaExtRV9jSDV1eklLVTgtOVBTYVRzdDk2Tl9GMXpHanh0OXhMOFQxMVRTN0xIWFlfRkVHWjIwU080cTFuRWs1WVJrdTM5dTRydWpuRWktQy0tVlJ3ZUZQSEc4M185TFdaN3Jmcm1NeHlRU3JmX29ZVC1Hd1NpTXQwb21TOEloVTNIU1BiU0xnWXZmMHBhcVd3T2xubm1YcUJocE5DY1FGQ2s0bWtUdndyUUJ5QmZqbDh1cTB0RUhfRGRHUHRrNERTY19OUjdSSC1oNEUwY0pFejdvZVhycjdpMWFwR2RUaWlRVE1Rb3EtaXlsWWtERnFSXzdxNU8yWFg4TUNPSkZMNA?oc=5"
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms"
+   ],
+   [
+    "head",
+    "US Treasury selloff drags India bonds to 2-month low.",
+    "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms"
+   ],
+   [
+    "body",
+    "Indian government bonds opened 2027 under pressure as rising US Treasury yields and oil prices dampened investor sentiment.",
+    "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms"
+   ],
+   [
+    "label",
+    "Now, threats.",
+    "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
+   ],
+   [
+    "head",
+    "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies.",
+    "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
+   ],
+   [
+    "body",
+    "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.",
+    "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.thehindu.com/news/national/karnataka/isro-chairman-v-narayanan-gets-additional-charge-of-member-finance-space-commission/article71879884.ece"
+   ],
+   [
+    "head",
+    "ISRO Chairman V. Narayanan gets additional charge of Member Finance, Space Commission.",
+    "https://www.thehindu.com/news/national/karnataka/isro-chairman-v-narayanan-gets-additional-charge-of-member-finance-space-commission/article71879884.ece"
+   ],
+   [
+    "label",
+    "Now, bug bounty and research.",
+    "https://isc.sans.edu/diary/rss/33666"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://isc.sans.edu/diary/rss/33666"
+   ],
+   [
+    "head",
+    "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st).",
+    "https://isc.sans.edu/diary/rss/33666"
+   ],
+   [
+    "label",
+    "Now, world and conflict.",
+    "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+   ],
+   [
+    "head",
+    "Russia violated New Year ceasefire killing six people, says Ukraine.",
+    "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+   ],
+   [
+    "label",
+    "Now, threats.",
     "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
    ],
    [
     "label",
-    "Number one.",
+    "Number seven.",
     "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
    ],
    [
@@ -1871,7 +1961,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html"
    ],
    [
@@ -1886,7 +1976,7 @@
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
    ],
    [
@@ -1906,7 +1996,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
    ],
    [
@@ -1926,7 +2016,7 @@
    ],
    [
     "label",
-    "Number five.",
+    "Number 11.",
     "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html"
    ],
    [
@@ -1941,7 +2031,7 @@
    ],
    [
     "label",
-    "Number six.",
+    "Number 12.",
     "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook"
    ],
    [
@@ -1961,7 +2051,7 @@
    ],
    [
     "label",
-    "Number seven.",
+    "Number 13.",
     "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
    ],
    [
@@ -1981,7 +2071,7 @@
    ],
    [
     "label",
-    "Number eight.",
+    "Number 14.",
     "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
    ],
    [
@@ -1996,7 +2086,7 @@
    ],
    [
     "label",
-    "Number nine.",
+    "Number 15.",
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms"
    ],
    [
@@ -2016,7 +2106,7 @@
    ],
    [
     "label",
-    "Number ten.",
+    "Number 16.",
     "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026"
    ],
    [
@@ -2031,7 +2121,7 @@
    ],
    [
     "label",
-    "Number 11.",
+    "Number 17.",
     "https://ciso.economictimes.indiatimes.com/news/corporate/dcb-bank-detects-cyber-security-incident-says-no-financial-impact-on-customer-accounts/137214807"
    ],
    [
@@ -2051,7 +2141,7 @@
    ],
    [
     "label",
-    "Number 12.",
+    "Number 18.",
     "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms"
    ],
    [
@@ -2071,7 +2161,7 @@
    ],
    [
     "label",
-    "Number 13.",
+    "Number 19.",
     "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
    ],
    [
@@ -2091,7 +2181,7 @@
    ],
    [
     "label",
-    "Number 14.",
+    "Number 20.",
     "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms"
    ],
    [
@@ -2103,61 +2193,6 @@
     "body",
     "Indian government bonds may begin Friday on a weaker footing as rising oil prices and US Treasury yields weigh on sentiment.",
     "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms"
-   ],
-   [
-    "label",
-    "Number 15.",
-    "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264"
-   ],
-   [
-    "head",
-    "Beyond DPDP compliance: Why data governance must become a CISO priority.",
-    "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264"
-   ],
-   [
-    "body",
-    "DPDP prompts organisations to map personal data across systems, users, vendors and retention periods, while extending visibility to operational, financial and commercial information.",
-    "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264"
-   ],
-   [
-    "label",
-    "Number 16.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html"
-   ],
-   [
-    "head",
-    "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html"
-   ],
-   [
-    "body",
-    "Stock market 2027 predictions: Brokerage firms Jefferies, JPMorgan, Goldman Sachs, Nomura, Macquarie have shared their outlook in Indian stock market and set their targets for Nifty index.",
-    "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html"
-   ],
-   [
-    "label",
-    "Number 17.",
-    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818"
-   ],
-   [
-    "head",
-    "Hackers race to weaponize recently discovered iOS vulnerabilities.",
-    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818"
-   ],
-   [
-    "body",
-    "An evolving iPhone exploit called d0wnp0ur shows how compromised websites could become a route into devices, researchers at iVerify and Report URI say.",
-    "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818"
-   ],
-   [
-    "label",
-    "Number 18.",
-    "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier"
-   ],
-   [
-    "head",
-    "Becoming an AI Hacker and Breaking the Frontier.",
-    "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier"
    ],
    [
     "close",
@@ -2577,88 +2612,96 @@
   },
   "since": {
    "file": "audio/2027-01-01-since.mp3",
-   "seconds": 311,
+   "seconds": 321,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "583c7bae53ef",
+   "hash": "2656fadcc9ee",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.75,
+     4.85,
+     "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc05CbkJYczFNck9ScHpfTmNXc2dCV25SMFlFNnZRdkpwcnlUNkhVX0hUdF9fT0tLSEQ3TFBOaU1jT2FNVWZnYmxqbEVTWF9mX1JoT0tfR3FsUzZfMm5MeWJVb2VOSXpCeVRaeG11Mk4yUEhzcTE5blh5MXE2SnBEUXZObGlRZ2lQWTRqcHRKekc5SXVKQkpxTC1CLTFkOEptR0t5dXFTazF3TElid0JZdWxyajduNzVvMmpJcXhIdl80U0Q5YUVYUEtuOWxYQWJfbzRseVloOWY5aWt0czZNNjhsQm9JLWVkM1BOMk5CSmcxMkNfMk5KQkFKcmhqMlphWTl30gGIAkFVX3lxTFBEaExtRV9jSDV1eklLVTgtOVBTYVRzdDk2Tl9GMXpHanh0OXhMOFQxMVRTN0xIWFlfRkVHWjIwU080cTFuRWs1WVJrdTM5dTRydWpuRWktQy0tVlJ3ZUZQSEc4M185TFdaN3Jmcm1NeHlRU3JmX29ZVC1Hd1NpTXQwb21TOEloVTNIU1BiU0xnWXZmMHBhcVd3T2xubm1YcUJocE5DY1FGQ2s0bWtUdndyUUJ5QmZqbDh1cTB0RUhfRGRHUHRrNERTY19OUjdSSC1oNEUwY0pFejdvZVhycjdpMWFwR2RUaWlRVE1Rb3EtaXlsWWtERnFSXzdxNU8yWFg4TUNPSkZMNA?oc=5"
+    ],
+    [
+     13.51,
+     "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms"
+    ],
+    [
+     29.21,
+     "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
+    ],
+    [
+     53.57,
+     "https://www.thehindu.com/news/national/karnataka/isro-chairman-v-narayanan-gets-additional-charge-of-member-finance-space-commission/article71879884.ece"
+    ],
+    [
+     60.72,
+     "https://isc.sans.edu/diary/rss/33666"
+    ],
+    [
+     71.09,
+     "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+    ],
+    [
+     78.86,
      "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
     ],
     [
-     13.85,
+     87.96,
      "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html"
     ],
     [
-     36.07,
+     110.18,
      "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
     ],
     [
-     51.12,
+     125.23,
      "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
     ],
     [
-     68.54,
+     142.66,
      "https://www.livemint.com/market/stock-market-news/indian-stock-market-in-new-year-2027-can-nifty-50-index-break-the-8-year-january-jinx-heres-what-experts-predict-11798798411495.html"
     ],
     [
-     80.42,
+     154.54,
      "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook"
     ],
     [
-     102.34,
+     176.45,
      "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
     ],
     [
-     124.01,
+     198.12,
      "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
     ],
     [
-     133.54,
+     207.65,
      "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms"
     ],
     [
-     150.79,
+     224.9,
      "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026"
     ],
     [
-     164.3,
+     238.42,
      "https://ciso.economictimes.indiatimes.com/news/corporate/dcb-bank-detects-cyber-security-incident-says-no-financial-impact-on-customer-accounts/137214807"
     ],
     [
-     180.48,
+     254.59,
      "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms"
     ],
     [
-     207.58,
+     281.69,
      "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
     ],
     [
-     225.77,
+     299.88,
      "https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms"
     ],
     [
-     241.85,
-     "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264"
-    ],
-    [
-     260.45,
-     "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html"
-    ],
-    [
-     283.82,
-     "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818"
-    ],
-    [
-     301.13,
-     "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier"
-    ],
-    [
-     305.93,
+     315.96,
      null
     ]
    ]
@@ -2666,6 +2709,110 @@
  },
  "since": {
   "items": [
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "CERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc05CbkJYczFNck9ScHpfTmNXc2dCV25SMFlFNnZRdkpwcnlUNkhVX0hUdF9fT0tLSEQ3TFBOaU1jT2FNVWZnYmxqbEVTWF9mX1JoT0tfR3FsUzZfMm5MeWJVb2VOSXpCeVRaeG11Mk4yUEhzcTE5blh5MXE2SnBEUXZObGlRZ2lQWTRqcHRKekc5SXVKQkpxTC1CLTFkOEptR0t5dXFTazF3TElid0JZdWxyajduNzVvMmpJcXhIdl80U0Q5YUVYUEtuOWxYQWJfbzRseVloOWY5aWt0czZNNjhsQm9JLWVkM1BOMk5CSmcxMkNfMk5KQkFKcmhqMlphWTl30gGIAkFVX3lxTFBEaExtRV9jSDV1eklLVTgtOVBTYVRzdDk2Tl9GMXpHanh0OXhMOFQxMVRTN0xIWFlfRkVHWjIwU080cTFuRWs1WVJrdTM5dTRydWpuRWktQy0tVlJ3ZUZQSEc4M185TFdaN3Jmcm1NeHlRU3JmX29ZVC1Hd1NpTXQwb21TOEloVTNIU1BiU0xnWXZmMHBhcVd3T2xubm1YcUJocE5DY1FGQ2s0bWtUdndyUUJ5QmZqbDh1cTB0RUhfRGRHUHRrNERTY19OUjdSSC1oNEUwY0pFejdvZVhycjdpMWFwR2RUaWlRVE1Rb3EtaXlsWWtERnFSXzdxNU8yWFg4TUNPSkZMNA?oc=5",
+    "source": "CERT-In watch",
+    "also": [
+     "Mint Technology"
+    ],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "India"
+    ],
+    "summary": "",
+    "added": "19:26"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "US Treasury selloff drags India bonds to 2-month low",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms",
+    "source": "ET Markets",
+    "also": [],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "India",
+     "Markets"
+    ],
+    "summary": "Indian government bonds opened 2027 under pressure as rising US Treasury yields and oil prices dampened investor sentiment. The benchmark 2036 yield climbed to 7.3418%, a two-month high, from Thursday’s 7.3040% close. Brent gained 3.8% to…",
+    "added": "19:26"
+   },
+   {
+    "group": "cyber",
+    "sub": "Threats",
+    "n_sources": 1,
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
+    "source": "BleepingComputer",
+    "also": [],
+    "age": "25m",
+    "tier": 0,
+    "chips": [],
+    "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.",
+    "added": "19:26"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "ISRO Chairman V. Narayanan gets additional charge of Member Finance, Space Commission",
+    "url": "https://www.thehindu.com/news/national/karnataka/isro-chairman-v-narayanan-gets-additional-charge-of-member-finance-space-commission/article71879884.ece",
+    "source": "The Hindu",
+    "also": [
+     "ISRO watch"
+    ],
+    "age": "27m",
+    "tier": 3,
+    "chips": [
+     "National",
+     "Launch"
+    ],
+    "summary": "His two-year tenure as the head of the three posts will come to an end on January 13 unless the Union government decides to give him an extension; in the past, the government has given extensions to several ISRO chairmen",
+    "added": "19:26"
+   },
+   {
+    "group": "cyber",
+    "sub": "Bug bounty & research",
+    "n_sources": 1,
+    "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+    "url": "https://isc.sans.edu/diary/rss/33666",
+    "source": "SANS ISC",
+    "also": [],
+    "age": "35m",
+    "tier": 3,
+    "chips": [
+     "Threat actor"
+    ],
+    "summary": "",
+    "added": "19:26"
+   },
+   {
+    "group": "world",
+    "sub": "World & conflict",
+    "n_sources": 3,
+    "title": "Russia violated New Year ceasefire killing six people, says Ukraine",
+    "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+    "source": "The Guardian",
+    "also": [
+     "Reuters",
+     "NDTV"
+    ],
+    "age": "30m",
+    "tier": 2,
+    "chips": [
+     "Escalation",
+     "National"
+    ],
+    "summary": "Army reports local attacks across frontline, as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his…",
+    "added": "19:26"
+   },
    {
     "group": "cyber",
     "sub": "Threats",
@@ -2900,71 +3047,8 @@
     ],
     "summary": "Indian government bonds may begin Friday on a weaker footing as rising oil prices and US Treasury yields weigh on sentiment. The benchmark 2036 yield ended Thursday at 7.304%, up roughly 71 basis points in 2026. Inflation, costly energy…",
     "added": "09:32"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Beyond DPDP compliance: Why data governance must become a CISO priority",
-    "url": "https://ciso.economictimes.indiatimes.com/news/corporate/beyond-dpdp-compliance-why-data-governance-must-become-a-ciso-priority/137214264",
-    "source": "ETCISO",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "India"
-    ],
-    "summary": "DPDP prompts organisations to map personal data across systems, users, vendors and retention periods, while extending visibility to operational, financial and commercial information. Poor data quality and duplicate records weaken controls…",
-    "added": "09:32"
-   },
-   {
-    "group": "stocks",
-    "sub": "Markets",
-    "n_sources": 1,
-    "title": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct",
-    "url": "https://www.livemint.com/market/stock-market-news/stock-market-2027-predictions-outlook-nifty-sensex-forecast-by-jefferies-nomura-jpmorgan-macquarie-icici-direct-11798771176066.html",
-    "source": "Mint Markets",
-    "also": [],
-    "age": "1h",
-    "tier": 3,
-    "chips": [
-     "Markets",
-     "Stock move"
-    ],
-    "summary": "Stock market 2027 predictions: Brokerage firms Jefferies, JPMorgan, Goldman Sachs, Nomura, Macquarie have shared their outlook in Indian stock market and set their targets for Nifty index. Brokerages believe that Nifty may cross 29,000 and…",
-    "added": "09:32"
-   },
-   {
-    "group": "india",
-    "sub": "",
-    "n_sources": 2,
-    "title": "Hackers race to weaponize recently discovered iOS vulnerabilities",
-    "url": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities/137214818",
-    "source": "ETCISO",
-    "also": [
-     "ET Startups"
-    ],
-    "age": "34m",
-    "tier": 0,
-    "chips": [],
-    "summary": "An evolving iPhone exploit called d0wnp0ur shows how compromised websites could become a route into devices, researchers at iVerify and Report URI say. By combining vulnerabilities, the package may capture traffic data and bypass…",
-    "added": "09:32"
-   },
-   {
-    "group": "ai",
-    "sub": "",
-    "n_sources": 1,
-    "title": "Becoming an AI Hacker and Breaking the Frontier",
-    "url": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier",
-    "source": "Embrace The Red",
-    "also": [],
-    "age": "1h",
-    "tier": 0,
-    "chips": [],
-    "summary": "In November, I gave a keynote at Prompt2Pwn about how I got into hacking, how I use AI for security research, and what I learned from breaking agents powered by frontier models. NahamCon Live at Prompt2Pwn was the conference track at…",
-    "added": "09:32"
    }
   ]
  },
- "updated": "17:31 IST"
+ "updated": "19:26 IST"
 }

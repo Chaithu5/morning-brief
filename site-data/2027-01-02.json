@@ -1,0 +1,1844 @@
+{
+ "version": 1,
+ "owner": "Chaithu",
+ "date": "2027-01-02",
+ "label": "Saturday, 02 January 2027",
+ "generated": "07:16 IST",
+ "stats": {
+  "scanned": 1454,
+  "sources": 56,
+  "must_read": 5,
+  "stories": 27,
+  "minutes": 14
+ },
+ "threat": {
+  "level": "Elevated",
+  "text": "1 actively exploited flaw and 1 ransomware claim",
+  "exploited": 1,
+  "critical": 0
+ },
+ "must_read": [
+  {
+   "group": "cyber",
+   "sub": "Exploits & zero-days",
+   "n_sources": 1,
+   "title": "Actively exploited: Trellix HX Console (CVE-2026-13403)",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+   "source": "CISA KEV catalog",
+   "also": [],
+   "age": "3d",
+   "tier": 1,
+   "chips": [
+    "Exploited",
+    "Critical"
+   ],
+   "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with…",
+   "why": "Attackers are using this right now. If you run Trellix HX Console, it is a patch-first item, ahead of anything merely critical."
+  },
+  {
+   "group": "cyber",
+   "sub": "Privacy & law",
+   "n_sources": 2,
+   "title": "AI-driven cyber threats, DPDP compliance deadline to accelerate Indias cybersecurity spending in 2027",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNajFxM3I2UVBMLWt3Z0g3aXpXUUFMZnpZY0JuWWRwVFloNFZ3RUhnTmZjZExMeVo5T2dIS1BJcW9zZzItNE43MjhXRnVGYjctT29YU0oyTXBEekR2ZVM5MS1iUWJhd1hwSDdPd1lpLVBjNnBHLTNjeHNIbWVPZHdiLU1jT3VFckFza0FiYklBY1pLaHlTejNEcFIxSWI3dk4yZmY0Ql9UbXp6OEtFVTk5SGoxb1A1N25kYjM4MjRuVU1DUC1Od3hobXRUbFB3a2RVMzFIenN1bkUxZDJXNTlnenJrbTlCRVJkV0FJ0gHwAUFVX3lxTE1RU0huekdNbmw5VTVCVG0tcVFBM2NSOU5ycXhaYTlJbmwzUEZ3YXdOSjJ0bmlXTGczdGtDaFp4aXZGd080UndFVEJST0x0Q283RU80N284MjNlcTBfYWtGV3c4LTB2N1o5MUhUS1U5V1A2UkhnSmFJY0NScXZUc3BodXNTd3VvSk1HVUJNa3NzZjhjZTBaU1cxVWNFTzMtczVpdmw5Y2VvOE5aN0R4eXk2VFZYeWZsQlM0NUdWN3I4R0s4ckh5Mmd1ck9zRDRnQ2Z4dEdzcUVfMUFmdEItVTZnMHVnXzlxWmVhcFVSTkZmNA?oc=5",
+   "source": "DPDP & data protection",
+   "also": [
+    "Mint Technology"
+   ],
+   "age": "10h",
+   "tier": 3,
+   "chips": [
+    "India"
+   ],
+   "summary": "Rising artificial intelligence-driven cyber threats and the approaching May 2027 deadline for compliance with India's data protection rules are expected to accelerate cybersecurity spending, creating fresh opportunities for domestic security service providers, according to a research report by SOIC.",
+   "why": ""
+  },
+  {
+   "group": "cyber",
+   "sub": "Ransomware",
+   "n_sources": 1,
+   "title": "Bluewhale ransomware gang claims Population Foundation of India (PFI) nrhmcommunityaction.org",
+   "url": "https://www.ransomware.live/id/UG9wdWxhdGlvbiBGb3VuZGF0aW9uIG9mIEluZGlhIChQRkkpIG5yaG1jb21tdW5pdHlhY3Rpb24ub3JnQEJsdWVXaGFsZQ",
+   "source": "Ransomware.live (India)",
+   "also": [],
+   "age": "8h",
+   "tier": 2,
+   "chips": [
+    "Ransomware",
+    "India"
+   ],
+   "summary": "One of these Indian government sites got taken down by the BlueWhale ransomware group — how noble... a government website running a pirated/nulled WordPress install. $500,000 is too little for this royalty. The new fee is $7,500,000",
+   "why": "Ransomware is hitting Indian organisations. Check whether any of them are your vendors, customers or group companies."
+  },
+  {
+   "group": "economy",
+   "sub": "",
+   "n_sources": 2,
+   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "also": [
+    "The War Zone"
+   ],
+   "age": "30m",
+   "tier": 3,
+   "chips": [
+    "Markets"
+   ],
+   "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "why": "What happened overnight usually decides how Indian markets open."
+  },
+  {
+   "group": "india",
+   "sub": "",
+   "n_sources": 1,
+   "title": "CERT-In may ramp up hiring amid increase in AI-led cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRUtUNVBSM2JyTXpOY0kwZkF6QjdBMTF2aWd3RGEwR0d6bGdWNXBNRjU2UXB4N1FsQWo2aTlicUxfLTFtRmhwM1ZCNU1QV3NOUmlFSVRsczVJbFM4OUZHR0FSVTdrdDJSOFlhZU03a1hfdE9JS1JyYXJGUk9RRExjVF9fUThsWHk5SGdLUUpPc3h4NHI2cTc2ZnZKOHhwTG9aaDVBd2pyVFhDMlJSbUFrbm1WblhNd2J5LVEtU3k1MNIBxgFBVV95cUxPVV9Pc0RRdnpwVW9oWnQyQWFtMlhYUlo4RDVQZ0NmZW5YMFhMR3Uwb1BQaUpLNjJkOFRDNkJhUGxUZ21CdjVkZEJDbnhITmlPNFdSM2h1UmxuWklrRkhURmp2SFJraFpjNm5sTkFrbWN4elNIV1RLRWthbV8zS0trMjdaUGZreEJRLTBoWXBwMWRLWEY5ZlNGNHlYQUdvNTVVMDFLSDQ3a3FtanhoRE1Ia1dwYjFvOGloWGhoY28xTm94a1FBX0E?oc=5",
+   "source": "CERT-In watch",
+   "also": [],
+   "age": "11h",
+   "tier": 3,
+   "chips": [
+    "India"
+   ],
+   "summary": "CERT-In plans to triple its workforce from 150 employees amid a rise in AI-led cyberattacks and growing cybersecurity concerns in India.",
+   "why": "Directly affects Indian organisations, and often the agencies that oversee them."
+  }
+ ],
+ "sections": [
+  {
+   "id": "cyber",
+   "label": "CYBERSECURITY",
+   "color": "#fb7185",
+   "subs": [
+    "Ransomware"
+   ],
+   "items": [
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 1,
+     "title": "Rajasthan cyberattack: Property registration offices face glitch, daily loss up to Rs 55 crore",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlFMOFFzOVk1LVBDak9DNUFqOWVwOElubDlJWl9YajFEQmcxemtUbWVtVmdxTV95c1dJN0NJWTBkN19CNjlaWHQzbkFvUXJVbVB6NE4xSm96bF82TVRKa2NucWVUMlFDcEMxR3g5Y19fcXFDN3p2ejhLMzNvek9MX1NpazZHU09kLVE0Q0lLMzdDWTdXM184NHZwTGRxNkxzX2FONFB1bldtTmN5RFBTNmJuX0NkUnhiTklEb29Jcy1NQk92bFc0RG1fQWROZFlwc3BlRWJKZHlMaGhJa1hMQTJXeW5ibTNoZkHSAfcBQVVfeXFMTWthcnVhS3pFa3k3WS1HZUVQQ0YxSHQ2RlFNV1paN19oTktDN1JjX3RpcTBNb3psRW9tWUNVV3pyb0tITUZfR0stSUJfQkZFdXZZU0JIR3BiYjE2U1hUTkFJcXR3aXNlTWg4R2F6VmJJNmU3RFZtVGowbXJpbkFOejhTWGVvYS1QOWs4V01KVGVJUzRILWJlbEpHT3ZkUXlQX2JzWkpmMS0tdmEzeEVPMEdEcnVFa0NOZGpyaTR6d0tZMzZubGp6WDJiWHZFLTN2MXNSaHdoWEtod1FMajZiX09LX2xHbGRiQ3RDSGVaTHkzckZhVGlfRQ?oc=5",
+     "source": "Ransomware watch",
+     "also": [],
+     "age": "8h",
+     "tier": 2,
+     "chips": [
+      "Breach"
+     ],
+     "summary": "On Thursday, people visiting registration offices at the Jaipur district collectorate waited from morning until evening, with most returning without getting the"
+    }
+   ],
+   "more": [
+    {
+     "group": "cyber",
+     "sub": "Ransomware",
+     "n_sources": 1,
+     "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBMWZDNlBBa1dSTHBQYkNVM1FEZDRPQm9zVTRSQm9kRFY2XzR6aXAybG5LNU5RU3VBLWhuYUJfMy1sVkZKYWNsell6NUlCSmtsemtLOW40aGhEeHZMUHRCRGpDRS1tcFE2WW5lQVVzRlNKT1VSaHFGbFVsVGo?oc=5",
+     "source": "Ransomware watch",
+     "also": [],
+     "age": "23h",
+     "tier": 2,
+     "chips": [
+      "Ransomware",
+      "Breach"
+     ],
+     "summary": "This week’s ThreatsDay covers the FBI data breach, record OpenSSH bug fixes, AI-linked ransomware, a $36M crypto heist, and emerging threats."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI & AI SECURITY",
+   "color": "#22d3ee",
+   "subs": [],
+   "items": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "source": "The Verge AI",
+     "also": [],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and…"
+    },
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "How to regain control of your feed if you’re sticking with social media",
+     "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+     "source": "TechCrunch AI",
+     "also": [],
+     "age": "7h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+    }
+   ],
+   "more": [
+    {
+     "group": "ai",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "source": "The Verge AI",
+     "also": [],
+     "age": "4h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of…"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "label": "INDIA",
+   "color": "#fbbf24",
+   "subs": [],
+   "items": [
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 5,
+     "title": "Gaza Officials Say Israeli Strikes Kill At Least 18 Including two Children",
+     "url": "https://www.ndtv.com/world-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-12540047",
+     "source": "NDTV",
+     "also": [
+      "The Guardian",
+      "BBC World",
+      "Al Jazeera"
+     ],
+     "age": "3h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Gaza authorities said Israeli airstrikes and gunfire killed at least 18 people in the on Friday."
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
+     "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated compromised SBI customer data among cybercriminals; second arrest in the case so far"
+    },
+    {
+     "group": "india",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Telangana High Court sets norms for AI usage in administration",
+     "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+     "source": "The Hindu",
+     "also": [],
+     "age": "6h",
+     "tier": 3,
+     "chips": [
+      "National"
+     ],
+     "summary": "Justice N.V. Shravan Kumar makes it clear that permitting AI to digitally sign or issue official proceedings on behalf of a competent authority and without independent verification and application of mind cannot be permitted; lays down…"
+    }
+   ],
+   "more": []
+  },
+  {
+   "id": "tech",
+   "label": "TECH & CHIPS",
+   "color": "#60a5fa",
+   "subs": [
+    "Tech",
+    "Chips & hardware"
+   ],
+   "items": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "CERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks",
+     "url": "https://www.livemint.com/technology/tech-news/certin-flags-critical-adobe-photoshop-flaws-and-windows-security-bug-warns-of-data-theft-and-hacker-attacks-11798799425404.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "14h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "CERT-In has flagged critical vulnerabilities in Adobe Photoshop, Experience Manager and DNG SDK, alongside a high-severity Microsoft Windows SMB flaw that could expose sensitive data and shared files."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Anthropic sued over ‘Umber Finch’ hidden tracking tool in Claude Desktop that could log keypresses and mouse moves",
+     "url": "https://www.livemint.com/technology/tech-news/anthropic-sued-over-umber-finch-hidden-tracking-tool-in-claude-desktop-that-could-log-keypresses-and-mouse-moves-11798797271637.html",
+     "source": "Mint Technology",
+     "also": [],
+     "age": "15h",
+     "tier": 3,
+     "chips": [
+      "Frontier AI"
+     ],
+     "summary": "Anthropic is also drawing fresh criticism for allegedly routing user data to third-party fraud-prevention service Sift via an undisclosed CNAME cloaking system."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+     "source": "Ars Technica",
+     "also": [],
+     "age": "6h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "India's tech ambitions get a 2027 boost: Homegrown phone brand, Tata's mega chip plant on the horizon",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxObEVIbHhydXpFVTdnNkF1MWszOXRQMjFqWEFyWGFROFpoV1I5UHYzZG16UDAzcG5GMEY3Y2E0YWIxYUJUWFNadDlZdzBOLTZQYjBZUDlHWWZjYm9mc0EyWXhPZDY0MFlJY0FvYi1YYmlaX29xYUpoTzFmRU1ieXZyYmZ3Z2RUTVhoTkJpa0J1bGJrTHp3WnFKbnBVN1VxWmlHMTVzdks1QTNPUGJYdmV3eGpQYThucGJWSFNiV2M0Z2JJTEF5bWRRbEJ4b0NwRGtJcEt2alZlVnJ4aTNENkxoSFhKQUEyUEJCWjNZaHRkaXF3by1YOGN0b3J5ZzI0eTdEV0NwUFlpQVJKdFZSLWZ6YkFtYXDSAZoCQVVfeXFMT3d0ekZOMXd5NjkySUxJV1dFZ09VTkZsVEZtbG9pM3hLMW9Ea0J4eGNuS2VyMHAyMG1uLUJ0OG1kQnNPSDVOU1AxVzdZY2FwQ05BWER3TG9CTjUtZmhYMkJVSW5KNHYzdXA2V1FLdFdsVmVSd0lEcV9mN2lxZ1Jib1VlX0hVcVhRYmJzak9haDVZNDUyZEtiQlNHb0RQNXo1TlZZUHFEVUduaUhkUzJ2ZkhvWUFPRG9ISVI3RW1GSlU1WjR3TWRIamRkcUY3ekdFMERydWlnSUg5WGNrSUU1NTUxUkQ3Z00xTllJYkNIZzNXajR0aS1WcE04STZRamlaT0k4RVZaalZKVjhWcnRyVGtkam9xUnYzdmxB?oc=5",
+     "source": "India chips watch",
+     "also": [],
+     "age": "12h",
+     "tier": 0,
+     "chips": [],
+     "summary": "India’s first homegrown mobile phone brand is expected in 2027, Minister Ashwini Vaishnaw said Friday. Tata Electronics plans to open its Jagiroad semiconductor packaging facility during the year’s first half. Five Indian-made chips are…"
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+     "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+     "source": "Tom's Hardware",
+     "also": [],
+     "age": "6h",
+     "tier": 0,
+     "chips": [],
+     "summary": "AMD’s Adrenalin 26.12.1 driver reportedly allows 12 shader engines on RDNA 5, enough for a theoretical 192 compute units on next-generation GPUs."
+    }
+   ],
+   "more": [
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Bacterial debris can reset cells' internal clocks",
+     "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks",
+     "source": "Ars Technica",
+     "also": [],
+     "age": "8h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Different cells respond differently, and we don't know what mediates the effect."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "SPACs are back, and robot makers are lining up to use them",
+     "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+     "source": "TechCrunch",
+     "also": [],
+     "age": "8h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
+    },
+    {
+     "group": "tech",
+     "sub": "Tech",
+     "n_sources": 1,
+     "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+     "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code",
+     "source": "Ars Technica",
+     "also": [],
+     "age": "9h",
+     "tier": 0,
+     "chips": [],
+     "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s"
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "AMD's Ryzen 7 7800X3D drops to $329 at Amazon, hitting the lowest price since November",
+     "url": "https://www.tomshardware.com/pc-components/amds-ryzen-7-7800x3d-drops-to-usd329-at-amazon-hitting-the-lowest-price-since-november-get-usd120-off-one-of-the-best-gaming-cpus-on-am5",
+     "source": "Tom's Hardware",
+     "also": [],
+     "age": "7h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The Ryzen 7 7800X3D is still an incredibly solid CPU, and you can now get it for $120 off."
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+     "source": "Tom's Hardware",
+     "also": [],
+     "age": "10h",
+     "tier": 0,
+     "chips": [],
+     "summary": "According to Epoch AI's market share estimates, Google's TPUs commanded more than a quarter of AI compute capacity in the middle of 2026, emerging as a key…"
+    },
+    {
+     "group": "tech",
+     "sub": "Chips & hardware",
+     "n_sources": 1,
+     "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 eGPU, rivaling M5 Ultra Mac Studio performance in some workloads",
+     "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+     "source": "Tom's Hardware",
+     "also": [],
+     "age": "11h",
+     "tier": 0,
+     "chips": [],
+     "summary": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall…"
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "label": "INDIAN STOCKS, IPOs & STARTUPS",
+   "color": "#34d399",
+   "subs": [
+    "Markets",
+    "Startups & funding"
+   ],
+   "items": [
+    {
+     "group": "stocks",
+     "sub": "Markets",
+     "n_sources": 1,
+     "title": "Five defence stocks to watch ahead of Budget 2027",
+     "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html",
+     "source": "Mint Markets",
+     "also": [],
+     "age": "16m",
+     "tier": 3,
+     "chips": [
+      "Stock move"
+     ],
+     "summary": "Last year, defence stocks fell across the board as the Budget delivered a smaller-than-expected increase in spending, offered no fresh procurement announcements and raised taxes on futures and options trading. What will this year bring?"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "US space strategy opens opportunities for Indian startups, but raises compliance bar",
+     "url": "https://economictimes.indiatimes.com/tech/technology/us-space-strategy-opens-opportunities-for-indian-startups-but-raises-compliance-bar/articleshow/137230253.cms",
+     "source": "ET Startups",
+     "also": [],
+     "age": "1h",
+     "tier": 3,
+     "chips": [
+      "Funding"
+     ],
+     "summary": "Companies such as Pixxel, Bellatrix Aerospace and Digantara, which have notable operations in the US, could benefit from the strategy that calls for greater use of commercial capabilities in national security architectures, stronger…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+     "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement",
+     "source": "Inc42",
+     "also": [
+      "IPO watch"
+     ],
+     "age": "10h",
+     "tier": 3,
+     "chips": [
+      "Funding",
+      "Markets"
+     ],
+     "summary": "Quick commerce major Zepto has raised ₹444.4 Cr (about $48 Mn) from 10 investors, including Glade Brook, Goodwater Capital, Avra…"
+    }
+   ],
+   "more": [
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 2,
+     "title": "Ashwini Vaishnaw: Tata’s Assam chip unit to be opened in H1",
+     "url": "https://economictimes.indiatimes.com/tech/technology/ashwini-vaishnaw-tatas-assam-chip-unit-to-be-opened-in-h1/articleshow/137232575.cms",
+     "source": "ET Startups",
+     "also": [
+      "India chips watch"
+     ],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The Rs 27,000-crore facility that Tata Electronics subsidiary Tata Semi conductor Assembly and Test is building in Assam’s Morigaon district is expected to…"
+    },
+    {
+     "group": "stocks",
+     "sub": "Startups & funding",
+     "n_sources": 1,
+     "title": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+     "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr",
+     "source": "Inc42",
+     "also": [],
+     "age": "10h",
+     "tier": 3,
+     "chips": [
+      "India"
+     ],
+     "summary": "The National Payments Corporation of India (NPCI) has given existing third-party UPI apps another year, until December 31, 2027, to…"
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "label": "SPACE",
+   "color": "#818cf8",
+   "subs": [],
+   "items": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "New Year's fireworks from space | Space photo of the day for Jan. 1, 2027",
+     "url": "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+     "source": "Space.com",
+     "also": [],
+     "age": "9h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "Amid the shining night lights from cities across Europe, astronauts on the International Space Station could see the sparkle of fireworks in celebration of the New Year."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+     "url": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+     "source": "Space.com",
+     "also": [],
+     "age": "9h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "From a dazzling Venus in the morning sky to Mars and Jupiter brightening ahead of opposition, January is a rewarding month for planet watchers."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "International Space Cooperation in 2025 and 2026: Partnerships that advance missions; Cooperation that builds capability; & Engagements that shape global space governance",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kUlpOWl9wTjJPdGhsVl9GWS16ZmNvTmVJU1hWWllfcXU1cVFQbUxMa2VnN0VtREVfV0JLbC1zRVpFYjJ3Nk10aWlMVGhjVHg4WDZPVXhwRmhpNVE1dzA5S3Y5SnVoZE9jQUpRSjRGZ2s2Z3Vpd012Y0lFQWlMZw?oc=5",
+     "source": "ISRO watch",
+     "also": [],
+     "age": "4h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 2,
+     "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+     "url": "https://www.nasa.gov/news-release/nasa",
+     "source": "NASA",
+     "also": [
+      "NASA & Artemis watch"
+     ],
+     "age": "22h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American…"
+    }
+   ],
+   "more": [
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+     "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+     "source": "Space.com",
+     "also": [],
+     "age": "9h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for…"
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "ISRO Chairman V. Narayanan gets additional charge of Member Finance, Space Commission",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPY2VCdnotUGx3cmozZURfQm12cWZobVlzSUVRSkljQjhhbm82eDNPSGhNMHpVUW5fR1N5S3JWNzhqUW9nQVAtU1ZzV2QxZjhNaDJ5TFFYakdIcFhEazk2NWc5N3BSd1FnVzh5WkVkMFN2aVVWbkY4OVdTVmxMOEY1VzJfVUhqYTBEQWZfQzUyeWpDWHhnS28zWVVLc09SU3k0YzdCc1A1LWlsQnVBbm5NaHRsNTllQnktOGNLV0V6RmN4ZjMxV29PSnBlQ3ZnOVp1M3dwejM3ZVNrV0ctSTBoWE80WnlHYzjSAe4BQVVfeXFMTVBFVV9ITlk5b1hReEo2My1QY0Y5MXR0NHJYUXNYbEdRTWNyUWZ3VVpCOHU0QURGNTh5VWJyOTFWMGNRSE5Db3B6Z082SU5OWUwtb3BsUGk2RTlqempwd1hlWjNadDFFMl95TUdSYVVuNGlGRUZzVDNqNnlqZ3lrUWJMMnJoYzdXSm5yWnVhR2tCMDdMR3BnSTQ0MEhISGFfXzFCWEpCdUw5NHU4UUFPQ1V5Umlud1lUbVBnMHdGSmw1YmVQNTdKM2lXT09sTGpjQW1tYmJTcUhKMjE0ak81NjNSWU9pUFhfRDJackc2dw?oc=5",
+     "source": "ISRO watch",
+     "also": [],
+     "age": "12h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": "ISRO Chairman V. Narayanan gains additional charge as Member Finance, Space Commission, amid leadership transitions and potential extensions."
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Gaganyaan Programme: Overall Progress & Readiness for 1",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHOTN2a24xOGR5QVFYS1lJbTV5b0ZwTENzeWZQdllfUDJYSF9yTTVMNzVMZ0EydGQ2UzczZ25aYllueGJGRTVIeEp1RFZ6NUVsVnRrdXdvSERqSDRURzVFNUQ1NVNfU0tX?oc=5",
+     "source": "ISRO watch",
+     "also": [],
+     "age": "8h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "space",
+     "sub": "",
+     "n_sources": 1,
+     "title": "Jared Isaacman: Now It Is Our Turn",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tT1dES3ZNcUtzempEVkFmUHBZYkJPNzNDTUNIemdQdU5KSnA4WS10N1BuUm15U0R1ZHZZem9Zem1fSWNyclZEZmV2cnRHQnhPTzZ3ZzYyREQ0ZVpqVnhBeTVVLUhqZV9NbjFIb3BCd1hhQzFNM2c?oc=5",
+     "source": "NASA & Artemis watch",
+     "also": [],
+     "age": "3h",
+     "tier": 3,
+     "chips": [
+      "Launch"
+     ],
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "WORLD & DEFENCE",
+   "color": "#94a3b8",
+   "subs": [
+    "World & conflict",
+    "Defence"
+   ],
+   "items": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 3,
+     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "Reuters",
+      "NDTV"
+     ],
+     "age": "2h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Trump says US struck Iran in missile, aerial and drone attack",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+     "source": "Reuters",
+     "also": [],
+     "age": "2h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 2,
+     "title": "US, Israel launch new wave of strikes on Iran, as conflict flares in new year",
+     "url": "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year",
+     "source": "Breaking Defense",
+     "also": [
+      "NDTV"
+     ],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The strikes reportedly targeted Iran’s top leader."
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "Defence ministry clears Mission Sudarshan Chakra, missile shield may undergo fresh tests in February 2027:...",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORDBqdGkzQUUxV29UMGtacjNfZ0tFOGtIVVF5NVV6X3RYX0lhTUpWMVA5b1c1TDZkQXIwdEN4a3FncXdHQlBlSERmS2thendEQzdncUx0X3hHbjdMT1otanBpVldlTTV5cmE1TUpwU3J2SWNhRzdCQmZESkVhbXVpYzBsSkNpSFNhWTh0MmE5MEk2c0RrU3BoWV9tV0F6a21FY2hnOWFMc3ZCN2dWT0RRUUdpNE84T1pnTThlYWlHOGpzXzA1ektUZC1rbWQwN0ZiakNzSU1WRzFCbWR0S3NkRk5KNlVTcjltRXRFVUtGcjhDT25sc2Nwb052NnZnSFp0ckHSAYICQVVfeXFMTkQwanRpM0FFMVdvVDBrWnIzX2dLRThrSFVReTVVel90WF9JYU1KVjFQOW9XNUw2ZEFyMHRDeGtxZ3F3R0JQZUhEZktrYXp3REM3Z3FMdF94R243TE9aLWpwaVZXZU01eXJhNU1KcFNydkljYUc3QkJmREpFYW11aWMwbEpDaUhTYVk4dDJhOTBJNnNEa1NwaFlfbVdBemttRWNoZzlhTHN2QjdnVk9EUVFHaTRPOE9aZ004ZWFpRzhqc18wNXpLVGQta21kMDdGYmpDc0lNVkcxQm1kdEtzZEZOSjZVU3I5bUV0RVVLRnI4Q09ubHNjcG9OdjZ2Z0hadHJB?oc=5",
+     "source": "India defence watch",
+     "also": [],
+     "age": "21h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": "India has stepped up its focus on long-range strike capabilities and ballistic missile defence following Operation Sindoor, amid the changing nature of modern warfare."
+    }
+   ],
+   "more": [
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 3,
+     "title": "Trump says US and Israel have resumed strikes on Iran",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "NDTV",
+      "The Guardian"
+     ],
+     "age": "2h",
+     "tier": 0,
+     "chips": [],
+     "summary": ""
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 2,
+     "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+     "source": "Al Jazeera",
+     "also": [
+      "Reuters"
+     ],
+     "age": "1h",
+     "tier": 0,
+     "chips": [],
+     "summary": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran."
+    },
+    {
+     "group": "world",
+     "sub": "World & conflict",
+     "n_sources": 1,
+     "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5",
+     "source": "Reuters",
+     "also": [],
+     "age": "7h",
+     "tier": 2,
+     "chips": [
+      "Escalation"
+     ],
+     "summary": ""
+    },
+    {
+     "group": "world",
+     "sub": "Defence",
+     "n_sources": 1,
+     "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+     "url": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
+     "source": "Defense News",
+     "also": [],
+     "age": "40m",
+     "tier": 0,
+     "chips": [],
+     "summary": "U.S. and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks."
+    }
+   ]
+  }
+ ],
+ "script_segments": [
+  [
+   "warm",
+   "Hey boss, rise and shine. Here's your news for the day."
+  ],
+  [
+   "head",
+   "It's Saturday, 02 January. I went through 1454 articles from 56 trusted sources, and kept what matters."
+  ],
+  [
+   "label",
+   "Let's start with the five must reads."
+  ],
+  [
+   "label",
+   "Number one. Heads up, this one's imperative."
+  ],
+  [
+   "head",
+   "Actively exploited: Trellix HX Console (CVE-2026-13403)."
+  ],
+  [
+   "body",
+   "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution."
+  ],
+  [
+   "label",
+   "Number two."
+  ],
+  [
+   "head",
+   "AI-driven cyber threats, DPDP compliance deadline to accelerate Indias cybersecurity spending in 2027."
+  ],
+  [
+   "body",
+   "Rising artificial intelligence-driven cyber threats and the approaching May 2027 deadline for compliance with India's data protection rules are expected to accelerate cybersecurity spending, creating fresh opportunities for domestic security service providers, according to a research report by SOIC."
+  ],
+  [
+   "label",
+   "Number three."
+  ],
+  [
+   "head",
+   "Bluewhale ransomware gang claims Population Foundation of India (PFI) nrhmcommunityaction.org."
+  ],
+  [
+   "body",
+   "One of these Indian government sites got taken down by the BlueWhale ransomware group — how noble. a government website running a pirated/nulled WordPress install. $500,000 is too little for this royalty. The new fee is $7,500,000"
+  ],
+  [
+   "label",
+   "Number four."
+  ],
+  [
+   "head",
+   "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran."
+  ],
+  [
+   "body",
+   "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday."
+  ],
+  [
+   "label",
+   "Number five."
+  ],
+  [
+   "head",
+   "CERT-In may ramp up hiring amid increase in AI-led cyberattacks."
+  ],
+  [
+   "body",
+   "CERT-In plans to triple its workforce from 150 employees amid a rise in AI-led cyberattacks and growing cybersecurity concerns in India."
+  ],
+  [
+   "label",
+   "That's the must reads. Now, the rest of the day, section by section."
+  ],
+  [
+   "label",
+   "First up, cybersecurity."
+  ],
+  [
+   "head",
+   "Rajasthan cyberattack: Property registration offices face glitch, daily loss up to 55 crore rupees."
+  ],
+  [
+   "label",
+   "Over to AI and AI security."
+  ],
+  [
+   "head",
+   "Anthropic says it ‘unintentionally’ sent chat and location data to a third party."
+  ],
+  [
+   "head",
+   "Also, How to regain control of your feed if you’re sticking with social media."
+  ],
+  [
+   "body",
+   "Quitting social media is easier said than done."
+  ],
+  [
+   "label",
+   "Turning to India."
+  ],
+  [
+   "head",
+   "Gaza Officials Say Israeli Strikes Kill At Least 18 Including two Children."
+  ],
+  [
+   "body",
+   "Gaza authorities said Israeli airstrikes and gunfire killed at least 18 people in the on Friday."
+  ],
+  [
+   "head",
+   "Also, SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh."
+  ],
+  [
+   "head",
+   "And finally, Telangana High Court sets norms for AI usage in administration."
+  ],
+  [
+   "body",
+   "Justice N.V."
+  ],
+  [
+   "label",
+   "And now, tech and chips."
+  ],
+  [
+   "head",
+   "CERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks."
+  ],
+  [
+   "head",
+   "Also, Anthropic sued over ‘Umber Finch’ hidden tracking tool in Claude Desktop that could log keypresses and mouse moves."
+  ],
+  [
+   "body",
+   "Anthropic is also drawing fresh criticism for allegedly routing user data to third-party fraud-prevention service Sift via an undisclosed CNAME cloaking system."
+  ],
+  [
+   "head",
+   "Next, Exotic quantum vortexes can be modeled with soap bubbles."
+  ],
+  [
+   "body",
+   "Math describing a soap solution flowing past an obstacle matches quantum behavior."
+  ],
+  [
+   "head",
+   "And finally, India's tech ambitions get a 2027 boost: Homegrown phone brand, Tata's mega chip plant on the horizon."
+  ],
+  [
+   "body",
+   "India’s first homegrown mobile phone brand is expected in 2027, Minister Ashwini Vaishnaw said Friday."
+  ],
+  [
+   "label",
+   "Now, Indian stocks, IPOs and startups."
+  ],
+  [
+   "head",
+   "Five defence stocks to watch ahead of Budget 2027."
+  ],
+  [
+   "head",
+   "Also, US space strategy opens opportunities for Indian startups, but raises compliance bar."
+  ],
+  [
+   "head",
+   "And finally, Zepto Raises 444 Cr In Glade Brook-Led Pre-IPO Placement."
+  ],
+  [
+   "label",
+   "Next up, space."
+  ],
+  [
+   "head",
+   "New Year's fireworks from space Space photo of the day for Jan. 1, 2027."
+  ],
+  [
+   "head",
+   "Also, Venus, Mars and Jupiter put on a show this January — here's when to see them."
+  ],
+  [
+   "head",
+   "Next, International Space Cooperation in 2025 and 2026: Partnerships that advance missions; Cooperation that builds capability; & Engagements that shape global space governance."
+  ],
+  [
+   "head",
+   "And finally, NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act."
+  ],
+  [
+   "body",
+   "On Dec. 30 President Donald J."
+  ],
+  [
+   "label",
+   "Moving on, world and defence."
+  ],
+  [
+   "head",
+   "Missile alerts issued across Ukraine after New Year ceasefire ends."
+  ],
+  [
+   "body",
+   "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire."
+  ],
+  [
+   "head",
+   "Also, Trump says US struck Iran in missile, aerial and drone attack."
+  ],
+  [
+   "head",
+   "Next, US, Israel launch new wave of strikes on Iran, as conflict flares in new year."
+  ],
+  [
+   "body",
+   "The strikes reportedly targeted Iran’s top leader."
+  ],
+  [
+   "head",
+   "And finally, Defence ministry clears Mission Sudarshan Chakra, missile shield may undergo fresh tests in February 2027:."
+  ],
+  [
+   "close",
+   "And that's your news for the day, boss. The full stories are in the app. Go get 'em."
+  ]
+ ],
+ "script_urls": [
+  null,
+  null,
+  null,
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+  "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNajFxM3I2UVBMLWt3Z0g3aXpXUUFMZnpZY0JuWWRwVFloNFZ3RUhnTmZjZExMeVo5T2dIS1BJcW9zZzItNE43MjhXRnVGYjctT29YU0oyTXBEekR2ZVM5MS1iUWJhd1hwSDdPd1lpLVBjNnBHLTNjeHNIbWVPZHdiLU1jT3VFckFza0FiYklBY1pLaHlTejNEcFIxSWI3dk4yZmY0Ql9UbXp6OEtFVTk5SGoxb1A1N25kYjM4MjRuVU1DUC1Od3hobXRUbFB3a2RVMzFIenN1bkUxZDJXNTlnenJrbTlCRVJkV0FJ0gHwAUFVX3lxTE1RU0huekdNbmw5VTVCVG0tcVFBM2NSOU5ycXhaYTlJbmwzUEZ3YXdOSjJ0bmlXTGczdGtDaFp4aXZGd080UndFVEJST0x0Q283RU80N284MjNlcTBfYWtGV3c4LTB2N1o5MUhUS1U5V1A2UkhnSmFJY0NScXZUc3BodXNTd3VvSk1HVUJNa3NzZjhjZTBaU1cxVWNFTzMtczVpdmw5Y2VvOE5aN0R4eXk2VFZYeWZsQlM0NUdWN3I4R0s4ckh5Mmd1ck9zRDRnQ2Z4dEdzcUVfMUFmdEItVTZnMHVnXzlxWmVhcFVSTkZmNA?oc=5",
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNajFxM3I2UVBMLWt3Z0g3aXpXUUFMZnpZY0JuWWRwVFloNFZ3RUhnTmZjZExMeVo5T2dIS1BJcW9zZzItNE43MjhXRnVGYjctT29YU0oyTXBEekR2ZVM5MS1iUWJhd1hwSDdPd1lpLVBjNnBHLTNjeHNIbWVPZHdiLU1jT3VFckFza0FiYklBY1pLaHlTejNEcFIxSWI3dk4yZmY0Ql9UbXp6OEtFVTk5SGoxb1A1N25kYjM4MjRuVU1DUC1Od3hobXRUbFB3a2RVMzFIenN1bkUxZDJXNTlnenJrbTlCRVJkV0FJ0gHwAUFVX3lxTE1RU0huekdNbmw5VTVCVG0tcVFBM2NSOU5ycXhaYTlJbmwzUEZ3YXdOSjJ0bmlXTGczdGtDaFp4aXZGd080UndFVEJST0x0Q283RU80N284MjNlcTBfYWtGV3c4LTB2N1o5MUhUS1U5V1A2UkhnSmFJY0NScXZUc3BodXNTd3VvSk1HVUJNa3NzZjhjZTBaU1cxVWNFTzMtczVpdmw5Y2VvOE5aN0R4eXk2VFZYeWZsQlM0NUdWN3I4R0s4ckh5Mmd1ck9zRDRnQ2Z4dEdzcUVfMUFmdEItVTZnMHVnXzlxWmVhcFVSTkZmNA?oc=5",
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNajFxM3I2UVBMLWt3Z0g3aXpXUUFMZnpZY0JuWWRwVFloNFZ3RUhnTmZjZExMeVo5T2dIS1BJcW9zZzItNE43MjhXRnVGYjctT29YU0oyTXBEekR2ZVM5MS1iUWJhd1hwSDdPd1lpLVBjNnBHLTNjeHNIbWVPZHdiLU1jT3VFckFza0FiYklBY1pLaHlTejNEcFIxSWI3dk4yZmY0Ql9UbXp6OEtFVTk5SGoxb1A1N25kYjM4MjRuVU1DUC1Od3hobXRUbFB3a2RVMzFIenN1bkUxZDJXNTlnenJrbTlCRVJkV0FJ0gHwAUFVX3lxTE1RU0huekdNbmw5VTVCVG0tcVFBM2NSOU5ycXhaYTlJbmwzUEZ3YXdOSjJ0bmlXTGczdGtDaFp4aXZGd080UndFVEJST0x0Q283RU80N284MjNlcTBfYWtGV3c4LTB2N1o5MUhUS1U5V1A2UkhnSmFJY0NScXZUc3BodXNTd3VvSk1HVUJNa3NzZjhjZTBaU1cxVWNFTzMtczVpdmw5Y2VvOE5aN0R4eXk2VFZYeWZsQlM0NUdWN3I4R0s4ckh5Mmd1ck9zRDRnQ2Z4dEdzcUVfMUFmdEItVTZnMHVnXzlxWmVhcFVSTkZmNA?oc=5",
+  "https://www.ransomware.live/id/UG9wdWxhdGlvbiBGb3VuZGF0aW9uIG9mIEluZGlhIChQRkkpIG5yaG1jb21tdW5pdHlhY3Rpb24ub3JnQEJsdWVXaGFsZQ",
+  "https://www.ransomware.live/id/UG9wdWxhdGlvbiBGb3VuZGF0aW9uIG9mIEluZGlhIChQRkkpIG5yaG1jb21tdW5pdHlhY3Rpb24ub3JnQEJsdWVXaGFsZQ",
+  "https://www.ransomware.live/id/UG9wdWxhdGlvbiBGb3VuZGF0aW9uIG9mIEluZGlhIChQRkkpIG5yaG1jb21tdW5pdHlhY3Rpb24ub3JnQEJsdWVXaGFsZQ",
+  "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRUtUNVBSM2JyTXpOY0kwZkF6QjdBMTF2aWd3RGEwR0d6bGdWNXBNRjU2UXB4N1FsQWo2aTlicUxfLTFtRmhwM1ZCNU1QV3NOUmlFSVRsczVJbFM4OUZHR0FSVTdrdDJSOFlhZU03a1hfdE9JS1JyYXJGUk9RRExjVF9fUThsWHk5SGdLUUpPc3h4NHI2cTc2ZnZKOHhwTG9aaDVBd2pyVFhDMlJSbUFrbm1WblhNd2J5LVEtU3k1MNIBxgFBVV95cUxPVV9Pc0RRdnpwVW9oWnQyQWFtMlhYUlo4RDVQZ0NmZW5YMFhMR3Uwb1BQaUpLNjJkOFRDNkJhUGxUZ21CdjVkZEJDbnhITmlPNFdSM2h1UmxuWklrRkhURmp2SFJraFpjNm5sTkFrbWN4elNIV1RLRWthbV8zS0trMjdaUGZreEJRLTBoWXBwMWRLWEY5ZlNGNHlYQUdvNTVVMDFLSDQ3a3FtanhoRE1Ia1dwYjFvOGloWGhoY28xTm94a1FBX0E?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRUtUNVBSM2JyTXpOY0kwZkF6QjdBMTF2aWd3RGEwR0d6bGdWNXBNRjU2UXB4N1FsQWo2aTlicUxfLTFtRmhwM1ZCNU1QV3NOUmlFSVRsczVJbFM4OUZHR0FSVTdrdDJSOFlhZU03a1hfdE9JS1JyYXJGUk9RRExjVF9fUThsWHk5SGdLUUpPc3h4NHI2cTc2ZnZKOHhwTG9aaDVBd2pyVFhDMlJSbUFrbm1WblhNd2J5LVEtU3k1MNIBxgFBVV95cUxPVV9Pc0RRdnpwVW9oWnQyQWFtMlhYUlo4RDVQZ0NmZW5YMFhMR3Uwb1BQaUpLNjJkOFRDNkJhUGxUZ21CdjVkZEJDbnhITmlPNFdSM2h1UmxuWklrRkhURmp2SFJraFpjNm5sTkFrbWN4elNIV1RLRWthbV8zS0trMjdaUGZreEJRLTBoWXBwMWRLWEY5ZlNGNHlYQUdvNTVVMDFLSDQ3a3FtanhoRE1Ia1dwYjFvOGloWGhoY28xTm94a1FBX0E?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRUtUNVBSM2JyTXpOY0kwZkF6QjdBMTF2aWd3RGEwR0d6bGdWNXBNRjU2UXB4N1FsQWo2aTlicUxfLTFtRmhwM1ZCNU1QV3NOUmlFSVRsczVJbFM4OUZHR0FSVTdrdDJSOFlhZU03a1hfdE9JS1JyYXJGUk9RRExjVF9fUThsWHk5SGdLUUpPc3h4NHI2cTc2ZnZKOHhwTG9aaDVBd2pyVFhDMlJSbUFrbm1WblhNd2J5LVEtU3k1MNIBxgFBVV95cUxPVV9Pc0RRdnpwVW9oWnQyQWFtMlhYUlo4RDVQZ0NmZW5YMFhMR3Uwb1BQaUpLNjJkOFRDNkJhUGxUZ21CdjVkZEJDbnhITmlPNFdSM2h1UmxuWklrRkhURmp2SFJraFpjNm5sTkFrbWN4elNIV1RLRWthbV8zS0trMjdaUGZreEJRLTBoWXBwMWRLWEY5ZlNGNHlYQUdvNTVVMDFLSDQ3a3FtanhoRE1Ia1dwYjFvOGloWGhoY28xTm94a1FBX0E?oc=5",
+  null,
+  null,
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlFMOFFzOVk1LVBDak9DNUFqOWVwOElubDlJWl9YajFEQmcxemtUbWVtVmdxTV95c1dJN0NJWTBkN19CNjlaWHQzbkFvUXJVbVB6NE4xSm96bF82TVRKa2NucWVUMlFDcEMxR3g5Y19fcXFDN3p2ejhLMzNvek9MX1NpazZHU09kLVE0Q0lLMzdDWTdXM184NHZwTGRxNkxzX2FONFB1bldtTmN5RFBTNmJuX0NkUnhiTklEb29Jcy1NQk92bFc0RG1fQWROZFlwc3BlRWJKZHlMaGhJa1hMQTJXeW5ibTNoZkHSAfcBQVVfeXFMTWthcnVhS3pFa3k3WS1HZUVQQ0YxSHQ2RlFNV1paN19oTktDN1JjX3RpcTBNb3psRW9tWUNVV3pyb0tITUZfR0stSUJfQkZFdXZZU0JIR3BiYjE2U1hUTkFJcXR3aXNlTWg4R2F6VmJJNmU3RFZtVGowbXJpbkFOejhTWGVvYS1QOWs4V01KVGVJUzRILWJlbEpHT3ZkUXlQX2JzWkpmMS0tdmEzeEVPMEdEcnVFa0NOZGpyaTR6d0tZMzZubGp6WDJiWHZFLTN2MXNSaHdoWEtod1FMajZiX09LX2xHbGRiQ3RDSGVaTHkzckZhVGlfRQ?oc=5",
+  null,
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+  "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+  null,
+  "https://www.ndtv.com/world-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-12540047",
+  "https://www.ndtv.com/world-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-12540047",
+  "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
+  "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+  "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+  null,
+  "https://www.livemint.com/technology/tech-news/certin-flags-critical-adobe-photoshop-flaws-and-windows-security-bug-warns-of-data-theft-and-hacker-attacks-11798799425404.html",
+  "https://www.livemint.com/technology/tech-news/anthropic-sued-over-umber-finch-hidden-tracking-tool-in-claude-desktop-that-could-log-keypresses-and-mouse-moves-11798797271637.html",
+  "https://www.livemint.com/technology/tech-news/anthropic-sued-over-umber-finch-hidden-tracking-tool-in-claude-desktop-that-could-log-keypresses-and-mouse-moves-11798797271637.html",
+  "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+  "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+  "https://news.google.com/rss/articles/CBMilAJBVV95cUxObEVIbHhydXpFVTdnNkF1MWszOXRQMjFqWEFyWGFROFpoV1I5UHYzZG16UDAzcG5GMEY3Y2E0YWIxYUJUWFNadDlZdzBOLTZQYjBZUDlHWWZjYm9mc0EyWXhPZDY0MFlJY0FvYi1YYmlaX29xYUpoTzFmRU1ieXZyYmZ3Z2RUTVhoTkJpa0J1bGJrTHp3WnFKbnBVN1VxWmlHMTVzdks1QTNPUGJYdmV3eGpQYThucGJWSFNiV2M0Z2JJTEF5bWRRbEJ4b0NwRGtJcEt2alZlVnJ4aTNENkxoSFhKQUEyUEJCWjNZaHRkaXF3by1YOGN0b3J5ZzI0eTdEV0NwUFlpQVJKdFZSLWZ6YkFtYXDSAZoCQVVfeXFMT3d0ekZOMXd5NjkySUxJV1dFZ09VTkZsVEZtbG9pM3hLMW9Ea0J4eGNuS2VyMHAyMG1uLUJ0OG1kQnNPSDVOU1AxVzdZY2FwQ05BWER3TG9CTjUtZmhYMkJVSW5KNHYzdXA2V1FLdFdsVmVSd0lEcV9mN2lxZ1Jib1VlX0hVcVhRYmJzak9haDVZNDUyZEtiQlNHb0RQNXo1TlZZUHFEVUduaUhkUzJ2ZkhvWUFPRG9ISVI3RW1GSlU1WjR3TWRIamRkcUY3ekdFMERydWlnSUg5WGNrSUU1NTUxUkQ3Z00xTllJYkNIZzNXajR0aS1WcE04STZRamlaT0k4RVZaalZKVjhWcnRyVGtkam9xUnYzdmxB?oc=5",
+  "https://news.google.com/rss/articles/CBMilAJBVV95cUxObEVIbHhydXpFVTdnNkF1MWszOXRQMjFqWEFyWGFROFpoV1I5UHYzZG16UDAzcG5GMEY3Y2E0YWIxYUJUWFNadDlZdzBOLTZQYjBZUDlHWWZjYm9mc0EyWXhPZDY0MFlJY0FvYi1YYmlaX29xYUpoTzFmRU1ieXZyYmZ3Z2RUTVhoTkJpa0J1bGJrTHp3WnFKbnBVN1VxWmlHMTVzdks1QTNPUGJYdmV3eGpQYThucGJWSFNiV2M0Z2JJTEF5bWRRbEJ4b0NwRGtJcEt2alZlVnJ4aTNENkxoSFhKQUEyUEJCWjNZaHRkaXF3by1YOGN0b3J5ZzI0eTdEV0NwUFlpQVJKdFZSLWZ6YkFtYXDSAZoCQVVfeXFMT3d0ekZOMXd5NjkySUxJV1dFZ09VTkZsVEZtbG9pM3hLMW9Ea0J4eGNuS2VyMHAyMG1uLUJ0OG1kQnNPSDVOU1AxVzdZY2FwQ05BWER3TG9CTjUtZmhYMkJVSW5KNHYzdXA2V1FLdFdsVmVSd0lEcV9mN2lxZ1Jib1VlX0hVcVhRYmJzak9haDVZNDUyZEtiQlNHb0RQNXo1TlZZUHFEVUduaUhkUzJ2ZkhvWUFPRG9ISVI3RW1GSlU1WjR3TWRIamRkcUY3ekdFMERydWlnSUg5WGNrSUU1NTUxUkQ3Z00xTllJYkNIZzNXajR0aS1WcE04STZRamlaT0k4RVZaalZKVjhWcnRyVGtkam9xUnYzdmxB?oc=5",
+  null,
+  "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html",
+  "https://economictimes.indiatimes.com/tech/technology/us-space-strategy-opens-opportunities-for-indian-startups-but-raises-compliance-bar/articleshow/137230253.cms",
+  "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement",
+  null,
+  "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027",
+  "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kUlpOWl9wTjJPdGhsVl9GWS16ZmNvTmVJU1hWWllfcXU1cVFQbUxMa2VnN0VtREVfV0JLbC1zRVpFYjJ3Nk10aWlMVGhjVHg4WDZPVXhwRmhpNVE1dzA5S3Y5SnVoZE9jQUpRSjRGZ2s2Z3Vpd012Y0lFQWlMZw?oc=5",
+  "https://www.nasa.gov/news-release/nasa",
+  "https://www.nasa.gov/news-release/nasa",
+  null,
+  "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+  "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+  "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year",
+  "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year",
+  "https://news.google.com/rss/articles/CBMiggJBVV95cUxORDBqdGkzQUUxV29UMGtacjNfZ0tFOGtIVVF5NVV6X3RYX0lhTUpWMVA5b1c1TDZkQXIwdEN4a3FncXdHQlBlSERmS2thendEQzdncUx0X3hHbjdMT1otanBpVldlTTV5cmE1TUpwU3J2SWNhRzdCQmZESkVhbXVpYzBsSkNpSFNhWTh0MmE5MEk2c0RrU3BoWV9tV0F6a21FY2hnOWFMc3ZCN2dWT0RRUUdpNE84T1pnTThlYWlHOGpzXzA1ektUZC1rbWQwN0ZiakNzSU1WRzFCbWR0S3NkRk5KNlVTcjltRXRFVUtGcjhDT25sc2Nwb052NnZnSFp0ckHSAYICQVVfeXFMTkQwanRpM0FFMVdvVDBrWnIzX2dLRThrSFVReTVVel90WF9JYU1KVjFQOW9XNUw2ZEFyMHRDeGtxZ3F3R0JQZUhEZktrYXp3REM3Z3FMdF94R243TE9aLWpwaVZXZU01eXJhNU1KcFNydkljYUc3QkJmREpFYW11aWMwbEpDaUhTYVk4dDJhOTBJNnNEa1NwaFlfbVdBemttRWNoZzlhTHN2QjdnVk9EUVFHaTRPOE9aZ004ZWFpRzhqc18wNXpLVGQta21kMDdGYmpDc0lNVkcxQm1kdEtzZEZOSjZVU3I5bUV0RVVLRnI4Q09ubHNjcG9OdjZ2Z0hadHJB?oc=5",
+  null
+ ],
+ "script": "Hey boss, rise and shine. Here's your news for the day.\nIt's Saturday, 02 January. I went through 1454 articles from 56 trusted sources, and kept what matters.\nLet's start with the five must reads.\nNumber one. Heads up, this one's imperative.\nActively exploited: Trellix HX Console (CVE-2026-13403).\nTrellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution.\nNumber two.\nAI-driven cyber threats, DPDP compliance deadline to accelerate Indias cybersecurity spending in 2027.\nRising artificial intelligence-driven cyber threats and the approaching May 2027 deadline for compliance with India's data protection rules are expected to accelerate cybersecurity spending, creating fresh opportunities for domestic security service providers, according to a research report by SOIC.\nNumber three.\nBluewhale ransomware gang claims Population Foundation of India (PFI) nrhmcommunityaction.org.\nOne of these Indian government sites got taken down by the BlueWhale ransomware group — how noble. a government website running a pirated/nulled WordPress install. $500,000 is too little for this royalty. The new fee is $7,500,000\nNumber four.\nOil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran.\nCrude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.\nNumber five.\nCERT-In may ramp up hiring amid increase in AI-led cyberattacks.\nCERT-In plans to triple its workforce from 150 employees amid a rise in AI-led cyberattacks and growing cybersecurity concerns in India.\nThat's the must reads. Now, the rest of the day, section by section.\nFirst up, cybersecurity.\nRajasthan cyberattack: Property registration offices face glitch, daily loss up to 55 crore rupees.\nOver to AI and AI security.\nAnthropic says it ‘unintentionally’ sent chat and location data to a third party.\nAlso, How to regain control of your feed if you’re sticking with social media.\nQuitting social media is easier said than done.\nTurning to India.\nGaza Officials Say Israeli Strikes Kill At Least 18 Including two Children.\nGaza authorities said Israeli airstrikes and gunfire killed at least 18 people in the on Friday.\nAlso, SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh.\nAnd finally, Telangana High Court sets norms for AI usage in administration.\nJustice N.V.\nAnd now, tech and chips.\nCERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks.\nAlso, Anthropic sued over ‘Umber Finch’ hidden tracking tool in Claude Desktop that could log keypresses and mouse moves.\nAnthropic is also drawing fresh criticism for allegedly routing user data to third-party fraud-prevention service Sift via an undisclosed CNAME cloaking system.\nNext, Exotic quantum vortexes can be modeled with soap bubbles.\nMath describing a soap solution flowing past an obstacle matches quantum behavior.\nAnd finally, India's tech ambitions get a 2027 boost: Homegrown phone brand, Tata's mega chip plant on the horizon.\nIndia’s first homegrown mobile phone brand is expected in 2027, Minister Ashwini Vaishnaw said Friday.\nNow, Indian stocks, IPOs and startups.\nFive defence stocks to watch ahead of Budget 2027.\nAlso, US space strategy opens opportunities for Indian startups, but raises compliance bar.\nAnd finally, Zepto Raises 444 Cr In Glade Brook-Led Pre-IPO Placement.\nNext up, space.\nNew Year's fireworks from space Space photo of the day for Jan. 1, 2027.\nAlso, Venus, Mars and Jupiter put on a show this January — here's when to see them.\nNext, International Space Cooperation in 2025 and 2026: Partnerships that advance missions; Cooperation that builds capability; & Engagements that shape global space governance.\nAnd finally, NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act.\nOn Dec. 30 President Donald J.\nMoving on, world and defence.\nMissile alerts issued across Ukraine after New Year ceasefire ends.\nBoth Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.\nAlso, Trump says US struck Iran in missile, aerial and drone attack.\nNext, US, Israel launch new wave of strikes on Iran, as conflict flares in new year.\nThe strikes reportedly targeted Iran’s top leader.\nAnd finally, Defence ministry clears Mission Sudarshan Chakra, missile shield may undergo fresh tests in February 2027:.\nAnd that's your news for the day, boss. The full stories are in the app. Go get 'em.",
+ "section_voice": {
+  "cyber": [
+   [
+    "warm",
+    "Here's cybersecurity, boss. One story, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlFMOFFzOVk1LVBDak9DNUFqOWVwOElubDlJWl9YajFEQmcxemtUbWVtVmdxTV95c1dJN0NJWTBkN19CNjlaWHQzbkFvUXJVbVB6NE4xSm96bF82TVRKa2NucWVUMlFDcEMxR3g5Y19fcXFDN3p2ejhLMzNvek9MX1NpazZHU09kLVE0Q0lLMzdDWTdXM184NHZwTGRxNkxzX2FONFB1bldtTmN5RFBTNmJuX0NkUnhiTklEb29Jcy1NQk92bFc0RG1fQWROZFlwc3BlRWJKZHlMaGhJa1hMQTJXeW5ibTNoZkHSAfcBQVVfeXFMTWthcnVhS3pFa3k3WS1HZUVQQ0YxSHQ2RlFNV1paN19oTktDN1JjX3RpcTBNb3psRW9tWUNVV3pyb0tITUZfR0stSUJfQkZFdXZZU0JIR3BiYjE2U1hUTkFJcXR3aXNlTWg4R2F6VmJJNmU3RFZtVGowbXJpbkFOejhTWGVvYS1QOWs4V01KVGVJUzRILWJlbEpHT3ZkUXlQX2JzWkpmMS0tdmEzeEVPMEdEcnVFa0NOZGpyaTR6d0tZMzZubGp6WDJiWHZFLTN2MXNSaHdoWEtod1FMajZiX09LX2xHbGRiQ3RDSGVaTHkzckZhVGlfRQ?oc=5"
+   ],
+   [
+    "head",
+    "Rajasthan cyberattack: Property registration offices face glitch, daily loss up to 55 crore rupees.",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlFMOFFzOVk1LVBDak9DNUFqOWVwOElubDlJWl9YajFEQmcxemtUbWVtVmdxTV95c1dJN0NJWTBkN19CNjlaWHQzbkFvUXJVbVB6NE4xSm96bF82TVRKa2NucWVUMlFDcEMxR3g5Y19fcXFDN3p2ejhLMzNvek9MX1NpazZHU09kLVE0Q0lLMzdDWTdXM184NHZwTGRxNkxzX2FONFB1bldtTmN5RFBTNmJuX0NkUnhiTklEb29Jcy1NQk92bFc0RG1fQWROZFlwc3BlRWJKZHlMaGhJa1hMQTJXeW5ibTNoZkHSAfcBQVVfeXFMTWthcnVhS3pFa3k3WS1HZUVQQ0YxSHQ2RlFNV1paN19oTktDN1JjX3RpcTBNb3psRW9tWUNVV3pyb0tITUZfR0stSUJfQkZFdXZZU0JIR3BiYjE2U1hUTkFJcXR3aXNlTWg4R2F6VmJJNmU3RFZtVGowbXJpbkFOejhTWGVvYS1QOWs4V01KVGVJUzRILWJlbEpHT3ZkUXlQX2JzWkpmMS0tdmEzeEVPMEdEcnVFa0NOZGpyaTR6d0tZMzZubGp6WDJiWHZFLTN2MXNSaHdoWEtod1FMajZiX09LX2xHbGRiQ3RDSGVaTHkzckZhVGlfRQ?oc=5"
+   ],
+   [
+    "body",
+    "On Thursday, people visiting registration offices at the Jaipur district collectorate waited from morning until evening, with most returning without getting the",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlFMOFFzOVk1LVBDak9DNUFqOWVwOElubDlJWl9YajFEQmcxemtUbWVtVmdxTV95c1dJN0NJWTBkN19CNjlaWHQzbkFvUXJVbVB6NE4xSm96bF82TVRKa2NucWVUMlFDcEMxR3g5Y19fcXFDN3p2ejhLMzNvek9MX1NpazZHU09kLVE0Q0lLMzdDWTdXM184NHZwTGRxNkxzX2FONFB1bldtTmN5RFBTNmJuX0NkUnhiTklEb29Jcy1NQk92bFc0RG1fQWROZFlwc3BlRWJKZHlMaGhJa1hMQTJXeW5ibTNoZkHSAfcBQVVfeXFMTWthcnVhS3pFa3k3WS1HZUVQQ0YxSHQ2RlFNV1paN19oTktDN1JjX3RpcTBNb3psRW9tWUNVV3pyb0tITUZfR0stSUJfQkZFdXZZU0JIR3BiYjE2U1hUTkFJcXR3aXNlTWg4R2F6VmJJNmU3RFZtVGowbXJpbkFOejhTWGVvYS1QOWs4V01KVGVJUzRILWJlbEpHT3ZkUXlQX2JzWkpmMS0tdmEzeEVPMEdEcnVFa0NOZGpyaTR6d0tZMzZubGp6WDJiWHZFLTN2MXNSaHdoWEtod1FMajZiX09LX2xHbGRiQ3RDSGVaTHkzckZhVGlfRQ?oc=5"
+   ],
+   [
+    "close",
+    "That's all for cybersecurity. The full stories are in the app.",
+    null
+   ]
+  ],
+  "ai": [
+   [
+    "warm",
+    "Here's AI and AI security, boss. Two stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+   ],
+   [
+    "head",
+    "Anthropic says it ‘unintentionally’ sent chat and location data to a third party.",
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+   ],
+   [
+    "body",
+    "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms"
+   ],
+   [
+    "head",
+    "How to regain control of your feed if you’re sticking with social media.",
+    "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms"
+   ],
+   [
+    "body",
+    "Quitting social media is easier said than done.",
+    "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms"
+   ],
+   [
+    "close",
+    "That's all for AI and AI security. The full stories are in the app.",
+    null
+   ]
+  ],
+  "india": [
+   [
+    "warm",
+    "Here's India, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.ndtv.com/world-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-12540047"
+   ],
+   [
+    "head",
+    "Gaza Officials Say Israeli Strikes Kill At Least 18 Including two Children.",
+    "https://www.ndtv.com/world-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-12540047"
+   ],
+   [
+    "body",
+    "Gaza authorities said Israeli airstrikes and gunfire killed at least 18 people in the on Friday.",
+    "https://www.ndtv.com/world-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-12540047"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece"
+   ],
+   [
+    "head",
+    "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh.",
+    "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece"
+   ],
+   [
+    "body",
+    "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated compromised SBI customer data among cybercriminals; second arrest in the case so far",
+    "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece"
+   ],
+   [
+    "head",
+    "Telangana High Court sets norms for AI usage in administration.",
+    "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece"
+   ],
+   [
+    "body",
+    "Justice N.V.",
+    "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece"
+   ],
+   [
+    "close",
+    "That's all for India. The full stories are in the app.",
+    null
+   ]
+  ],
+  "tech": [
+   [
+    "warm",
+    "Here's tech and chips, boss. Five stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with tech.",
+    "https://www.livemint.com/technology/tech-news/certin-flags-critical-adobe-photoshop-flaws-and-windows-security-bug-warns-of-data-theft-and-hacker-attacks-11798799425404.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/technology/tech-news/certin-flags-critical-adobe-photoshop-flaws-and-windows-security-bug-warns-of-data-theft-and-hacker-attacks-11798799425404.html"
+   ],
+   [
+    "head",
+    "CERT-In flags critical Adobe Photoshop flaws and Windows security bug, warns of data theft and hacker attacks.",
+    "https://www.livemint.com/technology/tech-news/certin-flags-critical-adobe-photoshop-flaws-and-windows-security-bug-warns-of-data-theft-and-hacker-attacks-11798799425404.html"
+   ],
+   [
+    "body",
+    "CERT-In has flagged critical vulnerabilities in Adobe Photoshop, Experience Manager and DNG SDK, alongside a high-severity Microsoft Windows SMB flaw that could expose sensitive data and shared files.",
+    "https://www.livemint.com/technology/tech-news/certin-flags-critical-adobe-photoshop-flaws-and-windows-security-bug-warns-of-data-theft-and-hacker-attacks-11798799425404.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.livemint.com/technology/tech-news/anthropic-sued-over-umber-finch-hidden-tracking-tool-in-claude-desktop-that-could-log-keypresses-and-mouse-moves-11798797271637.html"
+   ],
+   [
+    "head",
+    "Anthropic sued over ‘Umber Finch’ hidden tracking tool in Claude Desktop that could log keypresses and mouse moves.",
+    "https://www.livemint.com/technology/tech-news/anthropic-sued-over-umber-finch-hidden-tracking-tool-in-claude-desktop-that-could-log-keypresses-and-mouse-moves-11798797271637.html"
+   ],
+   [
+    "body",
+    "Anthropic is also drawing fresh criticism for allegedly routing user data to third-party fraud-prevention service Sift via an undisclosed CNAME cloaking system.",
+    "https://www.livemint.com/technology/tech-news/anthropic-sued-over-umber-finch-hidden-tracking-tool-in-claude-desktop-that-could-log-keypresses-and-mouse-moves-11798797271637.html"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles"
+   ],
+   [
+    "head",
+    "Exotic quantum vortexes can be modeled with soap bubbles.",
+    "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles"
+   ],
+   [
+    "body",
+    "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+    "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles"
+   ],
+   [
+    "label",
+    "Now, chips and hardware.",
+    "https://news.google.com/rss/articles/CBMilAJBVV95cUxObEVIbHhydXpFVTdnNkF1MWszOXRQMjFqWEFyWGFROFpoV1I5UHYzZG16UDAzcG5GMEY3Y2E0YWIxYUJUWFNadDlZdzBOLTZQYjBZUDlHWWZjYm9mc0EyWXhPZDY0MFlJY0FvYi1YYmlaX29xYUpoTzFmRU1ieXZyYmZ3Z2RUTVhoTkJpa0J1bGJrTHp3WnFKbnBVN1VxWmlHMTVzdks1QTNPUGJYdmV3eGpQYThucGJWSFNiV2M0Z2JJTEF5bWRRbEJ4b0NwRGtJcEt2alZlVnJ4aTNENkxoSFhKQUEyUEJCWjNZaHRkaXF3by1YOGN0b3J5ZzI0eTdEV0NwUFlpQVJKdFZSLWZ6YkFtYXDSAZoCQVVfeXFMT3d0ekZOMXd5NjkySUxJV1dFZ09VTkZsVEZtbG9pM3hLMW9Ea0J4eGNuS2VyMHAyMG1uLUJ0OG1kQnNPSDVOU1AxVzdZY2FwQ05BWER3TG9CTjUtZmhYMkJVSW5KNHYzdXA2V1FLdFdsVmVSd0lEcV9mN2lxZ1Jib1VlX0hVcVhRYmJzak9haDVZNDUyZEtiQlNHb0RQNXo1TlZZUHFEVUduaUhkUzJ2ZkhvWUFPRG9ISVI3RW1GSlU1WjR3TWRIamRkcUY3ekdFMERydWlnSUg5WGNrSUU1NTUxUkQ3Z00xTllJYkNIZzNXajR0aS1WcE04STZRamlaT0k4RVZaalZKVjhWcnRyVGtkam9xUnYzdmxB?oc=5"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://news.google.com/rss/articles/CBMilAJBVV95cUxObEVIbHhydXpFVTdnNkF1MWszOXRQMjFqWEFyWGFROFpoV1I5UHYzZG16UDAzcG5GMEY3Y2E0YWIxYUJUWFNadDlZdzBOLTZQYjBZUDlHWWZjYm9mc0EyWXhPZDY0MFlJY0FvYi1YYmlaX29xYUpoTzFmRU1ieXZyYmZ3Z2RUTVhoTkJpa0J1bGJrTHp3WnFKbnBVN1VxWmlHMTVzdks1QTNPUGJYdmV3eGpQYThucGJWSFNiV2M0Z2JJTEF5bWRRbEJ4b0NwRGtJcEt2alZlVnJ4aTNENkxoSFhKQUEyUEJCWjNZaHRkaXF3by1YOGN0b3J5ZzI0eTdEV0NwUFlpQVJKdFZSLWZ6YkFtYXDSAZoCQVVfeXFMT3d0ekZOMXd5NjkySUxJV1dFZ09VTkZsVEZtbG9pM3hLMW9Ea0J4eGNuS2VyMHAyMG1uLUJ0OG1kQnNPSDVOU1AxVzdZY2FwQ05BWER3TG9CTjUtZmhYMkJVSW5KNHYzdXA2V1FLdFdsVmVSd0lEcV9mN2lxZ1Jib1VlX0hVcVhRYmJzak9haDVZNDUyZEtiQlNHb0RQNXo1TlZZUHFEVUduaUhkUzJ2ZkhvWUFPRG9ISVI3RW1GSlU1WjR3TWRIamRkcUY3ekdFMERydWlnSUg5WGNrSUU1NTUxUkQ3Z00xTllJYkNIZzNXajR0aS1WcE04STZRamlaT0k4RVZaalZKVjhWcnRyVGtkam9xUnYzdmxB?oc=5"
+   ],
+   [
+    "head",
+    "India's tech ambitions get a 2027 boost: Homegrown phone brand, Tata's mega chip plant on the horizon.",
+    "https://news.google.com/rss/articles/CBMilAJBVV95cUxObEVIbHhydXpFVTdnNkF1MWszOXRQMjFqWEFyWGFROFpoV1I5UHYzZG16UDAzcG5GMEY3Y2E0YWIxYUJUWFNadDlZdzBOLTZQYjBZUDlHWWZjYm9mc0EyWXhPZDY0MFlJY0FvYi1YYmlaX29xYUpoTzFmRU1ieXZyYmZ3Z2RUTVhoTkJpa0J1bGJrTHp3WnFKbnBVN1VxWmlHMTVzdks1QTNPUGJYdmV3eGpQYThucGJWSFNiV2M0Z2JJTEF5bWRRbEJ4b0NwRGtJcEt2alZlVnJ4aTNENkxoSFhKQUEyUEJCWjNZaHRkaXF3by1YOGN0b3J5ZzI0eTdEV0NwUFlpQVJKdFZSLWZ6YkFtYXDSAZoCQVVfeXFMT3d0ekZOMXd5NjkySUxJV1dFZ09VTkZsVEZtbG9pM3hLMW9Ea0J4eGNuS2VyMHAyMG1uLUJ0OG1kQnNPSDVOU1AxVzdZY2FwQ05BWER3TG9CTjUtZmhYMkJVSW5KNHYzdXA2V1FLdFdsVmVSd0lEcV9mN2lxZ1Jib1VlX0hVcVhRYmJzak9haDVZNDUyZEtiQlNHb0RQNXo1TlZZUHFEVUduaUhkUzJ2ZkhvWUFPRG9ISVI3RW1GSlU1WjR3TWRIamRkcUY3ekdFMERydWlnSUg5WGNrSUU1NTUxUkQ3Z00xTllJYkNIZzNXajR0aS1WcE04STZRamlaT0k4RVZaalZKVjhWcnRyVGtkam9xUnYzdmxB?oc=5"
+   ],
+   [
+    "body",
+    "India’s first homegrown mobile phone brand is expected in 2027, Minister Ashwini Vaishnaw said Friday. Tata Electronics plans to open its Jagiroad semiconductor packaging facility during the year’s first half.",
+    "https://news.google.com/rss/articles/CBMilAJBVV95cUxObEVIbHhydXpFVTdnNkF1MWszOXRQMjFqWEFyWGFROFpoV1I5UHYzZG16UDAzcG5GMEY3Y2E0YWIxYUJUWFNadDlZdzBOLTZQYjBZUDlHWWZjYm9mc0EyWXhPZDY0MFlJY0FvYi1YYmlaX29xYUpoTzFmRU1ieXZyYmZ3Z2RUTVhoTkJpa0J1bGJrTHp3WnFKbnBVN1VxWmlHMTVzdks1QTNPUGJYdmV3eGpQYThucGJWSFNiV2M0Z2JJTEF5bWRRbEJ4b0NwRGtJcEt2alZlVnJ4aTNENkxoSFhKQUEyUEJCWjNZaHRkaXF3by1YOGN0b3J5ZzI0eTdEV0NwUFlpQVJKdFZSLWZ6YkFtYXDSAZoCQVVfeXFMT3d0ekZOMXd5NjkySUxJV1dFZ09VTkZsVEZtbG9pM3hLMW9Ea0J4eGNuS2VyMHAyMG1uLUJ0OG1kQnNPSDVOU1AxVzdZY2FwQ05BWER3TG9CTjUtZmhYMkJVSW5KNHYzdXA2V1FLdFdsVmVSd0lEcV9mN2lxZ1Jib1VlX0hVcVhRYmJzak9haDVZNDUyZEtiQlNHb0RQNXo1TlZZUHFEVUduaUhkUzJ2ZkhvWUFPRG9ISVI3RW1GSlU1WjR3TWRIamRkcUY3ekdFMERydWlnSUg5WGNrSUU1NTUxUkQ3Z00xTllJYkNIZzNXajR0aS1WcE04STZRamlaT0k4RVZaalZKVjhWcnRyVGtkam9xUnYzdmxB?oc=5"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"
+   ],
+   [
+    "head",
+    "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192.",
+    "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"
+   ],
+   [
+    "body",
+    "AMD’s Adrenalin 26.12.1 driver reportedly allows 12 shader engines on RDNA 5, enough for a theoretical 192 compute units on next-generation GPUs.",
+    "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"
+   ],
+   [
+    "close",
+    "That's all for tech and chips. The full stories are in the app.",
+    null
+   ]
+  ],
+  "stocks": [
+   [
+    "warm",
+    "Here's Indian stocks, IPOs and startups, boss. Three stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with markets.",
+    "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html"
+   ],
+   [
+    "head",
+    "Five defence stocks to watch ahead of Budget 2027.",
+    "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html"
+   ],
+   [
+    "body",
+    "Last year, defence stocks fell across the board as the Budget delivered a smaller-than-expected increase in spending, offered no fresh procurement announcements and raised taxes on futures and options trading.",
+    "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://economictimes.indiatimes.com/tech/technology/us-space-strategy-opens-opportunities-for-indian-startups-but-raises-compliance-bar/articleshow/137230253.cms"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://economictimes.indiatimes.com/tech/technology/us-space-strategy-opens-opportunities-for-indian-startups-but-raises-compliance-bar/articleshow/137230253.cms"
+   ],
+   [
+    "head",
+    "US space strategy opens opportunities for Indian startups, but raises compliance bar.",
+    "https://economictimes.indiatimes.com/tech/technology/us-space-strategy-opens-opportunities-for-indian-startups-but-raises-compliance-bar/articleshow/137230253.cms"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement"
+   ],
+   [
+    "head",
+    "Zepto Raises 444 Cr In Glade Brook-Led Pre-IPO Placement.",
+    "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement"
+   ],
+   [
+    "close",
+    "That's all for Indian stocks, IPOs and startups. The full stories are in the app.",
+    null
+   ]
+  ],
+  "space": [
+   [
+    "warm",
+    "Here's space, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027"
+   ],
+   [
+    "head",
+    "New Year's fireworks from space Space photo of the day for Jan. 1, 2027.",
+    "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027"
+   ],
+   [
+    "body",
+    "Amid the shining night lights from cities across Europe, astronauts on the International Space Station could see the sparkle of fireworks in celebration of the New Year.",
+    "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them"
+   ],
+   [
+    "head",
+    "Venus, Mars and Jupiter put on a show this January — here's when to see them.",
+    "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them"
+   ],
+   [
+    "body",
+    "From a dazzling Venus in the morning sky to Mars and Jupiter brightening ahead of opposition, January is a rewarding month for planet watchers.",
+    "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kUlpOWl9wTjJPdGhsVl9GWS16ZmNvTmVJU1hWWllfcXU1cVFQbUxMa2VnN0VtREVfV0JLbC1zRVpFYjJ3Nk10aWlMVGhjVHg4WDZPVXhwRmhpNVE1dzA5S3Y5SnVoZE9jQUpRSjRGZ2s2Z3Vpd012Y0lFQWlMZw?oc=5"
+   ],
+   [
+    "head",
+    "International Space Cooperation in 2025 and 2026: Partnerships that advance missions; Cooperation that builds capability; & Engagements that shape global space governance.",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kUlpOWl9wTjJPdGhsVl9GWS16ZmNvTmVJU1hWWllfcXU1cVFQbUxMa2VnN0VtREVfV0JLbC1zRVpFYjJ3Nk10aWlMVGhjVHg4WDZPVXhwRmhpNVE1dzA5S3Y5SnVoZE9jQUpRSjRGZ2s2Z3Vpd012Y0lFQWlMZw?oc=5"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://www.nasa.gov/news-release/nasa"
+   ],
+   [
+    "head",
+    "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act.",
+    "https://www.nasa.gov/news-release/nasa"
+   ],
+   [
+    "body",
+    "On Dec. 30 President Donald J.",
+    "https://www.nasa.gov/news-release/nasa"
+   ],
+   [
+    "close",
+    "That's all for space. The full stories are in the app.",
+    null
+   ]
+  ],
+  "world": [
+   [
+    "warm",
+    "Here's world and defence, boss. Four stories, in brief.",
+    null
+   ],
+   [
+    "label",
+    "Starting with world and conflict.",
+    "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number one.",
+    "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+   ],
+   [
+    "head",
+    "Missile alerts issued across Ukraine after New Year ceasefire ends.",
+    "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+   ],
+   [
+    "body",
+    "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+    "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5"
+   ],
+   [
+    "head",
+    "Trump says US struck Iran in missile, aerial and drone attack.",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5"
+   ],
+   [
+    "label",
+    "Now, defence.",
+    "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year"
+   ],
+   [
+    "head",
+    "US, Israel launch new wave of strikes on Iran, as conflict flares in new year.",
+    "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year"
+   ],
+   [
+    "body",
+    "The strikes reportedly targeted Iran’s top leader.",
+    "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxORDBqdGkzQUUxV29UMGtacjNfZ0tFOGtIVVF5NVV6X3RYX0lhTUpWMVA5b1c1TDZkQXIwdEN4a3FncXdHQlBlSERmS2thendEQzdncUx0X3hHbjdMT1otanBpVldlTTV5cmE1TUpwU3J2SWNhRzdCQmZESkVhbXVpYzBsSkNpSFNhWTh0MmE5MEk2c0RrU3BoWV9tV0F6a21FY2hnOWFMc3ZCN2dWT0RRUUdpNE84T1pnTThlYWlHOGpzXzA1ektUZC1rbWQwN0ZiakNzSU1WRzFCbWR0S3NkRk5KNlVTcjltRXRFVUtGcjhDT25sc2Nwb052NnZnSFp0ckHSAYICQVVfeXFMTkQwanRpM0FFMVdvVDBrWnIzX2dLRThrSFVReTVVel90WF9JYU1KVjFQOW9XNUw2ZEFyMHRDeGtxZ3F3R0JQZUhEZktrYXp3REM3Z3FMdF94R243TE9aLWpwaVZXZU01eXJhNU1KcFNydkljYUc3QkJmREpFYW11aWMwbEpDaUhTYVk4dDJhOTBJNnNEa1NwaFlfbVdBemttRWNoZzlhTHN2QjdnVk9EUVFHaTRPOE9aZ004ZWFpRzhqc18wNXpLVGQta21kMDdGYmpDc0lNVkcxQm1kdEtzZEZOSjZVU3I5bUV0RVVLRnI4Q09ubHNjcG9OdjZ2Z0hadHJB?oc=5"
+   ],
+   [
+    "head",
+    "Defence ministry clears Mission Sudarshan Chakra, missile shield may undergo fresh tests in February 2027:.",
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxORDBqdGkzQUUxV29UMGtacjNfZ0tFOGtIVVF5NVV6X3RYX0lhTUpWMVA5b1c1TDZkQXIwdEN4a3FncXdHQlBlSERmS2thendEQzdncUx0X3hHbjdMT1otanBpVldlTTV5cmE1TUpwU3J2SWNhRzdCQmZESkVhbXVpYzBsSkNpSFNhWTh0MmE5MEk2c0RrU3BoWV9tV0F6a21FY2hnOWFMc3ZCN2dWT0RRUUdpNE84T1pnTThlYWlHOGpzXzA1ektUZC1rbWQwN0ZiakNzSU1WRzFCbWR0S3NkRk5KNlVTcjltRXRFVUtGcjhDT25sc2Nwb052NnZnSFp0ckHSAYICQVVfeXFMTkQwanRpM0FFMVdvVDBrWnIzX2dLRThrSFVReTVVel90WF9JYU1KVjFQOW9XNUw2ZEFyMHRDeGtxZ3F3R0JQZUhEZktrYXp3REM3Z3FMdF94R243TE9aLWpwaVZXZU01eXJhNU1KcFNydkljYUc3QkJmREpFYW11aWMwbEpDaUhTYVk4dDJhOTBJNnNEa1NwaFlfbVdBemttRWNoZzlhTHN2QjdnVk9EUVFHaTRPOE9aZ004ZWFpRzhqc18wNXpLVGQta21kMDdGYmpDc0lNVkcxQm1kdEtzZEZOSjZVU3I5bUV0RVVLRnI4Q09ubHNjcG9OdjZ2Z0hadHJB?oc=5"
+   ],
+   [
+    "body",
+    "India has stepped up its focus on long-range strike capabilities and ballistic missile defence following Operation Sindoor, amid the changing nature of modern warfare.",
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxORDBqdGkzQUUxV29UMGtacjNfZ0tFOGtIVVF5NVV6X3RYX0lhTUpWMVA5b1c1TDZkQXIwdEN4a3FncXdHQlBlSERmS2thendEQzdncUx0X3hHbjdMT1otanBpVldlTTV5cmE1TUpwU3J2SWNhRzdCQmZESkVhbXVpYzBsSkNpSFNhWTh0MmE5MEk2c0RrU3BoWV9tV0F6a21FY2hnOWFMc3ZCN2dWT0RRUUdpNE84T1pnTThlYWlHOGpzXzA1ektUZC1rbWQwN0ZiakNzSU1WRzFCbWR0S3NkRk5KNlVTcjltRXRFVUtGcjhDT25sc2Nwb052NnZnSFp0ckHSAYICQVVfeXFMTkQwanRpM0FFMVdvVDBrWnIzX2dLRThrSFVReTVVel90WF9JYU1KVjFQOW9XNUw2ZEFyMHRDeGtxZ3F3R0JQZUhEZktrYXp3REM3Z3FMdF94R243TE9aLWpwaVZXZU01eXJhNU1KcFNydkljYUc3QkJmREpFYW11aWMwbEpDaUhTYVk4dDJhOTBJNnNEa1NwaFlfbVdBemttRWNoZzlhTHN2QjdnVk9EUVFHaTRPOE9aZ004ZWFpRzhqc18wNXpLVGQta21kMDdGYmpDc0lNVkcxQm1kdEtzZEZOSjZVU3I5bUV0RVVLRnI4Q09ubHNjcG9OdjZ2Z0hadHJB?oc=5"
+   ],
+   [
+    "close",
+    "That's all for world and defence. The full stories are in the app.",
+    null
+   ]
+  ]
+ },
+ "audio": {
+  "file": "audio/2027-01-02.mp3",
+  "seconds": 318,
+  "voice": "en-US-AvaMultilingualNeural",
+  "hash": "9035fb37a151",
+  "marks": [
+   [
+    0.0,
+    null
+   ],
+   [
+    13.82,
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+   ],
+   [
+    41.35,
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNajFxM3I2UVBMLWt3Z0g3aXpXUUFMZnpZY0JuWWRwVFloNFZ3RUhnTmZjZExMeVo5T2dIS1BJcW9zZzItNE43MjhXRnVGYjctT29YU0oyTXBEekR2ZVM5MS1iUWJhd1hwSDdPd1lpLVBjNnBHLTNjeHNIbWVPZHdiLU1jT3VFckFza0FiYklBY1pLaHlTejNEcFIxSWI3dk4yZmY0Ql9UbXp6OEtFVTk5SGoxb1A1N25kYjM4MjRuVU1DUC1Od3hobXRUbFB3a2RVMzFIenN1bkUxZDJXNTlnenJrbTlCRVJkV0FJ0gHwAUFVX3lxTE1RU0huekdNbmw5VTVCVG0tcVFBM2NSOU5ycXhaYTlJbmwzUEZ3YXdOSjJ0bmlXTGczdGtDaFp4aXZGd080UndFVEJST0x0Q283RU80N284MjNlcTBfYWtGV3c4LTB2N1o5MUhUS1U5V1A2UkhnSmFJY0NScXZUc3BodXNTd3VvSk1HVUJNa3NzZjhjZTBaU1cxVWNFTzMtczVpdmw5Y2VvOE5aN0R4eXk2VFZYeWZsQlM0NUdWN3I4R0s4ckh5Mmd1ck9zRDRnQ2Z4dEdzcUVfMUFmdEItVTZnMHVnXzlxWmVhcFVSTkZmNA?oc=5"
+   ],
+   [
+    68.66,
+    "https://www.ransomware.live/id/UG9wdWxhdGlvbiBGb3VuZGF0aW9uIG9mIEluZGlhIChQRkkpIG5yaG1jb21tdW5pdHlhY3Rpb24ub3JnQEJsdWVXaGFsZQ"
+   ],
+   [
+    94.39,
+    "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+   ],
+   [
+    108.89,
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRUtUNVBSM2JyTXpOY0kwZkF6QjdBMTF2aWd3RGEwR0d6bGdWNXBNRjU2UXB4N1FsQWo2aTlicUxfLTFtRmhwM1ZCNU1QV3NOUmlFSVRsczVJbFM4OUZHR0FSVTdrdDJSOFlhZU03a1hfdE9JS1JyYXJGUk9RRExjVF9fUThsWHk5SGdLUUpPc3h4NHI2cTc2ZnZKOHhwTG9aaDVBd2pyVFhDMlJSbUFrbm1WblhNd2J5LVEtU3k1MNIBxgFBVV95cUxPVV9Pc0RRdnpwVW9oWnQyQWFtMlhYUlo4RDVQZ0NmZW5YMFhMR3Uwb1BQaUpLNjJkOFRDNkJhUGxUZ21CdjVkZEJDbnhITmlPNFdSM2h1UmxuWklrRkhURmp2SFJraFpjNm5sTkFrbWN4elNIV1RLRWthbV8zS0trMjdaUGZreEJRLTBoWXBwMWRLWEY5ZlNGNHlYQUdvNTVVMDFLSDQ3a3FtanhoRE1Ia1dwYjFvOGloWGhoY28xTm94a1FBX0E?oc=5"
+   ],
+   [
+    123.48,
+    null
+   ],
+   [
+    130.39,
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlFMOFFzOVk1LVBDak9DNUFqOWVwOElubDlJWl9YajFEQmcxemtUbWVtVmdxTV95c1dJN0NJWTBkN19CNjlaWHQzbkFvUXJVbVB6NE4xSm96bF82TVRKa2NucWVUMlFDcEMxR3g5Y19fcXFDN3p2ejhLMzNvek9MX1NpazZHU09kLVE0Q0lLMzdDWTdXM184NHZwTGRxNkxzX2FONFB1bldtTmN5RFBTNmJuX0NkUnhiTklEb29Jcy1NQk92bFc0RG1fQWROZFlwc3BlRWJKZHlMaGhJa1hMQTJXeW5ibTNoZkHSAfcBQVVfeXFMTWthcnVhS3pFa3k3WS1HZUVQQ0YxSHQ2RlFNV1paN19oTktDN1JjX3RpcTBNb3psRW9tWUNVV3pyb0tITUZfR0stSUJfQkZFdXZZU0JIR3BiYjE2U1hUTkFJcXR3aXNlTWg4R2F6VmJJNmU3RFZtVGowbXJpbkFOejhTWGVvYS1QOWs4V01KVGVJUzRILWJlbEpHT3ZkUXlQX2JzWkpmMS0tdmEzeEVPMEdEcnVFa0NOZGpyaTR6d0tZMzZubGp6WDJiWHZFLTN2MXNSaHdoWEtod1FMajZiX09LX2xHbGRiQ3RDSGVaTHkzckZhVGlfRQ?oc=5"
+   ],
+   [
+    137.5,
+    null
+   ],
+   [
+    139.97,
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+   ],
+   [
+    144.74,
+    "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms"
+   ],
+   [
+    152.04,
+    null
+   ],
+   [
+    153.91,
+    "https://www.ndtv.com/world-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-12540047"
+   ],
+   [
+    164.78,
+    "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece"
+   ],
+   [
+    171.48,
+    "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece"
+   ],
+   [
+    178.13,
+    null
+   ],
+   [
+    180.0,
+    "https://www.livemint.com/technology/tech-news/certin-flags-critical-adobe-photoshop-flaws-and-windows-security-bug-warns-of-data-theft-and-hacker-attacks-11798799425404.html"
+   ],
+   [
+    186.79,
+    "https://www.livemint.com/technology/tech-news/anthropic-sued-over-umber-finch-hidden-tracking-tool-in-claude-desktop-that-could-log-keypresses-and-mouse-moves-11798797271637.html"
+   ],
+   [
+    203.42,
+    "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles"
+   ],
+   [
+    212.62,
+    "https://news.google.com/rss/articles/CBMilAJBVV95cUxObEVIbHhydXpFVTdnNkF1MWszOXRQMjFqWEFyWGFROFpoV1I5UHYzZG16UDAzcG5GMEY3Y2E0YWIxYUJUWFNadDlZdzBOLTZQYjBZUDlHWWZjYm9mc0EyWXhPZDY0MFlJY0FvYi1YYmlaX29xYUpoTzFmRU1ieXZyYmZ3Z2RUTVhoTkJpa0J1bGJrTHp3WnFKbnBVN1VxWmlHMTVzdks1QTNPUGJYdmV3eGpQYThucGJWSFNiV2M0Z2JJTEF5bWRRbEJ4b0NwRGtJcEt2alZlVnJ4aTNENkxoSFhKQUEyUEJCWjNZaHRkaXF3by1YOGN0b3J5ZzI0eTdEV0NwUFlpQVJKdFZSLWZ6YkFtYXDSAZoCQVVfeXFMT3d0ekZOMXd5NjkySUxJV1dFZ09VTkZsVEZtbG9pM3hLMW9Ea0J4eGNuS2VyMHAyMG1uLUJ0OG1kQnNPSDVOU1AxVzdZY2FwQ05BWER3TG9CTjUtZmhYMkJVSW5KNHYzdXA2V1FLdFdsVmVSd0lEcV9mN2lxZ1Jib1VlX0hVcVhRYmJzak9haDVZNDUyZEtiQlNHb0RQNXo1TlZZUHFEVUduaUhkUzJ2ZkhvWUFPRG9ISVI3RW1GSlU1WjR3TWRIamRkcUY3ekdFMERydWlnSUg5WGNrSUU1NTUxUkQ3Z00xTllJYkNIZzNXajR0aS1WcE04STZRamlaT0k4RVZaalZKVjhWcnRyVGtkam9xUnYzdmxB?oc=5"
+   ],
+   [
+    227.62,
+    null
+   ],
+   [
+    230.62,
+    "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html"
+   ],
+   [
+    234.19,
+    "https://economictimes.indiatimes.com/tech/technology/us-space-strategy-opens-opportunities-for-indian-startups-but-raises-compliance-bar/articleshow/137230253.cms"
+   ],
+   [
+    239.95,
+    "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement"
+   ],
+   [
+    245.02,
+    null
+   ],
+   [
+    246.89,
+    "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027"
+   ],
+   [
+    252.14,
+    "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them"
+   ],
+   [
+    257.38,
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kUlpOWl9wTjJPdGhsVl9GWS16ZmNvTmVJU1hWWllfcXU1cVFQbUxMa2VnN0VtREVfV0JLbC1zRVpFYjJ3Nk10aWlMVGhjVHg4WDZPVXhwRmhpNVE1dzA5S3Y5SnVoZE9jQUpRSjRGZ2s2Z3Vpd012Y0lFQWlMZw?oc=5"
+   ],
+   [
+    268.63,
+    "https://www.nasa.gov/news-release/nasa"
+   ],
+   [
+    277.01,
+    null
+   ],
+   [
+    279.84,
+    "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+   ],
+   [
+    289.85,
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5"
+   ],
+   [
+    294.84,
+    "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year"
+   ],
+   [
+    304.01,
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxORDBqdGkzQUUxV29UMGtacjNfZ0tFOGtIVVF5NVV6X3RYX0lhTUpWMVA5b1c1TDZkQXIwdEN4a3FncXdHQlBlSERmS2thendEQzdncUx0X3hHbjdMT1otanBpVldlTTV5cmE1TUpwU3J2SWNhRzdCQmZESkVhbXVpYzBsSkNpSFNhWTh0MmE5MEk2c0RrU3BoWV9tV0F6a21FY2hnOWFMc3ZCN2dWT0RRUUdpNE84T1pnTThlYWlHOGpzXzA1ektUZC1rbWQwN0ZiakNzSU1WRzFCbWR0S3NkRk5KNlVTcjltRXRFVUtGcjhDT25sc2Nwb052NnZnSFp0ckHSAYICQVVfeXFMTkQwanRpM0FFMVdvVDBrWnIzX2dLRThrSFVReTVVel90WF9JYU1KVjFQOW9XNUw2ZEFyMHRDeGtxZ3F3R0JQZUhEZktrYXp3REM3Z3FMdF94R243TE9aLWpwaVZXZU01eXJhNU1KcFNydkljYUc3QkJmREpFYW11aWMwbEpDaUhTYVk4dDJhOTBJNnNEa1NwaFlfbVdBemttRWNoZzlhTHN2QjdnVk9EUVFHaTRPOE9aZ004ZWFpRzhqc18wNXpLVGQta21kMDdGYmpDc0lNVkcxQm1kdEtzZEZOSjZVU3I5bUV0RVVLRnI4Q09ubHNjcG9OdjZ2Z0hadHJB?oc=5"
+   ],
+   [
+    311.54,
+    null
+   ]
+  ]
+ },
+ "section_audio": {
+  "cyber": {
+   "file": "audio/2027-01-02-cyber.mp3",
+   "seconds": 26,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "a3d3e34ca914",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.1,
+     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlFMOFFzOVk1LVBDak9DNUFqOWVwOElubDlJWl9YajFEQmcxemtUbWVtVmdxTV95c1dJN0NJWTBkN19CNjlaWHQzbkFvUXJVbVB6NE4xSm96bF82TVRKa2NucWVUMlFDcEMxR3g5Y19fcXFDN3p2ejhLMzNvek9MX1NpazZHU09kLVE0Q0lLMzdDWTdXM184NHZwTGRxNkxzX2FONFB1bldtTmN5RFBTNmJuX0NkUnhiTklEb29Jcy1NQk92bFc0RG1fQWROZFlwc3BlRWJKZHlMaGhJa1hMQTJXeW5ibTNoZkHSAfcBQVVfeXFMTWthcnVhS3pFa3k3WS1HZUVQQ0YxSHQ2RlFNV1paN19oTktDN1JjX3RpcTBNb3psRW9tWUNVV3pyb0tITUZfR0stSUJfQkZFdXZZU0JIR3BiYjE2U1hUTkFJcXR3aXNlTWg4R2F6VmJJNmU3RFZtVGowbXJpbkFOejhTWGVvYS1QOWs4V01KVGVJUzRILWJlbEpHT3ZkUXlQX2JzWkpmMS0tdmEzeEVPMEdEcnVFa0NOZGpyaTR6d0tZMzZubGp6WDJiWHZFLTN2MXNSaHdoWEtod1FMajZiX09LX2xHbGRiQ3RDSGVaTHkzckZhVGlfRQ?oc=5"
+    ],
+    [
+     22.08,
+     null
+    ]
+   ]
+  },
+  "ai": {
+   "file": "audio/2027-01-02-ai.mp3",
+   "seconds": 34,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "221fd8a6a1d6",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.97,
+     "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    ],
+    [
+     21.19,
+     "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms"
+    ],
+    [
+     29.45,
+     null
+    ]
+   ]
+  },
+  "india": {
+   "file": "audio/2027-01-02-india.mp3",
+   "seconds": 47,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "be8c1eebd3a9",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.96,
+     "https://www.ndtv.com/world-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-12540047"
+    ],
+    [
+     16.7,
+     "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece"
+    ],
+    [
+     35.98,
+     "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece"
+    ],
+    [
+     43.73,
+     null
+    ]
+   ]
+  },
+  "tech": {
+   "file": "audio/2027-01-02-tech.mp3",
+   "seconds": 113,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "3b8fe2c04f59",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.58,
+     "https://www.livemint.com/technology/tech-news/certin-flags-critical-adobe-photoshop-flaws-and-windows-security-bug-warns-of-data-theft-and-hacker-attacks-11798799425404.html"
+    ],
+    [
+     28.42,
+     "https://www.livemint.com/technology/tech-news/anthropic-sued-over-umber-finch-hidden-tracking-tool-in-claude-desktop-that-could-log-keypresses-and-mouse-moves-11798797271637.html"
+    ],
+    [
+     46.63,
+     "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles"
+    ],
+    [
+     57.43,
+     "https://news.google.com/rss/articles/CBMilAJBVV95cUxObEVIbHhydXpFVTdnNkF1MWszOXRQMjFqWEFyWGFROFpoV1I5UHYzZG16UDAzcG5GMEY3Y2E0YWIxYUJUWFNadDlZdzBOLTZQYjBZUDlHWWZjYm9mc0EyWXhPZDY0MFlJY0FvYi1YYmlaX29xYUpoTzFmRU1ieXZyYmZ3Z2RUTVhoTkJpa0J1bGJrTHp3WnFKbnBVN1VxWmlHMTVzdks1QTNPUGJYdmV3eGpQYThucGJWSFNiV2M0Z2JJTEF5bWRRbEJ4b0NwRGtJcEt2alZlVnJ4aTNENkxoSFhKQUEyUEJCWjNZaHRkaXF3by1YOGN0b3J5ZzI0eTdEV0NwUFlpQVJKdFZSLWZ6YkFtYXDSAZoCQVVfeXFMT3d0ekZOMXd5NjkySUxJV1dFZ09VTkZsVEZtbG9pM3hLMW9Ea0J4eGNuS2VyMHAyMG1uLUJ0OG1kQnNPSDVOU1AxVzdZY2FwQ05BWER3TG9CTjUtZmhYMkJVSW5KNHYzdXA2V1FLdFdsVmVSd0lEcV9mN2lxZ1Jib1VlX0hVcVhRYmJzak9haDVZNDUyZEtiQlNHb0RQNXo1TlZZUHFEVUduaUhkUzJ2ZkhvWUFPRG9ISVI3RW1GSlU1WjR3TWRIamRkcUY3ekdFMERydWlnSUg5WGNrSUU1NTUxUkQ3Z00xTllJYkNIZzNXajR0aS1WcE04STZRamlaT0k4RVZaalZKVjhWcnRyVGtkam9xUnYzdmxB?oc=5"
+    ],
+    [
+     82.49,
+     "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"
+    ],
+    [
+     108.77,
+     null
+    ]
+   ]
+  },
+  "stocks": {
+   "file": "audio/2027-01-02-stocks.mp3",
+   "seconds": 46,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "38413b2c26e8",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     5.59,
+     "https://www.livemint.com/market/stock-market-news/defence-stocks-india-defence-stocks-budget-2027-11798806985236.html"
+    ],
+    [
+     25.13,
+     "https://economictimes.indiatimes.com/tech/technology/us-space-strategy-opens-opportunities-for-indian-startups-but-raises-compliance-bar/articleshow/137230253.cms"
+    ],
+    [
+     34.18,
+     "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement"
+    ],
+    [
+     40.49,
+     null
+    ]
+   ]
+  },
+  "space": {
+   "file": "audio/2027-01-02-space.mp3",
+   "seconds": 61,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "90d81be8d5dc",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     3.55,
+     "https://www.space.com/space-exploration/international-space-station/new-years-fireworks-from-space-space-photo-of-the-day-for-jan-1-2027"
+    ],
+    [
+     20.64,
+     "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them"
+    ],
+    [
+     35.78,
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kUlpOWl9wTjJPdGhsVl9GWS16ZmNvTmVJU1hWWllfcXU1cVFQbUxMa2VnN0VtREVfV0JLbC1zRVpFYjJ3Nk10aWlMVGhjVHg4WDZPVXhwRmhpNVE1dzA5S3Y5SnVoZE9jQUpRSjRGZ2s2Z3Vpd012Y0lFQWlMZw?oc=5"
+    ],
+    [
+     48.5,
+     "https://www.nasa.gov/news-release/nasa"
+    ],
+    [
+     57.79,
+     null
+    ]
+   ]
+  },
+  "world": {
+   "file": "audio/2027-01-02-world.mp3",
+   "seconds": 60,
+   "voice": "en-US-AvaMultilingualNeural",
+   "hash": "826b9cb1abe4",
+   "marks": [
+    [
+     0.0,
+     null
+    ],
+    [
+     4.37,
+     "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+    ],
+    [
+     18.46,
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5"
+    ],
+    [
+     24.43,
+     "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year"
+    ],
+    [
+     36.72,
+     "https://news.google.com/rss/articles/CBMiggJBVV95cUxORDBqdGkzQUUxV29UMGtacjNfZ0tFOGtIVVF5NVV6X3RYX0lhTUpWMVA5b1c1TDZkQXIwdEN4a3FncXdHQlBlSERmS2thendEQzdncUx0X3hHbjdMT1otanBpVldlTTV5cmE1TUpwU3J2SWNhRzdCQmZESkVhbXVpYzBsSkNpSFNhWTh0MmE5MEk2c0RrU3BoWV9tV0F6a21FY2hnOWFMc3ZCN2dWT0RRUUdpNE84T1pnTThlYWlHOGpzXzA1ektUZC1rbWQwN0ZiakNzSU1WRzFCbWR0S3NkRk5KNlVTcjltRXRFVUtGcjhDT25sc2Nwb052NnZnSFp0ckHSAYICQVVfeXFMTkQwanRpM0FFMVdvVDBrWnIzX2dLRThrSFVReTVVel90WF9JYU1KVjFQOW9XNUw2ZEFyMHRDeGtxZ3F3R0JQZUhEZktrYXp3REM3Z3FMdF94R243TE9aLWpwaVZXZU01eXJhNU1KcFNydkljYUc3QkJmREpFYW11aWMwbEpDaUhTYVk4dDJhOTBJNnNEa1NwaFlfbVdBemttRWNoZzlhTHN2QjdnVk9EUVFHaTRPOE9aZ004ZWFpRzhqc18wNXpLVGQta21kMDdGYmpDc0lNVkcxQm1kdEtzZEZOSjZVU3I5bUV0RVVLRnI4Q09ubHNjcG9OdjZ2Z0hadHJB?oc=5"
+    ],
+    [
+     55.15,
+     null
+    ]
+   ]
+  }
+ }
+}

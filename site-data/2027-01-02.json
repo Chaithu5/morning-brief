@@ -1493,12 +1493,107 @@
   "since": [
    [
     "warm",
-    "Here's what's new since this morning, boss. Four stories, in brief.",
+    "Here's what's new since this morning, boss. Ten stories, in brief.",
     null
    ],
    [
     "label",
+    "Starting with markets.",
+    "https://www.livemint.com/market/stock-market-news/nse-q3-results-2027-date-board-meeting-schedule-announced-will-shareholders-get-first-dividend-after-ipo-11798872344692.html"
+   ],
+   [
+    "label",
     "Number one.",
+    "https://www.livemint.com/market/stock-market-news/nse-q3-results-2027-date-board-meeting-schedule-announced-will-shareholders-get-first-dividend-after-ipo-11798872344692.html"
+   ],
+   [
+    "head",
+    "NSE Q3 Results 2027 date: Board meeting schedule announced; will shareholders get first dividend after IPO?",
+    "https://www.livemint.com/market/stock-market-news/nse-q3-results-2027-date-board-meeting-schedule-announced-will-shareholders-get-first-dividend-after-ipo-11798872344692.html"
+   ],
+   [
+    "body",
+    "NSE Q3 Results 2027 date: National Stock Exchange has announced the next board meeting date to announce third quarter results. NSE quarterly results will be declared on February 9.",
+    "https://www.livemint.com/market/stock-market-news/nse-q3-results-2027-date-board-meeting-schedule-announced-will-shareholders-get-first-dividend-after-ipo-11798872344692.html"
+   ],
+   [
+    "label",
+    "Number two.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security/137238015"
+   ],
+   [
+    "head",
+    "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security/137238015"
+   ],
+   [
+    "body",
+    "The Reserve Bank announced hiring leaders for artificial intelligence, information security, technology and fintech roles.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security/137238015"
+   ],
+   [
+    "label",
+    "Number three.",
+    "https://www.livemint.com/market/ipo/us-markets-anthropics-74-rally-comes-with-3-warning-signs-for-openais-2027-ipo-what-investors-should-watch-11798865862286.html"
+   ],
+   [
+    "head",
+    "US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO What investors should watch.",
+    "https://www.livemint.com/market/ipo/us-markets-anthropics-74-rally-comes-with-3-warning-signs-for-openais-2027-ipo-what-investors-should-watch-11798865862286.html"
+   ],
+   [
+    "body",
+    "Anthropic’s stock performance, upcoming share-sale eligibility and rising computing costs will test investor demand and profitability.",
+    "https://www.livemint.com/market/ipo/us-markets-anthropics-74-rally-comes-with-3-warning-signs-for-openais-2027-ipo-what-investors-should-watch-11798865862286.html"
+   ],
+   [
+    "label",
+    "Number four.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/137238062"
+   ],
+   [
+    "head",
+    "Anthropic to audit data practices, vendor ties after privacy incidents.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/137238062"
+   ],
+   [
+    "body",
+    "Anthropic says it will review its data collection practices and vendor relationships after disclosing privacy incidents over the past week.",
+    "https://ciso.economictimes.indiatimes.com/news/corporate/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/137238062"
+   ],
+   [
+    "label",
+    "Number five.",
+    "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece"
+   ],
+   [
+    "head",
+    "India's trade deals mean markets abroad, jobs at home: PM Modi.",
+    "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece"
+   ],
+   [
+    "body",
+    "The Prime Minister disbursed employment incentives worth around 3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
+    "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece"
+   ],
+   [
+    "label",
+    "Now, startups and funding.",
+    "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn"
+   ],
+   [
+    "label",
+    "Number six.",
+    "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn"
+   ],
+   [
+    "head",
+    "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 million.",
+    "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn"
+   ],
+   [
+    "label",
+    "Number seven.",
     "https://ciso.economictimes.indiatimes.com/news/data-breaches/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack/137238051"
    ],
    [
@@ -1513,7 +1608,7 @@
    ],
    [
     "label",
-    "Number two.",
+    "Number eight.",
     "https://ciso.economictimes.indiatimes.com/news/corporate/indias-cybersecurity-spending-set-to-rise-as-ai-threats-and-may-2027-data-rules-drive-demand/137238028"
    ],
    [
@@ -1528,12 +1623,12 @@
    ],
    [
     "label",
-    "Starting with threats.",
+    "Now, threats.",
     "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
    ],
    [
     "label",
-    "Number three.",
+    "Number nine.",
     "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
    ],
    [
@@ -1548,7 +1643,7 @@
    ],
    [
     "label",
-    "Number four.",
+    "Number ten.",
     "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
    ],
    [
@@ -1914,32 +2009,56 @@
   },
   "since": {
    "file": "audio/2027-01-02-since.mp3",
-   "seconds": 63,
+   "seconds": 162,
    "voice": "en-US-AvaMultilingualNeural",
-   "hash": "1c78adb09c37",
+   "hash": "961b61e55e37",
    "marks": [
     [
      0.0,
      null
     ],
     [
-     4.8,
+     4.68,
+     "https://www.livemint.com/market/stock-market-news/nse-q3-results-2027-date-board-meeting-schedule-announced-will-shareholders-get-first-dividend-after-ipo-11798872344692.html"
+    ],
+    [
+     29.09,
+     "https://ciso.economictimes.indiatimes.com/news/corporate/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security/137238015"
+    ],
+    [
+     44.16,
+     "https://www.livemint.com/market/ipo/us-markets-anthropics-74-rally-comes-with-3-warning-signs-for-openais-2027-ipo-what-investors-should-watch-11798865862286.html"
+    ],
+    [
+     63.36,
+     "https://ciso.economictimes.indiatimes.com/news/corporate/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/137238062"
+    ],
+    [
+     77.83,
+     "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece"
+    ],
+    [
+     93.1,
+     "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn"
+    ],
+    [
+     104.09,
      "https://ciso.economictimes.indiatimes.com/news/data-breaches/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack/137238051"
     ],
     [
-     26.23,
+     125.52,
      "https://ciso.economictimes.indiatimes.com/news/corporate/indias-cybersecurity-spending-set-to-rise-as-ai-threats-and-may-2027-data-rules-drive-demand/137238028"
     ],
     [
-     38.5,
+     137.78,
      "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
     ],
     [
-     49.58,
+     148.87,
      "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
     ],
     [
-     58.22,
+     157.51,
      null
     ]
    ]
@@ -1947,6 +2066,107 @@
  },
  "since": {
   "items": [
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "NSE Q3 Results 2027 date: Board meeting schedule announced; will shareholders get first dividend after IPO?",
+    "url": "https://www.livemint.com/market/stock-market-news/nse-q3-results-2027-date-board-meeting-schedule-announced-will-shareholders-get-first-dividend-after-ipo-11798872344692.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "55m",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "NSE Q3 Results 2027 date: National Stock Exchange has announced the next board meeting date to announce third quarter results. NSE quarterly results will be declared on February 9. NSE has not confirmed whether it will announce a dividend…",
+    "added": "13:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 3,
+    "title": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+    "url": "https://ciso.economictimes.indiatimes.com/news/corporate/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security/137238015",
+    "source": "ETCISO",
+    "also": [
+     "ET Startups",
+     "Mint Technology"
+    ],
+    "age": "4h",
+    "tier": 0,
+    "chips": [],
+    "summary": "The Reserve Bank announced hiring leaders for artificial intelligence, information security, technology and fintech roles. Mumbai-based contract posts welcome industry candidates, with the technology chief equivalent to an executive…",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Markets",
+    "n_sources": 1,
+    "title": "US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO | What investors should watch",
+    "url": "https://www.livemint.com/market/ipo/us-markets-anthropics-74-rally-comes-with-3-warning-signs-for-openais-2027-ipo-what-investors-should-watch-11798865862286.html",
+    "source": "Mint Markets",
+    "also": [],
+    "age": "2h",
+    "tier": 3,
+    "chips": [
+     "Markets",
+     "Stock move"
+    ],
+    "summary": "Anthropic’s stock performance, upcoming share-sale eligibility and rising computing costs will test investor demand and profitability. Its results could offer a valuation benchmark for OpenAI, which is preparing for a possible 2027 IPO…",
+    "added": "13:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+    "url": "https://ciso.economictimes.indiatimes.com/news/corporate/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/137238062",
+    "source": "ETCISO",
+    "also": [
+     "The Hindu Tech"
+    ],
+    "age": "4h",
+    "tier": 0,
+    "chips": [],
+    "summary": "Anthropic says it will review its data collection practices and vendor relationships after disclosing privacy incidents over the past week. Chief Technology Officer Rahul Patil acknowledged mistakes involving privacy procedures and…",
+    "added": "13:31"
+   },
+   {
+    "group": "india",
+    "sub": "",
+    "n_sources": 2,
+    "title": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+    "url": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece",
+    "source": "The Hindu",
+    "also": [
+     "NDTV"
+    ],
+    "age": "1h",
+    "tier": 3,
+    "chips": [
+     "National"
+    ],
+    "summary": "The Prime Minister disbursed employment incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
+    "added": "13:31"
+   },
+   {
+    "group": "stocks",
+    "sub": "Startups & funding",
+    "n_sources": 1,
+    "title": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
+    "url": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn",
+    "source": "Inc42",
+    "also": [],
+    "age": "3h",
+    "tier": 3,
+    "chips": [
+     "Funding"
+    ],
+    "summary": "Indian edtech startups missed the broader funding recovery in 2026, raising $91.1 Mn, down 39% from $149.5 Mn in 2025.…",
+    "added": "13:31"
+   },
    {
     "group": "india",
     "sub": "",
@@ -2013,5 +2233,5 @@
    }
   ]
  },
- "updated": "09:31 IST"
+ "updated": "13:31 IST"
 }
